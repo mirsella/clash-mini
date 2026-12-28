@@ -1,0 +1,8 @@
+{
+	"Components":[
+		{"Type":"fresnel","FresnelColor":{"r":1,"g":0.7921569},"FresnelStrength":5,"FresnelIOR":1.2,"FresnelFadeInTime":0.5,"FresnelFadeOutTime":0.5},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_tile_heal_cross | 21fb952f-cdda-63dc-4d57-cb06cca97a72","FollowPosition":true,"FollowBone":"Root","Offset":{},"ComponentScale":1,"Loop":true},
+		{"Type":"particle_emitter","ParticleEmitter":"fx/particles/em_tile_heal_particles | 21fb952f-8607-b8df-a6d9-a6c10ab357dd","FollowPosition":true,"FollowBone":"Root","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","SimulationSpace":1,"GroundBasis":true,"ParticleEmitter":"fx/particles/shieldsmash_ground | 21fb952f-63ab-6303-8327-69c03fadfeb3","Offset":{},"ComponentScale":0.9}
+	]
+}

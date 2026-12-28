@@ -1,0 +1,19 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"BlendMode":2,
+			"Layer":4,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/bd_character_shadow_01 | 49e9c85e-7d1a-4071-9ff4-d2572b314f6c",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowScale":true,
+			"Offset":{},
+			"ComponentScale":0.2,
+			"Loop":true
+		}
+	]
+}

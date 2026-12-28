@@ -1,0 +1,7 @@
+Name,TID,IconName,SortIconName,DescTID
+String,String,String,String,String
+Common,TID_SKILLTYPE_COMMON,icon_skill_common,icon_skill_clash_common,TID_KWDESC_CLASH
+Clash,TID_SKILLTYPE_CLASH,icon_skill_clash,icon_skill_clash_sort,TID_KWDESC_CLASH
+KO,TID_SKILLTYPE_KO,icon_skill_ko,icon_skill_ko_sort,TID_KWDESC_KO
+Super,TID_SKILLTYPE_SUPER,icon_skill_super,icon_skill_super_sort,TID_KWDESC_SUPER
+Passive,TID_SKILLTYPE_PASSIVE,icon_skill_passive,icon_skill_passive_sort,TID_KWDESC_PASSIVE

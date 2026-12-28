@@ -1,0 +1,30 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":500,
+		"lifetime":0.5,
+		"lifetimeJitter":0.5,
+		"mass":1,
+		"spawnPointOffset":{"z":0.2},
+		"gravity":[0.8333334,0,1.6],
+		"components":[
+			{"__class":"SpawnRate","infinite":true,"spawnRate":9},
+			{"__class":"SpawnPlanar","spawnMaxSize":0.35,"maxAngle":360,"maxSpeedXY":2,"minSpeedZ":1,"maxSpeedZ":2.5,"randomAngle":true},
+			{"__class":"CurlNoise","frequency":8,"strength":5}
+		]
+	},
+	"render":{
+		"globalScale":0.006,
+		"scale":[1,0.013020843,1,0.4244792,0.7,0],
+		"scaleJitter":0.2,
+		"color":[0.9817709,-0.033854157,0.5104167,0.7682292,[1,1,1],[1,1,0]],
+		"alpha":1,
+		"angleJitter":360,
+		"orientToDirection":true,
+		"alphaFadeout":0.5,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/Furry_Particle001 | 49e9c85e-2478-45f3-b808-b4e6bc9ab3c1","sc/effects/Furry_Particle002 | 49e9c85e-5448-47a5-8596-2a9a72e9a1b7","sc/effects/Furry_Particle003 | 49e9c85e-0b8a-4d75-9fce-3cc70f362224"]
+}

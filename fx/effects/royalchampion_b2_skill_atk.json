@@ -1,0 +1,18 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/Arcade_Skill_Atk_Muzzle | 49e9c85e-5b12-4388-a128-4bdf452a159f",
+			"TimeScale":1.2,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Weapon2_L",
+			"Offset":{"y":-0.4},
+			"ComponentScale":1
+		}
+	]
+}

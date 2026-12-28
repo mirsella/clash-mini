@@ -1,0 +1,20 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":2,
+		"emitterDelay":0.1,
+		"lifetime":1.5,
+		"mass":1,
+		"spawnPointOffset":{"z":-0.3},
+		"components":[{"__class":"SpawnRate","duration":0.1,"spawnRate":2},{"__class":"SpawnPlanar"}]
+	},
+	"render":{
+		"globalScale":0.008,
+		"scale":0.8,
+		"color":[0.39583337,0.020833343,0,1.0026042,[1,0.7,0],[0.8,0.3,0]],
+		"alpha":[0.33333334,0.33333334,0.8203125,0.5416667,0.4,0],
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/effects/upgrade_linerglow04 | 49e9c85e-2880-4cbb-a117-a4dda3c4bdca"]
+}

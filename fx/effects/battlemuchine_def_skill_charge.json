@@ -1,0 +1,26 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_battlemuchine_charge_01 | 21fb952f-c74e-2ef1-47b5-629c6b30017c",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"weapon2_R",
+			"Offset":{"z":0.2},
+			"ComponentScale":0.12
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_battlemuchine_charge_02 | 21fb952f-5a50-2ef2-fab6-629c6b31017c",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"weapon2_R",
+			"Offset":{"z":0.2},
+			"ComponentScale":0.12
+		}
+	]
+}

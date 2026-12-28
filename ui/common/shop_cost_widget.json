@@ -1,0 +1,22 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"ShopCostWidget",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"children":[
+					{"name":"cost_resource","optional":true,"type":1,"children":[{"name":"txt","type":2},{"name":"icon"}]},
+					{
+						"name":"cost_resource_discount",
+						"optional":true,
+						"type":1,
+						"children":[{"name":"txt","type":2},{"name":"txt_original","type":2},{"name":"icon"}]
+					},
+					{"name":"cost_iap","optional":true,"type":2}
+				]
+			}
+		]
+	}
+}

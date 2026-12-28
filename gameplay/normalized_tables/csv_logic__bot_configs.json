@@ -1,0 +1,1241 @@
+[
+  {
+    "Name": "0",
+    "ElixirsKeepPerRound": "3:6:9:12:20:20",
+    "Decks": "Tutorial",
+    "Behaviors": "BotNewBieLowCost",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": "1",
+    "ElixirsKeepPerRound": "3:6:9:12:20:20",
+    "Decks": "Tutorial",
+    "Behaviors": "BotTraitFirst",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotNewBieLowCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotNewBieHighCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "2",
+    "ElixirsKeepPerRound": "0:2:3:4:4:4",
+    "Decks": "Bronze4",
+    "Behaviors": "BotNewBieHighCost",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze3",
+    "Behaviors": "BotNewBieLowCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze2",
+    "Behaviors": "BotTraitFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze1",
+    "Behaviors": "BotNewBieLowCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "3",
+    "ElixirsKeepPerRound": "0:2:3:4:4:4",
+    "Decks": "Bronze3",
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze2",
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze1",
+    "Behaviors": "BotNewBieHighCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotTraitFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "4",
+    "ElixirsKeepPerRound": "0:2:3:4:4:2",
+    "Decks": "Bronze1",
+    "Behaviors": "BotTraitFirst",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Silver4",
+    "Behaviors": "BotNewBieLowCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Silver3",
+    "Behaviors": "BotNewBieHighCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Silver2",
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Silver1",
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "BOT_DECK_NORMAL",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": "5",
+    "ElixirsKeepPerRound": "0:2:3:4:2:0",
+    "Decks": "Silver4",
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Silver3",
+    "Behaviors": "BotNewBieLowCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Silver2",
+    "Behaviors": "BotDynamicDifficulty",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Silver1",
+    "Behaviors": "BotNewBieHighCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "BOT_DECK_NORMAL",
+    "Behaviors": "BotTraitFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "6",
+    "ElixirsKeepPerRound": "0:2:3:4:0:0",
+    "Decks": "Silver3",
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Silver2",
+    "Behaviors": "BotNewBieLowCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Silver1",
+    "Behaviors": "BotNewBieHighCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "BOT_DECK_NORMAL",
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotTraitFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "7",
+    "ElixirsKeepPerRound": "0:1:3:3:0:0",
+    "Decks": "Silver1",
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Gold5",
+    "Behaviors": "BotNewBieLowCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Gold4",
+    "Behaviors": "BotNewBieHighCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Gold3",
+    "Behaviors": "BotDynamicDifficulty",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Gold2",
+    "Behaviors": "BotTraitFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "BOT_DECK_NORMAL",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": "8",
+    "ElixirsKeepPerRound": "0:1:3:3:0:0",
+    "Decks": "Gold3",
+    "Behaviors": "BotNewBieLowCost",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Gold2",
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Gold1",
+    "Behaviors": "BotNewBieHighCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "BOT_DECK_NORMAL",
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotNewBieLowCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "9",
+    "ElixirsKeepPerRound": "0:1:3:3:0:0",
+    "Decks": "Gold4",
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Gold3",
+    "Behaviors": "BotNewBieLowCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Gold2",
+    "Behaviors": "BotNewBieHighCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Gold1",
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Diamond5",
+    "Behaviors": "BotTraitFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Diamond4",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "BOT_DECK_NORMAL",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": "10",
+    "ElixirsKeepPerRound": "0:0:0:0:0",
+    "Decks": "Diamond3",
+    "Behaviors": "BotDynamicDifficulty",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Diamond2",
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Diamond1",
+    "Behaviors": "BotDiversityFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "BOT_DECK_NORMAL",
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "13",
+    "ElixirsKeepPerRound": "0:0:0:0:0",
+    "Decks": "Master5",
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": 60
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Master4",
+    "Behaviors": "BotNewBieLowCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Master3",
+    "Behaviors": "BotNewBieHighCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Master2",
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Master1",
+    "Behaviors": "BotTraitFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "GrandMaster5",
+    "Behaviors": "BotDynamicDifficulty",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "GrandMaster4",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "GrandMaster3",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "GrandMaster2",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "GrandMaster1",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "LegendMaster5",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "LegendMaster4",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "LegendMaster3",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "LegendMaster2",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "LegendMaster1",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "UltimateMaster5",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "UltimateMaster4",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "UltimateMaster3",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "UltimateMaster2",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "UltimateMaster1",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "SupremeLegend",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "BOT_DECK_NORMAL",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Fan",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": "15",
+    "ElixirsKeepPerRound": "0:0:0:0:0",
+    "Decks": "Fan",
+    "Behaviors": "BotDynamicDifficulty",
+    "ExpectedRate": 80
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotDiversityFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotTraitFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "20",
+    "ElixirsKeepPerRound": "0:0:0:0:0",
+    "Decks": "Fan",
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": 80
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotDiversityFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotDynamicDifficulty",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotTraitFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "101",
+    "ElixirsKeepPerRound": "2:5:6:7:8:9",
+    "Decks": "Tutorial",
+    "Behaviors": "BotNormal",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze3",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "BOT_DECK_NEWBIE",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": "102",
+    "ElixirsKeepPerRound": "0:3:4:6:7:9",
+    "Decks": "Tutorial",
+    "Behaviors": "BotDynamicDifficulty",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze3",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "BOT_DECK_NEWBIE",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": "1000",
+    "ElixirsKeepPerRound": "0:0:0:0:0",
+    "Decks": "lavaGolemAI_Beginner",
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "9999",
+    "ElixirsKeepPerRound": "0:0:0:0:0",
+    "Decks": "VLAD_01",
+    "Behaviors": "BotDynamicDifficulty",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "Default",
+    "ElixirsKeepPerRound": "0:0:0:0:0",
+    "Decks": "BOT_DECK_RANDOM",
+    "Behaviors": "BotNormal",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "BOT_DECK_NORMAL",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": "Tutorial",
+    "ElixirsKeepPerRound": "3:6:9:12:20:20",
+    "Decks": null,
+    "Behaviors": null,
+    "ExpectedRate": 25
+  },
+  {
+    "Name": "Bronze3",
+    "ElixirsKeepPerRound": "0:2:3:4:4:4",
+    "Decks": null,
+    "Behaviors": null,
+    "ExpectedRate": 25
+  },
+  {
+    "Name": "Bronze2",
+    "ElixirsKeepPerRound": "0:2:3:4:4:2",
+    "Decks": null,
+    "Behaviors": null,
+    "ExpectedRate": 25
+  },
+  {
+    "Name": "Bronze1",
+    "ElixirsKeepPerRound": "0:2:3:4:0:0",
+    "Decks": null,
+    "Behaviors": null,
+    "ExpectedRate": 25
+  },
+  {
+    "Name": "Silver3",
+    "ElixirsKeepPerRound": "0:2:3:4:0:0",
+    "Decks": null,
+    "Behaviors": null,
+    "ExpectedRate": 25
+  },
+  {
+    "Name": "lavaGolemAI_Beginner",
+    "ElixirsKeepPerRound": "2:4:5:7:8:9",
+    "Decks": "lavaGolemAI_Beginner",
+    "Behaviors": "BotDiversityFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "lavaGolemAI_Veteran",
+    "ElixirsKeepPerRound": "0:1:2:4:4:6",
+    "Decks": "lavaGolemAI_Beginner",
+    "Behaviors": "BotDiversityFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "lavaGolemAI_Master",
+    "ElixirsKeepPerRound": "0:1:2:3:4:4",
+    "Decks": "lavaGolemAI_Beginner",
+    "Behaviors": "BotDiversityFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "lavaGolemAI_Nightmare",
+    "ElixirsKeepPerRound": "0:0:0:0:0:0",
+    "Decks": "lavaGolemAI_Beginner",
+    "Behaviors": "BotDiversityFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "LavaGolemAI_Beginner_0",
+    "ElixirsKeepPerRound": "3:6:9:12:20:20",
+    "Decks": "LavaGolemDeckBeginner_0",
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotNormal",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "LavaGolemAI_Beginner_1",
+    "ElixirsKeepPerRound": "3:4:5:6:8:10",
+    "Decks": "LavaGolemDeckBeginner_0",
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "LavaGolemAI_Beginner_2",
+    "ElixirsKeepPerRound": "3:4:5:6:6:10",
+    "Decks": "LavaGolemDeckBeginner_0",
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotDynamicDifficulty",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "LavaGolemAI_Beginner_3",
+    "ElixirsKeepPerRound": "4:4:5:6:8:8",
+    "Decks": "LavaGolemDeckBeginner_1",
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotDynamicDifficulty",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "LavaGolemAI_Beginner_4",
+    "ElixirsKeepPerRound": "4:4:6:8:10:10",
+    "Decks": "LavaGolemDeckBeginner_2",
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "LavaGolemAI_Beginner_5",
+    "ElixirsKeepPerRound": "4:4:4:6:6:8",
+    "Decks": "LavaGolemDeckBeginner_3",
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "LavaGolemAI_Medium_0",
+    "ElixirsKeepPerRound": "3:6:9:12:20:20",
+    "Decks": "LavaGolemDeckBeginner_0",
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotNormal",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "LavaGolemAI_Medium_1",
+    "ElixirsKeepPerRound": "3:4:5:6:8:10",
+    "Decks": "LavaGolemDeckBeginner_0",
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "LavaGolemAI_Medium_2",
+    "ElixirsKeepPerRound": "3:4:5:6:6:10",
+    "Decks": "LavaGolemDeckBeginner_0",
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotDynamicDifficulty",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "LavaGolemAI_Medium_3",
+    "ElixirsKeepPerRound": "4:4:5:6:8:8",
+    "Decks": "LavaGolemDeckBeginner_1",
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotDynamicDifficulty",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "LavaGolemAI_Medium_4",
+    "ElixirsKeepPerRound": "4:4:6:8:10:10",
+    "Decks": "LavaGolemDeckBeginner_2",
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "LavaGolemAI_Medium_5",
+    "ElixirsKeepPerRound": "4:4:4:6:6:8",
+    "Decks": "LavaGolemDeckBeginner_3",
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": null,
+    "Behaviors": "BotStarFirst",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "LavaGolemAI_Hard_0",
+    "ElixirsKeepPerRound": "3:4:5:6:8:10",
+    "Decks": "LavaGolemDeckBeginner_0",
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "LavaGolemAI_Hard_1",
+    "ElixirsKeepPerRound": "3:4:5:6:8:10",
+    "Decks": "LavaGolemDeckBeginner_0",
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "LavaGolemAI_Hard_2",
+    "ElixirsKeepPerRound": "3:4:5:6:6:8",
+    "Decks": "LavaGolemDeckBeginner_0",
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "LavaGolemAI_Hard_3",
+    "ElixirsKeepPerRound": "4:4:5:6:6:8",
+    "Decks": "LavaGolemDeckBeginner_1",
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "LavaGolemAI_Hard_4",
+    "ElixirsKeepPerRound": "4:4:5:6:8:8",
+    "Decks": "LavaGolemDeckBeginner_2",
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "LavaGolemAI_Hard_5",
+    "ElixirsKeepPerRound": "4:4:4:4:4:4",
+    "Decks": "LavaGolemDeckBeginner_3",
+    "Behaviors": "BotNoMercy",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "ExpBronze12_Elixir1_DeckMixed_StrategyMixed",
+    "ElixirsKeepPerRound": "0:3:4:6:9:9",
+    "Decks": "Silver3",
+    "Behaviors": "BotNormal",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze3",
+    "Behaviors": "BotNewBieLowCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze2",
+    "Behaviors": "BotNewBieHighCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze1",
+    "Behaviors": "BotDynamicDifficulty",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "ExpBronze12_Elixir1_DeckMixed_StrategyBotNormal",
+    "ElixirsKeepPerRound": "0:3:4:6:9:9",
+    "Decks": "Silver3",
+    "Behaviors": "BotNormal",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze3",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze2",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze1",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": "ExpBronze12_Elixir1_DeckMixed_StrategyBotNewBieLowCost",
+    "ElixirsKeepPerRound": "0:3:4:6:9:9",
+    "Decks": "Silver3",
+    "Behaviors": "BotNewBieLowCost",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze3",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze2",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze1",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": "ExpBronze12_Elixir1_DeckMixed_StrategyBotNewBieHighCost",
+    "ElixirsKeepPerRound": "0:3:4:6:9:9",
+    "Decks": "Silver3",
+    "Behaviors": "BotNewBieHighCost",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze3",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze2",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze1",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": "ExpBronze12_Elixir1_DeckMixed_StrategyBotDynamicDifficulty",
+    "ElixirsKeepPerRound": "0:3:4:6:9:9",
+    "Decks": "Silver3",
+    "Behaviors": "BotDynamicDifficulty",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze3",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze2",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze1",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": "ExpBronze12_Elixir2_DeckMixed_StrategyMixed",
+    "ElixirsKeepPerRound": "0:2:3:4:6:6",
+    "Decks": "Silver3",
+    "Behaviors": "BotNormal",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze3",
+    "Behaviors": "BotNewBieLowCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze2",
+    "Behaviors": "BotNewBieHighCost",
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze1",
+    "Behaviors": "BotDynamicDifficulty",
+    "ExpectedRate": null
+  },
+  {
+    "Name": "ExpBronze12_Elixir2_DeckMixed_StrategyBotNormal",
+    "ElixirsKeepPerRound": "0:2:3:4:6:6",
+    "Decks": "Silver3",
+    "Behaviors": "BotNormal",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze3",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze2",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze1",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": "ExpBronze12_Elixir2_DeckMixed_StrategyBotNewBieLowCost",
+    "ElixirsKeepPerRound": "0:2:3:4:6:6",
+    "Decks": "Silver3",
+    "Behaviors": "BotNewBieLowCost",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze3",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze2",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze1",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": "ExpBronze12_Elixir2_DeckMixed_StrategyBotNewBieHighCost",
+    "ElixirsKeepPerRound": "0:2:3:4:6:6",
+    "Decks": "Silver3",
+    "Behaviors": "BotNewBieHighCost",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze3",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze2",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze1",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": "ExpBronze12_Elixir2_DeckMixed_StrategyBotDynamicDifficulty",
+    "ElixirsKeepPerRound": "0:2:3:4:6:6",
+    "Decks": "Silver3",
+    "Behaviors": "BotDynamicDifficulty",
+    "ExpectedRate": 25
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze3",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze2",
+    "Behaviors": null,
+    "ExpectedRate": null
+  },
+  {
+    "Name": null,
+    "ElixirsKeepPerRound": null,
+    "Decks": "Bronze1",
+    "Behaviors": null,
+    "ExpectedRate": null
+  }
+]

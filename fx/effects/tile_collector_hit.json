@@ -1,0 +1,7 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_tile_curse_attack_liquid | 21fb952f-3076-7462-1013-28eb13affc7c","Offset":{"z":0.5},"ComponentScale":1},
+		{"Type":"fresnel","FresnelColor":{"r":1},"FresnelStrength":3,"FresnelIOR":2,"FresnelFadeInTime":0.1,"FresnelFadeOutTime":0.1,"ForcedLength":0.1},
+		{"Type":"screen_shake","ShakeTime":0.1,"ShakeMaxIntensity":2}
+	]
+}

@@ -1,0 +1,28 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":200,
+		"lifetime":0.6,
+		"lifetimeJitter":0.15,
+		"mass":1,
+		"spawnPointOffset":{"z":0.33333334},
+		"components":[
+			{"__class":"SpawnRate","infinite":true,"spawnRate":12},
+			{"__class":"SpawnLocation","spawnShape":1,"spawnMaxSize":0.15},
+			{"__class":"SpawnVelocityComponent","velocity":[0,-5,0]},
+			{"__class":"Deceleration","deceleration":[0,20,0]}
+		]
+	},
+	"render":{
+		"globalScale":0.012,
+		"scale":[0,1.0130209,0.22916669,0.98697925,1,2.3],
+		"scaleJitter":0.35,
+		"color":[[0.85,0.75,0.2],[0.5,0.2,0.1]],
+		"alpha":0.5,
+		"angleJitter":360,
+		"alphaFadeout":0.1,
+		"trailEnabled":true,
+		"trailDuration":0.1
+	},
+	"movieclip":["sc/effects/farmo_dust | 49e9c85e-d610-4b91-b581-6fa1c3ad1795"]
+}

@@ -1,0 +1,29 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"BattleTraitList",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"resource_mc":"sc/ui_ingame/item_tips_trait_grp | 49e9c85e-1ccd-44e6-98f8-80bb189b5c04",
+				"children":[
+					{
+						"name":"traits",
+						"type":1,
+						"children":[
+							{"name":"trait_5","base":"ui/battle/battle_trait | 69679a2e-de0a-291a-be9d-facd2986a312","type":4,"children":[{"name":"_clip","type":1}]},
+							{"name":"trait_4","base":"ui/battle/battle_trait | 69679a2e-de0a-291a-be9d-facd2986a312","type":4,"children":[{"name":"_clip","type":1}]},
+							{"name":"trait_3","base":"ui/battle/battle_trait | 69679a2e-de0a-291a-be9d-facd2986a312","type":4,"children":[{"name":"_clip","type":1}]},
+							{"name":"trait_2","base":"ui/battle/battle_trait | 69679a2e-de0a-291a-be9d-facd2986a312","type":4,"children":[{"name":"_clip","type":1}]},
+							{"name":"trait_1","base":"ui/battle/battle_trait | 69679a2e-de0a-291a-be9d-facd2986a312","type":4,"children":[{"name":"_clip","type":1}]},
+							{"name":"trait_6","base":"ui/battle/battle_trait | 69679a2e-de0a-291a-be9d-facd2986a312","type":4,"children":[{"name":"_clip","type":1}]},
+							{"name":"trait_7","base":"ui/battle/battle_trait | 69679a2e-de0a-291a-be9d-facd2986a312","type":4,"children":[{"name":"_clip","type":1}]},
+							{"name":"trait_8","base":"ui/battle/battle_trait | 69679a2e-de0a-291a-be9d-facd2986a312","type":4,"children":[{"name":"_clip","type":1}]}
+						]
+					}
+				]
+			}
+		]
+	}
+}

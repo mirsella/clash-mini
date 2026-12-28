@@ -1,0 +1,40 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":3,
+			"SWFClip":"sc/effects/Transition_Preview_clip | 49e9c85e-ac06-4734-8ca5-62627fa94aac",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowBone":"Weapon",
+			"Offset":{"z":0.5},
+			"ComponentScale":0.25
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_villager_b1_collect_trans01 | 21fb952f-90ae-e2a5-7073-96a5aac5ddba","FollowBone":"Weapon","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_villager_b1_collect_trans02 | 21fb952f-49b3-e2a8-8978-96a5aac8ddba","FollowBone":"Weapon","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","BlendMode":1,"Layer":5,"ParticleEmitter":"fx/particles/em_villager_b1_collect_trans03 | 21fb952f-b6b1-e2a7-d676-96a5aac7ddba","FollowBone":"Weapon","Offset":{"z":0.5},"ComponentScale":0.7},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Transition_Preview_Villager | 49e9c85e-b0b9-4b88-b18f-2daa5082f04f",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowBone":"Weapon",
+			"Offset":{"z":0.5},
+			"ComponentScale":0.25
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/_3rd_Plotwist | 49e9c85e-2872-406c-af0d-03b0d952874a",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowBone":"Weapon",
+			"Offset":{"z":0.5},
+			"ComponentScale":0.25
+		}
+	]
+}

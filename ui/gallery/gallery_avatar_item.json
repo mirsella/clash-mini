@@ -1,0 +1,21 @@
+{
+	"root":{
+		"type":4,
+		"resource_mc":"sc/ui_gallery/avatar_grp_animation | 49e9c85e-59c7-4fd3-8e4f-1169ff20989c",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"children":[
+					{
+						"name":"avatar_anim",
+						"type":1,
+						"children":[
+							{"name":"avatar_icon","type":1,"children":[{"name":"icon","type":1},{"name":"dot","base":"ui/common/generic_red_dot | 69679a2e-b95d-39f0-596d-1555cfcbb644","type":3}]}
+						]
+					}
+				]
+			}
+		]
+	}
+}

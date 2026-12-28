@@ -1,0 +1,19 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Warden_Cast | 49e9c85e-59ee-4fb1-9bcf-5ae8f8f2800e",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Hand_L",
+			"Offset":{"y":0.15},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.65
+		}
+	]
+}

@@ -1,0 +1,14 @@
+{
+	"Components":[
+		{
+			"Type":"fresnel",
+			"FresnelColor":{"g":1,"b":1,"a":1},
+			"FresnelStrength":100,
+			"FresnelIOR":1.17,
+			"FresnelFadeInTime":0.5,
+			"FresnelFadeOutTime":1,
+			"ForcedLength":1.2
+		},
+		{"Type":"sound","Sound":"soundbanks/c_p_wavemaster/c_p_wavemaster_skill_dragon | 0e32651a-5b65-463b-bba2-d75129ffae8a","ForcedLength":1.2}
+	]
+}

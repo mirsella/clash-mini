@@ -1,0 +1,17 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/bd_stun | 49e9c85e-edc4-428e-9a2f-5cf6694274b0",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"Offset":{},
+			"ComponentScale":1
+		},
+		{"Type":"sound","Sound":"soundbanks/bat_buff/bat_buff_dizzy | 0e32651a-45db-4465-a5c5-086a4b1de503","KillSoundOnEnd":true},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"FollowPosition":true,"Offset":{},"ComponentScale":0.19999999,"Loop":true}
+	]
+}

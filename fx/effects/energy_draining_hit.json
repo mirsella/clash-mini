@@ -1,0 +1,7 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/bd_hit_energy_drain | 21fb952f-77aa-6a97-97f0-78537b51b11f","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/bd_hit_energy_drain_arrow_02 | 21fb952f-3434-6094-94fc-c355a6f757c5","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/bat_buff/bat_buff_burnenergy | 0e32651a-f0ef-4a90-90a5-32b46345fbd5"}
+	]
+}

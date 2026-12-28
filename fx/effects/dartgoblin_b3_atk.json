@@ -1,0 +1,15 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_dartgoblin_b3_atk_symbol01 | 21fb952f-12b6-faf3-f25e-9adf2bbcfbcc",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"Offset":{"z":1.7},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		}
+	]
+}

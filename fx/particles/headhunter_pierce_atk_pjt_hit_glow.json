@@ -1,0 +1,21 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":0.65,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.01,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":0.12,
+		"color":[[1,1,0.2],[1,1,1]],
+		"alpha":1,
+		"angleJitter":360,
+		"orientToDirection":true
+	},
+	"movieclip":["sc/effects/headhunter_atk_hit | 49e9c85e-e76e-417a-9662-d959219ecdd4"]
+}

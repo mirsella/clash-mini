@@ -1,0 +1,28 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":17,
+		"lifetime":0.7,
+		"lifetimeJitter":0.35,
+		"mass":1,
+		"spawnPointOffset":{"z":0.1},
+		"components":[
+			{"__class":"CurlNoise","frequency":1,"strength":1},
+			{"__class":"SpawnPlanar","spawnMaxSize":0.15,"maxAngle":360,"minSpeedZ":-0.35,"maxSpeedZ":0.35},
+			{"__class":"SpawnRate","duration":0.1,"spawnRate":50}
+		]
+	},
+	"render":{
+		"globalScale":0.014,
+		"scale":[0.9895834,-0.041666657,1,0.3229167,1,0.5],
+		"scaleJitter":0.25,
+		"color":[0,1,1],
+		"alpha":1,
+		"angleJitter":360,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/effects/parade_particle001 | 49e9c85e-79cd-452b-9887-9e84d6ed8d37","sc/effects/parade_particle002 | 49e9c85e-6924-4f2a-b50f-9ebfd5eab471","sc/effects/parade_particle003 | 49e9c85e-f0f1-488a-aa4f-dbef6829a03f","sc/effects/parade_particle004 | 49e9c85e-281e-49af-b888-5938dfd1f6ee","sc/effects/parade_particle005 | 49e9c85e-0c18-4717-987e-f71bea6bfe41","sc/effects/parade_particle006 | 49e9c85e-2bfe-435f-a771-5288038ce48b","sc/effects/parade_particle007 | 49e9c85e-2aab-401d-a279-79da80b2ce2e"]
+}

@@ -1,0 +1,14 @@
+{
+	"Components":[
+		{
+			"Type":"fresnel",
+			"FresnelColor":{"g":1,"b":1,"a":1},
+			"FresnelStrength":10,
+			"FresnelIOR":1.8,
+			"FresnelFadeOutTime":0.25,
+			"ForcedLength":0.1
+		},
+		{"Type":"sound","Sound":"soundbanks/skin_reanimated/sfx_mini_skin_reanimated_atk_hit | 0e32651a-44b8-2a5b-e4be-5dee8d530366"},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_skeletonking_b2_basic_hit01 | 21fb952f-b4a3-ea78-74f1-47651c447347","Offset":{},"ComponentScale":1.6}
+	]
+}

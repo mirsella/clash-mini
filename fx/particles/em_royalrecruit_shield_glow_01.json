@@ -1,0 +1,22 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":5,
+		"lifetime":0.4,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.025,
+		"scale":[0,0.41145834,0.4557292,0.99479175,0.8,1.3],
+		"color":[0.3828125,-0.0026041567,0,0.99479175,[1,1,1],[1,1,1]],
+		"alpha":[0.484375,0.0052083433,1,0.74479175,1,0],
+		"trailEnabled":true,
+		"trailDuration":0.1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/royalrecruit_shield_glow_01 | 49e9c85e-e91e-4d91-9724-007c88a001d0"]
+}

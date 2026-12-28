@@ -1,0 +1,15 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":3,"SimulationSpace":1,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_tile_lightning_range | 21fb952f-cc63-6872-0cd6-2951586a020c","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{
+			"Type":"fresnel",
+			"AlphaFadeInTime":0.5,
+			"AlphaFadeOutTime":0.5,
+			"FresnelColor":{"g":0.52156866,"b":1,"a":1},
+			"FresnelStrength":5,
+			"FresnelIOR":1,
+			"FresnelFadeOutTime":0.2,
+			"ForcedLength":0.5
+		}
+	]
+}

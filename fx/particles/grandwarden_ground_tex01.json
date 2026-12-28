@@ -1,0 +1,23 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":1.5,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.01,
+		"scale":0.7,
+		"color":[1,1,1],
+		"alpha":1,
+		"loopMovieClip":true,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/warden_ground001 | 49e9c85e-9bc5-4a8e-a0e8-f6de47acea9b","sc/effects/warden_ground002 | 49e9c85e-7d47-406d-b527-f39810236f9e","sc/effects/warden_ground003 | 49e9c85e-8339-45df-b564-5d11efb6e0e7","sc/effects/warden_ground004 | 49e9c85e-75d1-4907-ac3f-cf0930a25cba"]
+}

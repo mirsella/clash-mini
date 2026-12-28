@@ -1,0 +1,15 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_electrowizard_b2_strak04 | 21fb952f-f997-6e39-b995-4fc80d513de3",
+			"FollowPosition":true,
+			"FollowScale":true,
+			"FollowBone":"Head1",
+			"Offset":{},
+			"ComponentScale":1.4,
+			"Loop":true
+		}
+	]
+}

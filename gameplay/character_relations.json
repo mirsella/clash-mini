@@ -1,0 +1,1676 @@
+[
+  {
+    "name": "KnightB1",
+    "default_skin": "Knightlv1",
+    "skins": [
+      "Knight_WalrusKnight",
+      "Knightlv1"
+    ],
+    "attack_ability": "knight_attack",
+    "attack_ability_2": null,
+    "startup_ability": "knight_taunt",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Royal",
+    "skill_type": "Clash"
+  },
+  {
+    "name": "BarbarianB1",
+    "default_skin": "Barbarianlv1",
+    "skins": [
+      "Barbarianlv1",
+      "Barbarian_Barkarian",
+      "Barbarian_Barbarihen"
+    ],
+    "attack_ability": "barbarian_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Clan",
+    "skill_type": "Passive"
+  },
+  {
+    "name": "FishermanB1",
+    "default_skin": "Fishermanlv1",
+    "skins": [
+      "Fishermanlv1",
+      "fisherman_Puffer",
+      "Fisherman_LeagueFisherman"
+    ],
+    "attack_ability": "fisherman_attack",
+    "attack_ability_2": null,
+    "startup_ability": "fisherman_start_straight",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Sea",
+    "skill_type": "Clash"
+  },
+  {
+    "name": "MinerB1",
+    "default_skin": "Minerlv1",
+    "skins": [
+      "Minerlv1",
+      "Miner_Gravedigger",
+      "Miner_Borebot"
+    ],
+    "attack_ability": "miner_attack",
+    "attack_ability_2": null,
+    "startup_ability": "miner_prebattle_jump",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Rogue",
+    "skill_type": "Clash"
+  },
+  {
+    "name": "ArcherB1",
+    "default_skin": "Archerlv1",
+    "skins": [
+      "Archerlv1",
+      "Archer_A-1000",
+      "Archer_Sparkle"
+    ],
+    "attack_ability": "archer_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Clan",
+    "skill_type": "Passive"
+  },
+  {
+    "name": "SpearGoblinB1",
+    "default_skin": "Speargoblinlv1",
+    "skins": [
+      "Speargoblinlv1",
+      "SpearGoblin_Buccaneer",
+      "SpearGoblin_Flux",
+      "SpearGoblin_CandyElf",
+      "Speargoblin_Roblin"
+    ],
+    "attack_ability": "speargoblin_attack",
+    "attack_ability_2": null,
+    "startup_ability": "speargoblin_start",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Goblins",
+    "skill_type": "Clash"
+  },
+  {
+    "name": "WizardB1",
+    "default_skin": "Wizardlv1",
+    "skins": [
+      "Wizard_Wabbit",
+      "Wizardlv1",
+      "Wizard_Party"
+    ],
+    "attack_ability": "wizard_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "wizard_superaoe",
+    "death_ability": null,
+    "character_tag": "Clan",
+    "skill_type": "Passive"
+  },
+  {
+    "name": "MusketeerB1",
+    "default_skin": "Musketeerlv1",
+    "skins": [
+      "Musketeerlv1",
+      "Musketeer_Muscateer",
+      "Musketeer_Majormusk"
+    ],
+    "attack_ability": "musketeer_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "musketeer_special",
+    "death_ability": null,
+    "character_tag": "Royal",
+    "skill_type": "Super"
+  },
+  {
+    "name": "IceWizardB1",
+    "default_skin": "IceWizardlv1",
+    "skins": [
+      "IceWizardlv1",
+      "IceWizard_ArcticMage",
+      "IceWizard_Slider"
+    ],
+    "attack_ability": "icewizard_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "icewizard_super",
+    "death_ability": null,
+    "character_tag": "Mage",
+    "skill_type": "Passive"
+  },
+  {
+    "name": "GiantSkeletonB1",
+    "default_skin": "GiantSkeletonlv1",
+    "skins": [
+      "GiantSkeletonlv1",
+      "GiantSkeleton_Gift",
+      "GiantSkeleton_LeagueGiantSkeleton"
+    ],
+    "attack_ability": "giantSkeleton_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": "giantSkeletonDeath_special",
+    "character_tag": "Undead",
+    "skill_type": "KO"
+  },
+  {
+    "name": "LumberjackB1",
+    "default_skin": "Lumberjacklv1",
+    "skins": [
+      "Lumberjack_Lumberdale",
+      "Lumberjacklv1"
+    ],
+    "attack_ability": "lumberjack_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": "lumberjackdeath_potion",
+    "character_tag": "Elixir",
+    "skill_type": "KO"
+  },
+  {
+    "name": "SwordsmanB1",
+    "default_skin": "Swordsmanlv1",
+    "skins": [
+      "Swordsmanlv1",
+      "Swordsman_Ronin",
+      "Swordsman_Skyblade",
+      "Swordsman_LeagueSwordsman"
+    ],
+    "attack_ability": "swordsman_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "swordsman_special",
+    "death_ability": null,
+    "character_tag": "Sea",
+    "skill_type": "Super"
+  },
+  {
+    "name": "MiniPekkaB1",
+    "default_skin": "MiniPekkalv1",
+    "skins": [
+      "MiniPekkalv1",
+      "MiniPekka_Windup",
+      "MiniPekka_PC"
+    ],
+    "attack_ability": "minipekka_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Specialist",
+    "skill_type": "Passive"
+  },
+  {
+    "name": "BlowdartGoblinB1",
+    "default_skin": "Dartgoblinlv1",
+    "skins": [
+      "Dartgoblinlv1",
+      "Dartgoblin_Sharpshooty",
+      "DartGoblin_Ceremonial",
+      "DartGoblin_Graxle"
+    ],
+    "attack_ability": "dartgoblin_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Goblins",
+    "skill_type": "Passive"
+  },
+  {
+    "name": "BowlerB1",
+    "default_skin": "Bowlerlv1",
+    "skins": [
+      "Bowlerlv1",
+      "Bowler_Snowler",
+      "Bowler_BigFish"
+    ],
+    "attack_ability": "bowler_attack",
+    "attack_ability_2": null,
+    "startup_ability": "bowler_Startup",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Goblins",
+    "skill_type": "Clash"
+  },
+  {
+    "name": "PrinceB1",
+    "default_skin": "Princelv1",
+    "skins": [
+      "Princelv1",
+      "Prince_Pinch",
+      "Prince_Fabulous"
+    ],
+    "attack_ability": "prince_attack",
+    "attack_ability_2": null,
+    "startup_ability": "prince_prebattle_rush",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Royal",
+    "skill_type": "Clash"
+  },
+  {
+    "name": "PrincePony",
+    "default_skin": "Prince_Ponylv1",
+    "skins": [
+      "Prince_Ponylv1",
+      "Prince_Pony_Pinch",
+      "PrincePony_Fabulous"
+    ],
+    "attack_ability": "prince_horse_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Passive"
+  },
+  {
+    "name": "AngelB1",
+    "default_skin": "HealingRangerlv1",
+    "skins": [
+      "HealingRangerlv1",
+      "HealingRanger_Acolyte"
+    ],
+    "attack_ability": "angel_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "healingranger_special",
+    "death_ability": null,
+    "character_tag": "Saint",
+    "skill_type": "Super"
+  },
+  {
+    "name": "PekkaB1",
+    "default_skin": "Pekkalv1",
+    "skins": [
+      "Pekkalv1",
+      "PekkaSkin_Crystal",
+      "Pekka_Plushy",
+      "Pekka_Guard"
+    ],
+    "attack_ability": "pekka_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Specialist",
+    "skill_type": "Passive"
+  },
+  {
+    "name": "ValkyrieB1",
+    "default_skin": "Valkyrielv1",
+    "skins": [
+      "Valkyrielv1",
+      "Valkyrie_Siren"
+    ],
+    "attack_ability": "valkyrie_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Clan",
+    "skill_type": "Passive"
+  },
+  {
+    "name": "EliteArcherB1",
+    "default_skin": "EliteArcherlv1",
+    "skins": [
+      "EliteArcherlv1",
+      "MagicArcher_Celtic",
+      "MagicArcher_Minstrel"
+    ],
+    "attack_ability": "eliteArcher_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Rogue",
+    "skill_type": "Passive"
+  },
+  {
+    "name": "BattleHealerB1",
+    "default_skin": "Battlehealerlv1",
+    "skins": [
+      "Battlehealer_Nebula",
+      "Battlehealerlv1",
+      "Battlehealer_Fieldmedic"
+    ],
+    "attack_ability": "battlehealer_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "battlehealer_special",
+    "death_ability": null,
+    "character_tag": "Clan",
+    "skill_type": "Super"
+  },
+  {
+    "name": "MegaKnightB1",
+    "default_skin": "MegaKnightlv1",
+    "skins": [
+      "MegaKnightlv1",
+      "MegaKnight_Megacrab",
+      "MegaKnight_Wreckabyte"
+    ],
+    "attack_ability": "megaknight_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "megaKnight_dash",
+    "death_ability": null,
+    "character_tag": "Royal",
+    "skill_type": "Super"
+  },
+  {
+    "name": "ElectroWizardB1",
+    "default_skin": "ElectroWizardlv1",
+    "skins": [
+      "ElectroWizardlv1",
+      "ElectroWizard_Scientist",
+      "ElectroWizard_Eelectro Wizard",
+      "ElectroWizard_Shocker"
+    ],
+    "attack_ability": "electroWizard_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "electroWizard_special",
+    "death_ability": null,
+    "character_tag": "Mage",
+    "skill_type": "Super"
+  },
+  {
+    "name": "ShieldSkeletonB1",
+    "default_skin": "Skeletonguardlv1",
+    "skins": [
+      "Skeletonguardlv1",
+      "ShieldSkeleton_Praetorian",
+      "Skeletonguard_Bootybarry"
+    ],
+    "attack_ability": "shieldskeleton_attack",
+    "attack_ability_2": null,
+    "startup_ability": "shieldskeleton_special",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Undead",
+    "skill_type": "Clash"
+  },
+  {
+    "name": "JEFFB1",
+    "default_skin": "JEFF",
+    "skins": [
+      "JEFF"
+    ],
+    "attack_ability": "jeff_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "StonewallB2",
+    "default_skin": "JEFF",
+    "skins": [],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "TowerB2",
+    "default_skin": "JEFF",
+    "skins": [],
+    "attack_ability": "bowler_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "TrunkB2",
+    "default_skin": "Trunklv1",
+    "skins": [
+      "Trunklv1"
+    ],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "BarrelB2",
+    "default_skin": "Barrellv1",
+    "skins": [
+      "Barrellv1"
+    ],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": "BarrelDeath_special",
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "BombB2",
+    "default_skin": "JEFF",
+    "skins": [],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": "giantSkeletonDeath_special",
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "ElixirCollectorB2",
+    "default_skin": "ElixirStoragelv1",
+    "skins": [],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "TankDummyB2",
+    "default_skin": "Dummylv1",
+    "skins": [
+      "Dummylv1",
+      "Mirrorlv1"
+    ],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "StarDummyB2",
+    "default_skin": "Dummylv1",
+    "skins": [],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "StarCollectorB2",
+    "default_skin": "ElixirCollectorv1",
+    "skins": [
+      "ElixirCollectorv1"
+    ],
+    "attack_ability": "Elixir_Ability",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "StarWarDrumB2",
+    "default_skin": "WarDrumv1",
+    "skins": [
+      "WarDrumv1"
+    ],
+    "attack_ability": "Wardrum_Startup",
+    "attack_ability_2": null,
+    "startup_ability": "Wardrum_Startup_short",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "StarTrapB2",
+    "default_skin": "Trapv1",
+    "skins": [
+      "Trapv1"
+    ],
+    "attack_ability": "Trap_BasicAttack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "StarEggB2",
+    "default_skin": "HotEggv1",
+    "skins": [
+      "HotEggv1"
+    ],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": "Dragonsummoned",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "StarTeslaB2",
+    "default_skin": "Teslav1",
+    "skins": [
+      "Teslav1"
+    ],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "StarElixirStorageB2",
+    "default_skin": "ElixirStoragelv1",
+    "skins": [
+      "ElixirStoragelv1"
+    ],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "StarSaunaB2",
+    "default_skin": "Saunav1",
+    "skins": [
+      "Saunav1"
+    ],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": "Sauna_Startup",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "StarKingTowerB2",
+    "default_skin": "KingTowerv1",
+    "skins": [
+      "KingTowerv1"
+    ],
+    "attack_ability": "Kingtower_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "StarTrainingCampB2",
+    "default_skin": "TrainingCampv1",
+    "skins": [
+      "TrainingCampv1"
+    ],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": "Trainingcamp",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "RoyalRecruitB1",
+    "default_skin": "RoyalRecruit",
+    "skins": [
+      "RoyalRecruit"
+    ],
+    "attack_ability": "RoyalRecruit_attack",
+    "attack_ability_2": null,
+    "startup_ability": "RoyalRecruit_Special",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Royal",
+    "skill_type": "Clash"
+  },
+  {
+    "name": "DaggerThrowerB1",
+    "default_skin": "DaggerThrower",
+    "skins": [
+      "DaggerThrower"
+    ],
+    "attack_ability": "DaggerThrower_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Ranger",
+    "skill_type": "Clash"
+  },
+  {
+    "name": "ElixirGolemB1",
+    "default_skin": "Elixirgolem",
+    "skins": [
+      "Elixirgolem"
+    ],
+    "attack_ability": "ElixirGolem_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": "ElixirGolem_death",
+    "character_tag": "Elixir",
+    "skill_type": "KO"
+  },
+  {
+    "name": "ExecutionerB1",
+    "default_skin": "Executioner",
+    "skins": [
+      "Executioner"
+    ],
+    "attack_ability": "Executioner_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "Executioner_special",
+    "death_ability": null,
+    "character_tag": "Ranger",
+    "skill_type": "Super"
+  },
+  {
+    "name": "GiantB1",
+    "default_skin": "Giant",
+    "skins": [
+      "Giant"
+    ],
+    "attack_ability": "Giant_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Clan",
+    "skill_type": "Passive"
+  },
+  {
+    "name": "PrincessB1",
+    "default_skin": "Princess",
+    "skins": [
+      "Princess"
+    ],
+    "attack_ability": "Princess_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "Princess_AOE_attack",
+    "death_ability": null,
+    "character_tag": "Royal",
+    "skill_type": "Super"
+  },
+  {
+    "name": "s4PzvvCzg3",
+    "default_skin": null,
+    "skins": [],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "WitchB1",
+    "default_skin": "Witchlv1",
+    "skins": [
+      "Witchlv1",
+      "Witch_Squitch"
+    ],
+    "attack_ability": "witch_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "witch_special",
+    "death_ability": null,
+    "character_tag": "Clan",
+    "skill_type": "Super"
+  },
+  {
+    "name": "SkeletonB1",
+    "default_skin": "Skeletonlv1",
+    "skins": [
+      "Skeletonlv1",
+      "Skeleton_JellyFish"
+    ],
+    "attack_ability": "skeleton_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Passive"
+  },
+  {
+    "name": "DummyB1",
+    "default_skin": "Dummylv1",
+    "skins": [
+      "DummyMeleelv1"
+    ],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "3Rw6cPONIq",
+    "default_skin": null,
+    "skins": [],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "GoldenGiantB1",
+    "default_skin": "GoldenGiantlv1",
+    "skins": [
+      "GoldenGiantlv1",
+      "GoldenGiant_Diver"
+    ],
+    "attack_ability": "goldengiant_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "goldengiant_headattack",
+    "death_ability": null,
+    "character_tag": "Saint",
+    "skill_type": "Super"
+  },
+  {
+    "name": "xy0DGOt5bL",
+    "default_skin": null,
+    "skins": [],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "vzgXaKZziL",
+    "default_skin": null,
+    "skins": [],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "8lW1ElzBGL",
+    "default_skin": null,
+    "skins": [],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "gH6M5P3WWx",
+    "default_skin": null,
+    "skins": [],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "nfoMCefQll",
+    "default_skin": null,
+    "skins": [],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "InfernoWardenB1",
+    "default_skin": "InfernoWarden",
+    "skins": [
+      "InfernoWarden"
+    ],
+    "attack_ability": "InfernoWarden_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "InfernoWarden_special",
+    "death_ability": null,
+    "character_tag": "Mage",
+    "skill_type": "Super"
+  },
+  {
+    "name": "ApprenticeMonkB1",
+    "default_skin": "ApprenticeMonk",
+    "skins": [
+      "ApprenticeMonk"
+    ],
+    "attack_ability": "ApprenticeMonk_attack",
+    "attack_ability_2": null,
+    "startup_ability": "ApprenticeMonkSilentstart",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Specialist",
+    "skill_type": "Clash"
+  },
+  {
+    "name": "ChompyB1",
+    "default_skin": "Chompy",
+    "skins": [
+      "Chompy"
+    ],
+    "attack_ability": "Chompy_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Undead",
+    "skill_type": "Passive"
+  },
+  {
+    "name": "SharkBaitB1",
+    "default_skin": "SharkBait",
+    "skins": [
+      "SharkBait"
+    ],
+    "attack_ability": "SharkBait_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "SharkBait_special",
+    "death_ability": null,
+    "character_tag": "Sea",
+    "skill_type": "Super"
+  },
+  {
+    "name": "StormWizardB1",
+    "default_skin": "StormWizard",
+    "skins": [
+      "StormWizard"
+    ],
+    "attack_ability": "StormWizard_attack",
+    "attack_ability_2": null,
+    "startup_ability": "stormwizard_clash",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Mage",
+    "skill_type": "Clash"
+  },
+  {
+    "name": "VillagerB1",
+    "default_skin": "Villager",
+    "skins": [
+      "Villager",
+      "Villager_Starlead"
+    ],
+    "attack_ability": "Villager_attack",
+    "attack_ability_2": null,
+    "startup_ability": "Villager_Aura",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Clan",
+    "skill_type": "Passive"
+  },
+  {
+    "name": "SailorB1",
+    "default_skin": "Sailor",
+    "skins": [
+      "Sailor"
+    ],
+    "attack_ability": "Sailor_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "Sailor_special",
+    "death_ability": null,
+    "character_tag": "Sea",
+    "skill_type": "Super"
+  },
+  {
+    "name": "RoyalGhostB1",
+    "default_skin": "RoyalGhostlv1",
+    "skins": [
+      "RoyalGhostlv1",
+      "RoyalGhost_Bedtime"
+    ],
+    "attack_ability": "royalghost_attack",
+    "attack_ability_2": null,
+    "startup_ability": "RoyalGhostArmy",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Royal",
+    "skill_type": "Clash"
+  },
+  {
+    "name": "LavaSoldierB1",
+    "default_skin": "LavaSoldierlv1",
+    "skins": [
+      "LavaSoldierlv1"
+    ],
+    "attack_ability": "lavasoldier_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "9677d7K3mR",
+    "default_skin": null,
+    "skins": [],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "DummyArcherB1",
+    "default_skin": "Archerlv1",
+    "skins": [
+      "DummyArcherlv1"
+    ],
+    "attack_ability": "archer_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "MedKit",
+    "default_skin": "Barrellv1",
+    "skins": [],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": "MedKitDeath_special",
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "RockB1",
+    "default_skin": "Trunklv1",
+    "skins": [],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "StarTownHallB2",
+    "default_skin": "TownHallv1",
+    "skins": [
+      "TownHallv1"
+    ],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": "Townhall_special",
+    "ability_1": null,
+    "death_ability": "KingtowerDeath_special",
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "StarSnowballB2",
+    "default_skin": "Pancakerlv1",
+    "skins": [
+      "Pancakerlv1"
+    ],
+    "attack_ability": "Snowball_BasicAttack",
+    "attack_ability_2": null,
+    "startup_ability": "Snowball_Startup",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "StarBlossomB2",
+    "default_skin": "Trapv1",
+    "skins": [],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": "Blossom_special",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "ChickenB1",
+    "default_skin": "Barbarianlv1",
+    "skins": [],
+    "attack_ability": "Chicken_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": "EggDeath_special",
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "StarRevengeB2",
+    "default_skin": "TrainingCampv1",
+    "skins": [],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": "Revenge_startup",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "StarDragB2",
+    "default_skin": "Trapv1",
+    "skins": [],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": "Grab_start",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "GrabB1",
+    "default_skin": "Fishermanlv1",
+    "skins": [],
+    "attack_ability": "fisherman_attack",
+    "attack_ability_2": null,
+    "startup_ability": "Fisherman_clashhook",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "StarCactusB2",
+    "default_skin": "Mirrorlv1",
+    "skins": [],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "StarRocketB2",
+    "default_skin": "Teslav1",
+    "skins": [],
+    "attack_ability": "Rocket_Big_attack",
+    "attack_ability_2": null,
+    "startup_ability": "Rocket_Startup",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "StarPancakerB2",
+    "default_skin": "Pancakerlv1",
+    "skins": [],
+    "attack_ability": "Pancaker_BasicAttack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "FireFighterB1",
+    "default_skin": "Barbarianlv1",
+    "skins": [],
+    "attack_ability": "FireFighter_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": "EggDeath_special",
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "StarHotPotB2",
+    "default_skin": "HotEggv1",
+    "skins": [],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": "Pottersummoned",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "PotterB1",
+    "default_skin": "Potterlv1",
+    "skins": [
+      "Potterlv1"
+    ],
+    "attack_ability": "Potter_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "BanditB1",
+    "default_skin": "Banditlv1",
+    "skins": [
+      "Banditlv1",
+      "Bandit_Raccoon"
+    ],
+    "attack_ability": "bandit_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "bandit_dash",
+    "death_ability": null,
+    "character_tag": "Rogue",
+    "skill_type": "Super"
+  },
+  {
+    "name": "DarkPrinceB1",
+    "default_skin": "DarkPrince",
+    "skins": [
+      "DarkPrince"
+    ],
+    "attack_ability": "DarkPrince_attack",
+    "attack_ability_2": null,
+    "startup_ability": "darkPrince_prebattle_rush",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Royal",
+    "skill_type": "Clash"
+  },
+  {
+    "name": "HogRiderB1",
+    "default_skin": "HogRider",
+    "skins": [
+      "HogRider",
+      "Hogrider_WarthogRider"
+    ],
+    "attack_ability": "HogRider_attack",
+    "attack_ability_2": null,
+    "startup_ability": "HogRider_Dash",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Clan",
+    "skill_type": "Clash"
+  },
+  {
+    "name": "HeadHunterB1",
+    "default_skin": "HeadHunter",
+    "skins": [
+      "HeadHunter"
+    ],
+    "attack_ability": "HeadHunter_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "HeadHunter_special",
+    "death_ability": null,
+    "character_tag": "Rogue",
+    "skill_type": "Super"
+  },
+  {
+    "name": "DaggerGoblinB1",
+    "default_skin": "DaggerGoblin",
+    "skins": [
+      "DaggerGoblin",
+      "DaggerGoblin_Quark"
+    ],
+    "attack_ability": "daggerGoblin_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Goblins",
+    "skill_type": "Passive"
+  },
+  {
+    "name": "DecoyAdeptB1",
+    "default_skin": "DecoyAdept",
+    "skins": [
+      "DecoyAdept"
+    ],
+    "attack_ability": "DecoyAdept_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Rogue",
+    "skill_type": "Passive"
+  },
+  {
+    "name": "BattleBoxerB1",
+    "default_skin": "BattleBoxer",
+    "skins": [
+      "BattleBoxer"
+    ],
+    "attack_ability": "battleboxer_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "battleboxer_special",
+    "death_ability": null,
+    "character_tag": "Saint",
+    "skill_type": "Super"
+  },
+  {
+    "name": "DefuserB1",
+    "default_skin": "Defuser",
+    "skins": [
+      "Defuser"
+    ],
+    "attack_ability": "defuser_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": "Elixir",
+    "skill_type": "Passive"
+  },
+  {
+    "name": "SmockyDummyB1",
+    "default_skin": "SmockyDummy",
+    "skins": [
+      "SmockyDummy"
+    ],
+    "attack_ability": null,
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "Tutorial_BarbarianB1",
+    "default_skin": "Barbarianlv1",
+    "skins": [],
+    "attack_ability": "barbarian_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Passive"
+  },
+  {
+    "name": "Tutorial_ArcherB1",
+    "default_skin": "Archerlv1",
+    "skins": [],
+    "attack_ability": "archer_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Passive"
+  },
+  {
+    "name": "Tutorial_WizardB1",
+    "default_skin": "Wizardlv1",
+    "skins": [],
+    "attack_ability": "wizard_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "wizard_superaoe",
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Passive"
+  },
+  {
+    "name": "Tutorial_SpearGoblinB1",
+    "default_skin": "Speargoblinlv1",
+    "skins": [],
+    "attack_ability": "speargoblin_attack",
+    "attack_ability_2": null,
+    "startup_ability": "speargoblin_start",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Clash"
+  },
+  {
+    "name": "Tutorial_PrinceB1",
+    "default_skin": "Princelv1",
+    "skins": [],
+    "attack_ability": "prince_attack",
+    "attack_ability_2": null,
+    "startup_ability": "prince_prebattle_rush",
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Clash"
+  },
+  {
+    "name": "Tutorial_EliteArcherB1",
+    "default_skin": "EliteArcherlv1",
+    "skins": [],
+    "attack_ability": "eliteArcher_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Passive"
+  },
+  {
+    "name": "SkeletonWarriorB1",
+    "default_skin": "SkeletonWarrior",
+    "skins": [
+      "SkeletonWarrior"
+    ],
+    "attack_ability": "skeleton_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Passive"
+  },
+  {
+    "name": "HeroBarbarian",
+    "default_skin": "BarbarianKinglv1",
+    "skins": [
+      "BarbarianKinglv1",
+      "BarbarianKing_Cowboy",
+      "BarbarianKing_Jolly"
+    ],
+    "attack_ability": "herobarbarian_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "Hero_barbarian_special_atkbuff",
+    "death_ability": null,
+    "character_tag": "Clan",
+    "skill_type": "Super"
+  },
+  {
+    "name": "HeroMonk",
+    "default_skin": "Monklvl1",
+    "skins": [
+      "Monklvl1",
+      "monk_Luchador"
+    ],
+    "attack_ability": "heromonk_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "heromonk_special",
+    "death_ability": null,
+    "character_tag": "Specialist",
+    "skill_type": "Super"
+  },
+  {
+    "name": "HeroShieldMaiden",
+    "default_skin": "ShieldMaidenlv1",
+    "skins": [
+      "ShieldMaidenlv1",
+      "shieldmaiden_Victory"
+    ],
+    "attack_ability": "heroshieldangel_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "heroshieldangel_special",
+    "death_ability": null,
+    "character_tag": "Saint",
+    "skill_type": "Common"
+  },
+  {
+    "name": "HeroArcher",
+    "default_skin": "ArcherQueenlv1",
+    "skins": [
+      "ArcherQueenlv1",
+      "ArcherQueen_QueenTron"
+    ],
+    "attack_ability": "heroarcher_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "heroarcher_special",
+    "death_ability": null,
+    "character_tag": "Ranger",
+    "skill_type": "Common"
+  },
+  {
+    "name": "HeroVampireGirl",
+    "default_skin": "VamplireGirllv1",
+    "skins": [
+      "VamplireGirllv1",
+      "VamplireCountess_Countopus",
+      "Countess_Clowntess"
+    ],
+    "attack_ability": "herovampiregirl_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "herovampiregirl_special",
+    "death_ability": null,
+    "character_tag": "Rogue",
+    "skill_type": "Super"
+  },
+  {
+    "name": "HeroRoyalChampion",
+    "default_skin": "heroroyalchampionlv1",
+    "skins": [
+      "heroroyalchampionlv1",
+      "RoyalChampion_Shelly",
+      "RoyalChampion_RoyalCade"
+    ],
+    "attack_ability": "heroroyalchampion_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "heroroyalchampion_special",
+    "death_ability": null,
+    "character_tag": "Royal",
+    "skill_type": "Common"
+  },
+  {
+    "name": "HeroNatureBorn",
+    "default_skin": "NatureBorn",
+    "skins": [
+      "NatureBorn",
+      "NatureBorn_Astral"
+    ],
+    "attack_ability": "heroforestgoddess_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "heroforestgoddess_heal",
+    "death_ability": null,
+    "character_tag": "Specialist",
+    "skill_type": "Common"
+  },
+  {
+    "name": "HeroSkeletonKing",
+    "default_skin": "heroskeletonkinglv1",
+    "skins": [
+      "SkeletonKing_Reanimated",
+      "heroskeletonkinglv1",
+      "SkeletonKing_Underlord"
+    ],
+    "attack_ability": "heroskeletonking_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "heroskeletonking_special",
+    "death_ability": null,
+    "character_tag": "Undead",
+    "skill_type": "Super"
+  },
+  {
+    "name": "HeroNatureBornDeer",
+    "default_skin": "NatureBorn_Deer",
+    "skins": [
+      "NatureBorn_Deer",
+      "NatureBorn_Deer_Astral"
+    ],
+    "attack_ability": "heroforestgoddessDeer_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "heroforestgoddessDeer_heal",
+    "death_ability": null,
+    "character_tag": "Specialist",
+    "skill_type": "Common"
+  },
+  {
+    "name": "HeroWaveMaster",
+    "default_skin": "herowavemasterlv1",
+    "skins": [
+      "herowavemasterlv1",
+      "wavemaster_dragon"
+    ],
+    "attack_ability": "herowavemaster_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "herowavemaster_special",
+    "death_ability": null,
+    "character_tag": "Sea",
+    "skill_type": "Common"
+  },
+  {
+    "name": "BossLavaGolem",
+    "default_skin": "LavaGolem",
+    "skins": [
+      "LavaGolem"
+    ],
+    "attack_ability": "bosslavagolem_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "bosslavagolem_special",
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "HeroGoldenKnight",
+    "default_skin": "BarbarianKinglv1",
+    "skins": [],
+    "attack_ability": "herobarbarian_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": null,
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "HeroGrandWarden",
+    "default_skin": "GrandWarden",
+    "skins": [
+      "GrandWarden",
+      "GrandWarden_Starlock"
+    ],
+    "attack_ability": "herograndwarden_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "herograndwarden_special",
+    "death_ability": null,
+    "character_tag": "Mage",
+    "skill_type": "Super"
+  },
+  {
+    "name": "HeroPinkFury",
+    "default_skin": "PinkFurry",
+    "skins": [
+      "PinkFurry"
+    ],
+    "attack_ability": "heropinkfury_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "heropinkfury_special",
+    "death_ability": null,
+    "character_tag": "Elixir",
+    "skill_type": "Common"
+  },
+  {
+    "name": "HeroBattleMachine",
+    "default_skin": "BattleMachine",
+    "skins": [
+      "BattleMachine"
+    ],
+    "attack_ability": "HeroBattleMachine_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "HeroBattleMachine_special",
+    "death_ability": null,
+    "character_tag": "Specialist",
+    "skill_type": "Common"
+  },
+  {
+    "name": "Tutorial_HeroArcher",
+    "default_skin": "ArcherQueenlv1",
+    "skins": [],
+    "attack_ability": "heroarcher_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "heroarcher_special",
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Common"
+  },
+  {
+    "name": "Tutorial_HeroBarbarian",
+    "default_skin": "BarbarianKinglv1",
+    "skins": [],
+    "attack_ability": "herobarbarian_attack",
+    "attack_ability_2": null,
+    "startup_ability": null,
+    "ability_1": "Hero_barbarian_special_atkbuff",
+    "death_ability": null,
+    "character_tag": null,
+    "skill_type": "Super"
+  }
+]

@@ -1,0 +1,26 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":5.5,
+		"mass":1,
+		"spawnPointOffset":{},
+		"emitterLoop":true,
+		"components":[
+			{"__class":"SpawnRate","infinite":true,"spawnRate":2},
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":5}]}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":[1,0.0052083433,1,-0.052083313,0.3,0.35],
+		"color":[0,1,0.7],
+		"alpha":1,
+		"loopMovieClip":true,
+		"alphaFadeout":0.3,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/skeletonking_main_fx_05_head | 49e9c85e-c232-49f3-ab19-403cdcf6a465"]
+}

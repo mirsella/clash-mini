@@ -1,0 +1,47 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"MultiCostPurchaseButton",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"children":[
+					{"name":"text","type":2},
+					{
+						"name":"single_cost",
+						"type":1,
+						"children":[
+							{
+								"name":"cost",
+								"base":"ui/common/shop_cost_widget | 69679a2e-c9d0-6f09-8992-190a63ab1273",
+								"type":3,
+								"binds":[{"n":"resource_check","v":true},{"n":"color_check_ok","t":1,"v":-1},{"n":"color_check_not_ok","t":1,"v":-2869922}]
+							}
+						]
+					},
+					{
+						"name":"multi_cost_0",
+						"base":"ui/common/shop_cost_widget | 69679a2e-c9d0-6f09-8992-190a63ab1273",
+						"type":3,
+						"binds":[{"n":"resource_check","v":true},{"n":"color_check_ok","t":1,"v":-1},{"n":"color_check_not_ok","t":1,"v":-2869922}]
+					},
+					{
+						"name":"multi_cost_1",
+						"base":"ui/common/shop_cost_widget | 69679a2e-c9d0-6f09-8992-190a63ab1273",
+						"type":3,
+						"binds":[{"n":"resource_check","v":true},{"n":"color_check_ok","t":1,"v":-1},{"n":"color_check_not_ok","t":1,"v":-2869922}]
+					},
+					{"name":"button","type":4}
+				]
+			}
+		],
+		"binds":[
+			{"n":"button_text","t":3,"v":"_clip/text"},
+			{"n":"button","t":3,"v":"_clip/button"},
+			{"n":"single_cost_widget","t":3,"v":"_clip/single_cost/cost"},
+			{"n":"multi_cost_widget_0","t":3,"v":"_clip/multi_cost_0"},
+			{"n":"multi_cost_widget_1","t":3,"v":"_clip/multi_cost_1"}
+		]
+	}
+}

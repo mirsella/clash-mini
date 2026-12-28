@@ -1,0 +1,96 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"resource_mc":"sc/ui_ingame/ingame_draft_page | 49e9c85e-4606-4439-9407-9631a62b6560",
+				"children":[
+					{
+						"name":"panel_roll",
+						"type":1,
+						"children":[
+							{"name":"hero_slot_01","base":"ui/battle/battle_draft_unit | 69679a2e-dc97-3900-7c66-e694cf181095","type":4},
+							{"name":"hero_slot_02","base":"ui/battle/battle_draft_unit | 69679a2e-dc97-3900-7c66-e694cf181095","type":4},
+							{"name":"mini_slot_01","base":"ui/battle/battle_draft_unit | 69679a2e-dc97-3900-7c66-e694cf181095","type":4},
+							{"name":"mini_slot_02","base":"ui/battle/battle_draft_unit | 69679a2e-dc97-3900-7c66-e694cf181095","type":4},
+							{"name":"bg_01","type":1},
+							{
+								"name":"bg_02",
+								"type":1,
+								"children":[
+									{"name":"btn_confirm","type":4,"binds":[{"n":"click_sound","t":3,"v":"ui_bat_rumble_choose_select"}]}
+								]
+							},
+							{"name":"bg_03","type":1},
+							{
+								"name":"bg_04",
+								"type":1,
+								"children":[
+									{"name":"btn_confirm","type":4,"binds":[{"n":"click_sound","t":3,"v":"ui_bat_rumble_choose_select"}]}
+								]
+							},
+							{
+								"name":"bg_05",
+								"type":1,
+								"children":[
+									{
+										"name":"btn_reroll",
+										"type":4,
+										"children":[
+											{
+												"name":"_clip",
+												"type":1,
+												"children":[
+													{"name":"count","type":1,"children":[{"name":"reroll_count","type":2}]}
+												]
+											}
+										]
+									}
+								]
+							},
+							{"name":"fg_01","type":1},
+							{
+								"name":"fg_02",
+								"type":4,
+								"children":[
+									{"name":"_clip","type":1,"children":[{"name":"fg_long","type":1},{"name":"fg_short","type":1}]}
+								]
+							},
+							{"name":"fg_03","type":1},
+							{
+								"name":"fg_04",
+								"type":4,
+								"children":[
+									{"name":"_clip","type":1,"children":[{"name":"fg_long","type":1},{"name":"fg_short","type":1}]}
+								]
+							},
+							{"name":"fg_05","type":1},
+							{"name":"mask_unit","type":1}
+						]
+					},
+					{"name":"current_team","base":"ui/battle/battle_draft_deck | 69679a2e-f392-a107-d31d-7bec4c81aa77","type":3}
+				],
+				"comps":[{"_t":"Layout","x":{"anchor_min":0.5,"anchor_max":0.5,"pivot":0.5},"y":{"anchor_min":1,"anchor_max":1,"pivot":1}}]
+			},
+			{
+				"name":"toggle",
+				"base":"ui/battle/battle_draft_toggle | 69679a2e-f27c-7855-f21e-11ac6726650a",
+				"type":4,
+				"comps":[
+					{
+						"_t":"Layout",
+						"x":{"anchor_min":1,"offset_min":-100,"anchor_max":1,"pivot":1},
+						"y":{"anchor_min":1,"offset_min":-120,"anchor_max":1,"pivot":1}
+					}
+				]
+			},
+			{"name":"waiting","base":"ui/battle/battle_draft_waiting | 69679a2e-1980-f87e-7931-411d133e2ee6","type":3}
+		],
+		"comps":[
+			{"_t":"Layout","x":{"anchor_max":1},"y":{"anchor_max":1}},
+			{"_t":"CanvasScaler","scale":{"mode":1,"ref_size":{"x":590,"y":1277}}}
+		]
+	}
+}

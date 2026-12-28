@@ -1,0 +1,32 @@
+[
+  {
+    "Name": "Badge01",
+    "IconSWF": "sc/ui_clan.sc",
+    "IconExportName": "clan_badge_001",
+    "Category": "01_Symbol"
+  },
+  {
+    "Name": "Badge02",
+    "IconSWF": "sc/ui_clan.sc",
+    "IconExportName": "clan_badge_002",
+    "Category": "01_Symbol"
+  },
+  {
+    "Name": "Badge03",
+    "IconSWF": "sc/ui_clan.sc",
+    "IconExportName": "clan_badge_003",
+    "Category": "01_Symbol"
+  },
+  {
+    "Name": "Badge04",
+    "IconSWF": "sc/ui_clan.sc",
+    "IconExportName": "clan_badge_004",
+    "Category": "01_Symbol"
+  },
+  {
+    "Name": "Badge05",
+    "IconSWF": "sc/ui_clan.sc",
+    "IconExportName": "clan_badge_005",
+    "Category": "01_Symbol"
+  }
+]

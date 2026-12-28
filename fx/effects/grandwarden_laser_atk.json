@@ -1,0 +1,19 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/GrandWarden_BasicAtk | 49e9c85e-8da6-43c0-b37c-a02396170667",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Weapon_03",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.9
+		}
+	]
+}

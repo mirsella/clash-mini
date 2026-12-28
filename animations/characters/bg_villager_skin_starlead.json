@@ -1,0 +1,15 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"CollectionEnter",
+			"StateTags":["Collection"],
+			"Animation":"sc3d/bg_starlead_animation | ec79f249-9c13-e8d2-5c7b-96eed6cea571",
+			"StartFrame":0,
+			"EndFrame":350,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/villager_b1_collect_05 | 9047f5ea-145d-a8d2-d47d-2ec0762d71c3","Frame":230}]
+		},
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"StateTags":["Default"],"Animation":"sc3d/bg_starlead_animation | ec79f249-9c13-e8d2-5c7b-96eed6cea571","StartFrame":350,"EndFrame":350}
+	],
+	"DefaultState":"Idle"
+}

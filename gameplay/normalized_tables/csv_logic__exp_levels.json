@@ -1,0 +1,362 @@
+[
+  {
+    "Name": "1",
+    "ExpToNextLevel": 5,
+    "ChestWhenReached": null,
+    "UnlocksTID": null
+  },
+  {
+    "Name": "2",
+    "ExpToNextLevel": 5,
+    "ChestWhenReached": "playerLevelRewards_0",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "3",
+    "ExpToNextLevel": 5,
+    "ChestWhenReached": "playerLevelRewards_1",
+    "UnlocksTID": "TID_EXPLEVELS_UNLOCK_LEVEL_3"
+  },
+  {
+    "Name": "4",
+    "ExpToNextLevel": 5,
+    "ChestWhenReached": "playerLevelRewards_1",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "5",
+    "ExpToNextLevel": 5,
+    "ChestWhenReached": "playerLevelRewards_1",
+    "UnlocksTID": "TID_EXPLEVELS_UNLOCK_LEVEL_5"
+  },
+  {
+    "Name": "6",
+    "ExpToNextLevel": 6,
+    "ChestWhenReached": "playerLevelRewards_1",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "7",
+    "ExpToNextLevel": 6,
+    "ChestWhenReached": "playerLevelRewards_1",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "8",
+    "ExpToNextLevel": 6,
+    "ChestWhenReached": "playerLevelRewards_1",
+    "UnlocksTID": "TID_EXPLEVELS_UNLOCK_LEVEL_8"
+  },
+  {
+    "Name": "9",
+    "ExpToNextLevel": 6,
+    "ChestWhenReached": "playerLevelRewards_1",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "10",
+    "ExpToNextLevel": 6,
+    "ChestWhenReached": "playerLevelRewards_2",
+    "UnlocksTID": "TID_EXPLEVELS_UNLOCK_LEVEL_PVE"
+  },
+  {
+    "Name": "11",
+    "ExpToNextLevel": 8,
+    "ChestWhenReached": "playerLevelRewards_2",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "12",
+    "ExpToNextLevel": 8,
+    "ChestWhenReached": "playerLevelRewards_2",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "13",
+    "ExpToNextLevel": 8,
+    "ChestWhenReached": "playerLevelRewards_2",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "14",
+    "ExpToNextLevel": 8,
+    "ChestWhenReached": "playerLevelRewards_2",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "15",
+    "ExpToNextLevel": 8,
+    "ChestWhenReached": "playerLevelRewards_2",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "16",
+    "ExpToNextLevel": 10,
+    "ChestWhenReached": "playerLevelRewards_2",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "17",
+    "ExpToNextLevel": 10,
+    "ChestWhenReached": "playerLevelRewards_2",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "18",
+    "ExpToNextLevel": 10,
+    "ChestWhenReached": "playerLevelRewards_2",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "19",
+    "ExpToNextLevel": 10,
+    "ChestWhenReached": "playerLevelRewards_2",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "20",
+    "ExpToNextLevel": 10,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": "TID_EXPLEVELS_UNLOCK_LEVEL_EVENT"
+  },
+  {
+    "Name": "21",
+    "ExpToNextLevel": 12,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "22",
+    "ExpToNextLevel": 12,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "23",
+    "ExpToNextLevel": 12,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "24",
+    "ExpToNextLevel": 12,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "25",
+    "ExpToNextLevel": 12,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": "TID_EXPLEVELS_UNLOCK_LEVEL_RUMBLEMAIN"
+  },
+  {
+    "Name": "26",
+    "ExpToNextLevel": 15,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "27",
+    "ExpToNextLevel": 15,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "28",
+    "ExpToNextLevel": 15,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "29",
+    "ExpToNextLevel": 15,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "30",
+    "ExpToNextLevel": 15,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "31",
+    "ExpToNextLevel": 18,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "32",
+    "ExpToNextLevel": 18,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "33",
+    "ExpToNextLevel": 18,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "34",
+    "ExpToNextLevel": 18,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "35",
+    "ExpToNextLevel": 18,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": "TID_EXPLEVELS_UNLOCK_LEVEL_RAIDBOSS"
+  },
+  {
+    "Name": "36",
+    "ExpToNextLevel": 22,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "37",
+    "ExpToNextLevel": 22,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "38",
+    "ExpToNextLevel": 22,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "39",
+    "ExpToNextLevel": 22,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "40",
+    "ExpToNextLevel": 22,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "41",
+    "ExpToNextLevel": 25,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "42",
+    "ExpToNextLevel": 25,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "43",
+    "ExpToNextLevel": 25,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "44",
+    "ExpToNextLevel": 25,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "45",
+    "ExpToNextLevel": 25,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "46",
+    "ExpToNextLevel": 30,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "47",
+    "ExpToNextLevel": 30,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "48",
+    "ExpToNextLevel": 30,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "49",
+    "ExpToNextLevel": 30,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "50",
+    "ExpToNextLevel": 30,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "51",
+    "ExpToNextLevel": 35,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "52",
+    "ExpToNextLevel": 35,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "53",
+    "ExpToNextLevel": 35,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "54",
+    "ExpToNextLevel": 35,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "55",
+    "ExpToNextLevel": 35,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "56",
+    "ExpToNextLevel": 40,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "57",
+    "ExpToNextLevel": 40,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "58",
+    "ExpToNextLevel": 40,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "59",
+    "ExpToNextLevel": 40,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  },
+  {
+    "Name": "60",
+    "ExpToNextLevel": 40,
+    "ChestWhenReached": "playerLevelRewards_3",
+    "UnlocksTID": null
+  }
+]

@@ -1,0 +1,20 @@
+{
+	"Components":[
+		{"Type":"model","ModelMesh":"sc3d/card | ec79f249-e9d2-a276-e982-ba601613c8a0","ModelAlpha":1,"ModelFresnelColor":{},"FollowPosition":true,"FollowAngle":true,"Offset":{},"ComponentScale":0.3},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/headhunter_pierce_atk_pjt_trail | 21fb952f-a646-6043-e618-836e8360e33c","FollowPosition":true,"FollowAngle":true,"Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/headhunter_pierce_super_pjt_trail | 21fb952f-8fe1-6c84-6f64-ba5d5d90a4ca","FollowPosition":true,"FollowAngle":true,"Offset":{},"ComponentScale":1},
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/guard_meshtrail001 | ec79f249-003b-e6c5-40be-143144912faf",
+			"FaceClip":"sc/effects/headhunter_trail_blue | 49e9c85e-3da5-477b-a2f2-2d6f383feb52",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{},
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.4
+		},
+		{"Type":"particle_emitter","Layer":3,"ParticleEmitter":"fx/particles/headhunter_pierce_super_pjt_trail | 21fb952f-8fe1-6c84-6f64-ba5d5d90a4ca","FollowPosition":true,"FollowAngle":true,"Offset":{},"ComponentScale":1}
+	]
+}

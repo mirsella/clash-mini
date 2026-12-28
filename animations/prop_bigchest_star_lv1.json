@@ -1,0 +1,5 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"ChestOpen","Animation":"sc3d/prop_star_chest_lv1_open | ec79f249-8cbf-4fec-ac57-1b773f499c0c","Events":[{"Event":"Marker","Name":"event_open","Frame":38}]}
+	]
+}

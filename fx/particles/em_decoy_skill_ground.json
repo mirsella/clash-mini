@@ -1,0 +1,25 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":1,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.01,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.016666668,
+		"scale":1,
+		"color":[[1,1,1],[0.5,1,1]],
+		"alpha":[0.6067709,0.052083343,0.859375,0.3072917,1,0],
+		"angleJitter":360,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":1,
+		"billboardAlign":2
+	},
+	"movieclip":["sc/effects/Decoy_explosion_flash | 49e9c85e-d73a-4459-a864-e82f595ab584"]
+}

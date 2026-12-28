@@ -1,0 +1,17 @@
+{
+	"Components":[
+		{
+			"Type":"fresnel",
+			"FresnelColor":{"r":0.39215687,"g":0.19607843,"b":1,"a":1},
+			"FresnelStrength":20,
+			"FresnelIOR":2,
+			"FresnelFadeOutTime":0.1,
+			"ForcedLength":0.05
+		},
+		{"Type":"screen_shake","ShakeTime":0.05,"ShakeMaxIntensity":0.010000001,"ForcedLength":0.05},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/swordsman_space_em_hit01 | 21fb952f-f00a-6450-901d-2176935d5837","FollowPosition":true,"FollowBone":"Head1","Offset":{},"ComponentScale":1},
+		{"Type":"sub_effect","SubEffect":"fx/effects/swordsman_space_colorfilter01 | 9047f5ea-d845-64f8-b85e-8f443937d8aa","Offset":{},"ComponentScale":1,"ForcedLength":0.15},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/swordsman_space_em_spark05 | 21fb952f-a384-6323-a3b4-24e88b3076a2","FollowPosition":true,"FollowBone":"Head1","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/swordsman_space_em_spark06 | 21fb952f-3686-63d6-96b5-24e88b3176a2","FollowPosition":true,"FollowBone":"Head1","Offset":{},"ComponentScale":1}
+	]
+}

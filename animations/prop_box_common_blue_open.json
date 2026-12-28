@@ -1,0 +1,31 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"Spawn",
+			"Animation":"sc3d/prop_box_open_common | ec79f249-13a6-4e13-93fb-12074c7717b9",
+			"BaseSpeed":1.2,
+			"TransOutTime":0.15,
+			"StartFrame":10,
+			"EndFrame":60,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/ui_reward/ui_reward_paperbox_show | 0e32651a-e50e-02a7-45b0-20c6cfeb0fd1"}]
+		},
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"Animation":"sc3d/prop_box_open_common | ec79f249-13a6-4e13-93fb-12074c7717b9","StartFrame":60,"EndFrame":140},
+		{
+			"Type":"AnimClip",
+			"Name":"Open",
+			"Animation":"sc3d/prop_box_open_common | ec79f249-13a6-4e13-93fb-12074c7717b9",
+			"TransInTime":0.1,
+			"StartFrame":180,
+			"EndFrame":203,
+			"Events":[
+				{"Event":"Marker","Name":"chest_open","Frame":196},
+				{"Event":"Marker","Name":"chest_open_finished","Frame":203},
+				{"Event":"Effect","Effect":"fx/effects/chest_open_star_02 | 9047f5ea-c7f0-62c7-8742-5f97b73d3fb9","Frame":185},
+				{"Event":"Effect","Effect":"fx/effects/chest_open_beam_short_02 | 9047f5ea-0dd9-6f0d-8d4b-9296be759c0c","Frame":185},
+				{"Event":"Effect","Effect":"fx/effects/ui_chest_open | 9047f5ea-5acf-6a9a-9a9a-420ee2097ed6","Frame":185},
+				{"Event":"Audio","Sound":"soundbanks/ui_reward/ui_reward_open_chr_bluebox | 0e32651a-c28b-52b4-4230-536ba205bd2d"}
+			]
+		}
+	]
+}

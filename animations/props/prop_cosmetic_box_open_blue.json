@@ -1,0 +1,10 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"ChestOpen",
+			"Animation":"sc3d/prop_cosmetics_box_common_open | ec79f249-cea2-fea9-8e38-1a29c7757c8c",
+			"Events":[{"Event":"Marker","Name":"event_open","Frame":58},{"Event":"Audio","Sound":"soundbanks/ui_reward/ui_reward_show_luckybox | 0e32651a-7fef-8620-dfd9-96f6370ea857"}]
+		}
+	]
+}

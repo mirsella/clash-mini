@@ -1,0 +1,41 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/SpearGoblin_B4_projectre04 | 49e9c85e-b5af-4078-9b99-1dbebac8e87d",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"z":0.1},
+			"OffsetYaw":180,
+			"ComponentScale":1.5,
+			"Loop":true
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_speargoblin_b4_projecile_trail01 | 21fb952f-331b-60b3-b34e-f27c30e75fc2",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"ComponentScale":1,
+			"Loop":true,
+			"AllyOnly":true
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_speargoblin_b4_trail | 21fb952f-2af6-6fca-8aff-85c501a82a8b",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"OffsetYaw":180,
+			"ComponentScale":1,
+			"Loop":true
+		}
+	]
+}

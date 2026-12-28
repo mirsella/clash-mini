@@ -1,0 +1,26 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":0.15,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"Ground"},
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.02,
+		"scale":[0.23958334,0.41145834,0.3776042,0.9791667,1.5,1.2],
+		"color":[0.33333334,0.33333334,0.6666667,0.6666667,[1,1,1],[1,0.5,0]],
+		"alpha":[0.19270834,0.39583334,0.2838542,0.9947917,1,0.5],
+		"angleJitter":360,
+		"loopMovieClip":true,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/effects/generic_water_glow | 49e9c85e-0bca-4966-a151-945914446e25"]
+}

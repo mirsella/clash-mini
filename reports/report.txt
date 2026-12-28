@@ -1,0 +1,182 @@
+Clash Mini APK extraction report
+================================
+
+Package root: /home/mirsella/dev/apks/apps/clash-mini
+Organized root: /home/mirsella/dev/apks/apps/clash-mini/work/organized
+APK: /home/mirsella/dev/apks/apps/clash-mini/inputs/packages/Clash+Mini_1.2592.6_APKPure.apk
+APK SHA-256: 95b97b40eae1668c8fa380356c91f9fb125c8e25a6f4c04a4e3e7900b4bc5c94
+
+Counts
+------
+source_layout: {"animations_raw": 402, "font_raw": 11, "fx_raw": 7252, "images_original": 8, "metadata": 8441, "models_original": 2575, "prefabs_raw": 616, "raw_assets": 17147, "sc_original": 82, "shaders_raw": 89, "soundbanks_original": 176, "textures_original": 1403, "titan_raw": 8, "ui_raw": 297}
+textures: {"blocks": {"4x4": 73, "5x5": 26, "6x6": 1304}, "decoded": 1403, "failed": 0, "found": 1403, "mip_levels": {"1": 1402, "7": 1}, "vk_formats": {"157": 73, "161": 26, "165": 1304}, "zero_dimension_sources": ["sc3d/be_water_fountain_flow_mask.ktx", "sc3d/fx_crack_stone_spec.ktx", "sc3d/monitor_diff.ktx", "sc3d/monitor_spec.ktx", "sc3d/prop_skin_base_spec.ktx", "sc3d/tile_mask.ktx"]}
+models: {"alpha_modes_fixed": 976, "asset_embedded_image_uris": {"sc3d/env_forest_base.glb": 2, "sc3d/prop_newboard_icon.glb": 2}, "camera_types_fixed": 9, "component_types_fixed": 0, "decoded": 2575, "failed": 0, "found": 2575, "texture_uris_rewritten": 4254, "unknown_alpha_modes": {"24": 794, "4": 110}, "unresolved_texture_uris": {}, "with_animations": 1986, "with_materials": 714, "with_meshes": 813}
+texture_aliases: {"be_energy_spec.png": "be_energy_diff.ktx", "be_jumppad_texture_ems.png": "be_jumppad_texture_spec.ktx", "be_mirror_mra.png": "be_mirror_diff.ktx", "board_fish_ems.png": "board_fish_mask.ktx", "chr_lumberjack_texture_diff.png": "chr_lumberjack_diff.ktx", "chr_lumberjack_texture_spec.png": "chr_lumberjack_spec.ktx", "chr_vampire_base.png": "hero_vampire_countess_diff.ktx", "diffuse_lightmap.png": "skin_lightmap.ktx", "el_mask_texture_diff.png": "el_jumppad_texture_diff.ktx", "el_mask_texture_spec.png": "be_jumppad_texture_spec.ktx", "ele_controller_diff.png": "ele_battlebox_diff.ktx", "ele_elixirbar_matcap.png": "ele_elixirbar_mask.ktx", "ele_glass_matcap.png": "matcap_glass.ktx", "electrowizard_skin_shocker_diff01.png": "chr_electrowizard_skin_shocker_diff.ktx", "electrowizard_skin_shocker_spec.png": "chr_electrowizard_skin_shocker_spec.ktx", "env_board_zhuozi_colour.png": "board_fish_diff.ktx", "item_trainingcamp_deactivate_diff.ktx": "item_trainingcamp_deactivated_diff.ktx", "item_trainingcamp_deactivate_spec.ktx": "item_trainingcamp_deactivated_spec.ktx", "matcap_chest.png": "prop_star_chest_lv3_matcap.ktx", "prop_buildingbase_diff.png": "prop_skin_base_diff.ktx", "prop_buildingbase_spec.png": "prop_skin_base_spec.ktx", "prop_chest_4s_texture_color.png": "prop_chest_4s_diff.ktx", "prop_chest_4s_texture_mra.png": "prop_chest_4s_mra.ktx", "test_tornado_01.png": "tornado_alpha.ktx", "untitled.png": "white.ktx"}
+merged_animations: {"animation_files": 1929, "failed": 0, "failures": [], "merged": 1829, "no_rig": 100, "no_tracks": 0, "standalone": 100, "standalone_outputs": [{"output": "models/standalone/be_bubble_fx.glb", "reason": "no_matching_rig", "source": "be_bubble_fx.glb"}, {"output": "models/standalone/be_bubble_fx_ground.glb", "reason": "no_matching_rig", "source": "be_bubble_fx_ground.glb"}, {"output": "models/standalone/be_energy_idle.glb", "reason": "no_matching_rig", "source": "be_energy_idle.glb"}, {"output": "models/standalone/bg_reanimated_cam_collectionenter.glb", "reason": "no_matching_rig", "source": "bg_reanimated_cam_collectionenter.glb"}, {"output": "models/standalone/bg_warthogrider_anim.glb", "reason": "no_matching_rig", "source": "bg_warthogrider_anim.glb"}, {"output": "models/standalone/bg_warthogrider_cam.glb", "reason": "no_matching_rig", "source": "bg_warthogrider_cam.glb"}, {"output": "models/standalone/board_robot.glb", "reason": "no_matching_rig", "source": "board_robot.glb"}, {"output": "models/standalone/board_robot_checker.glb", "reason": "no_matching_rig", "source": "board_robot_checker.glb"}, {"output": "models/standalone/board_robot_fill.glb", "reason": "no_matching_rig", "source": "board_robot_fill.glb"}, {"output": "models/standalone/board_windyplains.glb", "reason": "no_matching_rig", "source": "board_windyplains.glb"}, {"output": "models/standalone/board_windyplains_box.glb", "reason": "no_matching_rig", "source": "board_windyplains_box.glb"}, {"output": "models/standalone/board_windyplains_grass.glb", "reason": "no_matching_rig", "source": "board_windyplains_grass.glb"}, {"output": "models/standalone/board_windyplains_prop.glb", "reason": "no_matching_rig", "source": "board_windyplains_prop.glb"}, {"output": "models/standalone/board_windyplains_tile.glb", "reason": "no_matching_rig", "source": "board_windyplains_tile.glb"}, {"output": "models/standalone/board_windyplains_water.glb", "reason": "no_matching_rig", "source": "board_windyplains_water.glb"}, {"output": "models/standalone/board_windyplains_waterfx.glb", "reason": "no_matching_rig", "source": "board_windyplains_waterfx.glb"}, {"output": "models/standalone/board_windyplains_waterreflection.glb", "reason": "no_matching_rig", "source": "board_windyplains_waterreflection.glb"}, {"output": "models/standalone/board_windyplains_watersurface.glb", "reason": "no_matching_rig", "source": "board_windyplains_watersurface.glb"}, {"output": "models/standalone/cam_grandwarden_skin_starlock_collection_enter.glb", "reason": "no_matching_rig", "source": "cam_grandwarden_skin_starlock_collection_enter.glb"}, {"output": "models/standalone/cam_royalchampion_skin_royalcade_collectionenter.glb", "reason": "no_matching_rig", "source": "cam_royalchampion_skin_royalcade_collectionenter.glb"}, {"output": "models/standalone/cam_vampirecountess_skin_countopus_collection_enter.glb", "reason": "no_matching_rig", "source": "cam_vampirecountess_skin_countopus_collection_enter.glb"}, {"output": "models/standalone/cam_villager_skin_starlead_collectionenter.glb", "reason": "no_matching_rig", "source": "cam_villager_skin_starlead_collectionenter.glb"}, {"output": "models/standalone/cylinderglb.glb", "reason": "no_matching_rig", "source": "cylinderglb.glb"}, {"output": "models/standalone/dagger_fx.glb", "reason": "no_matching_rig", "source": "dagger_fx.glb"}, {"output": "models/standalone/dagger_skill_fx.glb", "reason": "no_matching_rig", "source": "dagger_skill_fx.glb"}, {"output": "models/standalone/del.glb", "reason": "no_matching_rig", "source": "del.glb"}, {"output": "models/standalone/ele_reroll_button_press.glb", "reason": "no_matching_rig", "source": "ele_reroll_button_press.glb"}, {"output": "models/standalone/ele_reroll_button_release_01.glb", "reason": "no_matching_rig", "source": "ele_reroll_button_release_01.glb"}, {"output": "models/standalone/ele_reroll_button_release_02.glb", "reason": "no_matching_rig", "source": "ele_reroll_button_release_02.glb"}, {"output": "models/standalone/env_mainscreen_robot.glb", "reason": "no_matching_rig", "source": "env_mainscreen_robot.glb"}, {"output": "models/standalone/env_mainscreen_robot_boxbase.glb", "reason": "no_matching_rig", "source": "env_mainscreen_robot_boxbase.glb"}, {"output": "models/standalone/fx_crack_stone.glb", "reason": "no_matching_rig", "source": "fx_crack_stone.glb"}, {"output": "models/standalone/fx_deathbomb.glb", "reason": "no_matching_rig", "source": "fx_deathbomb.glb"}, {"output": "models/standalone/fx_deathbomb_gift.glb", "reason": "no_matching_rig", "source": "fx_deathbomb_gift.glb"}, {"output": "models/standalone/fx_deathbomb_league.glb", "reason": "no_matching_rig", "source": "fx_deathbomb_league.glb"}, {"output": "models/standalone/fx_dragonmaster_skill_loop.glb", "reason": "no_matching_rig", "source": "fx_dragonmaster_skill_loop.glb"}, {"output": "models/standalone/fx_explosion_distortion.glb", "reason": "no_matching_rig", "source": "fx_explosion_distortion.glb"}, {"output": "models/standalone/fx_hit_sharkbait.glb", "reason": "no_matching_rig", "source": "fx_hit_sharkbait.glb"}, {"output": "models/standalone/fx_icecube.glb", "reason": "no_matching_rig", "source": "fx_icecube.glb"}, {"output": "models/standalone/fx_knight_skin_walrusknight_ball_idle_alt_04.glb", "reason": "no_matching_rig", "source": "fx_knight_skin_walrusknight_ball_idle_alt_04.glb"}, {"output": "models/standalone/fx_knight_skin_walrusknight_ball_victory_in.glb", "reason": "no_matching_rig", "source": "fx_knight_skin_walrusknight_ball_victory_in.glb"}, {"output": "models/standalone/fx_knight_skin_walrusknight_ball_victory_loop.glb", "reason": "no_matching_rig", "source": "fx_knight_skin_walrusknight_ball_victory_loop.glb"}, {"output": "models/standalone/fx_lavadrop_soldier_spawn.glb", "reason": "no_matching_rig", "source": "fx_lavadrop_soldier_spawn.glb"}, {"output": "models/standalone/fx_lumberjack_bottle.glb", "reason": "no_matching_rig", "source": "fx_lumberjack_bottle.glb"}, {"output": "models/standalone/fx_monk_clash_illusion_04.glb", "reason": "no_matching_rig", "source": "fx_monk_clash_illusion_04.glb"}, {"output": "models/standalone/fx_monk_clash_illusion_05.glb", "reason": "no_matching_rig", "source": "fx_monk_clash_illusion_05.glb"}, {"output": "models/standalone/fx_monk_clash_illusion_06.glb", "reason": "no_matching_rig", "source": "fx_monk_clash_illusion_06.glb"}, {"output": "models/standalone/fx_monk_fist.glb", "reason": "no_matching_rig", "source": "fx_monk_fist.glb"}, {"output": "models/standalone/fx_monk_hand.glb", "reason": "no_matching_rig", "source": "fx_monk_hand.glb"}, {"output": "models/standalone/fx_pancake_loop.glb", "reason": "no_matching_rig", "source": "fx_pancake_loop.glb"}, {"output": "models/standalone/fx_party_discoball.glb", "reason": "no_matching_rig", "source": "fx_party_discoball.glb"}, {"output": "models/standalone/fx_prince_helmet_drop.glb", "reason": "no_matching_rig", "source": "fx_prince_helmet_drop.glb"}, {"output": "models/standalone/fx_reflect_shield_0.glb", "reason": "no_matching_rig", "source": "fx_reflect_shield_0.glb"}, {"output": "models/standalone/fx_reflect_shield_1.glb", "reason": "no_matching_rig", "source": "fx_reflect_shield_1.glb"}, {"output": "models/standalone/fx_reflect_shield_end.glb", "reason": "no_matching_rig", "source": "fx_reflect_shield_end.glb"}, {"output": "models/standalone/fx_skeletonking_revive.glb", "reason": "no_matching_rig", "source": "fx_skeletonking_revive.glb"}, {"output": "models/standalone/fx_skeletonking_skin_reanimated_armor.glb", "reason": "no_matching_rig", "source": "fx_skeletonking_skin_reanimated_armor.glb"}, {"output": "models/standalone/fx_skeletonking_skin_underlord_revive.glb", "reason": "no_matching_rig", "source": "fx_skeletonking_skin_underlord_revive.glb"}, {"output": "models/standalone/fx_snowman_anim.glb", "reason": "no_matching_rig", "source": "fx_snowman_anim.glb"}, {"output": "models/standalone/me_monk_hand.glb", "reason": "no_matching_rig", "source": "me_monk_hand.glb"}, {"output": "models/standalone/mini_hands.glb", "reason": "no_matching_rig", "source": "mini_hands.glb"}, {"output": "models/standalone/pjt_archer_arrow.glb", "reason": "no_matching_rig", "source": "pjt_archer_arrow.glb"}, {"output": "models/standalone/pjt_lumberjack_bottle.glb", "reason": "no_matching_rig", "source": "pjt_lumberjack_bottle.glb"}, {"output": "models/standalone/pjt_royalchampian_shield.glb", "reason": "no_matching_rig", "source": "pjt_royalchampian_shield.glb"}, {"output": "models/standalone/pjt_sharkbait_animation.glb", "reason": "no_matching_rig", "source": "pjt_sharkbait_animation.glb"}, {"output": "models/standalone/prop_box_idle.glb", "reason": "no_matching_rig", "source": "prop_box_idle.glb"}, {"output": "models/standalone/prop_box_inbox.glb", "reason": "no_matching_rig", "source": "prop_box_inbox.glb"}, {"output": "models/standalone/prop_box_open_common.glb", "reason": "no_matching_rig", "source": "prop_box_open_common.glb"}, {"output": "models/standalone/prop_box_open_rare.glb", "reason": "no_matching_rig", "source": "prop_box_open_rare.glb"}, {"output": "models/standalone/prop_box_out.glb", "reason": "no_matching_rig", "source": "prop_box_out.glb"}, {"output": "models/standalone/prop_box_out_rare.glb", "reason": "no_matching_rig", "source": "prop_box_out_rare.glb"}, {"output": "models/standalone/prop_box_spawn.glb", "reason": "no_matching_rig", "source": "prop_box_spawn.glb"}, {"output": "models/standalone/prop_box_spawn_common.glb", "reason": "no_matching_rig", "source": "prop_box_spawn_common.glb"}, {"output": "models/standalone/prop_chest_4s_open.glb", "reason": "no_matching_rig", "source": "prop_chest_4s_open.glb"}, {"output": "models/standalone/prop_chest_drop.glb", "reason": "no_matching_rig", "source": "prop_chest_drop.glb"}, {"output": "models/standalone/prop_chest_idle.glb", "reason": "no_matching_rig", "source": "prop_chest_idle.glb"}, {"output": "models/standalone/prop_chest_open.glb", "reason": "no_matching_rig", "source": "prop_chest_open.glb"}, {"output": "models/standalone/prop_chest_pop.glb", "reason": "no_matching_rig", "source": "prop_chest_pop.glb"}, {"output": "models/standalone/prop_currency_animation.glb", "reason": "no_matching_rig", "source": "prop_currency_animation.glb"}, {"output": "models/standalone/prop_currency_coin.glb", "reason": "no_matching_rig", "source": "prop_currency_coin.glb"}, {"output": "models/standalone/prop_gacha_drop.glb", "reason": "no_matching_rig", "source": "prop_gacha_drop.glb"}, {"output": "models/standalone/prop_gacha_t1_open.glb", "reason": "no_matching_rig", "source": "prop_gacha_t1_open.glb"}, {"output": "models/standalone/prop_gacha_t1_pre.glb", "reason": "no_matching_rig", "source": "prop_gacha_t1_pre.glb"}, {"output": "models/standalone/prop_gacha_t2_open.glb", "reason": "no_matching_rig", "source": "prop_gacha_t2_open.glb"}, {"output": "models/standalone/prop_gacha_t2_pre.glb", "reason": "no_matching_rig", "source": "prop_gacha_t2_pre.glb"}, {"output": "models/standalone/prop_mini_base.glb", "reason": "no_matching_rig", "source": "prop_mini_base.glb"}, {"output": "models/standalone/prop_newboard_icon.glb", "reason": "no_matching_rig", "source": "prop_newboard_icon.glb"}, {"output": "models/standalone/prop_skin_base_trophyroad.glb", "reason": "no_matching_rig", "source": "prop_skin_base_trophyroad.glb"}, {"output": "models/standalone/punch_battleboxer.glb", "reason": "no_matching_rig", "source": "punch_battleboxer.glb"}, {"output": "models/standalone/reroll_button_press.glb", "reason": "no_matching_rig", "source": "reroll_button_press.glb"}, {"output": "models/standalone/reroll_button_purple.glb", "reason": "no_matching_rig", "source": "reroll_button_purple.glb"}, {"output": "models/standalone/reroll_button_release_a.glb", "reason": "no_matching_rig", "source": "reroll_button_release_a.glb"}, {"output": "models/standalone/reroll_button_release_b.glb", "reason": "no_matching_rig", "source": "reroll_button_release_b.glb"}, {"output": "models/standalone/sailer_projectile.glb", "reason": "no_matching_rig", "source": "sailer_projectile.glb"}, {"output": "models/standalone/sailer_projectile_buff.glb", "reason": "no_matching_rig", "source": "sailer_projectile_buff.glb"}, {"output": "models/standalone/seq_camera_robotfactory.glb", "reason": "no_matching_rig", "source": "seq_camera_robotfactory.glb"}, {"output": "models/standalone/sharkbait_shark.glb", "reason": "no_matching_rig", "source": "sharkbait_shark.glb"}, {"output": "models/standalone/sphere_m_gen.glb", "reason": "no_matching_rig", "source": "sphere_m_gen.glb"}, {"output": "models/standalone/star_chest_lv1_open.glb", "reason": "no_matching_rig", "source": "star_chest_lv1_open.glb"}, {"output": "models/standalone/stormwizard_tornado.glb", "reason": "no_matching_rig", "source": "stormwizard_tornado.glb"}]}
+sc: {"decoded": 82, "decoded_pngs": 61, "failed": 0, "found": 82, "texture_files": 41}
+sc_projects: {"built": 41, "compact_built": 16, "considered": 41, "failed": 0, "skipped_large": 0}
+csv: {"decoded": 83, "failed": 0, "found": 83}
+gameplay: {"character_buffs": 625, "characters": 102, "decoded_tables": 83, "heroes": 17, "normalized_tables": 83, "projectiles": 119, "skins": 166}
+content_graphs: {"categories": {"animations": {"files": 198, "references": 5426}, "fx": {"files": 3550, "references": 4166}, "prefabs": {"files": 1, "references": 1}, "texture_graph": {"files": 5, "references": 7}, "ui": {"files": 142, "references": 532}}, "glb_shader_material_count": 976, "provenance": "Raw APK FX/animation/UI/prefab/texture_graph JSON and normalized FLA2 GLB documents; descriptions are source-backed only.", "relationship_count": 10132, "relationship_file": "content_graphs/relationships.jsonl", "schema_version": 1, "shader_material_file": "content_graphs/glb_shader_materials.jsonl"}
+sc_raw_audit: {"irreducible_blockers": [{"handling": "Export every tag exactly once with block/index provenance; unresolved cross-block references retain candidate IDs and are marked index_scope_undocumented.", "reason": "Header values describe the first resource block; tag 42 marks later blocks and frame_data indices do not carry a block ID.", "scope": "effects.sc/ui.sc matrix and color header totals"}], "mismatch_project_count": 0, "project_count": 41, "schema_version": 1}
+apk_auxiliary: {"fingerprint_external_files": 117, "fingerprint_listed_files": 17030, "interpretation": "Fingerprint coverage is asset-content coverage only; external APK files are not omissions unless separately proven absent from the APK extraction.", "schema_version": 1}
+soundbanks: {"count": 176, "signatures": {"RIFF FEV FMT": 176}}
+audio: {"banks_with_fsb5": 174, "banks_without_fsb5": [{"bank": "clashmini.bank", "bytes": 11650, "header_hex": "524946467a2d000046455620464d5420"}, {"bank": "clashmini.strings.bank", "bytes": 70346, "header_hex": "52494646c212010046455620464d5420"}], "channels": {"1": 577, "2": 1167}, "failed": 0, "found": 176, "sample_formats": {"VORBIS": 1744}, "samples": 1744}
+endpoints: {"url_count": 10}
+runtime_contracts: {"contract_count": 55, "source_files": ["work/inventories/endpoint_candidates.json", "work/inventories/endpoint_status.json", "work/archive/findings.json"]}
+checksums: {"file_count": 106, "scope": "generated gameplay/content graph/report documentation outputs"}
+
+Fingerprint
+-----------
+{
+  "auxiliary_unlisted_files": [
+    "audience_network.dex",
+    "defaultEnglish.strings",
+    "dexopt/baseline.prof",
+    "dexopt/baseline.profm",
+    "dt-mraid-video-controller.js",
+    "dt-omsdk-mraid-video-tracker.js",
+    "features_config.json",
+    "fingerprint.json",
+    "fyb_iframe_endcard_tmpl.html",
+    "fyb_static_endcard_tmpl.html",
+    "helpshift/Helpcenter.js",
+    "helpshift/Webchat.js",
+    "ia_js_load_monitor.txt",
+    "ia_mraid_bridge.txt",
+    "nogfeeedmpgd.dat",
+    "omid-session-client-v1.js",
+    "rv_binddatas.xml",
+    "sentry-debug-meta.properties",
+    "sentry-external-modules.txt",
+    "shaders/bloom_apply.frag.shader",
+    "shaders/blur.frag.shader",
+    "shaders/blur.vert.shader",
+    "shaders/blur_color.frag.shader",
+    "shaders/blur_greyscale.frag.shader",
+    "shaders/builtin_clear.frag.shader",
+    "shaders/builtin_clear.vert.shader",
+    "shaders/builtin_debug.frag.shader",
+    "shaders/builtin_debug.vert.shader",
+    "shaders/builtin_debug_font.frag.shader",
+    "shaders/builtin_debug_font.vert.shader",
+    "shaders/builtin_debug_hud.frag.shader",
+    "shaders/builtin_debug_hud.vert.shader",
+    "shaders/builtin_debug_texquad.frag.shader",
+    "shaders/builtin_debug_texquad.vert.shader",
+    "shaders/builtin_editor_grid.frag.shader",
+    "shaders/builtin_editor_grid.vert.shader",
+    "shaders/builtin_editor_primitive.frag.shader",
+    "shaders/builtin_editor_primitive.vert.shader",
+    "shaders/builtin_editor_primitive_renderer.frag.shader",
+    "shaders/builtin_editor_primitive_renderer_flat.vert.shader",
+    "shaders/builtin_editor_primitive_renderer_line.vert.shader",
+    "shaders/builtin_editor_primitive_renderer_point.vert.shader",
+    "shaders/builtin_editor_primitive_renderer_textured.frag.shader",
+    "shaders/builtin_editor_primitive_renderer_textured.vert.shader",
+    "shaders/builtin_framebuffer_blit.frag.shader",
+    "shaders/builtin_framebuffer_blit.vert.shader",
+    "shaders/builtin_imgui.frag.shader",
+    "shaders/builtin_imgui.vert.shader",
+    "shaders/builtin_imgui_font.frag.shader",
+    "shaders/builtin_imgui_noalpha.frag.shader",
+    "shaders/builtin_performance_hud.frag.shader",
+    "shaders/builtin_performance_hud.vert.shader",
+    "shaders/builtin_stage.frag.shader",
+    "shaders/builtin_stage.vert.shader",
+    "shaders/builtin_stage_clipping_mask.frag.shader",
+    "shaders/builtin_stage_color_mul.frag.shader",
+    "shaders/builtin_stage_color_mul.vert.shader",
+    "shaders/builtin_stage_color_mul_only_alpha.vert.shader",
+    "shaders/builtin_stage_grayscale.frag.shader",
+    "shaders/builtin_stage_grayscale2.frag.shader",
+    "shaders/builtin_stage_simple.frag.shader",
+    "shaders/builtin_stage_simple.vert.shader",
+    "shaders/builtin_stage_text.frag.shader",
+    "shaders/builtin_stage_text_sdf.frag.shader",
+    "shaders/builtin_stage_text_with_outline.frag.shader",
+    "shaders/builtin_stage_text_with_outline.vert.shader",
+    "shaders/custom_blit_shader.frag.shader",
+    "shaders/custom_blit_shader.vert.shader",
+    "shaders/custom_blur_box_shader.frag.shader",
+    "shaders/custom_blur_shader.frag.shader",
+    "shaders/custom_blur_shader.vert.shader",
+    "shaders/distortion.frag.shader",
+    "shaders/distortion.vert.shader",
+    "shaders/distortion_water.frag.shader",
+    "shaders/distortion_water.vert.shader",
+    "shaders/dof_bokeh.frag.shader",
+    "shaders/downsample.frag.shader",
+    "shaders/downsamplelum.frag.shader",
+    "shaders/impostor_colortransform.frag.shader",
+    "shaders/impostor_colortransform.vert.shader",
+    "shaders/mini_uber.frag.shader",
+    "shaders/mini_uber.vert.shader",
+    "shaders/missing_material_shader.frag.shader",
+    "shaders/missing_material_shader.vert.shader",
+    "shaders/planarshadow.frag.shader",
+    "shaders/planarshadow.vert.shader",
+    "shaders/shadow.frag.shader",
+    "shaders/shadow.vert.shader",
+    "shaders/texgen.vert.shader",
+    "shaders/texgen_combine.frag.shader",
+    "shaders/texgen_copy.frag.shader",
+    "shaders/texgen_grade.frag.shader",
+    "shaders/texgen_gradientmap.frag.shader",
+    "shaders/texgen_invert.frag.shader",
+    "shaders/texgen_multiply.frag.shader",
+    "shaders/texgen_noise.frag.shader",
+    "shaders/texgen_noise2.frag.shader",
+    "shaders/texgen_posterize.frag.shader",
+    "shaders/texgen_replacechannels.frag.shader",
+    "shaders/texgen_resize.frag.shader",
+    "shaders/texgen_smoothstep.frag.shader",
+    "shaders/texgen_swizzle.frag.shader",
+    "shaders/texgen_textureop.frag.shader",
+    "shaders/texgen_uvpan.frag.shader",
+    "shaders/texgen_uvrotate.frag.shader",
+    "shaders/texgen_uvtile.frag.shader",
+    "shaders/uber_pbr.frag.shader",
+    "shaders/uber_pbr.vert.shader",
+    "titan/fonts/android_emoji.ttf",
+    "titan/fonts/droid_naskh_ui_regular.ttf",
+    "titan/fonts/droid_sans_armenian.ttf",
+    "titan/fonts/droid_sans_devanagari_regular.ttf",
+    "titan/fonts/droid_sans_fallback.ttf",
+    "titan/fonts/droid_sans_hebrew_regular.ttf",
+    "titan/fonts/droid_sans_thai.ttf",
+    "titan/fonts/won_type.ttf",
+    "vpaid_html_template.html"
+  ],
+  "checked": 17030,
+  "fingerprint_sha": "a9276615567b16c68639720815a261579a7abcad",
+  "fingerprint_version": "1.2592.59",
+  "listed": 17030,
+  "mismatches": [],
+  "missing": [],
+  "valid": true
+}
+
+Known blockers / interpretation notes
+--------------------------------------
+- Raw soundbanks are preserved. Embedded FSB5 Vorbis samples are exported as Ogg files when audio extraction is enabled.
+- KTX2 files are preserved; PNGs decode the level-0 ASTC payload.
+- Unknown Supercell alpha enum values are preserved in material extras and normalized to OPAQUE for glTF validity.
+- Known FLA2 conversion texture aliases are rewritten using the explicit alias table in the report; no fuzzy basename matching is used.
+- Large SC projects are exported as compact JSONL manifests when the JavaScript project exporter would exceed its memory budget.
+- Legacy SC headers describe the first matrix/colour resource block; tag 42 records delimit additional blocks. Total tag counts and per-record provenance are reported separately.
+- SC timeline, frame, layer, event, shape-texture, and text-font relationships are exported as bounded JSONL tables with source project/object IDs.
+- CSV gameplay exports retain every decoded table under gameplay/normalized_tables; field semantics are source-backed schema labels, not inferred facts.
+- Fingerprint-external APK files are classified separately as packaging/bootstrap, engine/system, or unclassified auxiliary content; they are not treated as missing fingerprint assets.
+- FX, animation, UI, prefab, texture-graph, and normalized GLB shader/material references are exported in content_graphs/ with raw provenance.
+- Static URL scanning does not establish runtime game endpoints.
+- Runtime contracts are evidence-labeled from the existing APK scan, manifest, archive, and safe GET status files; no unsafe or authenticated calls were made.
+
+Failures
+--------
+
+SC raw-vs-export audit
+----------------------
+projects audited: 41
+projects with export count mismatch: 0
+blocker: effects.sc/ui.sc matrix and color header totals :: Header values describe the first resource block; tag 42 marks later blocks and frame_data indices do not carry a block ID.

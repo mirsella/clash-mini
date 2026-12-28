@@ -1,0 +1,23 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":15,
+		"lifetime":0.12,
+		"lifetimeJitter":0.05,
+		"mass":1,
+		"spawnPointOffset":{},
+		"emitterLoop":true,
+		"components":[{"__class":"SpawnRate","infinite":true,"spawnRate":3},{"__class":"SpawnLocation","spawnShape":2,"spawnMaxSize":0.8}]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":[0.4453125,0.15364587,0.9140625,0.16666669,0.03,0.01],
+		"scaleJitter":0.02,
+		"color":[1,1,0],
+		"alpha":1,
+		"angleJitter":360,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/grwoing_lightning | 49e9c85e-176b-4d0f-bba6-0ee689c4eb6e","sc/effects/grwoing_lightning_02 | 49e9c85e-5839-46e5-9226-85071af9cf43"]
+}

@@ -1,0 +1,15 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"ChestOpen",
+			"Animation":"sc3d/prop_gachabox_open | ec79f249-993a-4f19-997c-c5a71d0e7255",
+			"Events":[
+				{"Event":"Marker","Name":"event_open","Frame":80},
+				{"Event":"Marker","Name":"chest_open_finished","Frame":89},
+				{"Event":"Effect","Effect":"fx/effects/chest_open_flash_01 | 9047f5ea-0c03-60cc-8cc1-2b6d43f01389","Frame":70}
+			]
+		}
+	],
+	"DefaultState":"ChestOpen"
+}

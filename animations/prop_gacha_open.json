@@ -1,0 +1,111 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"T1_open",
+			"Animation":"sc3d/prop_gacha_t1_open | ec79f249-80b4-f90a-e033-557331824916",
+			"Events":[
+				{"Event":"Marker","Name":"open_frame","Frame":22},
+				{"Event":"Marker","Name":"finish_frame","Frame":25},
+				{"Event":"Effect","Effect":"fx/effects/gacha_open_ball_t01 | 9047f5ea-60de-f382-80c7-47f66f91a75a","Frame":15},
+				{"Event":"Audio","Sound":"soundbanks/ui/ui_gachaball_open_t1 | 0e32651a-2ec9-3baf-6ea0-05a1a98a3f4b","Frame":18},
+				{"Event":"Audio","Sound":"soundbanks/ui/ui_gachaball_show | 0e32651a-c187-b480-e132-5c00036dff5e"}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"T2_open_ball04",
+			"Animation":"sc3d/prop_gacha_t2_open | ec79f249-d36b-63c4-b34b-f08791836568",
+			"Events":[
+				{"Event":"Marker","Name":"open_frame","Frame":32},
+				{"Event":"Marker","Name":"finish_frame","Frame":35},
+				{"Event":"Effect","Effect":"fx/effects/gacha_open_ball_t04_impact | 9047f5ea-5234-671d-1254-c52c1a0126d2","Frame":30},
+				{"Event":"Audio","Sound":"soundbanks/ui/ui_gachaball_show | 0e32651a-c187-b480-e132-5c00036dff5e"},
+				{"Event":"Audio","Sound":"soundbanks/ui/ui_gachaball_open_t2 | 0e32651a-9bc7-3bae-bb9e-05a1a9893f4b","Frame":25},
+				{"Event":"Effect","Effect":"fx/effects/gacha_open_ball_t04 | 9047f5ea-3fe6-f387-ffcf-47f66f96a75a"}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"T2_open_ball05",
+			"Animation":"sc3d/prop_gacha_t2_open | ec79f249-d36b-63c4-b34b-f08791836568",
+			"Events":[
+				{"Event":"Marker","Name":"open_frame","Frame":32},
+				{"Event":"Marker","Name":"finish_frame","Frame":35},
+				{"Event":"Effect","Effect":"fx/effects/gacha_open_ball_t05_impact | 9047f5ea-0bf0-b3ca-cbc6-7e781dce2945","Frame":30},
+				{"Event":"Audio","Sound":"soundbanks/ui/ui_gachaball_open_t3 | 0e32651a-08c6-3bad-089d-05a1a9883f4b"},
+				{"Event":"Effect","Effect":"fx/effects/gacha_open_ball_t05 | 9047f5ea-ace4-f386-4cce-47f66f95a75a"}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"T2_open_ball06",
+			"Animation":"sc3d/prop_gacha_t2_open | ec79f249-d36b-63c4-b34b-f08791836568",
+			"Events":[
+				{"Event":"Marker","Name":"open_frame","Frame":32},
+				{"Event":"Marker","Name":"finish_frame","Frame":35},
+				{"Event":"Effect","Effect":"fx/effects/gacha_open_ball_t06_impact | 9047f5ea-e06d-353c-0014-c03ee67b6280","Frame":30},
+				{"Event":"Audio","Sound":"soundbanks/ui/ui_gachaball_show | 0e32651a-c187-b480-e132-5c00036dff5e"},
+				{"Event":"Audio","Sound":"soundbanks/ui/ui_gachaball_open_t3 | 0e32651a-08c6-3bad-089d-05a1a9883f4b"},
+				{"Event":"Effect","Effect":"fx/effects/gacha_open_ball_t06 | 9047f5ea-65e9-f389-65d3-47f66f98a75a"}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_ball",
+			"Animation":"sc3d/prop_gacha_drop | ec79f249-ed57-efcd-6d01-10f256684a6c",
+			"EndFrame":33,
+			"Events":[{"Event":"Marker","Name":"skip_frame","Frame":18},{"Event":"Audio","Sound":"soundbanks/ui/ui_ball_drop_n | 0e32651a-7af3-6c2b-5a48-1153fce4d2ae"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_ball_04",
+			"Animation":"sc3d/prop_gacha_drop | ec79f249-ed57-efcd-6d01-10f256684a6c",
+			"EndFrame":33,
+			"Events":[{"Event":"Marker","Name":"skip_frame","Frame":18},{"Event":"Effect","Effect":"fx/effects/gacha_open_ball_t04_idle | 9047f5ea-f25d-ea1b-925e-fb553afa3aed","Frame":1},{"Event":"Audio","Sound":"soundbanks/ui/ui_ball_drop_04 | 0e32651a-5ca8-ba15-fc07-c026c1f21622"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_ball_05",
+			"Animation":"sc3d/prop_gacha_drop | ec79f249-ed57-efcd-6d01-10f256684a6c",
+			"EndFrame":33,
+			"Events":[{"Event":"Marker","Name":"skip_frame","Frame":18},{"Event":"Effect","Effect":"fx/effects/gacha_open_ball_t05_idle | 9047f5ea-1fd4-b6f9-ff30-7b45d4394687","Frame":1},{"Event":"Audio","Sound":"soundbanks/ui/ui_ball_drop_05 | 0e32651a-efa9-ba16-af09-c026c1f31622"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_ball_06",
+			"Animation":"sc3d/prop_gacha_drop | ec79f249-ed57-efcd-6d01-10f256684a6c",
+			"EndFrame":33,
+			"Events":[{"Event":"Marker","Name":"skip_frame","Frame":18},{"Event":"Effect","Effect":"fx/effects/gacha_open_ball_t06_idle | 9047f5ea-981d-3f9e-b8a2-f737ffdc0746","Frame":1},{"Event":"Audio","Sound":"soundbanks/ui/ui_ball_drop_06 | 0e32651a-82ab-ba17-620b-c026c1f41622"}]
+		},
+		{"Type":"AnimClip","Name":"Drop_ball_static","Loop":true,"Animation":"sc3d/prop_gacha_drop | ec79f249-ed57-efcd-6d01-10f256684a6c","StartFrame":33,"EndFrame":33},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_ball_static_04",
+			"Loop":true,
+			"Animation":"sc3d/prop_gacha_drop | ec79f249-ed57-efcd-6d01-10f256684a6c",
+			"StartFrame":33,
+			"EndFrame":33,
+			"Events":[{"Event":"Effect","Frame":1}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_ball_static_05",
+			"Loop":true,
+			"Animation":"sc3d/prop_gacha_drop | ec79f249-ed57-efcd-6d01-10f256684a6c",
+			"StartFrame":33,
+			"EndFrame":33,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/gacha_open_ball_t06_idle | 9047f5ea-981d-3f9e-b8a2-f737ffdc0746","Frame":1}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_ball_static_06",
+			"Loop":true,
+			"Animation":"sc3d/prop_gacha_drop | ec79f249-ed57-efcd-6d01-10f256684a6c",
+			"StartFrame":33,
+			"EndFrame":33,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/gacha_open_ball_t06_idle | 9047f5ea-981d-3f9e-b8a2-f737ffdc0746","Frame":1}]
+		}
+	],
+	"DefaultState":"Drop_ball"
+}

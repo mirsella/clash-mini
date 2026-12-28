@@ -1,0 +1,24 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":2,
+		"mass":1,
+		"spawnPointOffset":{"y":-0.4},
+		"followEmitter":true,
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.01,
+		"scale":1,
+		"color":[1,1,1],
+		"alpha":1,
+		"trailEnabled":true,
+		"trailDuration":0.15,
+		"trailWidth":50,
+		"trailReference":"fx/images/acy_stargazer_trail01_2 | d4e8ed75-dc03-e15c-1c6e-96a86d7670e1"
+	},
+	"movieclip":["sc/effects/Nurse_heartbeat_random_not | 49e9c85e-9144-41d7-bb5e-2f7a2d363775"]
+}

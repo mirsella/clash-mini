@@ -1,0 +1,29 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"resource_mc":"sc/ui_ingame/gizmos_popup_grp | 49e9c85e-5be5-4be5-8e9f-2a4272281a5c",
+				"children":[
+					{"name":"clip_card_0","base":"ui/battle/battle_deck_gizmo | 69679a2e-3a4c-e545-fa7a-4aa3af12e4c1","type":4},
+					{"name":"clip_card_1","base":"ui/battle/battle_deck_gizmo | 69679a2e-3a4c-e545-fa7a-4aa3af12e4c1","type":4},
+					{"name":"clip_card_2","base":"ui/battle/battle_deck_gizmo | 69679a2e-3a4c-e545-fa7a-4aa3af12e4c1","type":4},
+					{"name":"selling_area","type":1,"binds":[{"n":"interactive"}]}
+				],
+				"comps":[
+					{
+						"_t":"Layout",
+						"x":{"anchor_min":1,"offset_min":-97,"anchor_max":1,"pivot":1},
+						"y":{"anchor_min":1,"offset_min":-333,"anchor_max":1,"pivot":1}
+					}
+				]
+			}
+		],
+		"comps":[
+			{"_t":"Layout","x":{"anchor_max":1},"y":{"anchor_max":1}},
+			{"_t":"CanvasScaler","scale":{"mode":1,"ref_size":{"x":590,"y":1277}}}
+		]
+	}
+}

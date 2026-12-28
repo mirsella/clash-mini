@@ -1,0 +1,58 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"StateTags":["Default"],"Animation":"sc3d/chr_skeletonguard_skin_bootybarry_idle | ec79f249-3459-ac03-74b2-5ca5e310a628","EndFrame":31},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeletonguard_skin_bootybarry_attack | ec79f249-ca13-6542-ea2a-b9e31c25d949",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":24},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":24},
+				{"Event":"Effect","Effect":"fx/effects/guard_atk_drop | 9047f5ea-65a5-6ce5-a55a-e3b485a0eaa1","Frame":24}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SecondarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeletonguard_skin_bootybarry_attack | ec79f249-ca13-6542-ea2a-b9e31c25d949",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":24},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":24},
+				{"Event":"Effect","Effect":"fx/effects/guard_atk_drop | 9047f5ea-65a5-6ce5-a55a-e3b485a0eaa1","Frame":24}
+			]
+		},
+		{"Type":"AnimClip","Name":"Victory_Start","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_bootybarry_victory | ec79f249-0e94-3be1-6ed3-b3a04415cc6e"},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialLoop",
+			"Controller":"Skill_Loop",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeletonguard_skin_bootybarry_skill | ec79f249-394b-2e61-79d0-f1700554078e",
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":22}]
+		},
+		{"Type":"AnimClip","Name":"JumpMove","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_bootybarry_jump_l | ec79f249-857a-fe8b-0533-542958da2031"},
+		{"Type":"AnimClip","Name":"JumpMove2","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_bootybarry_jump_r | ec79f249-a357-621f-e300-eb69f9e95c78"},
+		{"Type":"AnimClip","Name":"TurnLeft","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_bootybarry_jump_l | ec79f249-857a-fe8b-0533-542958da2031"},
+		{"Type":"AnimClip","Name":"TurnRight","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_bootybarry_jump_r | ec79f249-a357-621f-e300-eb69f9e95c78"},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_dizzy | ec79f249-6a93-48ca-8ae1-0d4e7e062c73"},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_knockout | ec79f249-666a-4b86-8680-abe6a6b93e47"},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_skeletonguard_knockout | ec79f249-666a-4b86-8680-abe6a6b93e47"},
+		{"Type":"AnimClip","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"Animation":"sc3d/chr_skeletonguard_skin_bootybarry_idle | ec79f249-3459-ac03-74b2-5ca5e310a628"},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_knockout | ec79f249-666a-4b86-8680-abe6a6b93e47"},
+		{"Type":"AnimClip","Name":"Drop","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_bootybarry_drop | ec79f249-7f7a-7616-1f77-30be49597db9"},
+		{"Type":"AnimClip","Name":"OpenChest","Loop":true,"StateTags":["Chest"],"Animation":"sc3d/chr_skeletonguard_skin_bootybarry_idle | ec79f249-3459-ac03-74b2-5ca5e310a628"},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_dizzy | ec79f249-6a93-48ca-8ae1-0d4e7e062c73","StartFrame":19,"EndFrame":19},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{"Type":"AnimClip","Name":"Victory_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_bootybarry_victory | ec79f249-0e94-3be1-6ed3-b3a04415cc6e","StartFrame":46,"EndFrame":46},
+		{"Type":"Sequence","Name":"Victory","StateTags":["Combat"],"SubStates":["Victory_Start","Victory_Loop"]},
+		{"Type":"AnimClip","Name":"Deck","Loop":true,"StateTags":["Deck"],"Animation":"sc3d/chr_skeletonguard_skin_bootybarry_idle | ec79f249-3459-ac03-74b2-5ca5e310a628","EndFrame":31},
+		{"Type":"AnimClip","Name":"Shop","Loop":true,"StateTags":["Shop"],"Animation":"sc3d/chr_skeletonguard_skin_bootybarry_idle | ec79f249-3459-ac03-74b2-5ca5e310a628","EndFrame":31}
+	],
+	"DefaultState":"Idle"
+}

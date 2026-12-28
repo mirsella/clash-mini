@@ -1,0 +1,81 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"SWFClip":"sc/effects/Furry_Cast_Back | 49e9c85e-aae7-4fb4-b8c5-9e135d818339",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"fx",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.2
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Furry_Cast_Front | 49e9c85e-1a28-41b6-a82b-a21750ee30a0",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"fx",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"BlendMode":1,
+			"Layer":4,
+			"SWFClip":"sc/effects/Furry_Cast_Backlight_Double | 49e9c85e-ac06-4520-9efd-2cc89e42e17b",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"fx",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.05
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Furry_Cast_sprite | 49e9c85e-03cc-41f0-a3a2-9babd22b887e",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"fx",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.2
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Furry_Cast_optical | 49e9c85e-38cf-49ac-8073-829d3c111234",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"fx",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.5
+		},
+		{"Type":"sound","Sound":"soundbanks/ui_bat/sfx_trait_def_royal_i | 0e32651a-7f69-2d26-7fdd-169615ab92cd"}
+	]
+}

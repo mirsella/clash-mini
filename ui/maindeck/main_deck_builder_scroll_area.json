@@ -1,0 +1,27 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"UnitTagFilterDropdownScrollArea",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"resource_mc":"sc/ui/item_sorting_dropdown | 49e9c85e-b0df-40e9-8271-5e3eb49ebc41",
+				"children":[
+					{
+						"name":"trait_area",
+						"type":1,
+						"children":[
+							{
+								"name":"scroll_area",
+								"type":5,
+								"binds":[{"n":"horizontal"},{"n":"vertical","v":true},{"n":"pinch"},{"n":"pan","v":true},{"n":"mask","v":true}]
+							}
+						]
+					}
+				]
+			}
+		],
+		"binds":[{"n":"scroll_area","t":3,"v":"_clip/trait_area/scroll_area"}]
+	}
+}

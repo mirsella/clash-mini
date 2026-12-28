@@ -1,0 +1,118 @@
+{
+	"Components":[
+		{"Type":"model","ModelMesh":"sc3d/stormwizard_tornado | ec79f249-67d3-f4d8-6722-34ed43966638","FaceClip":"sc/effects/storm_fractal_uncut | 49e9c85e-674e-4ac4-b606-bb60ced590d1","ModelAlpha":1,"ModelFresnelColor":{},"Offset":{},"ComponentScale":0.5,"ForcedLength":3},
+		{"Type":"particle_emitter","Layer":3,"ParticleEmitter":"fx/particles/em_stormwizard_def_skill_glow | 21fb952f-3747-fbd2-17e8-ae9ece9069ab","FollowPosition":true,"FollowAngle":true,"Offset":{},"AbsoluteOffset":true,"ComponentScale":1.6},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":3,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/storm_groundglow_6s | 49e9c85e-2656-4977-836f-631406ebac93",
+			"TimeScale":1.02,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_stormwizard_def_skill_leaf | 21fb952f-de39-e718-3e5e-b00e930e842a",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.3
+		},
+		{
+			"Type":"particle_emitter",
+			"BlendMode":1,
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_stormwizard_def_skill_wind | 21fb952f-68f6-3e12-c8f8-d4d54638bd70",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"z":1.3},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"BlendMode":1,
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_stormwizard_def_skill_highlight | 21fb952f-c6b3-75e7-46eb-9ea37e31554a",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"z":1.2},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.05
+		},
+		{
+			"Type":"particle_emitter",
+			"BlendMode":1,
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_stormwizard_def_skill_down | 21fb952f-58a9-7b4f-38bf-57dbe7ec8919",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.3
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_stormwizard_def_skillend_wind01 | 21fb952f-c233-a39a-a2e7-cfe37beb3ea1",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1,
+			"StartTime":3
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_stormwizard_def_skillend_wind02 | 21fb952f-2f32-a399-efe5-cfe37bea3ea1",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1,
+			"StartTime":3
+		},
+		{
+			"Type":"particle_emitter",
+			"BlendMode":1,
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_stormwizard_def_skillend_wind03 | 21fb952f-9c30-a398-3ce4-cfe37be93ea1",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.9,
+			"StartTime":3
+		},
+		{
+			"Type":"particle_emitter",
+			"BlendMode":1,
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_stormwizard_def_skillend_wind04 | 21fb952f-092f-a397-89e2-cfe37be83ea1",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.8,
+			"StartTime":3
+		}
+	]
+}

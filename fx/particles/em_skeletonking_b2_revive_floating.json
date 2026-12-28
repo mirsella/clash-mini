@@ -1,0 +1,25 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":8,
+		"lifetime":1.6,
+		"lifetimeJitter":0.4,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":8}]},
+			{"__class":"SpawnLocation","spawnShape":1,"spawnMinSize":1,"spawnMaxSize":1.9}
+		]
+	},
+	"render":{
+		"globalScale":0.02,
+		"scale":0.4,
+		"scaleJitter":0.2,
+		"color":[1,1,1],
+		"alpha":1,
+		"trailEnabled":true,
+		"trailDuration":0.1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/skeletonking_stone_anim_02 | 49e9c85e-84e4-4357-88c1-72052a228095","sc/effects/skeletonking_stone_anim_03 | 49e9c85e-81d3-4267-b257-852435e3da25","sc/effects/skeletonking_stone_anim | 49e9c85e-c631-455e-8cd7-a0f6c06d2777"]
+}

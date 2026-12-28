@@ -1,0 +1,5123 @@
+[
+  {
+    "Name": "UDP_HEARTBEAT_MS",
+    "NumberValue": 200,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "UDP_DISCONNECTED_SECONDS",
+    "NumberValue": 4,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "UDP_DESTRUCT_ON_INVALID_CONNECTION",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MAIN_MENU_PARALLAX",
+    "NumberValue": 0,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_MANA_FULL_AFTER_SECONDS",
+    "NumberValue": 5,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BACKGROUND_Y_SIZE",
+    "NumberValue": 1120,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BACKGROUND_Y_OFFSET",
+    "NumberValue": 90,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "REPLAY_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "REPLAY_BACKGROUND_Y_SIZE",
+    "NumberValue": 1200,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "REPLAY_BACKGROUND_Y_OFFSET",
+    "NumberValue": 250,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "REPLAY_BATTLE_END_HUD_DELAY_MILLIS",
+    "NumberValue": 2700,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "REPLAY_SHOW_TOUCH_EVENTS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "REPLAY_SHOW_DRAG_EVENTS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "REPLAY_SKIP_TIME_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "REPLAY_SKIP_TIME_INTERVAL_SECONDS",
+    "NumberValue": 10,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SPELL_DRAG_NAME_Y_POS",
+    "NumberValue": -30,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_NOT_ENOUGH_MANA_AFTER_FAILURES",
+    "NumberValue": 1,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "LOCAL_NOTIFICATION_FREE_WORKERS_MINUTES",
+    "NumberValue": 120,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SPELL_DRAG_OBJECT_ALPHA",
+    "NumberValue": 50,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MIN_SPELL_COUNT_FOR_SORT_BUTTON",
+    "NumberValue": 10,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "UNIT_SPEED_1",
+    "NumberValue": 30,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "UNIT_SPEED_2",
+    "NumberValue": 45,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "UNIT_SPEED_3",
+    "NumberValue": 60,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "UNIT_SPEED_4",
+    "NumberValue": 90,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "UNIT_SPEED_5",
+    "NumberValue": 120,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PAYING_USER_EMAIL_ID",
+    "NumberValue": 249,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "GAME_CENTER_ACHIEVEMENTS_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "GAME_CENTER_CHALLENGES_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "FAQ_URL",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "0",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "FORUMS_URL",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "0",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "LOW_GFX_DEVICES",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "ipad2,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "ipad3,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "ipad4,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "ipad5,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "iphone4,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "iphone5,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "iphone6,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "iphone7,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "ipod5,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "ipod7,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": "MED_GFX_DEVICES",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "iphone8,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "iphone9,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "iphone10,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "ipad6,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "ipad7,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "ipad8,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "ipad9,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "ipad10,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "ipad11,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": "LOW_MEM_DEVICES",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "ipad2,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "ipad3,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "ipad4,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "iphone4,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "iphone5,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "iphone6,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "iphone7,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "ipod5,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "ipod7,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": "MED_MEM_DEVICES",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "iphone8,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "iphone7,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "ipad6,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "ipad7,.*",
+    "NumberArray": null
+  },
+  {
+    "Name": "LOW_GFX_RENDERERS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Mali-T7.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Mali-T8.*P1",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Mali-T8.*P2",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Adreno.*504",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Adreno.*505",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Adreno.*506",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Adreno.*508",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Adreno.*509",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Adreno.*510",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Adreno.*610",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Mali-G71.*P1",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Mali-G71.*P2",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Mali-G72.*P3",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Mali-G57.*P1",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Mali-G52.*P1",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "PowerVR.*Rogue.*GE83\\d\\d",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Mali-300.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Mali-400.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Mali-450.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Mali-T720",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Mali-T6.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Mali-T830.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Mali-T860.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Mali-T760.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Mali-T880.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Adreno.*2\\d\\d",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Adreno.*3\\d\\d",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Adreno.*4\\d\\d",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "PowerVR.*SGX.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "PowerVR.*Rogue.*GE8100",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "PowerVR.*Rogue.*GE8300",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "PowerVR.*Rogue.*GE8320",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "PowerVR.*Rogue.*GE8322",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "PowerVR.*Rogue.*G6.*",
+    "NumberArray": null
+  },
+  {
+    "Name": "HIGH_GFX_RENDERERS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Adreno.*740",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Adreno.*730",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Adreno.*660",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Adreno.*650",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Mali-G78.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Mali-G77.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Mali-G710.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Mali-G610.*",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Samsung.*Xclipse.*920",
+    "NumberArray": null
+  },
+  {
+    "Name": "ANDROID_LOW_GFX_DEVICES",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "st25i",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "GT-N7000",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "GT-i8190N",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "U8950",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "SM-T211",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "i9300",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "i8190",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "i9305",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "i9301",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "i8200",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "g3812b",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "I535",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "I747",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "L710",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "T999",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "T210",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "P3210",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "SC-06D",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "SC-03E",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "I939",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "E210S",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "E210L",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "E210K",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "I9303",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "G730A",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "G730W8",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "M440S",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "R530U",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "S968C",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "SGH",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "SCH",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "I9308",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "SM-J7",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "SM-A3",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "SM-A7",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "SM-G6",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "SM-J6",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "ANE",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "Redmi 5A",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "SM-J4",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "LDN",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "SM-A6",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "vivo 1915",
+    "NumberArray": null
+  },
+  {
+    "Name": "HIGH_MEMORY_ANDROID",
+    "NumberValue": 2048,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MEDIUM_MEMORY_ANDROID",
+    "NumberValue": 1500,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "COME_BACK_NOTIFICATION_DELAY_HOURS_SMALL",
+    "NumberValue": 48,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "COME_BACK_NOTIFICATION_DELAY_HOURS_MEDIUM",
+    "NumberValue": 120,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "COME_BACK_NOTIFICATION_DELAY_HOURS_LARGE",
+    "NumberValue": 336,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "APP_RATE_XP_LEVEL",
+    "NumberValue": 11,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "FEEDBACK_EMAIL",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "0",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SECTOR_COMMAND_MESSAGE_INTERVAL_SECONDS",
+    "NumberValue": 4,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "POPUP_BLUR_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "POPUP_BLUR_RADIUS",
+    "NumberValue": 300,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "POPUP_BLUR_PERCENT",
+    "NumberValue": 500,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "POPUP_BLUR_ITERATIONS",
+    "NumberValue": 10,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MATCH_END_BLUR_PERCENT",
+    "NumberValue": 120,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MATCH_END_BLUR_ITERATIONS",
+    "NumberValue": 4,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MAX_SPELL_PENDING_TIME",
+    "NumberValue": 1200,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EMOTES_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EMOTES_MUTE_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EMOTES_FULL_MUTE_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EMOTES_AUTO_SHOWN_IN_BATTLE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_EMOTES_TIME_SEC",
+    "NumberValue": 1,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_MATCHMAKING_TIME_TOLERANCE",
+    "NumberValue": 3,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_FACEBOOK",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_FACEBOOK_KUNLUN",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_FACEBOOK_TENCENT",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_GAMECENTER_FRIENDS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SWITCH_CONFIRMATION_XP_LEVEL",
+    "NumberValue": 4,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PROMPT_GC_SWITCH_MIN_NPC_WINS",
+    "NumberValue": 0,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "NO_DEPLOY_ZONE_COLOR",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "90900000",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOP_BUY_ALL_CARDS_CONFIRMATION",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PAYMENT_LIMIT_CONFIRMATION_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PAYMENT_LIMIT_CONFIRMATION_USD",
+    "NumberValue": 15000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PAYMENT_LIMIT_CONFIRMATION_TIME",
+    "NumberValue": 15,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CONFIRM_WORD_MAX_LENGTH",
+    "NumberValue": 15,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DISCONNECT_IN_APPS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "IN_APP_RETRY_LIMIT",
+    "NumberValue": 4,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RETRY_PURCHASES_IN_SHOP",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "HELPSHIFT_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "USE_HELPSHIFT_SDK_LANGUAGE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "HELPSHIFT_SHOW_CONTACT_UNTIL_EXP_LEVEL",
+    "NumberValue": 2,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SEND_GC_ACHIVEMENT_0_PROGRESS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SEND_GC_ACHIVEMENT_PROGRESS_ONCE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "USE_GC_SEND_ALL_ACHIEVEMENTS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_NOTIFICATION_FOR_DONATE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "KEEP_ALIVE_WARNING_MS",
+    "NumberValue": 10000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PING_WARNING_MS",
+    "NumberValue": 3500,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MATCHMAKING_TIP_INTERVAL_SEC",
+    "NumberValue": 15,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ATTRIBUTION_IAD",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "APP_RATE_DIALOG_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PURCHASE_DIALOG_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PLAYER_ID_SHOW_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "VIBRATE_AFTER_MATCHMAKING_SECONDS",
+    "NumberValue": 15,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EMOTES_LIMIT",
+    "NumberValue": 100,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "NAME_CHANGE_START_LEVEL",
+    "NumberValue": 4,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_NAME_CHANGE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EMOTES_SOUND_COOLDOWN",
+    "NumberValue": 3000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "GOOGLE_ACHIEVEMENTS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "GOOGLE_ACHIEVEMENTS_KUNLUN",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "GOOGLE_ACHIEVEMENTS_TENCENT",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CHALLENGE_POPUP_CENTERED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHADOW_BLUR_DISTANCE",
+    "NumberValue": 170,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CONNECT_IOS_TO_KUNLUN",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "KUNLUN_SPLASH_MESSAGE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "健康游戏公告：抵制不良游戏 拒绝盗版游戏 注意自我保护 谨防受骗上当 适度游戏益脑 沉迷游戏伤身 合理安排时间 享受健康生活",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "TOURNAMENT_MODE_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "USE_ARABIC_FALLBACK_FONT",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "USE_JAPANESE_FALLBACK_FONT",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DISABLE_FB_IN_CHINA",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_SEASON_END_POPUP_SEC_AFTER_HOME",
+    "NumberValue": 5,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PENDING_SPELL_RECEIVED_DELAY_MS",
+    "NumberValue": 1000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CLOSE_TUTORIAL_POPUPS_BY_TAPPING",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CHAT_COMBINE_MESSAGE_MAX_TIME_DIFF_SEC",
+    "NumberValue": 30,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CHAT_COMBINE_MESSAGE_MAX_COUNT",
+    "NumberValue": 5,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CHAT_NEW_DIVIDER_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ADMIN_MESSAGE_BUTTON_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ADMIN_MESSAGES_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CACHE_MAX_EXTRA_SC_FILES",
+    "NumberValue": 15,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "USE_STARTED_FROM_NOTIFICATION_ID",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "GOOGLE_PLAY_LOGIN_ONLY_WHEN_NOT_LOGGED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "USE_DASH_ANIMS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PLAYER_INFO_COPY_DECK_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PLAYER_INFO_CARD_SCALE",
+    "NumberValue": 60,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "HIDE_BG_BEHIND_CREDITS_MENU",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "HIDE_BG_BEHIND_ARENA_CHANGE_MENU",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "HIDE_INVISIBLE_ILLEGAL_PLACE_RENDERER",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "HIDE_INVISIBLE_UI",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "LOW_GFX_SHOW_BASE_LAYER_OBJECTS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SPECTATE_CHEER_BUTTON_COOLDOWN_SECONDS",
+    "NumberValue": 8,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SPECTATE_CHEER_MAX_CONFETTIS",
+    "NumberValue": 20,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SPECTATE_CHEER_MAX_CONFETTIS_2V2",
+    "NumberValue": 40,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "AREA_DAMAGE_INDICATOR_DURATION_MS",
+    "NumberValue": 400,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "TOURNAMENT_INGAME_NOTIFICATION_END_TIMES",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 5400
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 3600
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 1800
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 1200
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 600
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 300
+  },
+  {
+    "Name": "ENABLE_JUPITER_FRIENDS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_JUPITER",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_JUPITER_ANDROID",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_JUPITER_TENCENT",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "JUPITER_IOS_CHECK_LANGUAGE_CODE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SEND_ACCOUNT_SWITCHED_MESSAGE_FROM_CONFIRM_POPUP",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "NAME_CHANGE_CONFIRM_CASE_SENSITIVE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DONT_MOVE_OPEN_ID_MIN_NPC_WINS",
+    "NumberValue": 2,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "LANDSCAPE_MODE_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "GC_TENCENT_CONFIRMATION_XP_LEVEL",
+    "NumberValue": 2,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "TENCENT_PROMPT_GC_SWITCH_MIN_NPC_WINS",
+    "NumberValue": 0,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DISABLE_TENCENT_AFTER_LOGIN",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RESET_STATICS_WHEN_CHANGING_ACCOUNT",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "HIDE_WECHAT_BUTTON_IF_NOT_INSTALLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "HIDE_WECHAT_BUTTON_IF_NOT_INSTALLED_ANDROID",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "TOURNAMENT_SORT_BY_CAPACITY",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "4K_FONT_TEXTURE_MEMORY_LIMIT",
+    "NumberValue": 1500,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "4K_FONT_TEXTURE_MEMORY_LIMIT_ANDROID",
+    "NumberValue": 1000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CLEAR_FONT_TEXTURE_BEFORE_BATTLE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CLEAR_FONT_TEXTURE_BEFORE_BATTLE_ANDROID",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "QQ_TARGET_URL",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "http://gamecenter.qq.com/gcjump?appid=1105383847&pf=invite&from=iphoneqq&plat=qq&originuin=111&ADTAG=gameobj.msg_invite",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "QQ_TARGET_URL_ANDROID",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "http://gamecenter.qq.com/gcjump?appid=1105383847&pf=invite&from=androidqq&plat=qq&originuin=111&ADTAG=gameobj.msg_invite",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "QQ_IMAGE_URL",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "http://image.clashroyale.qq.com/CR_icon_200x200.png",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "WECHAT_MEDIA_TAG",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "MSG_INVITE",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "VERIFY_FRIENDLY_BATTLE_IN_CLIENT",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DISABLE_EXTRA_CACHING_IN_TUTORIAL",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_FRIENDLY_CHALLENGE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "NOTIFY_IF_NOT_FRIEND",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "FRIENDLY_CHALLENGE_REPLAY_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PLAY_MISSING_EFFECTS_WHEN_ENTERING_BATTLE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CACHE_FRIENDS_SECONDS",
+    "NumberValue": 120,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EVENT_SCREEN_TAB_BUTTON_ANALYTICS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "TUTORIAL_HAND_FADE_IN_MS",
+    "NumberValue": 300,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "TUTORIAL_HAND_FADE_IN_AFTER_TARGET_CHANGES",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_CLAN_PAGE_NOTIFICATIONS_IN_BUTTONS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "FRIEND_SPECTATE_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_PVP_SPECTATOR_COUNT",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "TENCENT_FRIENDLY_CHALLENGE_SHARE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PRELOAD_BATTLE_MUSIC",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BLACK_SCREEN_FIX",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CLEAR_BATTLE_RESULT_MESSAGE_IN_HOME",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "TOP_HUD_GRADIENT_INTERACTIVE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "STAGGERED_SPELL_LIST_SHOW_ON_XP_LEVEL",
+    "NumberValue": 4,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_STAGGERED_SPELL_LIST",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "FORCE_REQUEST_FRIENDS_IN_HOME",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ASK_FRIEND_STATUS_AFTER_HIBERNATE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CAN_CHALLENGE_OFFLINE_FRIENDS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RELEASE_BATTLE_END_SC",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PRODUCT_RED_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EMPTY_INBOX_UI_FIX",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "LOAD_ASSETS_DURING_LOGIN",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RUMBLE_URL",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "http://gaming.youtube.com/kingscup",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RUMBLE_HIDE_LINK_COUNTRY_CODES",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "CO",
+    "NumberArray": null
+  },
+  {
+    "Name": "PRODUCT_RED_LIKE_URL",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "https://www.facebook.com/joinred",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DONATE_CONTINUOUS_PRESS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RUMBLE_URL_OVERRIDE_COUNTRY_CODES",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "KZ",
+    "NumberArray": null
+  },
+  {
+    "Name": "RUMBLE_URL_OVERRIDE_COUNTRY_URLS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "https://www.youtube.com/c/%EB%B0%B0%ED%8B%80%EB%A1%9C%EC%96%84/live",
+    "NumberArray": null
+  },
+  {
+    "Name": "RUMBLE_HIDE_LINK_LANGUAGE_CODES",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "CN",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "CNT",
+    "NumberArray": null
+  },
+  {
+    "Name": "CHEST_OPEN_SHOW_ALL_REWARDS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "NEW_ARENA_COLORS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xFFDA65",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xFFDA65",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xF7F9FC",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xFFDA65",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xFFDA65",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xFFB64A",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xEB8F23",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xFFDA65",
+    "NumberArray": null
+  },
+  {
+    "Name": "STAGGERED_ARENA_POPUP_MIN_TROPHIES",
+    "NumberValue": 1000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "KOREAN_SHOP_DISCLAIMER_TEXT",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "청약철회는 구매일로부터 7일 이내 가능(단, 사용 시 철회불가) 법정대리인 동의 없는 미성년자명의 결제 시 취소가능",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "KOREAN_SHOP_DISCLAIMER_BUTTON",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "자세히보기",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EVENT_NOTIFICATION_MAX_TIME_OFFSET_MINUTES",
+    "NumberValue": 15,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EVENT_END_NOTIFICATION_MINUTES_BEFORE_END",
+    "NumberValue": 120,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CHARACTER_ANGLE_INITIAL_FILTERING",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "UPDATE_TIER_FROM_SERVER",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CONTENT_DOWNLOAD_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CONTENT_DOWNLOAD_ENABLED_DURING_BATTLE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CONTENT_DOWNLOAD_ENABLED_DURING_NPC",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "LOAD_ONLY_LOWRES_TEX",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SORT_ARENAS_DESCENDING",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_OLD_LEGEND_TROPHIES",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_OLD_STORED_LEGEND_STATS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_OLD_CURRENT_LEGEND_STATS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SOUNDS_COUNTDOWN",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "bat_common_cd_5",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "bat_common_cd_4",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "bat_common_cd_3",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "bat_common_cd_2",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "bat_common_cd_1",
+    "NumberArray": null
+  },
+  {
+    "Name": "SOUND_WIN_CROWD",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "ui_bat_people_crowd_win",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SOUND_LOSE_CROWD",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "ui_bat_people_crowd_sad",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SOUND_BRACKET_WIN",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "ui_bat_combat_win",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SOUND_ELIMINATION_WIN",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "ui_bat_combat_win_4and5",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SOUND_BRACKET_LOSE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "ui_bat_combat_lose1_jingle",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SOUND_ELIMINATION_LOSE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "ui_bat_combat_lose2_jingle",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SOUND_START_TIMES",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 5
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 4
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 3
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 2
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 1
+  },
+  {
+    "Name": "SOUNDS_ROUND_PREP",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "ui_bat_prep_start",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SOUNDS_ROUND_PREP_END",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "ui_bat_prepare_end",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MUSIC_MAIN_MENU",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "music_mainlobby_u6_roacky",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MUSIC_MAIN_MENU_LEGENDARY",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "music_mainlobby_u5_robot_1200",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MUSIC_MAIN_MENU_LEGENDARY_SCORE",
+    "NumberValue": 1300,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_TEAM_BATTLE_INGAME_NOTIFICATION",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_MAIN_MENU_ARENA_NUMBER",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MAXIMUM_DAYS_FOR_NEW_SPELL_POPUP",
+    "NumberValue": 30,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_CHAT_REPORTING",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_NEW_SPELL_TEASER",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CARD_CYCLE_CONDITION_CHINA",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "每3个月都将刷新出所有已解锁的卡牌。商店每天24点刷新。",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CHINA_GAME_CENTER",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "Game Center 登录",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CHINA_LOADING_WARNING",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "本网络游戏适合年满13周岁以上的用户使用；为了您的健康，请合理控制游戏时间。\\n抵制不良游戏，拒绝盗版游戏。注意自我保护，谨防受骗上当。\\n适度游戏益脑，沉迷游戏伤身。合理安排时间，享受健康生活。\\n粤网文【2017】6138-1456号、（总）网出证（粤）字第057号, 文网游进字【2016】0024号\\n新广出审【2016】396号\\n出版物号：ISBN 978-7-89988-603-8\\n著作权人：SUPERCELL OY\\n出版单位：北京昆仑乐享网络技术有限公司",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CHINESE_GIFT",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "赠",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CHINA_REGULATIONS_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CHINA_SHOP_LABEL",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "请适度娱乐理性消费",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CLAN_INVITE_TOKEN_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CLAN_INVITE_TOKEN_EXPIRE_TIME_SECONDS",
+    "NumberValue": 600,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "FRIEND_INVITE_TOKEN_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "FRIEND_INVITE_TOKEN_EXPIRE_TIME_SECONDS",
+    "NumberValue": 600,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CANCEL_SPELL_DRAG_AFTER_IDLE_SECONDS",
+    "NumberValue": 20,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DRAG_GLITCH_DETECT_WHEN_NO_VALID_TOUCHES",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DRAG_GLITCH_WHEN_NO_VALID_TOUCHES_SECONDS",
+    "NumberValue": 1,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "VIBRATE_AFTER_2V2_PARTNER_SECONDS",
+    "NumberValue": 10,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "GOLD_RUSH_COLORS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xffd950",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xFFDA65",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xfff5dd",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xFFDA65",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xFFDA65",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xFFB64A",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xEB8F23",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xFFDA65",
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_PLAYER_ELIXIR_BAR_ON_SPECTATE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_OPPONENT_ELIXIR_BAR_ON_SPECTATE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_PLAYER_ELIXIR_BAR_ON_FRIENDLY_MATCH_SPECTATE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_OPPONENT_ELIXIR_BAR_ON_FRIENDLY_MATCH_SPECTATE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_PLAYER_ELIXIR_BAR_ON_TOURNAMENT_SPECTATE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_OPPONENT_ELIXIR_BAR_ON_TOURNAMENT_SPECTATE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "GEM_RUSH_COLORS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xd9ff50",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xDAFF65",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xf5ffdd",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xDAFF65",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xDAFF65",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xB6FF4A",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0x8FEB23",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0xDAFF65",
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_REFLECTION_GLOW_ON_MIRROR_DECK",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MAX_EMOJIS_PER_CHAT_MESSAGE",
+    "NumberValue": 10,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_BLOCK_ENTERING_GAME_FOR_MANDATORY_CONTENT",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MANDATORY_CONTENT_MAX_RETRY_COUNT_BEFORE_ERROR",
+    "NumberValue": 6,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_ACHIEVEMENT_REMOVAL_NOTICE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CLASH_ROYALE_MIN_PLATFORM_VERSION",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "8,2",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CLASH_ROYALE_MIN_PLATFORM_VERSION_ANDROID",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "4.2",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "WEB_VIEW_LOADING_INDICATOR_SHOW_AFTER_MS",
+    "NumberValue": 0,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BATTLE_CANCEL_COOLDOWN_S",
+    "NumberValue": 15,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_JOINING_2V2_CLAN_SURVIVAL_WHEN_NOT_JOINED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_CHINA_REAL_NAME_PROFILE_REGULATION",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_ALTERNATIVE_CHEST_UI_LANGUAGE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_ALTERNATIVE_CHEST_UI_IP",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_2V2_FRIEND_INVITE_WHEN_IN_BATTLE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_LEGENDARY_UI_WHEN_CHANCE_IS_AT_LEAST",
+    "NumberValue": 10,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MUTE_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MUTE_PERMANENT",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MUTE_VERSION",
+    "NumberValue": 1,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SPECTATOR_EMOTES_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SPECTATOR_EMOTES_COOLDOWN_SECONDS",
+    "NumberValue": 2,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ALLIANCE_LIKES_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ALLIANCE_LIKES_RATE_LIMIT_MS",
+    "NumberValue": 1000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ALLIANCE_LIKES_PER_STREAM_LIMIT",
+    "NumberValue": 55,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_SPECTATOR_EMOTES_TO_PLAYERS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "USE_DEVICE_LINK",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CLAN_WAR_COLORS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0ee00fd",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0x6f156c",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0x4f0297",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "0x6f156c",
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_CLAN_CHEST_TAB",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_CLAN_CHEST_CHAT",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "QUICKMATCH_COOLDOWN_2V2_LADDER_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "QUICKMATCH_COOLDOWN_2V2_SURVIVAL_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CLAN_WARS_TIME_LEFT_TIMER_WARNING_SECONDS",
+    "NumberValue": 900,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_ESTIMATED_WAR_MATCHMAKING_TIME",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_CLAN_WAR_LEADERBOARDS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CLAN_WAR_NAME_AMOUNT_A",
+    "NumberValue": 37,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CLAN_WAR_NAME_AMOUNT_B",
+    "NumberValue": 3,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CLAN_WAR_NAME_AMOUNT_C",
+    "NumberValue": 32,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DISABLE_IPHONE_X_BLUR_CLAN_RESULTS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DISABLE_IPHONE_X_BLUR_CLAN_COLLECTION",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_CSE_TO_SSE_EVENTS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "FACEBOOK_MIN_IOS_VERSION",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "9",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_CLAN_WAR_MAP_SCROLLING",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "REREQUEST_CLAN_WAR_FINAL_BATTLE_SECTOR_STATE_SECONDS",
+    "NumberValue": 5,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EMOTE_PACKS_FOR_OFFLINE_BUILD",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "emotes_goblin_01_dl",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "emotes_princess_01_dl",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "emotes_goblin_02_dl",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "emotes_goblin_01_dl",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "emotes_princess_01_dl",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "emotes_goblin_02_dl",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "emotes_goblin_01_dl",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "emotes_princess_01_dl",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "emotes_goblin_02_dl",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "emotes_goblin_02_dl",
+    "NumberArray": null
+  },
+  {
+    "Name": "EMOTES_ENABLED_SPELL_PAGE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EMOTES_ENABLED_INGAME_SPECTATOR",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EMOTES_ENABLED_INGAME_PLAYER",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ESPORTS_TAB_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_OLD_HELPSHIFT",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "XP_TO_SHOW_NEW_EMOTES",
+    "NumberValue": 8,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DOUBLE_TAP_TO_TOGGLE_WAR",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DOUBLE_TAP_TO_TOGGLE_SPELL",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "HIDE_SHOP_OFFERS_ONCE_FULLY_PURCHASED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_API_TOKEN_IN_SETTINGS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "USE_VI_FALLBACK_FONT",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "USE_SAME_LEVELS_FOR_ALL_CARDS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_RANDOM_DECK_BUTTON_SPELL_PAGE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EMOTE_CHAT_MIN_TIME_CYCLE_MS",
+    "NumberValue": 5000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EMOTE_CHAT_MAX_TIME_CYCLE_MS",
+    "NumberValue": 30000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_ESPORTS_NOTIFICATION_WHEN_LEAGUE_NOT_SELECTED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ASK_LADDER_TOURNAMENT_HIGHSCORE_FREQUENCY",
+    "NumberValue": 15,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "LADDER_TOURNAMENT_END_SHOW_TIME_SECONDS",
+    "NumberValue": 432000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "USE_DATA_GAIN_FOR_TAG",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_CLICK_TO_OPEN_ROUND_CHEST",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "USE_DPS_COUNTER",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_ORTHO",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CAM_PITCH_IN",
+    "NumberValue": 55,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CAM_DIST_IN",
+    "NumberValue": 25,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CAM_PITCH_OUT",
+    "NumberValue": 60,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CAM_DIST_OUT",
+    "NumberValue": 25,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CAM_FOV",
+    "NumberValue": 35,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CAM_YOFFSET_IN",
+    "NumberValue": 30,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CAM_YOFFSET_OUT",
+    "NumberValue": 10,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CAM_PITCH_CONTROL_SPEED",
+    "NumberValue": null,
+    "FloatValue": 0.15,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CAM_YAW_CONTROL_SPEED",
+    "NumberValue": null,
+    "FloatValue": 0.15,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CAM_PITCH_CONTROL_MIN",
+    "NumberValue": null,
+    "FloatValue": 55.0,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CAM_PITCH_CONTROL_MAX",
+    "NumberValue": null,
+    "FloatValue": 80.0,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CAM_YAW_CONTROL_MIN",
+    "NumberValue": null,
+    "FloatValue": -15.0,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CAM_YAW_CONTROL_MAX",
+    "NumberValue": null,
+    "FloatValue": 15.0,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CAM_CONTROL_RESET_DELAY",
+    "NumberValue": null,
+    "FloatValue": 4.0,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CAM_CONTROL_RESET_SPEED",
+    "NumberValue": null,
+    "FloatValue": 10.0,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHADOW_CHA",
+    "NumberValue": null,
+    "FloatValue": 0.55,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHADOW_SCENE",
+    "NumberValue": null,
+    "FloatValue": 0.6,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHADOW_HERO",
+    "NumberValue": null,
+    "FloatValue": 0.55,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHADOW_BIAS_CHA",
+    "NumberValue": null,
+    "FloatValue": 0.001,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHADOW_BIAS_SCENE",
+    "NumberValue": null,
+    "FloatValue": 0.001,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHADOW_BIAS_HOME_SCENE",
+    "NumberValue": null,
+    "FloatValue": 0.001,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHADOW_BIAS_HERO",
+    "NumberValue": null,
+    "FloatValue": 0.001,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHADOW_TYPE",
+    "NumberValue": 3,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "IS_USING_SEPARATE_TAR_BAR",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DMG_MSG_SCALE_KEY",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 2
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 6
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 10
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 100
+  },
+  {
+    "Name": "DMG_MSG_SCALE_VALUE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 150
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 200
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 250
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 280
+  },
+  {
+    "Name": "PRELOAD_ASSETS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/range",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/range2",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/range3",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/range4",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/elixir",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/trail_blue",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/trail_red",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/trail_holy",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/shadow_green",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/shadow_brown",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/trail_blue_02",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/ribbon_red",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/ribbon_orange",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/ribbon_yellow",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/ribbon_green",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/ribbon_blue",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/ribbon_skyblue",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/ribbon_purple",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/undying_spirit_tail",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/ribbon_pink",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/trail_blue_purple",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/trail_pink_01",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "fx/images/trail_music_score",
+    "NumberArray": null
+  },
+  {
+    "Name": "MASTER_BANK",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "soundbanks/clashmini.bank",
+    "NumberArray": null
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": "soundbanks/clashmini.strings.bank",
+    "NumberArray": null
+  },
+  {
+    "Name": "REWARD_STATUS_SCREEN_DELAY_FOR_WINNERS_IN_MS",
+    "NumberValue": 1500,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "REWARD_STATUS_SCREEN_DELAY_FOR_LOSERS_IN_MS",
+    "NumberValue": 1500,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_BATTLE_UNIT_LIST_BY_DEFAULT",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "FAST_ATTACK_ANIM_TIME_THRESHOLD",
+    "NumberValue": 1000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ALWAYS_DISPLAY_DEPLOY_ZONE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ROUND_RESULT_TO_END_SCREEN_IN_MS",
+    "NumberValue": 1500,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SWAP_DECK_ENTRANCE_SHOW_LEVEL",
+    "NumberValue": 1,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_SKIP_TUTORIAL_BUTTON_DELAY_IN_MS",
+    "NumberValue": 20000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MINI_BOX_VIDEOS_TAB_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MINI_BOX_URL_PARAM_USER_AGENT",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "supercell-in-game",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MINI_BOX_PASS_ALL_EVENT_TIMES",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_FSR",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_DOWNSCALE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_RENDERGRAPH",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_BLOOM",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BLOOM_INTENSITY",
+    "NumberValue": null,
+    "FloatValue": 2.0,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BLOOM_ITERATIONS",
+    "NumberValue": 2,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BLOOM_THRESHOLD",
+    "NumberValue": null,
+    "FloatValue": 0.2,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BLOOM_SOFT_THRESHOLD",
+    "NumberValue": null,
+    "FloatValue": 0.0,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SCENE_RENDER_SCALE",
+    "NumberValue": null,
+    "FloatValue": 0.85,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BATTLE_RENDER_SCALE",
+    "NumberValue": null,
+    "FloatValue": 0.85,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SELF_HELP_DELETION_ARTICLE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "articles/gdpr-request-deletion-of-your-personal-data.html",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "TROPHY_ROAD_ENABLE_AUTO_CLAIM",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "LAST_SEEN_MIN_DAYS",
+    "NumberValue": 7,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "LAST_SEEN_DAYS_LONG",
+    "NumberValue": 30,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PVE_READY_SHOW_COUNT",
+    "NumberValue": 20,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PVE_READY_SHOW_NEED_TIME",
+    "NumberValue": 5,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DOF_MODE",
+    "NumberValue": 2,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DOF_BLURRADIUS",
+    "NumberValue": null,
+    "FloatValue": 6.0,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DOF_ITERATIONS",
+    "NumberValue": 1000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DOF_DOWNSCALE",
+    "NumberValue": null,
+    "FloatValue": 2.0,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DOF_BATTLE_MASK",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "sc3d/dof_mask",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BLUR_FADE_IN_TIME",
+    "NumberValue": null,
+    "FloatValue": 0.1,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BLUR_FADE_OUT_TIME",
+    "NumberValue": null,
+    "FloatValue": 0.1,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "GLOBAL_AGE_RESTRICTION",
+    "NumberValue": 16,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ASK_AGE_ALL_COUNTRIES",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "READY_BUTTON_COOLDOWN",
+    "NumberValue": 3000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CHRONOS_CONTENT_REQUIRED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_OPAQUETEXTURE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_REFLECTTEXTURE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "FORCE_USE_OWN_BOARD",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "GACHA_REWARD_DETAIL_DISPLAY_MINIMAL_TIME_MS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 400
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 400
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 400
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 800
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 2000
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 2000
+  }
+]

@@ -1,0 +1,60 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"StateTags":["Default"],"Animation":"sc3d/chr_witch_idle | ec79f249-ae0a-3f0c-0e9c-b61bf3f5d97a","TransInTime":0.099999994,"TransOutTime":0.099999994},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_witch_attack | ec79f249-3482-6a23-7415-991df02dd8ec",
+			"TransInTime":0.5,
+			"TransOutTime":0.5,
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":20}]
+		},
+		{"Type":"AnimClip","Name":"Victory_in","StateTags":["Combat"],"Animation":"sc3d/chr_witch_victory | ec79f249-4c5c-bb49-0c14-22444ebae7c9"},
+		{"Type":"AnimClip","Name":"Victory_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_witch_victory | ec79f249-4c5c-bb49-0c14-22444ebae7c9","StartFrame":60,"EndFrame":60},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialLoop",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_witch_skill | ec79f249-df42-adbb-7f4d-f43f8e23a8ca",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":15},
+				{"Event":"Marker","Name":"effect_frame","Frame":13},
+				{"Event":"Effect","Effect":"fx/effects/witch_skill_effect | 9047f5ea-269c-6bc6-8618-5fb6a9cf5504","Frame":13},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":13},
+				{"Event":"Effect","Effect":"fx/effects/witch_skill_start | 9047f5ea-9170-6a71-b1c5-879980b3e626","Frame":13}
+			]
+		},
+		{"Type":"AnimClip","Name":"JumpMove_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_witch_jump | ec79f249-543d-eba3-741c-97e08d9c52be","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":0,"EndFrame":1},
+		{"Type":"AnimClip","Name":"JumpMove_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_witch_jump | ec79f249-543d-eba3-741c-97e08d9c52be","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":2,"EndFrame":13},
+		{"Type":"Sequence","Name":"JumpMove","Controller":"JumpMoveSeq","StateTags":["Combat"],"SubStates":["JumpMove_jump_start","JumpMove_jump_in_air","JumpMove_jump_landing"]},
+		{"Type":"AnimClip","Name":"JumpMove_jump_landing","StateTags":["Combat"],"Animation":"sc3d/chr_witch_jump | ec79f249-543d-eba3-741c-97e08d9c52be","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":14,"EndFrame":15},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_witch_jump | ec79f249-543d-eba3-741c-97e08d9c52be","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":0,"EndFrame":1},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_witch_jump | ec79f249-543d-eba3-741c-97e08d9c52be","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":2,"EndFrame":13},
+		{"Type":"Sequence","Name":"JumpMove2","Controller":"JumpMoveSeq","StateTags":["Combat"],"SubStates":["JumpMove2_jump_start","JumpMove2_jump_in_air","JumpMove2_jump_landing"]},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_landing","StateTags":["Combat"],"Animation":"sc3d/chr_witch_jump | ec79f249-543d-eba3-741c-97e08d9c52be","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":14,"EndFrame":15},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_witch_jump | ec79f249-543d-eba3-741c-97e08d9c52be","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":0,"EndFrame":1},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_witch_jump | ec79f249-543d-eba3-741c-97e08d9c52be","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":2,"EndFrame":13},
+		{"Type":"Sequence","Name":"TurnLeft","Controller":"JumpRotation","StateTags":["Combat"],"SubStates":["TurnLeft_jump_start","TurnLeft_jump_in_air","TurnLeft_jump_landing"]},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_landing","StateTags":["Combat"],"Animation":"sc3d/chr_witch_jump | ec79f249-543d-eba3-741c-97e08d9c52be","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":14,"EndFrame":15},
+		{"Type":"AnimClip","Name":"TurnRight_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_witch_jump | ec79f249-543d-eba3-741c-97e08d9c52be","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":0,"EndFrame":1},
+		{"Type":"AnimClip","Name":"TurnRight_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_witch_jump | ec79f249-543d-eba3-741c-97e08d9c52be","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":2,"EndFrame":13},
+		{"Type":"Sequence","Name":"TurnRight","Controller":"JumpRotation","StateTags":["Combat"],"SubStates":["TurnRight_jump_start","TurnRight_jump_in_air","TurnRight_jump_landing"]},
+		{"Type":"AnimClip","Name":"TurnRight_jump_landing","StateTags":["Combat"],"Animation":"sc3d/chr_witch_jump | ec79f249-543d-eba3-741c-97e08d9c52be","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":14,"EndFrame":15},
+		{"Type":"AnimClip","Name":"Stunned_start","StateTags":["Combat"],"Animation":"sc3d/chr_witch_dizzy | ec79f249-40aa-305c-80f9-76de55448730"},
+		{"Type":"AnimClip","Name":"Stunned_loop","Loop":true,"Animation":"sc3d/chr_witch_dizzy | ec79f249-40aa-305c-80f9-76de55448730","StartFrame":19,"EndFrame":19},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_witch_knockout | ec79f249-c896-76d4-887f-90e22fd4092a"},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_witch_knockout | ec79f249-c896-76d4-887f-90e22fd4092a"},
+		{"Type":"AnimClip","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"Animation":"sc3d/chr_witch_idle | ec79f249-ae0a-3f0c-0e9c-b61bf3f5d97a","TransInTime":0.099999994,"TransOutTime":0.099999994},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_witch_knockout | ec79f249-c896-76d4-887f-90e22fd4092a"},
+		{"Type":"AnimClip","Name":"Drop","StateTags":["Combat"],"Animation":"sc3d/chr_witch_drop | ec79f249-b134-a877-714b-7292943480f8","TransOutTime":0.5},
+		{"Type":"Sequence","Name":"Stunned","SubStates":["Stunned_start","Stunned_loop"]},
+		{"Type":"AnimClip","Name":"OpenChest","Loop":true,"StateTags":["Chest"],"Animation":"sc3d/chr_witch_idle | ec79f249-ae0a-3f0c-0e9c-b61bf3f5d97a","TransInTime":0.099999994,"TransOutTime":0.099999994},
+		{"Type":"Sequence","Name":"Victory","StateTags":["Combat"],"SubStates":["Victory_in","Victory_loop"]}
+	],
+	"DefaultState":"Idle"
+}

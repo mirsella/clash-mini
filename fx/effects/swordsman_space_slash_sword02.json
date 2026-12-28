@@ -1,0 +1,17 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/swordman_space_ulti_slash02 | 49e9c85e-b771-40c6-9c8f-303169aa9d6e",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"y":0.2,"z":0.45},
+			"ComponentScale":1.5
+		}
+	]
+}

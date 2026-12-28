@@ -1,0 +1,7 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_battlehealer_b2_hit_shape | 21fb952f-61c1-2157-8183-3a2411905b0a","Offset":{"z":0.5},"AbsoluteOffset":true,"ComponentScale":1.1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_battlehealer_b2_hit_spark | 21fb952f-b104-31d6-91de-858ad5b2de89","Offset":{"z":0.5},"ComponentScale":0.3},
+		{"Type":"sound","Sound":"soundbanks/skin_mini_fieldmedic/skin_mini_fieldmedic_atk_hit | 0e32651a-b2c6-3eee-524f-7a59e1d95afe"}
+	]
+}

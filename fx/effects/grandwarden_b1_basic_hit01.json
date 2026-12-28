@@ -1,0 +1,43 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/p_grandwarden_b1_basic_glow | 21fb952f-95c6-6915-9562-306eab5c6743",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.1},
+			"ComponentScale":1.2
+		},
+		{
+			"Type":"fresnel",
+			"FresnelColor":{"r":0.53333336,"g":0.24705882,"b":1,"a":1},
+			"FresnelStrength":20,
+			"FresnelIOR":1.3,
+			"FresnelFadeOutTime":0.3,
+			"ForcedLength":0.3
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/p_grandwarden_b1_hit02 | 21fb952f-5a94-6afa-ba6c-ea968f0f683d",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Spine1",
+			"Offset":{},
+			"ComponentScale":1.05,
+			"ForcedLength":100
+		},
+		{
+			"Type":"color_filter",
+			"Additive":{"r":0.38039216,"g":0.05882353,"b":0.79607844,"a":0.2},
+			"Multiplicative":{"r":0.40784314,"b":1,"a":0.23921569},
+			"FadeOutTime":0.05,
+			"ForcedLength":0.1
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/p_grandwarden_b1_hit04 | 21fb952f-e88a-6ac8-8862-ea968f09683d","FollowPosition":true,"FollowAngle":true,"FollowBone":"Spine1","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/p_grandwarden_b1_spark01 | 21fb952f-7b26-645b-9b98-63f934b7ac50","FollowPosition":true,"FollowAngle":true,"FollowBone":"Spine1","Offset":{},"ComponentScale":1.1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/p_grandwarden_b1_hit03 | 21fb952f-ed95-6aad-ad6e-ea968f10683d","FollowPosition":true,"FollowAngle":true,"FollowBone":"Spine1","Offset":{},"ComponentScale":1.4}
+	]
+}

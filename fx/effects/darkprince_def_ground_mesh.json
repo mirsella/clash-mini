@@ -1,0 +1,80 @@
+{
+	"Components":[
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/3x2_m | ec79f249-4033-6ef5-600a-d1ba1931e748",
+			"FaceClip":"sc/effects/darkprince_testsquare | 49e9c85e-ac5d-4634-b7e4-593bb097c9a3",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{},
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"z":0.01},
+			"AbsoluteOffset":true,
+			"ComponentScale":1,
+			"ForcedLength":0.7
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_darkprince_def_ground_mesh_basis | 21fb952f-cb83-a883-eb8f-c4a6ebd353e8",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/darkprince_particle | 49e9c85e-356e-4576-abfa-18b4ef565849",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_darkprince_def_ground_hit | 21fb952f-8302-6300-4318-db94eb1dc31f",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_darkprince_def_skillhit_optical | 21fb952f-dbf2-3c2e-9b59-8753e0425dce",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"z":0.3},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"fresnel",
+			"Alpha":1,
+			"AlphaFadeOutTime":0.1,
+			"FresnelColor":{"r":1,"g":0.68235296,"b":0.3019608},
+			"FresnelStrength":15,
+			"FresnelIOR":1.2,
+			"FresnelFadeOutTime":0.15,
+			"ForcedLength":0.3
+		},
+		{
+			"Type":"color_filter",
+			"Additive":{"r":0.5686275,"g":0.3647059},
+			"Multiplicative":{"r":0.8509804,"g":0.8,"b":0.16470589},
+			"FadeOutTime":0.1,
+			"ForcedLength":0.1
+		}
+	]
+}

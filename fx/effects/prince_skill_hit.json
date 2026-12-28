@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/knockout_hit_effect_yellow | 49e9c85e-1f63-4072-b86a-0718eee6202f",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowBone":"Spine1",
+			"Offset":{},
+			"ComponentScale":1
+		},
+		{"Type":"sound","Sound":"soundbanks/bat_skill/bat_skill_punch | 0e32651a-f585-4175-b564-114b55da74a4"}
+	]
+}

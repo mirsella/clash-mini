@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_villager_b1_victory_circle | 21fb952f-13c6-28d5-3313-9262f57cee09","Offset":{"y":0.45,"z":0.5},"ComponentScale":1.5},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_villager_b1_victory_circle_02 | 21fb952f-4a4d-b9f7-6ad7-d6fdd23f833b","Offset":{"y":0.45,"z":0.5},"ComponentScale":1.5}
+	]
+}

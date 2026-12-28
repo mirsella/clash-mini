@@ -1,0 +1,14 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":3,
+		"lifetime":0.2,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.01,"c":3}]}
+		]
+	},
+	"render":{"globalScale":0.1,"scale":0.1,"scaleJitter":0.05,"color":[1,1,0.2],"alpha":1,"angleJitter":360,"orientToDirection":true},
+	"movieclip":["sc/effects/headhunter_hit | 49e9c85e-be62-4d2e-9c9a-01c3ff2a4d61"]
+}

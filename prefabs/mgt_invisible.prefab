@@ -1,0 +1,29 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{"objectType":5002,"m_mesh":{"lastKnownPath":"sc3d/mgt_pad_rig","uuid":"ec79f249-f0bf-a335-f08b-9f9a554d1860"},"m_animation":{"lastKnownPath":"animations/board_element","uuid":"defe63bc-0e78-a9d4-6e16-ec8458eeea0d"}},
+				{
+					"objectType":5003,
+					"m_targettedMaterials":["pad"],
+					"m_diffuseColor":{"x":1,"y":1,"z":1},
+					"m_ambientColor":{"x":1,"y":1,"z":1},
+					"m_fresnelColor":{"x":1,"y":1,"z":1},
+					"m_specularColor":{"x":1,"y":1,"z":1},
+					"m_rimColor":{"x":1,"y":1,"z":1},
+					"m_specularBoardColor":{"x":1,"y":1,"z":1},
+					"m_teamColor":{"x":1},
+					"m_emissionColor":{"x":1,"y":1,"z":1},
+					"m_teamColorTexPath":"sc3d/test_pbr_mask",
+					"m_stencilMovieClipPath":"sc/magic_tile/tile_invisible"
+				}
+			]
+		}
+	}
+}

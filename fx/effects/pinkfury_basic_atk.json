@@ -1,0 +1,61 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/pinkfury_spe_trail01 | 21fb952f-c16a-fb12-e156-d0e4ea1c02a5",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Weapon_03_R",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Furry_Atk_Front | 49e9c85e-c99d-4313-90a2-7774751088a3",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Weapon_03_R",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"SWFClip":"sc/effects/Furry_Atk_Back | 49e9c85e-be0f-407d-8841-f62daaaed172",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Weapon_03_R",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Furry_Atk_Highlight | 49e9c85e-a82d-449d-a490-c3fcdb18b182",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Weapon_03_R",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		}
+	]
+}

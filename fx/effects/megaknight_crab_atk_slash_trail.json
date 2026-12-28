@@ -1,0 +1,18 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/sc_megacrab_slash_01 | 49e9c85e-81ab-46f7-a06e-e4648fdd3d50",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"z":0.5},
+			"ComponentScale":0.55,
+			"AllyOnly":true
+		}
+	]
+}

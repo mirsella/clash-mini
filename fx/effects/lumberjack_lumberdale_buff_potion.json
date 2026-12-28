@@ -1,0 +1,18 @@
+{
+	"Components":[
+		{"Type":"sound","Sound":"soundbanks/c_p_lumberjack/c_p_lumberjack_skill_boom | 0e32651a-f681-4b56-9680-b97f3116cc56"},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_lumberjack_lumberdale_buff_potion_01 | 21fb952f-ca40-686a-aa44-0fc59e654bd8","FollowPosition":true,"FollowAngle":true,"FollowBone":"Spine1","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_lumberjack_lumberdale_buff_flare_02 | 21fb952f-6b97-63eb-ab41-e64029ee37d0","FollowPosition":true,"FollowAngle":true,"FollowBone":"Elixir_Bottle","Offset":{},"ComponentScale":1},
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/fx_lumberjack_bottle | ec79f249-bbe7-f058-bb97-2df628be65b7",
+			"ModelFresnelColor":{"r":0.84313726,"b":1},
+			"ModelFresnelStrength":20,
+			"ModelFresnelIOR":0.95,
+			"ModelFresnelFadeInTime":1,
+			"Offset":{},
+			"ComponentScale":1,
+			"ForcedLength":0.8
+		}
+	]
+}

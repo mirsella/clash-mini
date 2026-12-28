@@ -1,0 +1,30 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/headhunter_indicator_bulid | 49e9c85e-2288-42f8-9830-1e76c891046f",
+			"TimeScale":0.5,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"y":1},
+			"ComponentScale":1
+		},
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/plane_m | ec79f249-cd15-a849-8db3-0aa012fffd58",
+			"FaceClip":"sc/effects/noise_01 | 49e9c85e-e7bc-4bc0-a216-1311011ff303",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{},
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"y":-4},
+			"ComponentScale":0.5,
+			"StartTime":0.2,
+			"ForcedLength":0.9
+		}
+	]
+}

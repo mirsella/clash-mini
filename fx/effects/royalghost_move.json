@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"swf","v":1,"Layer":3,"TimeScale":1,"Alpha":1,"Offset":{},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/c_p_royalghost/c_p_royalghost_move | 0e32651a-4cbf-4c8c-8c46-dfb67dc9bf71","KillSoundOnEnd":true}
+	]
+}

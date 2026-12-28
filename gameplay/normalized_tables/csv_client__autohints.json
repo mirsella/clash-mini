@@ -1,0 +1,44 @@
+[
+  {
+    "Name": "count_down",
+    "HintType": "count_down",
+    "HintTime": 4000,
+    "HintMsg": "TID_AUTOHINT_COUNTDOWN"
+  },
+  {
+    "Name": "reroll_free",
+    "HintType": "reroll_free",
+    "HintTime": 4000,
+    "HintMsg": "TID_AUTOHINT_REROLL_FREE"
+  },
+  {
+    "Name": "reroll_cost",
+    "HintType": "reroll_cost",
+    "HintTime": 4000,
+    "HintMsg": "TID_AUTOHINT_REROLL_COST"
+  },
+  {
+    "Name": "elixir",
+    "HintType": "elixir",
+    "HintTime": 4000,
+    "HintMsg": "TID_AUTOHINT_ELIXIR"
+  },
+  {
+    "Name": "team_size",
+    "HintType": "team_size",
+    "HintTime": 4000,
+    "HintMsg": "TID_AUTOHINT_TEAMSIZE"
+  },
+  {
+    "Name": "unit_cost",
+    "HintType": "unit_cost",
+    "HintTime": 4000,
+    "HintMsg": "TID_AUTOHINT_UNIT_COST"
+  },
+  {
+    "Name": "level_up",
+    "HintType": "level_up",
+    "HintTime": 4000,
+    "HintMsg": "TID_AUTOHINT_UNIT_LEVEL_UP"
+  }
+]

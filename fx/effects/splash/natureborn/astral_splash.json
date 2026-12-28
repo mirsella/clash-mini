@@ -1,0 +1,18 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"SWFClip":"sc/ui_splash/astral_splash | 49e9c85e-51ed-4c2c-8d57-232ff3964930",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"Offset":{},
+			"ComponentScale":1,
+			"Loop":true
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_healingranger_skin_acolyte_rig","uuid":"ec79f249-f248-3503-1263-b03cef912338"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_healingranger_skin_acolyte_rig_lod1","uuid":"ec79f249-0109-ae97-4107-67f44882739d"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_healingranger_skin_acolyte_rig_lod2","uuid":"ec79f249-4804-ae94-2802-67f4487f739d"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_healingranger_skin_acolyte","uuid":"defe63bc-cf6e-4e6f-afa2-9073f47a5006"}
+				},
+				{
+					"objectType":5003,
+					"m_targettedMaterials":["healingranger_skin_acolyte.005","healingranger_skin_acolyte.006","healingranger_skin_acolyte_weapon"],
+					"m_fresnelMask":1,
+					"m_fresnelStrength":5.42,
+					"m_IOR":0.88,
+					"m_diffuseColor":{"x":1,"y":1,"z":1},
+					"m_ambientColor":{"x":1,"y":1,"z":1},
+					"m_fresnelColor":{"x":0.94117653,"z":1},
+					"m_specularColor":{"x":1,"y":1,"z":1},
+					"m_rimColor":{"x":1,"y":1,"z":1},
+					"m_specularBoardColor":{"x":1,"y":1,"z":1},
+					"m_teamColor":{"x":1,"y":1,"z":1},
+					"m_emissionColor":{"x":1,"y":1,"z":1}
+				}
+			]
+		}
+	}
+}

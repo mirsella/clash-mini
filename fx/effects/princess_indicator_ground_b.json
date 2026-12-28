@@ -1,0 +1,20 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":3,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/bd_ground_circle_indicator_red_01 | 49e9c85e-967a-4c72-bb73-b46ed450f057",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"Offset":{},
+			"ComponentScale":1,
+			"ForcedLength":1
+		},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_princess_indicator_aim_02 | 21fb952f-ff9d-e3b3-5f8f-3e22ace8b881","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_princess_indicator_aim_03 | 21fb952f-6c9c-e3b2-ac8d-3e22ace7b881","Offset":{},"ComponentScale":1,"StartTime":0.1},
+		{"Type":"model","ModelMesh":"sc3d/generic_plane03 | ec79f249-00b5-b47e-4019-4d5a28a81e69","FaceClip":"sc/effects/princess_indicator_aim_tile_01 | 49e9c85e-14ff-42f1-8491-4c9fa91bf9d6","ModelAlpha":0.8,"ModelFresnelColor":{},"Offset":{"z":0.01},"ComponentScale":1.5,"ForcedLength":1}
+	]
+}

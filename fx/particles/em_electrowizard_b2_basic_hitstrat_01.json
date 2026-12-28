@@ -1,0 +1,24 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":2,
+		"lifetime":0.45,
+		"mass":1,
+		"spawnPointOffset":{},
+		"followEmitter":true,
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.0165,
+		"scale":[0.75125,0.0390625,1,0.44937497,0.7,0.25],
+		"color":[1,1,1],
+		"alpha":[1,-0.0026041567,0.9635417,0.4791667,1,1],
+		"loopMovieClip":true,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/electrowizard_b2_basic_hitstrat_01 | 49e9c85e-93fe-4f6f-a670-b81f42c49dcd","sc/effects/electrowizard_b2_basic_hitstrat_03 | 49e9c85e-9a86-4901-acdf-522f47c9c4af"]
+}

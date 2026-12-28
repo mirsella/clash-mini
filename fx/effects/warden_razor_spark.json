@@ -1,0 +1,17 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"BlendMode":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/bd_razor_spark | 49e9c85e-ca87-48ed-b2a0-b0918ffd69c1",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Wand_fx",
+			"Offset":{},
+			"ComponentScale":0.39999998
+		}
+	]
+}

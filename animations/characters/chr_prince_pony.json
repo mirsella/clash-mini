@@ -1,0 +1,83 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"Idle",
+			"Loop":true,
+			"StateTags":["Default"],
+			"Animation":"sc3d/chr_prince_idle | ec79f249-7bd4-44fb-bb9c-afc72f8673a7",
+			"TransInTime":0.1,
+			"TransOutTime":0.1,
+			"StartFrame":0,
+			"EndFrame":100
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_prince_pony_attack | ec79f249-0478-4804-8451-b3e342be1963",
+			"TransInTime":0.1,
+			"TransOutTime":0.5,
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":16}]
+		},
+		{"Type":"AnimClip","Name":"Victory","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_prince_victory | ec79f249-7f9e-47bf-bfd7-dbce5e1afd6f"},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveUp",
+			"Controller":"Skill_WindUp",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_prince_rush | ec79f249-c73c-34ac-270d-f28ce6c25485",
+			"TransOutTime":0.099999994,
+			"StartFrame":0,
+			"EndFrame":27,
+			"Events":[{"Event":"Marker","Name":"sound_effect_frame"},{"Event":"Effect","Effect":"fx/effects/prince_skill | 9047f5ea-468c-6486-8661-f2cb5d1316d3"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialLoop",
+			"Loop":true,
+			"Controller":"Skill_Loop",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_prince_rush | ec79f249-c73c-34ac-270d-f28ce6c25485",
+			"BaseSpeed":1.5,
+			"StartFrame":28,
+			"EndFrame":43
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveDown",
+			"Controller":"Skill_WindDown",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_prince_rush | ec79f249-c73c-34ac-270d-f28ce6c25485",
+			"TransInTime":0.099999994,
+			"TransOutTime":0.099999994,
+			"StartFrame":44,
+			"EndFrame":100
+		},
+		{"Type":"AnimClip","Name":"JumpMove","Loop":true,"Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_prince_rush | ec79f249-c73c-34ac-270d-f28ce6c25485","StartFrame":28,"EndFrame":43},
+		{"Type":"AnimClip","Name":"JumpMove2","Loop":true,"Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_prince_rush | ec79f249-c73c-34ac-270d-f28ce6c25485","StartFrame":28,"EndFrame":43},
+		{"Type":"AnimClip","Name":"TurnLeft","Loop":true,"Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_prince_rush | ec79f249-c73c-34ac-270d-f28ce6c25485","StartFrame":28,"EndFrame":43},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnRight",
+			"Loop":true,
+			"Controller":"JumpRotation",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_prince_rush | ec79f249-c73c-34ac-270d-f28ce6c25485",
+			"BaseSpeed":1.5,
+			"StartFrame":28,
+			"EndFrame":43
+		},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_prince_dizzy | ec79f249-33df-4af3-b373-cc70c00dd76d"},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_prince_dizzy | ec79f249-33df-4af3-b373-cc70c00dd76d","StartFrame":22,"EndFrame":22},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_prince_pony_knockout | ec79f249-18ea-4e18-98ca-207302851f86","TransInTime":0.19999999,"TransOutTime":0.19999999,"EndFrame":7},
+		{"Type":"AnimClip","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"Animation":"sc3d/chr_prince_deck_idle | ec79f249-d7a0-ebb0-579a-a9b22ec37832","TransInTime":0.19999999,"TransOutTime":0.19999999},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_prince_pony_knockout | ec79f249-18ea-4e18-98ca-207302851f86","TransInTime":0.19999999,"TransOutTime":0.19999999,"EndFrame":7},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_prince_drop | ec79f249-ec8e-480c-8c0f-f516c3eb58a8","TransOutTime":0.049999997,"StartFrame":0,"EndFrame":0},
+		{"Type":"AnimClip","Name":"Drop_landing","StateTags":["Combat"],"Animation":"sc3d/chr_prince_drop | ec79f249-ec8e-480c-8c0f-f516c3eb58a8","TransOutTime":0.049999997,"StartFrame":0,"EndFrame":25},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]}
+	],
+	"DefaultState":"Idle"
+}

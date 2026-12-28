@@ -1,0 +1,130 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle_alt_00","StateTags":["Default","Collection","Deck","Shop"],"Animation":"sc3d/chr_musketeer_skin_majormusk_idle | ec79f249-b9c0-3623-79fd-70850620ab73"},
+		{"Type":"AnimClip","Name":"Idle_alt_01","StateTags":["Default","Collection","Deck","Shop"],"Animation":"sc3d/chr_musketeer_skin_majormusk_idle_alt_01 | ec79f249-6d49-3a80-6d39-fad3ad5a3989"},
+		{"Type":"AnimClip","Name":"Idle_alt_02","StateTags":["Default","Collection","Deck","Shop"],"Animation":"sc3d/chr_musketeer_skin_majormusk_idle_alt_02 | ec79f249-b444-3a7d-5434-fad3ad573989"},
+		{"Type":"AnimClip","Name":"Idle_alt_03","StateTags":["Default","Collection","Deck","Shop"],"Animation":"sc3d/chr_musketeer_skin_majormusk_idle_alt_03 | ec79f249-4746-3a7e-0736-fad3ad583989"},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_musketeer_skin_majormusk_attack | ec79f249-db64-add3-fbed-f4192556c9b3",
+			"TransInTime":0.01,
+			"TransOutTime":0.01,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":17},
+				{"Event":"Audio","Sound":"soundbanks/skin_majormusk/sfx_mini_skin_majormusk_atk_cast | 0e32651a-6950-2f87-a943-c53c92f7cada"},
+				{"Event":"Audio","Sound":"soundbanks/skin_majormusk/sfx_mini_skin_majormusk_atk_shot | 0e32651a-4250-ff20-a244-4ff20db652ca","Frame":17},
+				{"Event":"Effect","Effect":"fx/effects/musketeer_b3_atk | 9047f5ea-d90a-663b-19cc-66aee6ab1add","Frame":17}
+			]
+		},
+		{"Type":"Sequence","Name":"JumpMove","Controller":"JumpMoveSeq","StateTags":["Combat"],"SubStates":["JumpMove_jump_start","JumpMove_jump_in_air","JumpMove_jump_landing"]},
+		{"Type":"AnimClip","Name":"Victory_in","StateTags":["Combat"],"Animation":"sc3d/chr_musketeer_skin_majormusk_victory | ec79f249-5752-62a1-b711-115825b259d3","BaseSpeed":1.5,"StartFrame":0,"EndFrame":41},
+		{"Type":"AnimClip","Name":"Victory_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_musketeer_skin_majormusk_victory | ec79f249-5752-62a1-b711-115825b259d3","BaseSpeed":1.5,"StartFrame":41,"EndFrame":86},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialLoop",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_musketeer_skin_majormusk_attack | ec79f249-db64-add3-fbed-f4192556c9b3",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":17},
+				{"Event":"Audio","Sound":"soundbanks/skin_majormusk/sfx_mini_skin_majormusk_skill_cast | 0e32651a-fc0e-b0f1-9c30-5ab2e889d4ba"},
+				{"Event":"Audio","Sound":"soundbanks/skin_majormusk/sfx_mini_skin_majormusk_skill_shot | 0e32651a-23a2-e157-a358-b3ff6ccbb2ce","Frame":17},
+				{"Event":"Effect","Effect":"fx/effects/musketeer_b3_atk_skill | 9047f5ea-ad46-29f7-2d01-cee48a6b286c","Frame":17}
+			]
+		},
+		{"Type":"Sequence","Name":"JumpMove2","Controller":"JumpMoveSeq","StateTags":["Combat"],"SubStates":["JumpMove2_jump_start","JumpMove2_jump_in_air","JumpMove2_jump_landing"]},
+		{"Type":"AnimClip","Name":"JumpMove_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_musketeer_skin_majormusk_jump_l | ec79f249-4492-f3ac-c4eb-7892382cf1ca","TransInTime":0.01,"TransOutTime":0.01,"StartFrame":0,"EndFrame":1},
+		{"Type":"AnimClip","Name":"JumpMove_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_musketeer_skin_majormusk_jump_l | ec79f249-4492-f3ac-c4eb-7892382cf1ca","TransInTime":0.01,"TransOutTime":0.01,"StartFrame":2,"EndFrame":13},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_musketeer_skin_majormusk_jump_l | ec79f249-4492-f3ac-c4eb-7892382cf1ca",
+			"TransInTime":0.01,
+			"TransOutTime":0.01,
+			"StartFrame":14,
+			"EndFrame":15,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_mini_muscateer_drop | 9047f5ea-80f5-60a0-a098-fd326714f640"},{"Event":"Audio","Sound":"soundbanks/skin_majormusk/sfx_mini_skin_majormusk_move | 0e32651a-7c42-a02e-3c16-c2ec0a369d9a"}]
+		},
+		{"Type":"Sequence","Name":"TurnLeft","Controller":"JumpRotation","StateTags":["Combat"],"SubStates":["TurnLeft_jump_start","TurnLeft_jump_in_air","TurnLeft_jump_landing"]},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_musketeer_skin_majormusk_jump_r | ec79f249-b69b-f3b2-f6f5-78923832f1ca","TransInTime":0.01,"TransOutTime":0.01,"StartFrame":0,"EndFrame":1},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_musketeer_skin_majormusk_jump_r | ec79f249-b69b-f3b2-f6f5-78923832f1ca","TransInTime":0.01,"TransOutTime":0.01,"StartFrame":2,"EndFrame":13},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_musketeer_skin_majormusk_jump_r | ec79f249-b69b-f3b2-f6f5-78923832f1ca",
+			"TransInTime":0.01,
+			"TransOutTime":0.01,
+			"StartFrame":14,
+			"EndFrame":15,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_mini_muscateer_drop | 9047f5ea-80f5-60a0-a098-fd326714f640"},{"Event":"Audio","Sound":"soundbanks/skin_majormusk/sfx_mini_skin_majormusk_move | 0e32651a-7c42-a02e-3c16-c2ec0a369d9a"}]
+		},
+		{"Type":"Sequence","Name":"TurnRight","Controller":"JumpRotation","StateTags":["Combat"],"SubStates":["TurnRight_jump_start","TurnRight_jump_in_air","TurnRight_jump_landing"]},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_musketeer_skin_majormusk_jump_l | ec79f249-4492-f3ac-c4eb-7892382cf1ca","TransInTime":0.01,"TransOutTime":0.01,"StartFrame":0,"EndFrame":1},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_musketeer_skin_majormusk_jump_l | ec79f249-4492-f3ac-c4eb-7892382cf1ca","TransInTime":0.01,"TransOutTime":0.01,"StartFrame":2,"EndFrame":13},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnLeft_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_musketeer_skin_majormusk_jump_l | ec79f249-4492-f3ac-c4eb-7892382cf1ca",
+			"TransInTime":0.01,
+			"TransOutTime":0.01,
+			"StartFrame":14,
+			"EndFrame":15,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/skin_majormusk/sfx_mini_skin_majormusk_move | 0e32651a-7c42-a02e-3c16-c2ec0a369d9a"}]
+		},
+		{"Type":"AnimClip","Name":"TurnRight_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_musketeer_skin_majormusk_jump_r | ec79f249-b69b-f3b2-f6f5-78923832f1ca","TransInTime":0.01,"TransOutTime":0.01,"StartFrame":0,"EndFrame":1},
+		{"Type":"AnimClip","Name":"TurnRight_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_musketeer_skin_majormusk_jump_r | ec79f249-b69b-f3b2-f6f5-78923832f1ca","TransInTime":0.01,"TransOutTime":0.01,"StartFrame":2,"EndFrame":13},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnRight_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_musketeer_skin_majormusk_jump_r | ec79f249-b69b-f3b2-f6f5-78923832f1ca",
+			"TransInTime":0.01,
+			"TransOutTime":0.01,
+			"StartFrame":14,
+			"EndFrame":15,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/skin_majormusk/sfx_mini_skin_majormusk_move | 0e32651a-7c42-a02e-3c16-c2ec0a369d9a"}]
+		},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_start","Stunned_loop"]},
+		{"Type":"AnimClip","Name":"Stunned_start","StateTags":["Combat"],"Animation":"sc3d/chr_musketeer_skin_majormusk_dizzy | ec79f249-dba0-a2b0-3b3f-fe2af46fc855","TransOutTime":0.049999997},
+		{"Type":"Sequence","Name":"Victory","StateTags":["Combat"],"SubStates":["Victory_in","Victory_loop"]},
+		{"Type":"AnimClip","Name":"Stunned_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_musketeer_skin_majormusk_dizzy | ec79f249-dba0-a2b0-3b3f-fe2af46fc855","StartFrame":15,"EndFrame":15},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_musketeer_skin_majormusk_knockout | ec79f249-4fd7-f660-6fa4-76718adaea82"},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_musketeer_skin_majormusk_knockout | ec79f249-4fd7-f660-6fa4-76718adaea82"},
+		{"Type":"Random","Name":"Idle","Loop":true,"StateTags":["Default"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_00","Idle_alt_00"]},
+		{"Type":"Random","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_03","Idle_alt_00"]},
+		{"Type":"Random","Name":"Deck","Loop":true,"StateTags":["Deck"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_03","Idle_alt_00","Idle_alt_00"]},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_musketeer_skin_majormusk_knockout | ec79f249-4fd7-f660-6fa4-76718adaea82","Events":[{"Event":"Effect","Effect":"fx/effects/sfx_mini_muscateer_death | 9047f5ea-219b-63c1-8175-191ac747a3df"}]},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_musketeer_skin_majormusk_drop | ec79f249-1a48-beac-fa3d-a9efedc65e53","StartFrame":0,"EndFrame":0},
+		{"Type":"Sequence","Name":"OpenChest","StateTags":["Chest"],"SubStates":["OpenChest_in","OpenChest_loop"]},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_musketeer_skin_majormusk_drop | ec79f249-1a48-beac-fa3d-a9efedc65e53",
+			"StartFrame":1,
+			"EndFrame":20,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/skin_majormusk/sfx_mini_skin_majormusk_move | 0e32651a-7c42-a02e-3c16-c2ec0a369d9a"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"OpenChest_in",
+			"StateTags":["Chest"],
+			"Animation":"sc3d/chr_musketeer_skin_majormusk_openchest | ec79f249-bcb8-e368-bc18-90ccfe7295a8",
+			"TransInTime":0.01,
+			"TransOutTime":0.01,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_mini_muscateer_egg | 9047f5ea-da96-6eda-9a77-6f1fa9f62c51"}]
+		},
+		{"Type":"AnimClip","Name":"OpenChest_loop","Loop":true,"StateTags":["Chest"],"Animation":"sc3d/chr_musketeer_skin_majormusk_openchest | ec79f249-bcb8-e368-bc18-90ccfe7295a8","StartFrame":47,"EndFrame":47},
+		{"Type":"Random","Name":"Shop","Loop":true,"StateTags":["Shop"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_00","Idle_alt_00"]}
+	],
+	"DefaultState":"Idle"
+}

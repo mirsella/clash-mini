@@ -1,0 +1,10 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"ChestOpen",
+			"Animation":"sc3d/prop_boss_chest_open | ec79f249-b5c2-41d5-9539-6f35518f263b",
+			"Events":[{"Event":"Marker","Name":"event_open","Frame":29},{"Event":"Effect","Effect":"fx/effects/ui_bosschest_eye_blink_red | 9047f5ea-6d5a-694d-8d0a-c30f7eed7e2b","Frame":15}]
+		}
+	]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "Name": "Common",
+    "RarityValue": 0
+  },
+  {
+    "Name": "Uncommon",
+    "RarityValue": 1
+  },
+  {
+    "Name": "Rare",
+    "RarityValue": 2
+  },
+  {
+    "Name": "Epic",
+    "RarityValue": 3
+  },
+  {
+    "Name": "Legendary",
+    "RarityValue": 4
+  },
+  {
+    "Name": "Mythic",
+    "RarityValue": 5
+  }
+]

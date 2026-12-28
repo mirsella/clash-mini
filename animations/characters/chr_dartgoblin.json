@@ -1,0 +1,83 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"StateTags":["Default"],"Animation":"sc3d/chr_dartgoblin_idle | ec79f249-7658-4236-b6b3-8efd5eed5787","TransInTime":0.099999994,"TransOutTime":0.099999994},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill_internal",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_dartgoblin_attack | ec79f249-6c4c-4a8c-8c89-26a10f075520",
+			"TransInTime":0.19999999,
+			"TransOutTime":0.19999999,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":24},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":24},
+				{"Event":"Audio","Sound":"soundbanks/minis_speargoblin/sfx_mini_darkgoblin_atk | 0e32651a-eda4-476d-adba-509fec4a8eb2","Frame":20}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkillFast_internal",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_dartgoblin_skill | ec79f249-57cd-4fd7-97e9-72c0f36209fd",
+			"TransInTime":0.14999999,
+			"TransOutTime":0.14999999,
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":12},{"Event":"Marker","Name":"sound_effect_frame","Frame":12},{"Event":"Audio","Sound":"soundbanks/minis_darkgoblin/sfx_mini_darkgoblin_atk_fast | 0e32651a-ec1e-01b4-4c9e-be312f3cc29f"}]
+		},
+		{"Type":"AbilitySpeedSelector","Name":"PrimarySkill","Loop":true,"StateTags":["Combat"],"SubStates":["PrimarySkillFast_internal","PrimarySkill_internal"],"AbilitySpeedScale":[1.5]},
+		{"Type":"AnimClip","Name":"Victory","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_victory | ec79f249-be3b-435e-9e0b-f05f588ee2d6"},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialLoop",
+			"Loop":true,
+			"Controller":"Skill_Loop",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_dartgoblin_skill | ec79f249-57cd-4fd7-97e9-72c0f36209fd",
+			"TransInTime":0.14999999,
+			"TransOutTime":0.14999999,
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":12},{"Event":"Marker","Name":"sound_effect_frame","Frame":12}]
+		},
+		{"Type":"AnimClip","Name":"JumpMove","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_jump_l | ec79f249-a7d0-4ca7-a7df-b9e31c4f7c8a","Events":[{"Event":"Audio","Sound":"soundbanks/minis_speargoblin/sfx_mini_darkgoblin_move | 0e32651a-1871-46f8-b89e-e695ef1a0614"}]},
+		{"Type":"AnimClip","Name":"JumpMove2","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_jump_r | ec79f249-4101-4f81-81ac-2ba2a275cc66","Events":[{"Event":"Audio","Sound":"soundbanks/minis_speargoblin/sfx_mini_darkgoblin_move | 0e32651a-1871-46f8-b89e-e695ef1a0614"}]},
+		{"Type":"AnimClip","Name":"TurnLeft","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_jump_l | ec79f249-a7d0-4ca7-a7df-b9e31c4f7c8a"},
+		{"Type":"AnimClip","Name":"TurnRight","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_jump_r | ec79f249-4101-4f81-81ac-2ba2a275cc66"},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_dizzy | ec79f249-7848-4d18-98cf-e441ee495ac9"},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_knockout | ec79f249-c05e-49e0-a0d3-294bff574696"},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_dartgoblin_knockout | ec79f249-c05e-49e0-a0d3-294bff574696"},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_knockout | ec79f249-c05e-49e0-a0d3-294bff574696","EndFrame":7},
+		{"Type":"AnimClip","Name":"Drop","StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_drop | ec79f249-29f6-4ec9-89ec-ed2e48ee62d0","Events":[{"Event":"Audio","Sound":"soundbanks/minis_speargoblin/sfx_mini_darkgoblin_move | 0e32651a-1871-46f8-b89e-e695ef1a0614"}]},
+		{"Type":"AnimClip","Name":"OpenChest","StateTags":["Chest"],"Animation":"sc3d/chr_dartgoblin_openchest | ec79f249-65d6-4b65-a543-88328c4e6c97","TransInTime":0.099999994,"TransOutTime":0.099999994},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_dizzy | ec79f249-7848-4d18-98cf-e441ee495ac9","StartFrame":19,"EndFrame":19},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{"Type":"AnimClip","Name":"Deck_Alt_00","StateTags":["Deck","Collection","Shop"],"Animation":"sc3d/chr_dartgoblin_idle | ec79f249-7658-4236-b6b3-8efd5eed5787"},
+		{"Type":"AnimClip","Name":"Deck_Alt_01","StateTags":["Deck","Collection","Shop"],"Animation":"sc3d/chr_dartgoblin_deck_alt_01 | ec79f249-c533-4985-8587-37925b21b0bd"},
+		{"Type":"AnimClip","Name":"Deck_Alt_02","StateTags":["Deck","Collection","Shop"],"Animation":"sc3d/chr_dartgoblin_deck_alt_02 | ec79f249-0c2f-496c-ac82-37925b1eb0bd"},
+		{"Type":"AnimClip","Name":"Deck_Alt_03","StateTags":["Deck","Collection","Shop"],"Animation":"sc3d/chr_dartgoblin_deck_alt_03 | ec79f249-9f30-491f-9f84-37925b1fb0bd"},
+		{"Type":"AnimClip","Name":"Deck_Alt_04","StateTags":["Deck","Collection","Shop"],"Animation":"sc3d/chr_dartgoblin_deck_alt_04 | ec79f249-e62b-4906-867f-37925b1cb0bd"},
+		{
+			"Type":"Random",
+			"Name":"Deck",
+			"Loop":true,
+			"StateTags":["Deck"],
+			"SubStates":["Deck_Alt_00","Deck_Alt_01","Deck_Alt_00","Deck_Alt_02","Deck_Alt_00","Deck_Alt_03","Deck_Alt_00","Deck_Alt_04","Deck_Alt_00"]
+		},
+		{
+			"Type":"Random",
+			"Name":"CollectionView",
+			"Loop":true,
+			"StateTags":["Collection"],
+			"SubStates":["Deck_Alt_00","Deck_Alt_01","Deck_Alt_00","Deck_Alt_02","Deck_Alt_00","Deck_Alt_03","Deck_Alt_00","Deck_Alt_04","Deck_Alt_00"]
+		},
+		{
+			"Type":"Random",
+			"Name":"Shop",
+			"Loop":true,
+			"StateTags":["Shop"],
+			"SubStates":["Deck_Alt_00","Deck_Alt_01","Deck_Alt_00","Deck_Alt_02","Deck_Alt_00","Deck_Alt_03","Deck_Alt_00","Deck_Alt_04","Deck_Alt_00"]
+		}
+	],
+	"DefaultState":"Idle"
+}

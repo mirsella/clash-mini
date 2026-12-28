@@ -1,0 +1,102 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/grandwarden_b1_atk_particleani | 49e9c85e-1ad4-4f2c-bca1-8d31b8b541bd",
+			"TimeScale":1,
+			"Alpha":1,
+			"FlashWidth":200,
+			"FollowPosition":true,
+			"FollowBone":"Weapon_03",
+			"FollowTargetBone":"Weapon_03",
+			"Offset":{},
+			"ComponentScale":1
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/grandwarden_b1_atk_razor_beam | 49e9c85e-519f-4b60-947d-b30444236b23",
+			"TimeScale":1,
+			"Alpha":1,
+			"FlashWidth":200,
+			"FollowPosition":true,
+			"FollowBone":"Weapon_03",
+			"FollowTargetBone":"Weapon_03",
+			"Offset":{"x":0.05,"z":0.06},
+			"ComponentScale":1.55
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"SWFClip":"sc/effects/grandwarden_b1_atk_razor_glow | 49e9c85e-6c89-4680-9287-efa70cfeb830",
+			"TimeScale":1,
+			"Alpha":1,
+			"FlashWidth":200,
+			"FollowPosition":true,
+			"FollowBone":"Weapon_03",
+			"FollowTargetBone":"Weapon_03",
+			"Offset":{"x":0.1},
+			"ComponentScale":2.5
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"BlendMode":1,
+			"Layer":4,
+			"SWFClip":"sc/effects/grandwarden_b1_atk_razor_beam02 | 49e9c85e-514a-4ab2-a37b-e2fdc6d1150a",
+			"TimeScale":1,
+			"Alpha":1,
+			"FlashWidth":200,
+			"FollowPosition":true,
+			"FollowBone":"Weapon_03",
+			"FollowTargetBone":"Weapon_03",
+			"Offset":{"z":0.1},
+			"ComponentScale":1.4
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/grandwarden_b1_atk_razor_beamgra02 | 49e9c85e-7c67-4ab5-bd22-47a285785268",
+			"TimeScale":1,
+			"Alpha":1,
+			"FlashWidth":200,
+			"FollowPosition":true,
+			"FollowBone":"Weapon_03",
+			"FollowTargetBone":"Weapon_03",
+			"Offset":{"x":0.03,"z":0.1},
+			"ComponentScale":1.4
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/grandwarden_b1_atk_razor_beamlast01 | 49e9c85e-0f0c-424a-816d-cfa0789d5d55",
+			"TimeScale":1,
+			"Alpha":1,
+			"FlashWidth":200,
+			"FollowPosition":true,
+			"FollowBone":"Weapon_03",
+			"FollowTargetBone":"Weapon_03",
+			"Offset":{},
+			"ComponentScale":1.6
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"SWFClip":"sc/effects/grandwarden_b1_atk_razor_beamblack | 49e9c85e-baa1-4fdd-b888-641be1f61be8",
+			"TimeScale":1,
+			"Alpha":1,
+			"FlashWidth":200,
+			"FollowPosition":true,
+			"FollowBone":"Weapon_03",
+			"Offset":{"z":0.1},
+			"ComponentScale":1
+		}
+	]
+}

@@ -1,0 +1,54 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Ver02_Cloud | 49e9c85e-b6b6-4339-84d4-17a11489f1d2",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Weapon",
+			"Offset":{},
+			"ComponentScale":0.25
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"BlendMode":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Ver02_Slash | 49e9c85e-2713-4d2e-bb95-d5adf8097f50",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowBone":"Weapon",
+			"Offset":{"x":-0.3,"z":0.35},
+			"ComponentScale":0.17,
+			"StartTime":0.97
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"BlendMode":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Ver02_Slash | 49e9c85e-2713-4d2e-bb95-d5adf8097f50",
+			"TimeScale":1.5,
+			"Alpha":1,
+			"FollowBone":"Weapon",
+			"Offset":{"x":-0.3,"z":0.35},
+			"ComponentScale":0.17,
+			"StartTime":1.32
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Ver02_Particle | 49e9c85e-1f67-498c-b7fc-009df5c03d3a",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowBone":"Weapon",
+			"Offset":{"x":-0.3,"z":0.2},
+			"ComponentScale":0.15,
+			"StartTime":0.97
+		}
+	]
+}

@@ -1,0 +1,130 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle_alt_00","StateTags":["Default","Collection","Deck","Shop"],"Animation":"sc3d/chr_grandwarden_idle | ec79f249-b741-4fb7-b7b2-9c4aa4e3f5c0","StartFrame":0,"EndFrame":120},
+		{"Type":"AnimClip","Name":"Idle_alt_01","StateTags":["Collection","Deck","Shop","Default"],"Animation":"sc3d/chr_grandwarden_idle_alt_01 | ec79f249-d744-4ed7-9770-70311925f8fc"},
+		{"Type":"AnimClip","Name":"Idle_alt_02","StateTags":["Collection","Deck","Shop","Default"],"Animation":"sc3d/chr_grandwarden_idle_alt_02 | ec79f249-6a46-4e8a-8a72-70311926f8fc"},
+		{"Type":"AnimClip","Name":"Idle_alt_03","StateTags":["Collection","Deck","Shop","Default"],"Animation":"sc3d/chr_grandwarden_idle_alt_03 | ec79f249-fd47-4e3d-bd74-70311927f8fc"},
+		{"Type":"AnimClip","Name":"Leaderboard","Loop":true,"StateTags":["Leaderboard"],"Animation":"sc3d/chr_grandwarden_trophyroad_idle | ec79f249-243e-4764-a412-da95ab8e8986"},
+		{
+			"Type":"AnimClip",
+			"Name":"Special",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_grandwarden_skill | ec79f249-9a5a-4e9a-9ad7-2c49ea31b7a0",
+			"TransInTime":0.02,
+			"TransOutTime":0.049999997,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":22},
+				{"Event":"Effect","Effect":"fx/effects/grandwarden_cast | 9047f5ea-4037-b121-a0f1-251fcd5928cb","Frame":2},
+				{"Event":"Audio","Sound":"soundbanks/hero_grandwarden/sfx_hero_grandwarden_skill | 0e32651a-b670-113e-ab99-9454f34a3e56","Frame":5}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Special2",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_grandwarden_skill2 | ec79f249-78b6-4878-b872-32571a792144",
+			"TransInTime":0.02,
+			"TransOutTime":0.049999997,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":22},
+				{"Event":"Effect","Effect":"fx/effects/grandwarden_cast | 9047f5ea-4037-b121-a0f1-251fcd5928cb","Frame":2},
+				{"Event":"Audio","Sound":"soundbanks/hero_grandwarden/sfx_hero_grandwarden_skill | 0e32651a-b670-113e-ab99-9454f34a3e56","Frame":10}
+			]
+		},
+		{"Type":"AnimClip","Name":"Levelup","Loop":true,"StateTags":["Collection"],"Animation":"sc3d/chr_grandwarden_lvlup | ec79f249-489e-49c8-88af-ac6625aa7a99"},
+		{"Type":"AnimClip","Name":"Victory_in","StateTags":["Combat"],"Animation":"sc3d/chr_grandwarden_victory | ec79f249-d1d9-42b1-b140-4a0485b10bdd"},
+		{"Type":"AnimClip","Name":"Victory_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_grandwarden_victory | ec79f249-d1d9-42b1-b140-4a0485b10bdd","StartFrame":95,"EndFrame":95},
+		{"Type":"AnimClip","Name":"OpenChest_in","StateTags":["Chest"],"Animation":"sc3d/chr_grandwarden_openchest | ec79f249-1e27-441e-9e78-82f2fe1e526c"},
+		{"Type":"AnimClip","Name":"OpenChest_loop","Loop":true,"StateTags":["Chest"],"Animation":"sc3d/chr_grandwarden_openchest | ec79f249-1e27-441e-9e78-82f2fe1e526c","StartFrame":90,"EndFrame":90},
+		{"Type":"Sequence","Name":"Victory","StateTags":["Combat"],"SubStates":["Victory_in","Victory_loop"]},
+		{"Type":"AnimClip","Name":"JumpMove","StateTags":["Combat"],"Animation":"sc3d/chr_grandwarden_jump | ec79f249-b95a-42f9-b9d1-62c0bbedebe3","EndFrame":30},
+		{"Type":"AnimClip","Name":"JumpMove2","StateTags":["Combat"],"Animation":"sc3d/chr_grandwarden_jump | ec79f249-b95a-42f9-b9d1-62c0bbedebe3","EndFrame":30},
+		{"Type":"AnimClip","Name":"TurnLeft","StateTags":["Combat"],"Animation":"sc3d/chr_grandwarden_jump | ec79f249-b95a-42f9-b9d1-62c0bbedebe3","EndFrame":30},
+		{"Type":"AnimClip","Name":"TurnRight","StateTags":["Combat"],"Animation":"sc3d/chr_grandwarden_jump | ec79f249-b95a-42f9-b9d1-62c0bbedebe3","EndFrame":30},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_grandwarden_drop | ec79f249-a819-4748-8887-bb2e87a627a4","TransOutTime":0.01,"StartFrame":0,"EndFrame":0},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_in","Stunned_loop"]},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_grandwarden_drop | ec79f249-a819-4748-8887-bb2e87a627a4",
+			"StartFrame":1,
+			"EndFrame":30,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/hero_grandwarden/sfx_hero_grandwarden_drop | 0e32651a-a43f-cddc-569f-f08be73bb6a1","NotLooped":true}]
+		},
+		{"Type":"AnimClip","Name":"Stunned_in","StateTags":["Combat"],"Animation":"sc3d/chr_grandwarden_dizzy | ec79f249-9da9-4f7d-bd2c-3a2afcd74682"},
+		{
+			"Type":"Random",
+			"Name":"CollectionView",
+			"Loop":true,
+			"StateTags":["Collection"],
+			"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_03","Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_00",
+				"Idle_alt_00"]
+		},
+		{
+			"Type":"Random",
+			"Name":"Deck",
+			"Loop":true,
+			"StateTags":["Deck"],
+			"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_03","Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_00",
+				"Idle_alt_00"]
+		},
+		{"Type":"AnimClip","Name":"Stunned_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_grandwarden_dizzy | ec79f249-9da9-4f7d-bd2c-3a2afcd74682","StartFrame":20,"EndFrame":20},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_grandwarden_knockout | ec79f249-8518-4865-a55d-4543fb769b10"},
+		{"Type":"Sequence","Name":"OpenChest","StateTags":["Chest"],"SubStates":["OpenChest_in","OpenChest_loop"]},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_grandwarden_knockout | ec79f249-8518-4865-a55d-4543fb769b10"},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_grandwarden_knockout | ec79f249-8518-4865-a55d-4543fb769b10"},
+		{
+			"Type":"Random",
+			"Name":"Shop",
+			"Loop":true,
+			"StateTags":["Shop"],
+			"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_03","Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_00",
+				"Idle_alt_00"]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill_alt_00",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_grandwarden_attack | ec79f249-598e-4039-b980-81db0ed2a2d7",
+			"TransInTime":0.1,
+			"TransOutTime":0.1,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":20},
+				{"Event":"Effect","Effect":"fx/effects/grandwarden_laser_atk | 9047f5ea-9bd2-64fb-bb1e-f23cca1458fd","Frame":5,"NotLooped":true},
+				{"Event":"Audio","Sound":"soundbanks/hero_grandwarden/sfx_hero_grandwarden_atk | 0e32651a-e09b-056c-4046-0ed4ac6c98f6","Frame":5}
+			]
+		},
+		{"Type":"Random","Name":"PrimarySkill","Loop":true,"Controller":"Skill","StateTags":["Combat"],"SubStates":["PrimarySkill_alt_00","PrimarySkill_alt_01"]},
+		{"Type":"Random","Name":"Idle","Loop":true,"StateTags":["Default"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_00"]},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill_alt_01",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_grandwarden_attack_alt_01 | ec79f249-8d85-482d-ad09-36c3fc2792f1",
+			"TransInTime":0.1,
+			"TransOutTime":0.1,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":20},
+				{"Event":"Effect","Effect":"fx/effects/grandwarden_laser_atk | 9047f5ea-9bd2-64fb-bb1e-f23cca1458fd","Frame":5,"NotLooped":true},
+				{"Event":"Audio","Sound":"soundbanks/hero_grandwarden/sfx_hero_grandwarden_atk | 0e32651a-e09b-056c-4046-0ed4ac6c98f6","Frame":5}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_holding",
+			"Loop":true,
+			"StateTags":["combat"],
+			"Animation":"sc3d/chr_grandwarden_drop | ec79f249-a819-4748-8887-bb2e87a627a4",
+			"StartFrame":0,
+			"EndFrame":0,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/hero_grandwarden/sfx_hero_grandwarden_pick | 0e32651a-70a8-03b7-4362-f2f232cd0b65"}]
+		}
+	],
+	"DefaultState":"Idle"
+}

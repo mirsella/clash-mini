@@ -1,0 +1,3 @@
+{
+	"Components":[{"Type":"sub_effect","SubEffect":"fx/effects/hogrider_001_dash_trail | 9047f5ea-9db0-e3c7-9d38-932ae7db773a","FollowPosition":true,"FollowAngle":true,"FollowBone":"Wheel","Offset":{},"ComponentScale":0.3}]
+}

@@ -1,0 +1,33 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{"objectType":5002,"m_mesh":{"lastKnownPath":"sc3d/prop_currency_coin","uuid":"ec79f249-f4c2-4c74-b403-9e78c0fc138b"},"m_animation":{"lastKnownPath":"animations/prop_box_open_gold","uuid":"defe63bc-b052-ffa5-3066-2c6651e21caa"},"m_defaultAnimationState":"Idle"},
+				{
+					"objectType":5003,
+					"m_targettedMaterials":[":reserved:AllMaterial"],
+					"m_metalness":5,
+					"m_roughness":0.8,
+					"m_specularStrength":5,
+					"m_reflectionIntensity":0,
+					"m_mirrorFactor":0,
+					"m_diffuseColor":{"x":1,"y":0.53333336},
+					"m_ambientColor":{"x":1,"y":1,"z":1},
+					"m_fresnelColor":{"x":1,"y":1,"z":1},
+					"m_specularColor":{"x":1,"y":1,"z":1},
+					"m_rimColor":{"x":1,"y":1,"z":1},
+					"m_specularBoardColor":{"x":1,"y":1,"z":1},
+					"m_teamColor":{"x":1,"y":1,"z":1},
+					"m_emissionColor":{"x":1,"y":1,"z":1},
+					"m_reflectionTexPath":"sc3d/sky_mipmaps3"
+				}
+			]
+		}
+	}
+}

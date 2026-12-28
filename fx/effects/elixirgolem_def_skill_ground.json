@@ -1,0 +1,3 @@
+{
+	"Components":[{"Type":"particle_emitter","Layer":4,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_elixirgolem_def_skill_ground_jelly | 21fb952f-bb20-fe34-db12-ff4551e4f8b0","Offset":{},"ComponentScale":0.5}]
+}

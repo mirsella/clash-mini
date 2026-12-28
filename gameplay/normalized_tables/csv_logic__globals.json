@@ -1,0 +1,3035 @@
+[
+  {
+    "Name": "ALLIANCE_CREATE_COST",
+    "NumberValue": 8000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "STARTING_DIAMONDS",
+    "NumberValue": 0,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CLAN_TOURNAMENT_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ACHIEVEMENTS_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MAX_MANA",
+    "NumberValue": 100,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "START_MANA",
+    "NumberValue": 6,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "K_FACTOR",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 60
+  },
+  {
+    "Name": "K_FACTOR_THRESHOLDS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 0
+  },
+  {
+    "Name": "MINIMUM_CHANGE_FOR_REAL_BATTLE",
+    "NumberValue": 1,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PROTECTION_CAP_PERCENTAGE",
+    "NumberValue": 90,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MAX_MESSAGE_LENGTH",
+    "NumberValue": 256,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MAX_ALLIANCE_MAIL_LENGTH",
+    "NumberValue": 256,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MAX_TRADE_MESSAGE_LENGTH",
+    "NumberValue": 40,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SPEED_UP_REQUEST_COST_PER_HOUR",
+    "NumberValue": 6,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "QUEST_REROLL_SPEED_UP_COST",
+    "NumberValue": 10,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BATTLE_END_EXP_REWARD",
+    "NumberValue": 0,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "TUTORIAL_MAX_SPELL_CAST_DISTANCE_TILES",
+    "NumberValue": 6,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SPEED_UP_FREE_SECONDS",
+    "NumberValue": 0,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RESOURCE_DIAMOND_COST_1",
+    "NumberValue": 1,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RESOURCE_DIAMOND_COST_10",
+    "NumberValue": 1,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RESOURCE_DIAMOND_COST_100",
+    "NumberValue": 8,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RESOURCE_DIAMOND_COST_1000",
+    "NumberValue": 60,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RESOURCE_DIAMOND_COST_10000",
+    "NumberValue": 500,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RESOURCE_DIAMOND_COST_100000",
+    "NumberValue": 4500,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RESOURCE_DIAMOND_COST_1000000",
+    "NumberValue": 45000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MAX_RESOURCE_PURCHASE_SIZE",
+    "NumberValue": 1000000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ALLIANCE_SCORE_CONTRIBUTION_PERCENTAGE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 50
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 25
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 12
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 10
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 3
+  },
+  {
+    "Name": "STARTING_GOLD",
+    "NumberValue": 0,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "STARTING_DUST",
+    "NumberValue": 0,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ATTACK_FINISH_TIME_MS",
+    "NumberValue": 250,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BATTLE_PING_SAMPLE_SECONDS",
+    "NumberValue": 15,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EXTRA_BUFF_RADIUS",
+    "NumberValue": 2000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PVP_UNLOCKED_AT_LEVEL",
+    "NumberValue": 1,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "END_TIMER_ANIM_MS",
+    "NumberValue": 12000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RECORD_TOUCH_EVENTS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RECORD_TOUCH_COORDINATES",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CROWN_CHEST_COOLDOWN_HOURS",
+    "NumberValue": 24,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CROWN_CHEST_CROWN_COUNT",
+    "NumberValue": 10,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "REQUEST_SPELLS_COOLDOWN_MINUTES",
+    "NumberValue": 420,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EPIC_REQUEST_COUNT_ON_SUNDAY",
+    "NumberValue": 1,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "LEAVE_ALLIANCE_DONATION_COOLDOWN_MINUTES",
+    "NumberValue": 150,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ALLIANCE_UNLOCK_EXP_LEVEL",
+    "NumberValue": 1,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ALLIANCE_DONATION_UNLOCK_EXP_LEVEL",
+    "NumberValue": 3,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ALLIANCE_TRADE_UNLOCK_EXP_LEVEL",
+    "NumberValue": 8,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "TUTORIAL_ARENA_MATCH_COUNT",
+    "NumberValue": 7,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "TUTORIAL_UPGRADE_COUNT",
+    "NumberValue": 1,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BIG_LIMIT",
+    "NumberValue": 1000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SUPER_LIMIT",
+    "NumberValue": 50000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHARE_REPLAY_COOLDOWN_SECS",
+    "NumberValue": 10,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHARE_TV_REPLAY_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "TEAM_MAIL_COOLDOWN_SECS",
+    "NumberValue": 43200,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CHALLENGE_MATCHES_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DONATION_CAPACITY_LIMIT_COOLDOWN_HOURS",
+    "NumberValue": 24,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DEVICE_LINK_CODE_LENGTH",
+    "NumberValue": 12,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DEVICE_LINK_CODE_VALID_SECONDS",
+    "NumberValue": 120,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RESET_SPELL_USAGE_COUNTER_MATCHES",
+    "NumberValue": 10,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DISABLE_COMBAT_COMPONENT_ON_DEATH",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DEVICE_LINK_MAX_LEVEL_FOR_ACCOUNT_OVERRIDE",
+    "NumberValue": 5,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SORT_REWARDS_BY_RARITY",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SUPER_CHEST_CHANCE",
+    "NumberValue": 500,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ALLOW_AOE_ATTACKS_WITHOUT_TARGET",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "REFRESH_ARENA_IN_LOADING_FINISHED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MULTIPLE_DECKS_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BATTLE_LOG_SAVE_MINIMAL_DECK_DATA",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MAX_BATTLE_REWARDS_PER_DAY",
+    "NumberValue": 20,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SPECTATE_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ADD_CHARACTER_RANGE_TO_RADIUS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CHEERING_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ELDER_KICK_COOLDOWN",
+    "NumberValue": 1200,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "HEROES_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "HERO_UNLOCK_AVATAR_SCORE",
+    "NumberValue": 3800,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "JUMP_SEARCH_ENEMY",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CHEST_SPEED_UP_COST_PER_HOUR",
+    "NumberValue": 6,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SURVIVAL_CHEST_AVERAGE_STACK_SIZE",
+    "NumberValue": 20,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SURVIVAL_CHEST_MIN_DIFFERENT_CARDS",
+    "NumberValue": 3,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SURVIVAL_CHEST_MAX_DIFFERENT_CARDS",
+    "NumberValue": 10,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SURVIVAL_GIVES_CROWNS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SPECIAL_CHEST_STACK_EQUATION_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SPECIAL_CHEST_STACK_EQUATION_DIVIDER",
+    "NumberValue": 3,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SPECIAL_CHEST_STACK_EQUATION_MIN",
+    "NumberValue": 3,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SPECIAL_CHEST_STACK_EQUATION_MAX",
+    "NumberValue": 20,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_STAGGERED_RELEASE_OF_CARDS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "AUTO_RELEASE_STAGGERED_CARDS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "LOGIC_DEATH_SPAWN_IMMUNE_FIRST_TICK",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "LEGENDARY_CARD_SHOP_TROPHY_LIMIT",
+    "NumberValue": 3000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "LEGENDARY_CHEST_TROPHY_THRESHOLD",
+    "NumberValue": 2000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "LEGENDARY_CHEST_CHANCE",
+    "NumberValue": 500,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SUPER_CHEST_LEVEL_LIMIT",
+    "NumberValue": 300,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MIRROR_LEVEL_OFFSET",
+    "NumberValue": 1,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CLONE_LEVEL_OFFSET",
+    "NumberValue": 0,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MIRROR_CAP_TO_MAX_LEVEL",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "STARTER_PACKS_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SPECIAL_OFFER_CHESTS_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "STARTER_PACK_MAX_DELTA_FROM_CURRENT_ARENA",
+    "NumberValue": 2,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "STARTER_PACK_MAX_DELTA_FROM_MAX_ARENA",
+    "NumberValue": 3,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "STARTER_PACK_USE_DELTA_ARENA_LIMIT",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOP_NOTIFICATIONS_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "STARTER_PACK_CHANCE_FOR_LOWER_OFFER",
+    "NumberValue": 4,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "STAGGERED_SPELL_RELEASE_TIME_UTC_0",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "7:00",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EPIC_CHEST_TROPHY_THRESHOLD",
+    "NumberValue": 1000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EPIC_CHEST_CHANCE",
+    "NumberValue": 500,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "TOURNAMENT_ACHIEVEMENT_REFUND",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CARD_STAGGERING_EFFECTS_CHEST_PROBABILITIES",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "STAGGERED_SPELL_NOTIFICATIONS_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "FRIENDLY_BATTLE_UPGRADE_CARDS_TO_TOURNEY_RULES",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RUMBLE_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EVENT_NOTIFICATIONS_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BUFFER_TIME_FOR_EVENT_PURCHASES_IN_DAYS",
+    "NumberValue": 7,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOP_RERANDOMIZE_EXPIRED_STACK_OFFER",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SPECIAL_OFFERS_DELAY_BASED_ON_EVENTS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOP_REFRESH_WITH_BILLING_INFO",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "USE_STAGGERED_ARENAS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CLAN_CROWN_CHEST_SHOW_HOURS_BEFORE_START",
+    "NumberValue": 24,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CHEST_CATCHUP_CHANCE",
+    "NumberValue": 15,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CHEST_MAX_LEVEL_UNPRIORITIZE_CHANCE",
+    "NumberValue": 99,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CHEST_MAX_LEVEL_RERANDOMIZE_TIMES",
+    "NumberValue": 10,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "FLY_FROM_GROUND_DURATION",
+    "NumberValue": 800,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "FLY_TO_GROUND_DURATION",
+    "NumberValue": 250,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BLOCKING_ON_TRANSACTION_PENDING",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "GIVE_VICTORY_GOLD_FROM_TEAM_VS_TEAM",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_OPPONENT_LEFT_MATCH_TEXT",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_CO_MATE_LEFT_MATCH_TEXT",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "OPTIMIZE_AVATAR_COMMODITIES_IN_BATTLE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SEASON_STORE_SIZE",
+    "NumberValue": 24,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DRAFT_CHEST_COMBINE_NEW_SPELLS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "POTENTIAL_COMBINES_CHECK_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ADDITIONAL_DECK_SLOTS_UNLOCK_XP_LEVEL",
+    "NumberValue": 8,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SKINS_UNLOCK_XP_LEVEL",
+    "NumberValue": 3,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_KING_TOWERS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "QUEST_DISCARDS_PER_DAY",
+    "NumberValue": 1,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "QUEST_PENDING_PER_DAY",
+    "NumberValue": 1,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "COST_PER_EPIC_IN_EPIC_CHEST_WHEN_CHARGING_GEMS",
+    "NumberValue": 25,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ARENA_PACK_IS_STARTER_TROPHY_THRESHOLD",
+    "NumberValue": 500,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ARENA_PACK_STARTER_HIDE_ABOVE_TROPHY_THRESHOLD",
+    "NumberValue": 1500,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_CHAT_WITH_2V2_FRIENDS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_CHAT_WITH_2V2_CLANMATES",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_CHAT_WITH_2V2_RANDOM",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_REMATCH_WITH_2V2_RANDOM",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BOOST_VICTORY_EXTRA_GOLD",
+    "NumberValue": 300,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BOOST_CHEST_SPEED_UP_MULTIPLIER",
+    "NumberValue": 2,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CLASSIC_SURVIAL_EXP_LEVEL",
+    "NumberValue": 8,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EVENTS_EXP_UNLOCK",
+    "NumberValue": 18,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CHRONOS_PURCHASE_STATE_RESET_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CHRONOS_VERIFY_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CHRONOS_DEPENDENCY_VERIFY_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MAX_GOLD_BOOST_BATTLES_PER_DAY",
+    "NumberValue": 10,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "QUESTS_VERSION_NUMBER",
+    "NumberValue": 7,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "QUESTS_CYCLE_VERSION_NUMBER",
+    "NumberValue": 5,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "QUESTS_NUM_FORCED_DAILY_TUTORIAL_END",
+    "NumberValue": 1,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "COOP_WARNING_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOP_FORTUNE_TO_START_LEGENDARIES",
+    "NumberValue": 3000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "HERO_ABILITY_MENU",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "TOWER_POSITIONS_SWAPPING_CIRCLE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 8
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 8
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 28
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 8
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 18
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 4
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 8
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 18
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 28
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 18
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 18
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 22
+  },
+  {
+    "Name": "MATCHMAKING_DELAY",
+    "NumberValue": 0,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SEND_PLAYER_MESSAGE_COOLDOWN_SECONDS",
+    "NumberValue": 43200,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SEND_PLAYER_MESSAGE_MAX_COUNT",
+    "NumberValue": 50,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "NEGATIVE_GEM_BALANCE_FREE_STUFF_DISABLE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MAX_CHEST_QUEUE_LENGTH",
+    "NumberValue": 30,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CAN_GET_CARDS_FROM_CHEST_THAT_ARE_HIGHER_ARENA_IF_UNLOCKED_ALREADY",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "IF_OVER_X_PERCENT_CHANCE_JUST_GIVE_LEGENDARY_GUARENTEED",
+    "NumberValue": 75,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "LADDER_LEAGUES_OVERTIME_LENGTH",
+    "NumberValue": 180,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "LIMIT_SINGLE_SPELL_ONCE_PER_DAY",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SEASON_RESET_TROPHY_BASE",
+    "NumberValue": 0,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SEASON_RESET_TROPHY_MAX",
+    "NumberValue": 0,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SEASON_RESET_TROPHY_BONUS_PERCENTAGE",
+    "NumberValue": 0,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "TRADE_SPELLS_COOLDOWN_MINUTES",
+    "NumberValue": 150,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ACCEPT_TRADE_SPELL_COOLDOWN_MINUTES",
+    "NumberValue": 0,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CLAN_WAR_ADDS_CROWN_CHEST",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ALLOW_CLAN_WAR_2V2_AFTER_BATTLES_SPENT",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "NAME_CHANGE_GEM_COST",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 0
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 500
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 1000
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 1500
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 2000
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 2500
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 3000
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 3500
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 4000
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 4500
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 5000
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 5500
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 6000
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 6500
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 7000
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 7500
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 8000
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 8500
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 9000
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 9500
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 10000
+  },
+  {
+    "Name": "NAME_CHANGE_COOLDOWN_HOURS",
+    "NumberValue": 6,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "KING_PRESTIGE_LEVEL_CARD_COUNT",
+    "NumberValue": 8,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ALLOW_ARENA_TROPHY_CAPPING",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "USE_SUPPORT_HERO",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "NO_MIRROR_IN_BATTLE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "USE_CARD_BALANCE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BOARD_SUB_STATE_LEN_PREP_IDLE",
+    "NumberValue": 0,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BOARD_SUB_STATE_LEN_PREP_ENEMY_BOARD_IN",
+    "NumberValue": 1500,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BOARD_SUB_STATE_LEN_PREP_TIMER_APPEAR",
+    "NumberValue": 100,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BOARD_SUB_STATE_LEN_PREP_CARRIER_SHOP_IN",
+    "NumberValue": 0,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BOARD_SUB_STATE_LEN_READY_TO_BATTLE_ENEMY_DROP",
+    "NumberValue": 200,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BOARD_SUB_STATE_LEN_READY_TO_BATTLE_CARRIER_SHOP_OUT",
+    "NumberValue": 0,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BOARD_SUB_STATE_LEN_BATTLING_START",
+    "NumberValue": 500,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BOARD_SUB_STATE_LEN_BATTLING_PRE_FIGHT",
+    "NumberValue": 1000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BOARD_SUB_STATE_LEN_BATTLING_FIGHT",
+    "NumberValue": 28500,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BOARD_SUB_STATE_LEN_BATTLING_SUDDEN_DEATH",
+    "NumberValue": 100000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BOARD_SUB_STATE_LEN_RESULT_START",
+    "NumberValue": 1000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BOARD_SUB_STATE_LEN_RESULT_UNIT_VICTORY",
+    "NumberValue": 1000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BOARD_SUB_STATE_LEN_RESULT_HERO_DAMAGE",
+    "NumberValue": 1000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BOARD_SUB_STATE_LEN_RESULT_ROUND_RANK",
+    "NumberValue": 1500,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BOARD_SUB_STATE_LEN_RESULT_BRIDGE_OUT",
+    "NumberValue": 2000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BOARD_SUB_STATE_LEN_RESULT_ENEMY_BOARD_OUT",
+    "NumberValue": 0,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_LOCK_PICKLIST",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "IS_USING_FLOATING_DAMAGE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "FLOATING_DAMAGE_RANGE_MIN",
+    "NumberValue": 100,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "FLOATING_DAMAGE_RANGE_MAX",
+    "NumberValue": 100,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "LEVEL_TO_ACTIVIATE_MANUAL_ABILITY",
+    "NumberValue": 0,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "REROLL_NO_DUPLICATE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOW_ENEMY_UNIT_IN_PREP_STAGE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "NUM_DEFAULT_UNLOCKED_ABILITIES",
+    "NumberValue": 0,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_TUTORIAL",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "USE_SEPARATE_CHESS_POOL",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "USE_CUSTOM_CHESS_DECK",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CUSTOM_CHESS_DECK_SIZE_MIN",
+    "NumberValue": 5,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CUSTOM_CHESS_DECK_SIZE_MAX",
+    "NumberValue": 5,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "NEW_MODE_CHECK_DEATH_ROUND",
+    "NumberValue": 3,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "NEW_MODE_SUDDEN_DEATH_DUE_TO_LOSS",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BOARD_MAP_SHOW_CONNECT_TILES",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BOARD_MAP_BLOCKER_ENABLE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BOARD_MAP_BLOCKER_X_Y",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 0
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 4
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 4
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 4
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 0
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 3
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 4
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 3
+  },
+  {
+    "Name": "ROLL_USE_HEALTH",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "AUTO_UNLOCK_CONTENT_WHEN_DO_NOT_NEED_GOLD",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BEGIN_FIGHT_CHARA_TURN_DELAY_IN_MILLISEC",
+    "NumberValue": 500,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BEGIN_FIGHT_CHARA_TURN_DURATION_IN_MILLISEC",
+    "NumberValue": 500,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "REDEPLOY_JUMP_SPEED",
+    "NumberValue": 1500,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "REDEPLOY_JUMP_HEIGHT",
+    "NumberValue": 7500,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SUDDEN_DEATH_BUFF",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "SuddenDeathDamage",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BATTLE_FRENZY_BUFF",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "BattleFrenzyBuff",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SCID_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SCID_FRIENDS_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "KNOCKOUT_STATE_DURATION",
+    "NumberValue": 3000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "KNOCKOUT_FREEZE_MOVE_DURATION",
+    "NumberValue": 300,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "KNOCKOUT_MOVE_LENGTH_COEF",
+    "NumberValue": 100,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "KNOCKOUT_MOVE_HEIGHT_COEF",
+    "NumberValue": 10,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ALLOW_DUPLICATE_OPPONENT_IN_TOURNAMENT_MODE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CHESS_DEPLOY_ZONE_ROWS",
+    "NumberValue": 4,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "WINSTREAK_BONUS_REQUIREMENT",
+    "NumberValue": 999,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DEPLOY_DROP_HEIGHT",
+    "NumberValue": 1200,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DEPLOY_DROP_GRAVITY",
+    "NumberValue": -20,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "TUTORIAL_STARTS_WITH_NPC_TAG",
+    "NumberValue": 1,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SELLING_EFFECT",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "selling_effect",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DECK_BUILDER_MIN_ELIXIR_WARNING_REQ",
+    "NumberValue": 30,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CONTENT_CREATOR_BOOST_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": false,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CONTENT_CREATOR_EXPIRATION_TIME_DAYS",
+    "NumberValue": 7,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "FORCE_SKIP_TUTORIAL_LEVEL",
+    "NumberValue": 4,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "REQUIRE_ENTER_AGE",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PRIVATE_LOBBY_RUMBLE_MIN_PLAYER_COUNT",
+    "NumberValue": 2,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PRIVATE_LOBBY_PLAYER_LEVEL_LIMIT",
+    "NumberValue": 1,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DAILY_GOLD_GAIN_LIMIT_FROM_MATCH",
+    "NumberValue": 1000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SECONDARY_KNOCKBACK_BUFF",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "SecondaryKnockback",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RAID_BOSS_COOLDOWN_SECONDS",
+    "NumberValue": 86400,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RAID_BOSS_MAX_WAITING_SESSION_COUNT",
+    "NumberValue": 20,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DEFAULT_RAID_BOSS_INDEX",
+    "NumberValue": 2,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ENABLE_CLAN_FRIENDLY_MATCH",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SCID_CONNECTION_SKIN_LEVEL",
+    "NumberValue": 1,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "LOGIN_CALENDAR_UNLOCK_LEVEL",
+    "NumberValue": 3,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "READY_BUTTON_WAIT_TIME",
+    "NumberValue": 0,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PVE_GUIDANCE_START",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "pve_guidance_start",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PVE_GUIDANCE_END",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "pve_guidance_end",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PVP_UNLOCKED_AT_PVE_LEVEL",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "PVE_Level_5",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SUPPORT_HERO_EXTRA_ABILITY_COUNT",
+    "NumberValue": 2,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SUPPORT_HERO_UNLOCK_EXTRA_ABILITY_LEVEL_INDEX",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 2
+  },
+  {
+    "Name": null,
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": 3
+  },
+  {
+    "Name": "NEWBIE_TUTORIAL_START",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "NewbieTutorial_Start",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "NEWBIE_TUTORIAL_END",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "NewbieTutorial_End",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DEFAULT_STARTING_CHOICE",
+    "NumberValue": 23000000,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BUILDING_TUTORIAL_START",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "BuildingTutorial_Home_Start",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "BUILDING_TUTORIAL_END",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "BuildingTutorial_Home_End",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "NEWBIE_TUTORIAL_FINISHED_AT_LEVEL",
+    "NumberValue": 3,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOP_REGULAR_ROTATION_PERIOD",
+    "NumberValue": 86400,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "ACTIVITY_UNLOCKED_AT_LEVEL",
+    "NumberValue": 1,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "FIRST_TUTORIAL_START",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "FirstTutorial_Home_Start",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "FIRST_TUTORIAL_END",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "FirstTutorial_Home_End",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "TILE_TUTORIAL_START",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "TileTutorial_Home_Start",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "TILE_TUTORIAL_END",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "TileTutorial_Home_End",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "DMG_TXT_VISIBLE_THRESHOLD",
+    "NumberValue": 2,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RAIDBOSS_UNLOCK_EXP_LEVEL",
+    "NumberValue": 35,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "PVE_UNLOCK_EXP_LEVEL",
+    "NumberValue": 10,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "INITIAL_USL_POOL",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "Pool_1",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "GALLERY_UNLOCK_SCORE",
+    "NumberValue": 150,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CLAN_UNLOCK_SCORE",
+    "NumberValue": 120,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "SHOP_UNLOCK_SCORE",
+    "NumberValue": 50,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "GACHA_UNLOCK_SCORE",
+    "NumberValue": 90,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "CHALLENGE_UNLOCK_SCORE",
+    "NumberValue": 10,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MINIPASS_UNLOCK_SCORE",
+    "NumberValue": 30,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EVENT_UNLOCK_SCORE",
+    "NumberValue": 1800,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EVENT_UNLOCK_HERO_NUM",
+    "NumberValue": 2,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "EVENT_UNLOCK_MINI_NUM",
+    "NumberValue": 12,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RUMBLE_UNLOCK_HERO_NUM",
+    "NumberValue": 2,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RUMBLE_UNLOCK_MINI_NUM",
+    "NumberValue": 10,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "LOGIN_CALENDAR_UNLOCK_SCORE",
+    "NumberValue": 20,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "GALLERY_GOLD_PROD_PERIOD_SECONDS",
+    "NumberValue": 21600,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "GALLERY_CHEST_PROD_PERIOD_SECONDS",
+    "NumberValue": 21600,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "META_TUTORIAL_START",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "MetaTutorial_Start",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "META_TUTORIAL_END",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "MetaTutorial_End",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "GALLERY_TUTORIAL_START",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "GalleryTutorial_Start",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "GALLERY_TUTORIAL_END",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "GalleryTutorial_End",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "GALLERY_TUTORIAL_START_2",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "GalleryTutorial_Start_2",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MINIPASS_TUTORIAL_START",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "MinipassTutorial_Start",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "MINIPASS_TUTORIAL_END",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "MinipassTutorial_End",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "GACHA_TUTORIAL_START",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "GachaTutorial_Start",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "GACHA_TUTORIAL_END",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "GachaTutorial_End",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RUMBLE_TUTORIAL_START",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "RumbleTutorial_Start",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "RUMBLE_TUTORIAL_END",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": null,
+    "TextValue": "RumbleTutorial_End",
+    "StringArray": null,
+    "NumberArray": null
+  },
+  {
+    "Name": "FEATURE1_ENABLED",
+    "NumberValue": null,
+    "FloatValue": null,
+    "BooleanValue": true,
+    "TextValue": null,
+    "StringArray": null,
+    "NumberArray": null
+  }
+]

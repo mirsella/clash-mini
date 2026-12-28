@@ -1,0 +1,56 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","ParticleEmitter":"fx/particles/em_decoy_skill_smoke | 21fb952f-8ded-b318-8d5a-8451f8ce742f","Offset":{},"ComponentScale":0.6},
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/cylinderglb | ec79f249-56f9-35d1-1628-f9032ae92ab4",
+			"FaceClip":"sc/effects/decoy_def_src_smoke_01 | 49e9c85e-88a5-4aac-bdb0-f8bdd8fe2792",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{},
+			"HideShadow":true,
+			"Offset":{"z":0.6},
+			"ComponentScale":0.11,
+			"ForcedLength":0.8
+		},
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/cylinderglb | ec79f249-56f9-35d1-1628-f9032ae92ab4",
+			"FaceClip":"sc/effects/decoy_def_src_smoke_02 | 49e9c85e-7f22-4286-b0e4-965a17c17ec4",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{},
+			"HideShadow":true,
+			"Offset":{"z":1},
+			"ComponentScale":0.12,
+			"MoveType":1,
+			"StartTime":0.1,
+			"ForcedLength":0.8
+		},
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/cylinderglb | ec79f249-56f9-35d1-1628-f9032ae92ab4",
+			"FaceClip":"sc/effects/decoy_def_src_smoke_03 | 49e9c85e-4412-4e3c-a480-5f0b9ed5e301",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{},
+			"HideShadow":true,
+			"Offset":{"z":0.7},
+			"ComponentScale":0.14,
+			"StartTime":0.3,
+			"ForcedLength":0.8
+		},
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/cylinderglb | ec79f249-56f9-35d1-1628-f9032ae92ab4",
+			"FaceClip":"sc/effects/decoy_def_src_smoke_01 | 49e9c85e-88a5-4aac-bdb0-f8bdd8fe2792",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{},
+			"HideShadow":true,
+			"Offset":{"z":1.3},
+			"ComponentScale":0.2,
+			"MoveType":1,
+			"StartTime":0.4,
+			"ForcedLength":0.8
+		},
+		{"Type":"sound","Sound":"soundbanks/minis_decoyadept/sfx_mini_decoyadept_dummy_born_catch | 0e32651a-c293-30c5-82b9-ac55865ee28b"},
+		{"Type":"sound","Sound":"soundbanks/minis_decoyadept/sfx_mini_decoyadept_born_wind | 0e32651a-5e9c-6d57-fefb-26bc064298d4"}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":100,
+		"lifetime":0.3,
+		"lifetimeJitter":0.1,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[{"__class":"SpawnRate","infinite":true,"duration":0.1,"spawnRate":20},{"__class":"Deceleration"},{"__class":"SpawnLocation","spawnShape":1,"spawnMaxSize":0.15}]
+	},
+	"render":{
+		"globalScale":0.02,
+		"scale":[1,-0.018229157,1,0.5026042,0.12,0.01],
+		"scaleJitter":0.1,
+		"color":[[1,1,1],[0.7,1,1]],
+		"alpha":1,
+		"angleJitter":360,
+		"orientToDirection":true,
+		"alphaFadeout":0.05,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/snow_polish01 | 49e9c85e-1cfb-47ee-83a3-0c69e3516aab","sc/effects/snow_polish02 | 49e9c85e-b7f4-4722-bc2e-6b70e92da07c"]
+}

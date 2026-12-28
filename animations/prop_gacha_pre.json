@@ -1,0 +1,36 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"T1_pre",
+			"Animation":"sc3d/prop_gacha_t1_pre | ec79f249-41bb-6780-812a-cfb058a2f75c",
+			"StartFrame":48,
+			"EndFrame":108,
+			"Events":[
+				{"Event":"Marker","Name":"drop_frame","Frame":88},
+				{"Event":"Effect","Effect":"fx/effects/gacha_lighting_t1_pre | 9047f5ea-dc52-23e7-1c54-186845d55753","Frame":80},
+				{"Event":"Effect","Effect":"fx/effects/gacha_gathering_t1_pre_size | 9047f5ea-c14a-339d-81cc-4a93443d6141","Frame":50},
+				{"Event":"Audio","Sound":"soundbanks/ui/ui_gachamachine_start | 0e32651a-cc20-be12-ac4c-1d30640d67d8"}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"T2_pre",
+			"Animation":"sc3d/prop_gacha_t2_pre | ec79f249-18f6-3a42-780c-cde188606ce6",
+			"StartFrame":48,
+			"EndFrame":138,
+			"Events":[
+				{"Event":"Marker","Name":"drop_frame","Frame":108},
+				{"Event":"Effect","Effect":"fx/effects/gacha_lighting_t2_pre | 9047f5ea-6559-e584-85d7-6e0d8401b32f","Frame":100},
+				{"Event":"Effect","Effect":"fx/effects/gacha_gathering_t2_pre_size | 9047f5ea-aefe-a4b5-6e9e-dba29dd83845","Frame":50},
+				{"Event":"Audio","Sound":"soundbanks/ui/ui_gachamachine_start | 0e32651a-cc20-be12-ac4c-1d30640d67d8"}
+			]
+		},
+		{"Type":"AnimClip","Name":"Drop_gachamachine","Animation":"sc3d/prop_gacha_t1_pre | ec79f249-41bb-6780-812a-cfb058a2f75c","EndFrame":29,"Events":[{"Event":"Audio","Sound":"soundbanks/ui/ui_gachamachine_drop | 0e32651a-5dfc-3425-3d2f-f855b891f5dd"}]},
+		{"Type":"AnimClip","Name":"Drop_gachamachine_static","Loop":true,"Animation":"sc3d/prop_gacha_t1_pre | ec79f249-41bb-6780-812a-cfb058a2f75c","StartFrame":29,"EndFrame":29},
+		{"Type":"AnimClip","Name":"Shake_gachamachine_static","Loop":true,"Animation":"sc3d/prop_gacha_t1_pre | ec79f249-41bb-6780-812a-cfb058a2f75c","StartFrame":193,"EndFrame":193},
+		{"Type":"AnimClip","Name":"Key_unlock","Animation":"sc3d/prop_gacha_t1_pre | ec79f249-41bb-6780-812a-cfb058a2f75c","StartFrame":30,"EndFrame":48,"Events":[{"Event":"Audio","Sound":"soundbanks/ui/ui_gachamachine_active | 0e32651a-fade-21fc-ba27-b4d68ed53072"}]},
+		{"Type":"AnimClip","Name":"Key_unlock_static","Loop":true,"Animation":"sc3d/prop_gacha_t1_pre | ec79f249-41bb-6780-812a-cfb058a2f75c","StartFrame":48,"EndFrame":48}
+	],
+	"DefaultState":"Drop_gachamachine"
+}

@@ -1,0 +1,72 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_royalchampion_b2_skill_trail | 21fb952f-37b7-f31e-37dc-8e68f146aecb","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{"Type":"sub_effect","SubEffect":"fx/effects/royalchampion_b2_skill_particle | 9047f5ea-a7d4-a273-47c3-3e5515973b0a","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/Arcade_Skill_Front | 49e9c85e-4b02-42c0-825b-e743b1cd84c4",
+			"TimeScale":2,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.73,
+			"StartTime":0.05,
+			"Loop":true
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"BlendMode":1,
+			"Layer":4,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/Arcade_Skill_Pixel | 49e9c85e-7355-42db-8445-a8c478802d08",
+			"TimeScale":2,
+			"Alpha":0.25,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.95,
+			"StartTime":0.05,
+			"Loop":true
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_royalchampion_b2_skill_trail_twinkle | 21fb952f-9885-acc8-38c8-6b6d1510375d","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/Arcade_Skill_Head | 49e9c85e-ebba-4659-85a8-44f0977bbb81",
+			"TimeScale":1.2,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.5,
+			"StartTime":0.05,
+			"Loop":true
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":3,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/Arcade_Skill_Backglow | 49e9c85e-fc08-4e42-90fa-0d027d9da13f",
+			"TimeScale":1,
+			"Alpha":0.4,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.7,
+			"StartTime":0.05,
+			"Loop":true
+		}
+	]
+}

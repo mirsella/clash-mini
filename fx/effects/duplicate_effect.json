@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"sound","Sound":"soundbanks/ui_bat/ui_bat_prop_mirror | 0e32651a-1da8-453d-bd16-2b30ca9702b4","ForcedLength":2},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_tile_clone_particles | 21fb952f-4131-7afe-61cb-4be14529b69d","FollowPosition":true,"FollowBone":"Hip","Offset":{},"ComponentScale":1}
+	]
+}

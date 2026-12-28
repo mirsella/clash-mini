@@ -1,0 +1,31 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"ParticleEmitter":"fx/particles/em_hogrider_001_atk_trail | 21fb952f-4be1-2f0b-0bdb-15f9ab81f44d",
+			"FollowPosition":true,
+			"FollowScale":true,
+			"FollowBone":"Weapon_02",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_hogrider_001_particle_atk_impact | 21fb952f-2076-f6ad-20bf-b204d8bb5a4f","FollowPosition":true,"FollowBone":"Weapon_02","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/pinkfury_spd_impact01 | 21fb952f-2e2f-a05c-2ed6-04466084e293","FollowPosition":true,"FollowBone":"Weapon_02","Offset":{},"ComponentScale":1},
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/slash_vertical_me | ec79f249-1430-3034-146c-09c8a7a8aab6",
+			"FaceClip":"sc/effects/hogrider_slash | 49e9c85e-5449-4ad1-917c-def7d9bc836a",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{},
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Weapon_02",
+			"Offset":{},
+			"ComponentScale":1,
+			"StartTime":0.45,
+			"ForcedLength":0.8
+		}
+	]
+}

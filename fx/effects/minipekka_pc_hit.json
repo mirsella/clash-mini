@@ -1,0 +1,13 @@
+{
+	"Components":[
+		{
+			"Type":"color_filter",
+			"Additive":{"r":1,"g":0.19607843,"a":1},
+			"Multiplicative":{"r":1,"g":1,"b":1,"a":1},
+			"FadeOutTime":0.2,
+			"ForcedLength":0.1,
+			"Loop":true
+		},
+		{"Type":"sound","Sound":"soundbanks/minis_minipeakka_pc/sfx_mini_skin_pc_atk_hit | 0e32651a-d1f7-4ed1-914a-3af7eaa0f3e4","ForcedLength":0.1,"Loop":true}
+	]
+}

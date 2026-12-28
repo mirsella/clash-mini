@@ -1,0 +1,29 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_skeletonguard_skin_bootybarry_rig","uuid":"ec79f249-e50e-61cd-e573-56e158c043b6"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_skeletonguard_skin_bootybarry_rig_lod1","uuid":"ec79f249-66b9-f9d3-8652-8610a4d6f550"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_skeletonguard_skin_bootybarry_rig_lod2","uuid":"ec79f249-2796-a97b-2770-dfeb92d0a9cd"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_skeletonguard_skin_bootybarry","uuid":"defe63bc-0014-4480-800e-3e515bc8c955"}
+				}
+			],
+			"children":[
+				{
+					"name":"skylight",
+					"pos":{},
+					"rot":{"x":-25.79,"y":68.34,"z":9.73},
+					"scl":{"x":1,"y":1,"z":1}
+				}
+			]
+		}
+	}
+}

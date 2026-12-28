@@ -1,0 +1,15 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/hunter_rope_grab | 49e9c85e-64f4-42e9-abfa-ff8e7411f234",
+			"TimeScale":1,
+			"Alpha":1,
+			"FlashWidth":120,
+			"Offset":{},
+			"ComponentScale":1
+		}
+	]
+}

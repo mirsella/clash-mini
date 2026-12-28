@@ -1,0 +1,21 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_chompy_rig","uuid":"ec79f249-9e93-61ec-3ec7-ac58df4ec369"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_chompy_rig_lod1","uuid":"ec79f249-87e9-ef54-276f-d726d9ce50e9"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_chompy_rig_lod2","uuid":"ec79f249-1aeb-ef55-da70-d726d9cf50e9"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_chompy","uuid":"defe63bc-2c25-75b5-ec90-ab9703392d21"}
+				}
+			]
+		}
+	}
+}

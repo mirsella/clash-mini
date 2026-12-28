@@ -1,0 +1,29 @@
+{
+	"root":{
+		"type":4,
+		"code_class":"BattleDeckUnit",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"children":[
+					{
+						"name":"container",
+						"type":1,
+						"children":[
+							{"name":"unit_icon","type":1,"children":[{"name":"icon_placeholder","type":1}]},
+							{
+								"name":"tags",
+								"type":1,
+								"children":[{"name":"tag_1","type":1},{"name":"tag_2","type":1},{"name":"tag_3","type":1}]
+							},
+							{"name":"cost","type":1,"children":[{"name":"txt","type":2}]},
+							{"name":"unit_name","type":1,"children":[{"name":"txt","type":2}]},
+							{"name":"arrow_upgrade","type":1}
+						]
+					}
+				]
+			}
+		]
+	}
+}

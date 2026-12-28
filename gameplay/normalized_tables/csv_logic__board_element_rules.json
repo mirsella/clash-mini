@@ -1,0 +1,42 @@
+[
+  {
+    "Name": "Arena1Rule1",
+    "VisibleTurn": 1,
+    "StartTurn": 1,
+    "EndTurn": null,
+    "RandomBoardElementPerGame": true,
+    "SameElementForAllTiles": false,
+    "SamePositionForBoth": true,
+    "SamePositionForAllRounds": true
+  },
+  {
+    "Name": "NoElementRule",
+    "VisibleTurn": null,
+    "StartTurn": null,
+    "EndTurn": null,
+    "RandomBoardElementPerGame": false,
+    "SameElementForAllTiles": false,
+    "SamePositionForBoth": true,
+    "SamePositionForAllRounds": false
+  },
+  {
+    "Name": "MultiTileRule",
+    "VisibleTurn": 1,
+    "StartTurn": 1,
+    "EndTurn": null,
+    "RandomBoardElementPerGame": true,
+    "SameElementForAllTiles": true,
+    "SamePositionForBoth": true,
+    "SamePositionForAllRounds": true
+  },
+  {
+    "Name": null,
+    "VisibleTurn": 3,
+    "StartTurn": 3,
+    "EndTurn": null,
+    "RandomBoardElementPerGame": null,
+    "SameElementForAllTiles": null,
+    "SamePositionForBoth": null,
+    "SamePositionForAllRounds": null
+  }
+]

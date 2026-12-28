@@ -1,0 +1,21 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_barbarian_skin_barbarihen_rig","uuid":"ec79f249-1d7f-4bbd-bdbd-f0d8c4618e6f"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_barbarian_skin_barbarihen_rig_lod1","uuid":"ec79f249-fef3-2dc4-9e0b-42c30558dc4a"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_barbarian_skin_barbarihen_rig_lod2","uuid":"ec79f249-6bf2-2dc3-eb09-42c30557dc4a"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_barbarian_skin_barbarihen","uuid":"defe63bc-9706-4337-b7df-236ec9373927"}
+				}
+			]
+		}
+	}
+}

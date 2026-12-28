@@ -1,0 +1,7 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/fishslap_hit | 21fb952f-470f-6287-87a2-781fe8d95cdf","FollowPosition":true,"FollowAngle":true,"Offset":{},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/bat_hit/bat_hit_waterslash | 0e32651a-239c-4ac3-838e-1d43278325cb"},
+		{"Type":"sub_effect","SubEffect":"fx/effects/hit_colorfilter | 9047f5ea-5826-6a18-98ac-c87403c73561","Offset":{},"ComponentScale":1}
+	]
+}

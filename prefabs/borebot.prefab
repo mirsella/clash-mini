@@ -1,0 +1,21 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_miner_skin_borebot_rig","uuid":"ec79f249-7335-4c13-9384-939fefc10cdf"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_miner_skin_borebot_rig","uuid":"ec79f249-7335-4c13-9384-939fefc10cdf"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_miner_skin_borebot_rig","uuid":"ec79f249-7335-4c13-9384-939fefc10cdf"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_miner_skin_borebot","uuid":"defe63bc-f539-41de-b9a4-1ae6b2b968e6"}
+				}
+			]
+		}
+	}
+}

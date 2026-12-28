@@ -1,0 +1,25 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":20,
+		"lifetime":1.5,
+		"lifetimeJitter":0.5,
+		"mass":1,
+		"spawnPointOffset":{},
+		"gravity":[0,0,-1],
+		"components":[{"__class":"SpawnRate","infinite":true,"spawnRate":10},{"__class":"SpawnLocation","spawnShape":1,"spawnMaxSize":6}]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":0.02,
+		"scaleJitter":0.015,
+		"color":[1,1,1],
+		"alpha":[0.12239584,0.5598959,0.3697917,0.9635417,0,1],
+		"loopMovieClip":true,
+		"alphaFadeout":0.2,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/snow_01_anim | 49e9c85e-44d4-41e0-a53a-41fa7f798ede",""]
+}

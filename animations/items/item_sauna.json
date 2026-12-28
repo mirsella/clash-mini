@@ -1,0 +1,62 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"Idle",
+			"Loop":true,
+			"StateTags":["Default"],
+			"Animation":"sc3d/item_sauna_idle | ec79f249-f24e-4a12-92fa-747796e7e917",
+			"StartFrame":0,
+			"EndFrame":80,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/gizmo_sauna_ambienteffect | 9047f5ea-166e-6896-966c-afac23881be3","NotLooped":true}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/item_sauna_attack | ec79f249-5099-4750-908a-8ed5d2672f67",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":240},
+				{"Event":"Effect","Effect":"fx/effects/cloud_effect_big | 9047f5ea-9348-6bb3-b343-d967812cf383","Frame":36},
+				{"Event":"Effect","Effect":"fx/effects/gizmo_sauna_02 | 9047f5ea-efce-616f-af8e-25504077edf6","Frame":110},
+				{"Event":"Effect","Effect":"fx/effects/giz_sauna_skill | 9047f5ea-3e81-623e-be52-7347bc865179","Frame":35}
+			]
+		},
+		{"Type":"AnimClip","Name":"Drop_holding","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/item_sauna_drop | ec79f249-7d55-4f7d-bdcf-283eb56d8579","StartFrame":0,"EndFrame":0},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/item_sauna_drop | ec79f249-7d55-4f7d-bdcf-283eb56d8579","StartFrame":1,"EndFrame":6},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/item_sauna_drop | ec79f249-7d55-4f7d-bdcf-283eb56d8579",
+			"StartFrame":7,
+			"EndFrame":20,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/giz_sauna_drop | 9047f5ea-94c6-6cb4-b4d9-4b2c823c89ba"}]
+		},
+		{"Type":"AnimClip","Name":"DeployedIdle","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/item_sauna_drop | ec79f249-7d55-4f7d-bdcf-283eb56d8579","StartFrame":20,"EndFrame":20},
+		{
+			"Type":"AnimClip",
+			"Name":"Deploy_lock",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/item_sauna_drop | ec79f249-7d55-4f7d-bdcf-283eb56d8579",
+			"StartFrame":25,
+			"EndFrame":55,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/building_lock_effect | 9047f5ea-df79-643f-bf56-aa3440156c00","Frame":2}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Deactivate_start",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/item_sauna_deactivate | ec79f249-b213-43d2-92fc-537bb6dbf978",
+			"StartFrame":0,
+			"EndFrame":14,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/giz_sauna_off | 9047f5ea-4276-6a22-a258-318a34757a8d"}]
+		},
+		{"Type":"AnimClip","Name":"Deactivate_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/item_sauna_deactivate | ec79f249-b213-43d2-92fc-537bb6dbf978","StartFrame":14,"EndFrame":14},
+		{"Type":"Sequence","Name":"Deactivate","StateTags":["Combat"],"SubStates":["Deactivate_start","Deactivate_loop"]},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{"Type":"AnimClip","Name":"Activate","StateTags":["Combat"],"Animation":"sc3d/item_sauna_activate | ec79f249-c911-4b49-89b2-29e0bbf84372","Events":[{"Event":"Effect","Effect":"fx/effects/giz_sauna_on | 9047f5ea-282e-67c8-882f-ad0ce5063e2d","Frame":50}]}
+	],
+	"DefaultState":"Idle"
+}

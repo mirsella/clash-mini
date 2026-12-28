@@ -1,0 +1,7 @@
+{
+	"root":{
+		"type":1,
+		"resource_mc":"sc/ui_gallery/skin_set_skin_grp | 49e9c85e-78e7-4adc-a6b1-9486ffab6a9d",
+		"children":[{"name":"unit_image_placeholder","type":1},{"name":"lock","type":1},{"name":"dot","base":"ui/common/generic_red_dot | 69679a2e-b95d-39f0-596d-1555cfcbb644","type":3}]
+	}
+}

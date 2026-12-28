@@ -1,0 +1,18 @@
+{
+	"Components":[
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/slash_vertical_me | ec79f249-1430-3034-146c-09c8a7a8aab6",
+			"FaceClip":"sc/effects/sword_trail_test | 49e9c85e-d1eb-4e99-9002-d1d0b5dd9c25",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{},
+			"HideShadow":true,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Weapon2_R",
+			"Offset":{"z":0.6},
+			"ComponentScale":1.5,
+			"ForcedLength":0.4
+		}
+	]
+}

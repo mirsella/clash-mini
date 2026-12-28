@@ -1,0 +1,115 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle_alt_00","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_daggerthrower_idle_alt_00 | ec79f249-f4c5-2d97-3439-ecc7f14659be"},
+		{"Type":"AnimClip","Name":"Idle_alt_01","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_daggerthrower_idle_alt_01 | ec79f249-87c7-2d98-e73a-ecc7f14759be"},
+		{"Type":"AnimClip","Name":"Idle_alt_02","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_daggerthrower_idle_alt_02 | ec79f249-1ac9-2d99-9a3c-ecc7f14859be"},
+		{"Type":"AnimClip","Name":"Idle_alt_03","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_daggerthrower_idle_alt_03 | ec79f249-adca-2d9a-4d3e-ecc7f14959be"},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_daggerthrower_attack | ec79f249-0962-3a39-c900-0c70ecf57af9",
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":25},{"Event":"Audio","Sound":"soundbanks/minis_darggerthrower/sfx_mini_daggerthrower_atk_cast | 0e32651a-55bd-71fb-d588-413d3ada83cc"},{"Event":"Audio","Sound":"soundbanks/minis_darggerthrower/sfx_mini_daggerthrower_atk_whoosh | 0e32651a-9c46-3e2d-1c93-efb53f8d9cb7","Frame":20}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SecondarySkill",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_daggerthrower_skill | ec79f249-0ae1-67a2-6a2b-bb5452b8fc70",
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":24.5},{"Event":"Audio","Sound":"soundbanks/minis_darggerthrower/sfx_mini_daggerthrower_skill_cast | 0e32651a-9070-7d83-70d2-38e99a229b33"},{"Event":"Audio","Sound":"soundbanks/minis_darggerthrower/sfx_mini_daggerthrower_skill_whoosh | 0e32651a-15b4-a771-f594-b576adf8efbb","Frame":20}]
+		},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_daggerthrower_dizzy | ec79f249-8d00-3055-cdc3-87571b4e084d"},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_daggerthrower_dizzy | ec79f249-8d00-3055-cdc3-87571b4e084d","StartFrame":16,"EndFrame":16},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_daggerthrower_knockout | ec79f249-3584-adaa-f5a5-e4ff268139b8","EndFrame":7},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_daggerthrower_knockout | ec79f249-3584-adaa-f5a5-e4ff268139b8","EndFrame":7},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_daggerthrower_knockout | ec79f249-3584-adaa-f5a5-e4ff268139b8","EndFrame":7},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_daggerthrower_drop | ec79f249-d82e-f517-5804-51d00facec3d","StartFrame":0,"EndFrame":0},
+		{"Type":"AnimClip","Name":"Drop_landing","StateTags":["Combat"],"Animation":"sc3d/chr_daggerthrower_drop | ec79f249-d82e-f517-5804-51d00facec3d","Events":[{"Event":"Audio","Sound":"soundbanks/minis_darggerthrower/sfx_mini_daggerthrower_move | 0e32651a-50f1-f883-d0f9-a24aae7e7c7f"}]},
+		{"Type":"AnimClip","Name":"OpenChest","StateTags":["Chest"],"Animation":"sc3d/chr_daggerthrower_openchest | ec79f249-0eec-f8b6-6e52-6768181559d8"},
+		{"Type":"AnimClip","Name":"JumpMove_jump_start","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_daggerthrower_jump | ec79f249-a96a-258a-c96b-ce773ff3a8d1","StartFrame":0,"EndFrame":1},
+		{"Type":"AnimClip","Name":"JumpMove_jump_in_air","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_daggerthrower_jump | ec79f249-a96a-258a-c96b-ce773ff3a8d1","StartFrame":2,"EndFrame":14},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove_jump_landing",
+			"Controller":"JumpMoveSeq",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_daggerthrower_jump | ec79f249-a96a-258a-c96b-ce773ff3a8d1",
+			"StartFrame":14,
+			"EndFrame":15,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/minis_darggerthrower/sfx_mini_daggerthrower_move | 0e32651a-50f1-f883-d0f9-a24aae7e7c7f"}]
+		},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_start","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_daggerthrower_jump | ec79f249-a96a-258a-c96b-ce773ff3a8d1","StartFrame":15,"EndFrame":16},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_in_air","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_daggerthrower_jump | ec79f249-a96a-258a-c96b-ce773ff3a8d1","StartFrame":17,"EndFrame":29},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2_jump_landing",
+			"Controller":"JumpMoveSeq",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_daggerthrower_jump | ec79f249-a96a-258a-c96b-ce773ff3a8d1",
+			"StartFrame":29,
+			"EndFrame":30,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/minis_darggerthrower/sfx_mini_daggerthrower_move | 0e32651a-50f1-f883-d0f9-a24aae7e7c7f"}]
+		},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_start","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_daggerthrower_jump | ec79f249-a96a-258a-c96b-ce773ff3a8d1","StartFrame":0,"EndFrame":1},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_in_air","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_daggerthrower_jump | ec79f249-a96a-258a-c96b-ce773ff3a8d1","StartFrame":2,"EndFrame":14},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnLeft_jump_landing",
+			"Controller":"JumpMoveSeq",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_daggerthrower_jump | ec79f249-a96a-258a-c96b-ce773ff3a8d1",
+			"StartFrame":14,
+			"EndFrame":15,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/minis_darggerthrower/sfx_mini_daggerthrower_move | 0e32651a-50f1-f883-d0f9-a24aae7e7c7f"}]
+		},
+		{"Type":"AnimClip","Name":"TurnRight_jump_start","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_daggerthrower_jump | ec79f249-a96a-258a-c96b-ce773ff3a8d1","StartFrame":15,"EndFrame":16},
+		{"Type":"AnimClip","Name":"TurnRight_jump_in_air","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_daggerthrower_jump | ec79f249-a96a-258a-c96b-ce773ff3a8d1","StartFrame":17,"EndFrame":29},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnRight_jump_landing",
+			"Controller":"JumpMoveSeq",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_daggerthrower_jump | ec79f249-a96a-258a-c96b-ce773ff3a8d1",
+			"StartFrame":29,
+			"EndFrame":30,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/minis_darggerthrower/sfx_mini_daggerthrower_move | 0e32651a-50f1-f883-d0f9-a24aae7e7c7f"}]
+		},
+		{"Type":"AnimClip","Name":"Victory_in","StateTags":["Combat"],"Animation":"sc3d/chr_daggerthrower_victory | ec79f249-21e0-e654-614d-188634975744","StartFrame":0,"EndFrame":7},
+		{"Type":"AnimClip","Name":"Victory_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_daggerthrower_victory | ec79f249-21e0-e654-614d-188634975744","StartFrame":7,"EndFrame":38},
+		{"Type":"Sequence","Name":"JumpMove","StateTags":["Combat"],"SubStates":["JumpMove_jump_start","JumpMove_jump_in_air","JumpMove_jump_landing"]},
+		{"Type":"Sequence","Name":"JumpMove2","StateTags":["Combat"],"SubStates":["JumpMove2_jump_start","JumpMove2_jump_in_air","JumpMove2_jump_landing"]},
+		{"Type":"Sequence","Name":"TurnLeft","StateTags":["Combat"],"SubStates":["TurnLeft_jump_start","TurnLeft_jump_in_air","TurnLeft_jump_landing"]},
+		{"Type":"Sequence","Name":"TurnRight","StateTags":["Combat"],"SubStates":["TurnRight_jump_start","TurnRight_jump_in_air","TurnRight_jump_landing"]},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{"Type":"Sequence","Name":"Victory","StateTags":["Combat"],"SubStates":["Victory_in","Victory_loop"]},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{"Type":"Random","Name":"Idle","Loop":true,"StateTags":["Default"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_00"]},
+		{
+			"Type":"Random",
+			"Name":"Deck",
+			"Loop":true,
+			"StateTags":["Deck"],
+			"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_03","Idle_alt_00","Idle_alt_00","Idle_alt_02","Idle_alt_00",
+				"Idle_alt_03"]
+		},
+		{
+			"Type":"Random",
+			"Name":"CollectionView",
+			"Loop":true,
+			"StateTags":["Collection"],
+			"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_03","Idle_alt_00","Idle_alt_00","Idle_alt_02","Idle_alt_00",
+				"Idle_alt_03"]
+		},
+		{
+			"Type":"Random",
+			"Name":"Shop",
+			"Loop":true,
+			"StateTags":["Shop"],
+			"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_00","Idle_alt_02","Idle_alt_00"]
+		}
+	],
+	"DefaultState":"Idle"
+}

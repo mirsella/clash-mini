@@ -1,0 +1,31 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":20,
+		"lifetime":0.7,
+		"lifetimeJitter":0.1,
+		"mass":1,
+		"spawnPointOffset":{},
+		"emitterLoop":true,
+		"components":[
+			{"__class":"SpawnRate","infinite":true,"spawnRate":20},
+			{"__class":"SpawnVelocityComponent","velocity":[0,0,2],"velocityJitter":[1.6666667,1.6666667,0.5]},
+			{"__class":"SpawnLocation","spawnShape":1,"spawnMaxSize":0.2}
+		]
+	},
+	"render":{
+		"globalScale":0.02,
+		"scale":[0.1015625,0.028645873,0.9401042,0.4088542,1.5,0],
+		"scaleJitter":0.5,
+		"color":[0.1796875,0.5286459,0.4609375,0.97135425,[1,0,0],[1,0,0]],
+		"alpha":[0.0078125,1.0208334,0.3671875,0.94791675,0,0.2],
+		"angleJitter":360,
+		"rotationSpeedJitter":50,
+		"alphaFadeout":0.6,
+		"trailEnabled":true,
+		"trailDuration":0.1,
+		"blendMode":2,
+		"billboardAlign":1
+	},
+	"movieclip":["sc/effects/dust_cartoon_symbol | 49e9c85e-9f9b-4132-9de5-b9a669997347"]
+}

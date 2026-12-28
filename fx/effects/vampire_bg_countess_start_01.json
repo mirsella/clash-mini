@@ -1,0 +1,7 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/vampire_bg_countess_start_01 | 21fb952f-b8cf-76d4-984a-9edddfcf6eb6","FollowPosition":true,"FollowBone":"Hip","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_vampire_bg_countess_splash | 21fb952f-5e7b-692d-5eb1-8d1acf961643","FollowPosition":true,"FollowBone":"Hip","Offset":{"z":-0.5},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/ui_collection_show/ui_collection_skin_ountopus_sfx | 0e32651a-ccc6-94ae-2cdf-9009f1421693","KillSoundOnEnd":true}
+	]
+}

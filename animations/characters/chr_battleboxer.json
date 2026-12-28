@@ -1,0 +1,146 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle_alt_00","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_battleboxer_idle | ec79f249-82bd-e0c7-2202-ab07dee3f07e"},
+		{"Type":"AnimClip","Name":"Idle_alt_01","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_battleboxer_idle_alt_01 | ec79f249-2a01-fe84-4a60-d7275d34a75c"},
+		{"Type":"AnimClip","Name":"Idle_alt_02","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_battleboxer_idle_alt_02 | ec79f249-3bc0-631f-3bc4-f6fe5b5f110b"},
+		{"Type":"AnimClip","Name":"Idle_alt_03","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_battleboxer_idle_alt_03 | ec79f249-1c63-ab6e-fcaf-2f446d65beea"},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill_alt_00",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_battleboxer_attack | ec79f249-e08b-25da-e0d0-6578b938ed56",
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":19},{"Event":"Audio","Sound":"soundbanks/minis_battleboxer/sfx_mini_battleboxer_atk_cast | 0e32651a-1283-fa47-d297-ce187ec55bfa","Frame":15}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill_alt_01",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_battleboxer_attack2 | ec79f249-8039-7e2c-e076-ad68506c476c",
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":19},{"Event":"Audio","Sound":"soundbanks/minis_battleboxer/sfx_mini_battleboxer_atk_cast | 0e32651a-1283-fa47-d297-ce187ec55bfa","Frame":15}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SecondarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_battleboxer_skill1 | ec79f249-483b-bece-4845-91e33a487538",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":32},
+				{"Event":"Effect","Effect":"fx/effects/battleboxer_def_super_casting | 9047f5ea-77b9-e930-f7b8-76444058aabe","Frame":1},
+				{"Event":"Effect","Effect":"fx/effects/battleboxer_def_super_punch | 9047f5ea-3acc-b8bf-fa13-86ce49652315","Frame":32},
+				{"Event":"Audio","Sound":"soundbanks/minis_battleboxer/sfx_mini_battleboxer_skill_cast | 0e32651a-4b9a-ec56-ab11-81614c535348","Frame":7}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveUp",
+			"Controller":"Skill_WindUp",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_battleboxer_skill2 | ec79f249-0ddc-a087-6de3-18664b967dbc",
+			"StartFrame":0,
+			"EndFrame":8,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/minis_battleboxer/sfx_mini_battleboxer_skill_shiled | 0e32651a-935d-29a9-93db-991a49b5229f"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialLoop",
+			"Loop":true,
+			"Controller":"Skill_Loop",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_battleboxer_skill2 | ec79f249-0ddc-a087-6de3-18664b967dbc",
+			"StartFrame":9,
+			"EndFrame":82,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/ascend_effect | 9047f5ea-db87-e393-db40-a999a5d0d527"}]
+		},
+		{"Type":"AnimClip","Name":"SpecialWaveDown","Controller":"Skill_WindDown","StateTags":["Combat"],"Animation":"sc3d/chr_battleboxer_skill2 | ec79f249-0ddc-a087-6de3-18664b967dbc","StartFrame":83,"EndFrame":92},
+		{"Type":"AnimClip","Name":"Victory","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_battleboxer_victory | ec79f249-3856-bdf6-b866-0cbc41dc4e10"},
+		{"Type":"AnimClip","Name":"JumpMove_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_battleboxer_jump | ec79f249-3077-6af6-90c4-1a6b2016f264","StartFrame":0,"EndFrame":1},
+		{"Type":"AnimClip","Name":"JumpMove_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_battleboxer_jump | ec79f249-3077-6af6-90c4-1a6b2016f264","StartFrame":2,"EndFrame":13},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_battleboxer_jump | ec79f249-3077-6af6-90c4-1a6b2016f264",
+			"StartFrame":14,
+			"EndFrame":15,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/minis_battleboxer/sfx_mini_battleboxer_atk_move | 0e32651a-b0c6-329b-10bf-7a95d124766f"}]
+		},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_battleboxer_jump | ec79f249-3077-6af6-90c4-1a6b2016f264","StartFrame":16,"EndFrame":17},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_battleboxer_jump | ec79f249-3077-6af6-90c4-1a6b2016f264","StartFrame":18,"EndFrame":28},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_battleboxer_jump | ec79f249-3077-6af6-90c4-1a6b2016f264",
+			"StartFrame":29,
+			"EndFrame":30,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/minis_battleboxer/sfx_mini_battleboxer_atk_move | 0e32651a-b0c6-329b-10bf-7a95d124766f"}]
+		},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_battleboxer_dizzy | ec79f249-2ca2-b008-2cbb-148e53dd5635"},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_battleboxer_dizzy | ec79f249-2ca2-b008-2cbb-148e53dd5635","StartFrame":14,"EndFrame":14},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_battleboxer_knockout | ec79f249-cc66-e4b9-cc5e-df6489e3078e","EndFrame":7},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_battleboxer_knockout | ec79f249-cc66-e4b9-cc5e-df6489e3078e","EndFrame":7},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_battleboxer_drop | ec79f249-8ddb-2bc9-0dc7-3244a346c3d1","StartFrame":0,"EndFrame":0},
+		{"Type":"AnimClip","Name":"Drop_landing","StateTags":["Combat"],"Animation":"sc3d/chr_battleboxer_drop | ec79f249-8ddb-2bc9-0dc7-3244a346c3d1","StartFrame":1,"Events":[{"Event":"Audio","Sound":"soundbanks/minis_battleboxer/sfx_mini_battleboxer_atk_move | 0e32651a-b0c6-329b-10bf-7a95d124766f"}]},
+		{"Type":"AnimClip","Name":"OpenChest","StateTags":["Chest"],"Animation":"sc3d/chr_battleboxer_openchest | ec79f249-e7c3-e9bf-4777-8a29bbab8bde","EndFrame":180},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_battleboxer_jump | ec79f249-3077-6af6-90c4-1a6b2016f264","StartFrame":0,"EndFrame":1},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{"Type":"Random","Name":"Idle","Loop":true,"StateTags":["Default"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_00","Idle_alt_00"]},
+		{
+			"Type":"Random",
+			"Name":"Deck",
+			"Loop":true,
+			"StateTags":["Deck"],
+			"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_03","Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_00"]
+		},
+		{
+			"Type":"Random",
+			"Name":"CollectionView",
+			"Loop":true,
+			"StateTags":["Collection"],
+			"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_03","Idle_alt_00","Idle_alt_00","Idle_alt_00"]
+		},
+		{"Type":"Random","Name":"Shop","Loop":true,"StateTags":["Shop"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_00","Idle_alt_00"]},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_battleboxer_jump | ec79f249-3077-6af6-90c4-1a6b2016f264","StartFrame":2,"EndFrame":13},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_landing","StateTags":["Combat"],"Animation":"sc3d/chr_battleboxer_jump | ec79f249-3077-6af6-90c4-1a6b2016f264","StartFrame":14,"EndFrame":15,"Events":[{"Event":"Audio"}]},
+		{"Type":"AnimClip","Name":"TurnRight_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_battleboxer_jump | ec79f249-3077-6af6-90c4-1a6b2016f264","StartFrame":16,"EndFrame":17},
+		{"Type":"AnimClip","Name":"TurnRight_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_battleboxer_jump | ec79f249-3077-6af6-90c4-1a6b2016f264","StartFrame":18,"EndFrame":28},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnRight_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_battleboxer_jump | ec79f249-3077-6af6-90c4-1a6b2016f264",
+			"StartFrame":29,
+			"EndFrame":30,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/minis_battleboxer/sfx_mini_battleboxer_atk_move | 0e32651a-b0c6-329b-10bf-7a95d124766f"}]
+		},
+		{"Type":"Random","Name":"PrimarySkill","Loop":true,"Controller":"Skill","StateTags":["Combat"],"SubStates":["PrimarySkill_alt_00","PrimarySkill_alt_01"]},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove",
+			"Controller":"JumpMoveSeq",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_battleboxer_jump | ec79f249-3077-6af6-90c4-1a6b2016f264",
+			"StartFrame":0,
+			"EndFrame":15,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/minis_battleboxer/sfx_mini_battleboxer_atk_move | 0e32651a-b0c6-329b-10bf-7a95d124766f","Frame":10}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2",
+			"Controller":"JumpMoveSeq",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_battleboxer_jump | ec79f249-3077-6af6-90c4-1a6b2016f264",
+			"StartFrame":15,
+			"EndFrame":30,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/minis_battleboxer/sfx_mini_battleboxer_atk_move | 0e32651a-b0c6-329b-10bf-7a95d124766f","Frame":10}]
+		},
+		{"Type":"AnimClip","Name":"TurnLeft","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_battleboxer_jump | ec79f249-3077-6af6-90c4-1a6b2016f264","StartFrame":0,"EndFrame":15},
+		{"Type":"AnimClip","Name":"TurnRight","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_battleboxer_jump | ec79f249-3077-6af6-90c4-1a6b2016f264","StartFrame":15,"EndFrame":30}
+	],
+	"DefaultState":"Idle"
+}

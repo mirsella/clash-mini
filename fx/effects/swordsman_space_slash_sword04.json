@@ -1,0 +1,15 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/swordsman_space_em_sword_slash04 | 21fb952f-eae1-6d6a-aaa6-933cc94a5e94",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Toe_R",
+			"Offset":{"z":0.6},
+			"ComponentScale":1
+		}
+	]
+}

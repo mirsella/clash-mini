@@ -1,0 +1,37 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/curse_icon_anim | 49e9c85e-e042-4f0a-b90a-343e85a8bddd",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.1},
+			"ComponentScale":0.4
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_trait_def_04_lv1_undead_01 | 21fb952f-4247-7710-a2bb-e19d0dddc4a0",
+			"FollowPosition":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.1},
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_trait_def_04_lv1_undead_02 | 21fb952f-af45-770f-efb9-e19d0ddcc4a0",
+			"FollowPosition":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.1},
+			"ComponentScale":1
+		},
+		{"Type":"sound","Sound":"soundbanks/ui_bat/sfx_trait_def_undead | 0e32651a-7578-2752-154d-b3143415fe12"}
+	]
+}

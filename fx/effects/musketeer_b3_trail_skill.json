@@ -1,0 +1,20 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":4,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_musketeer_b3_skill_trail_line | 21fb952f-3e2f-f481-3ee4-e53a5b471cff","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/Commando_Groundbasis | 49e9c85e-c4c2-49b9-a253-b2ba84a5117e",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		}
+	]
+}

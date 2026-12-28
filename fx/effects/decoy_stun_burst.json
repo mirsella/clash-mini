@@ -1,0 +1,40 @@
+{
+	"Components":[
+		{"Type":"model","ModelMesh":"sc3d/sphere_m_gen | ec79f249-7434-abdb-b44f-71919b4cc5a0","FaceClip":"sc/effects/swirl_noise_decoy | 49e9c85e-a1fe-4b6f-bc2d-51805a72ea08","ModelAlpha":1,"ModelFresnelColor":{},"HideShadow":true,"Offset":{},"ComponentScale":0.5,"ForcedLength":1},
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/sphere_m_gen | ec79f249-7434-abdb-b44f-71919b4cc5a0",
+			"FaceClip":"sc/effects/swirl_noise_decoy_02 | 49e9c85e-0574-4682-a443-595acd30214d",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{"r":0.101960786,"b":0.8117647},
+			"ModelFresnelStrength":5,
+			"ModelFresnelIOR":2,
+			"ModelFresnelFadeOutTime":0.3,
+			"StartFadeOutTime":0.3,
+			"HideShadow":true,
+			"Offset":{},
+			"ComponentScale":0.48,
+			"ForcedLength":1
+		},
+		{"Type":"particle_emitter","Layer":3,"ParticleEmitter":"fx/particles/em_decoy_skill_ground | 21fb952f-077d-bc68-8713-8bdf3e31c9e5","FollowPosition":true,"Offset":{},"ComponentScale":0.8},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_decoy_def_fire_particles_02 | 21fb952f-c50c-fe23-c55e-5595fea1cdfc","Offset":{},"ComponentScale":1},
+		{"Type":"screen_shake","ShakeTime":0.1,"ShakeMaxIntensity":0.2},
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/cylinderglb | ec79f249-56f9-35d1-1628-f9032ae92ab4",
+			"FaceClip":"sc/effects/swirl_noise_decoy | 49e9c85e-a1fe-4b6f-bc2d-51805a72ea08",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{},
+			"HideShadow":true,
+			"Offset":{"z":0.6},
+			"ComponentScale":0.2,
+			"StartTime":0.2,
+			"ForcedLength":1
+		},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_grandwarden_b1_shieldbreak_groundglow01 | 21fb952f-ef26-205a-6fa0-afc3fbf77340","Offset":{},"ComponentScale":1},
+		{"Type":"sub_effect","SubEffect":"fx/effects/grandwarden_b1_shieldbreak_impact | 9047f5ea-9cea-7361-fcf1-18be9bc11c3e","Offset":{},"ComponentScale":2,"StartTime":0.05},
+		{"Type":"screen_shake","ShakeTime":0.2,"ShakeMaxIntensity":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_decoy_skill_flash | 21fb952f-c623-f6c2-c600-8711bc94b217","Offset":{},"ComponentScale":1.3},
+		{"Type":"sound","Sound":"soundbanks/minis_decoyadept/sfx_mini_decoyadept_energy_hit | 0e32651a-765b-2ea2-768d-98a0e93adf90"}
+	]
+}

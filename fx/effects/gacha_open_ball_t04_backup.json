@@ -1,0 +1,49 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/gacha_particles_01_gather_se | 21fb952f-6bf6-eec3-8b79-d68e07038a6b","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":3},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/gacha_particles_01_spread | 21fb952f-c627-b583-a697-ac1390dae0dc",
+			"FollowPosition":true,
+			"FollowBone":"Root_FX",
+			"Offset":{"z":1},
+			"ComponentScale":1.5,
+			"StartTime":0.2
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/gacha_flash_shockwave | 21fb952f-8b3f-3a71-2bb5-c844d012cabe",
+			"FollowPosition":true,
+			"FollowBone":"Root_FX",
+			"Offset":{"z":1},
+			"ComponentScale":2,
+			"StartTime":0.2
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/gacha_flash | 21fb952f-2fba-e4eb-afa6-10479140d098",
+			"FollowPosition":true,
+			"FollowBone":"Root_FX",
+			"Offset":{"z":1},
+			"ComponentScale":1,
+			"StartTime":0.2
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/gacha_twinkle_one | 21fb952f-2e6f-b97a-ae86-7e6054697197",
+			"FollowPosition":true,
+			"FollowBone":"Root_FX",
+			"Offset":{"z":1},
+			"ComponentScale":1,
+			"StartTime":0.2
+		}
+	]
+}

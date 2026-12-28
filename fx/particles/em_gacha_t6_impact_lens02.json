@@ -1,0 +1,24 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":1,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":[0.11458334,0.48177084,0.2526042,0.9791667,0.2,0.3],
+		"color":[1,1,0.6],
+		"alpha":[0.4,0],
+		"angleJitter":360,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/effects/shockwave_gen_lensflare | 49e9c85e-3b2f-46ae-b52d-aa95f99f9ebd"]
+}

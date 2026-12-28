@@ -1,0 +1,163 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle_alt_00","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_skeletonking_skin_underlord_idle | ec79f249-eabe-474a-8a55-45adc3a64c4a","EndFrame":100},
+		{"Type":"AnimClip","Name":"Idle_alt_01","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_skeletonking_skin_underlord_idle_alt_01 | ec79f249-a532-ac8f-a599-bf38cf43238a"},
+		{"Type":"AnimClip","Name":"Idle_alt_02","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_skeletonking_skin_underlord_idle_alt_02 | ec79f249-ec2d-ac8c-8c94-bf38cf40238a"},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeletonking_attack | ec79f249-b503-ff6e-35a5-95d4989c3a3d",
+			"TransInTime":0.01,
+			"TransOutTime":0.01,
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":36},{"Event":"Effect","Effect":"fx/effects/sfx_hero_skin_under_atk | 9047f5ea-6b6a-616b-ab75-f9707d192668","Frame":28}]
+		},
+		{"Type":"Sequence","Name":"Victory","Loop":true,"StateTags":["Combat"],"SubStates":["Victory_in","Victory_loop"]},
+		{"Type":"AnimClip","Name":"Victory_in","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonking_skin_underlord_victory | ec79f249-6059-43a0-a04e-2f3066763437","StartFrame":0,"EndFrame":62},
+		{"Type":"AnimClip","Name":"Victory_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeletonking_skin_underlord_victory | ec79f249-6059-43a0-a04e-2f3066763437","StartFrame":63,"EndFrame":113},
+		{
+			"Type":"AnimClip",
+			"Name":"SecondarySkill",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeletonking_skin_underlord_skill | ec79f249-3b21-455b-9b6b-57839d251fa1",
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":38},{"Event":"Effect","Effect":"fx/effects/sfx_hero_skin_under_skill | 9047f5ea-5cba-649c-9c56-bda3257c9c6e","Frame":10}]
+		},
+		{"Type":"AnimClip","Name":"JumpMove_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonking_jump | ec79f249-58e6-e0c2-386d-7dad550db6bd","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":0,"EndFrame":0},
+		{"Type":"Sequence","Name":"JumpMove","Controller":"JumpMoveSeq","StateTags":["Combat"],"SubStates":["JumpMove_jump_start","JumpMove_jump_in_air","JumpMove_jump_landing"]},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove_jump_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeletonking_jump | ec79f249-58e6-e0c2-386d-7dad550db6bd",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":1,
+			"EndFrame":14,
+			"Events":[{"Event":"Marker","Name":"sound_effect_frame","Frame":20}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeletonking_jump | ec79f249-58e6-e0c2-386d-7dad550db6bd",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":15,
+			"EndFrame":15,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_hero_skin_under_move | 9047f5ea-2e91-65ce-8e45-963a450d40ff"}]
+		},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonking_jump | ec79f249-58e6-e0c2-386d-7dad550db6bd","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":15,"EndFrame":15},
+		{"Type":"Sequence","Name":"JumpMove2","Controller":"JumpMoveSeq","StateTags":["Combat"],"SubStates":["JumpMove2_jump_start","JumpMove2_jump_in_air","JumpMove2_jump_landing"]},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2_jump_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeletonking_jump | ec79f249-58e6-e0c2-386d-7dad550db6bd",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":16,
+			"EndFrame":29,
+			"Events":[{"Event":"Marker","Name":"sound_effect_frame","Frame":20}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeletonking_jump | ec79f249-58e6-e0c2-386d-7dad550db6bd",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":30,
+			"EndFrame":30,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_hero_skin_under_move | 9047f5ea-2e91-65ce-8e45-963a450d40ff"}]
+		},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonking_jump | ec79f249-58e6-e0c2-386d-7dad550db6bd","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":0,"EndFrame":0},
+		{"Type":"Sequence","Name":"TurnLeft","Controller":"JumpRotation","StateTags":["Combat"],"SubStates":["TurnLeft_jump_start","TurnLeft_jump_in_air","TurnLeft_jump_landing"]},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnLeft_jump_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeletonking_jump | ec79f249-58e6-e0c2-386d-7dad550db6bd",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":1,
+			"EndFrame":14,
+			"Events":[{"Event":"Marker","Name":"sound_effect_frame","Frame":20}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnLeft_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeletonking_jump | ec79f249-58e6-e0c2-386d-7dad550db6bd",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":15,
+			"EndFrame":15,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_hero_skin_under_move | 9047f5ea-2e91-65ce-8e45-963a450d40ff"}]
+		},
+		{"Type":"AnimClip","Name":"TurnRight_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonking_jump | ec79f249-58e6-e0c2-386d-7dad550db6bd","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":15,"EndFrame":15},
+		{"Type":"Sequence","Name":"TurnRight","Controller":"JumpRotation","StateTags":["Combat"],"SubStates":["TurnRight_jump_start","TurnRight_jump_in_air","TurnRight_jump_landing"]},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnRight_jump_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeletonking_jump | ec79f249-58e6-e0c2-386d-7dad550db6bd",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":16,
+			"EndFrame":29,
+			"Events":[{"Event":"Marker","Name":"sound_effect_frame","Frame":20}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnRight_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeletonking_jump | ec79f249-58e6-e0c2-386d-7dad550db6bd",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":30,
+			"EndFrame":30,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_hero_skin_under_move | 9047f5ea-2e91-65ce-8e45-963a450d40ff"}]
+		},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonking_dizzy | ec79f249-89ea-3171-090a-89a9cecdf9a7"},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeletonking_dizzy | ec79f249-89ea-3171-090a-89a9cecdf9a7","StartFrame":16,"EndFrame":16},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeletonking_knockout | ec79f249-2419-77ac-a4a5-4d065dddb950","EndFrame":7},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_skeletonking_knockout | ec79f249-2419-77ac-a4a5-4d065dddb950","EndFrame":7},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeletonking_knockout | ec79f249-2419-77ac-a4a5-4d065dddb950","EndFrame":7},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonking_drop | ec79f249-64f8-744e-a490-d97393b01d7b","TransOutTime":0.01,"StartFrame":0,"EndFrame":0},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeletonking_drop | ec79f249-64f8-744e-a490-d97393b01d7b",
+			"TransOutTime":0.01,
+			"StartFrame":1,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_hero_skin_under_drop | 9047f5ea-6ece-618e-8e2a-593b0a555b7f"}]
+		},
+		{"Type":"AnimClip","Name":"Levelup","Loop":true,"StateTags":["Collection"],"Animation":"sc3d/chr_skeletonking_skin_underlord_lvlup | ec79f249-7a0e-ef47-7aba-dd120180157f"},
+		{
+			"Type":"AnimClip",
+			"Name":"Reviving",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/fx_skeletonking_revive | ec79f249-fe4c-4afe-be32-1363f415e79e",
+			"Events":[
+				{"Event":"Marker","Name":"effect_frame","Frame":1},
+				{"Event":"Effect","Effect":"fx/effects/skeletonking_underlord_revive | 9047f5ea-2582-6ac5-85aa-60a2356a01c1","Frame":1},
+				{"Event":"Marker","Name":"effect_frame","Frame":1},
+				{"Event":"Effect","Effect":"fx/effects/skeletonking_revive_spirit | 9047f5ea-a13c-6dc1-8188-637af8811907","Frame":1},
+				{"Event":"Marker","Name":"effect_frame","Frame":70},
+				{"Event":"Effect","Effect":"fx/effects/skeletonking_revive_end | 9047f5ea-b548-6935-b5de-f69ff00031a4","Frame":70},
+				{"Event":"Effect","Effect":"fx/effects/sfx_hero_skin_under_reborn | 9047f5ea-f59c-62d5-9538-62f2d19c12b4"}
+			]
+		},
+		{"Type":"AnimClip","Name":"OpenChest","StateTags":["Chest"],"Animation":"sc3d/chr_skeletonking_skin_underlord_openchest | ec79f249-f4e9-3b3e-74f9-e9675a2efffa"},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{"Type":"Random","Name":"Idle","Loop":true,"StateTags":["Default"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02"]},
+		{"Type":"Random","Name":"Deck","Loop":true,"StateTags":["Deck"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02"]},
+		{"Type":"Random","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02"]},
+		{"Type":"Random","Name":"Shop","Loop":true,"StateTags":["Shop"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02"]}
+	],
+	"DefaultState":"Idle"
+}

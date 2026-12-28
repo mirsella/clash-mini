@@ -1,0 +1,18 @@
+{
+	"root":{
+		"type":4,
+		"code_class":"UnitTagFilterItem",
+		"resource_mc":"sc/ui/item_sorting_trait_button | 49e9c85e-8676-4d83-ac6f-1be2e77d9d01",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"children":[
+					{"name":"icon_trait","type":1,"children":[{"name":"area","type":2}]},
+					{"name":"txt_trait_name","type":2}
+				]
+			}
+		],
+		"binds":[{"n":"trait_icon","t":3,"v":"_clip/icon_trait"},{"n":"trait_name","t":3,"v":"_clip/txt_trait_name"}]
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"BlendMode":3,
+			"Layer":5,
+			"SWFClip":"sc/effects/sight_bead_loop | 49e9c85e-8797-48ff-ac4c-9f110fd4cb26",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"Offset":{},
+			"ComponentScale":1
+		}
+	]
+}

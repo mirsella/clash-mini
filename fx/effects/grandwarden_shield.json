@@ -1,0 +1,17 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Warden_SkillShield | 49e9c85e-9ccb-42b3-8fe1-edd0398a968c",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.5},
+			"ComponentScale":1.05
+		},
+		{"Type":"sound","Sound":"soundbanks/bat_buff/bat_buff_defense | 0e32651a-8f09-4bef-aff2-d8d18649c0e3"},
+		{"Type":"sub_effect","SubEffect":"fx/effects/p_icewizard_penguin_ability_area_crystal | 9047f5ea-5cbd-6e9c-9c5b-a21242caafcb","Offset":{},"ComponentScale":1}
+	]
+}

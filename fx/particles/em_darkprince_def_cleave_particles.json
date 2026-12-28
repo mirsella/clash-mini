@@ -1,0 +1,29 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":10,
+		"lifetime":0.5,
+		"lifetimeJitter":0.3,
+		"mass":1,
+		"spawnPointOffset":{},
+		"gravity":[0,0,-25],
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.01,"c":15}]},
+			{"__class":"SpawnVelocityComponent","velocity":[0,0,6],"velocityJitter":[0,0,6]},
+			{"__class":"SpawnPlanar","maxAngle":360,"minSpeedXY":-3,"maxSpeedXY":3,"minSpeedZ":5,"maxSpeedZ":10,"randomAngle":true},
+			{"__class":"Ground","friction":0.1}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":[0.02,0.005],
+		"scaleJitter":0.005,
+		"color":[1,1,1],
+		"alpha":1,
+		"angleJitter":360,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/stone_particles_01 | 49e9c85e-2e97-41f4-8135-006c21cfcd8a","sc/effects/stone_particles_02 | 49e9c85e-f685-4634-96e9-37c6bf67423d","sc/effects/stone_particles_03 | 49e9c85e-7fc5-4d23-9aef-ab4bfe9edce4"]
+}

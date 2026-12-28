@@ -1,0 +1,37 @@
+[
+  {
+    "Name": "Common",
+    "TID": "TID_SKILLTYPE_COMMON",
+    "IconName": "icon_skill_common",
+    "SortIconName": "icon_skill_clash_common",
+    "DescTID": "TID_KWDESC_CLASH"
+  },
+  {
+    "Name": "Clash",
+    "TID": "TID_SKILLTYPE_CLASH",
+    "IconName": "icon_skill_clash",
+    "SortIconName": "icon_skill_clash_sort",
+    "DescTID": "TID_KWDESC_CLASH"
+  },
+  {
+    "Name": "KO",
+    "TID": "TID_SKILLTYPE_KO",
+    "IconName": "icon_skill_ko",
+    "SortIconName": "icon_skill_ko_sort",
+    "DescTID": "TID_KWDESC_KO"
+  },
+  {
+    "Name": "Super",
+    "TID": "TID_SKILLTYPE_SUPER",
+    "IconName": "icon_skill_super",
+    "SortIconName": "icon_skill_super_sort",
+    "DescTID": "TID_KWDESC_SUPER"
+  },
+  {
+    "Name": "Passive",
+    "TID": "TID_SKILLTYPE_PASSIVE",
+    "IconName": "icon_skill_passive",
+    "SortIconName": "icon_skill_passive_sort",
+    "DescTID": "TID_KWDESC_PASSIVE"
+  }
+]

@@ -1,0 +1,168 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"StateTags":["Default"],"Animation":"sc3d/chr_stormwizard_idle | ec79f249-4e3a-e0c7-ee00-dc58ac097391","TransInTime":0.01,"TransOutTime":0.01},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill_alt_00",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_stormwizard_attack | ec79f249-54f5-780c-54e3-00521b5b8ba1",
+			"TransInTime":0.01,
+			"TransOutTime":0.01,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":13},
+				{"Event":"Effect","Effect":"fx/effects/stormwizard_def_atk_l | 9047f5ea-d949-b22e-d9d0-f333af1fcb62","Frame":15},
+				{"Event":"Audio","Sound":"soundbanks/mini_stormwizard/sfx_mini_stormwizard_atk_cast | 0e32651a-7499-b52f-1430-65ed59228b4c"},
+				{"Event":"Audio","Sound":"soundbanks/mini_stormwizard/sfx_mini_stormwizard_atk_whoosh | 0e32651a-79f1-aa74-1933-647d7fb22824","Frame":13}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill_alt_01",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_stormwizard_attack2 | ec79f249-2c68-b91a-0c00-65b73392d18d",
+			"TransInTime":0.01,
+			"TransOutTime":0.01,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":13},
+				{"Event":"Effect","Effect":"fx/effects/stormwizard_def_atk_r | 9047f5ea-2a16-33b2-6a09-2e08a9c0aada","Frame":15},
+				{"Event":"Audio","Sound":"soundbanks/mini_stormwizard/sfx_mini_stormwizard_atk_cast | 0e32651a-7499-b52f-1430-65ed59228b4c"},
+				{"Event":"Audio","Sound":"soundbanks/mini_stormwizard/sfx_mini_stormwizard_atk_whoosh | 0e32651a-79f1-aa74-1933-647d7fb22824","Frame":13}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"PreBattleSkill",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_stormwizard_prebattleskill | ec79f249-e83c-38bc-e840-f828b361ad71",
+			"BaseSpeed":2,
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":14},{"Event":"Effect","Effect":"fx/effects/stormwizard_def_skill_atk | 9047f5ea-f801-70be-b89b-8a5821364285","Frame":15},{"Event":"Audio","Sound":"soundbanks/mini_stormwizard/sfx_mini_stormwizard_skill | 0e32651a-31e2-28c8-91ca-8c7ef0174006"}]
+		},
+		{"Type":"AnimClip","Name":"Victory","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_stormwizard_victory | ec79f249-6c61-ebea-ec60-0dcc48ba18e8","StartFrame":0,"EndFrame":53},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_stormwizard_dizzy | ec79f249-e04b-a41c-e0b3-f514890c6763"},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_stormwizard_dizzy | ec79f249-e04b-a41c-e0b3-f514890c6763","StartFrame":18,"EndFrame":18},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_stormwizard_knokout | ec79f249-538b-7cc4-13a6-f2935a74c621","EndFrame":7},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_stormwizard_knokout | ec79f249-538b-7cc4-13a6-f2935a74c621","EndFrame":7},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_stormwizard_knokout | ec79f249-538b-7cc4-13a6-f2935a74c621","EndFrame":7},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_stormwizard_drop | ec79f249-d132-7985-51c4-30958d05f9f7","StartFrame":1,"EndFrame":1},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{"Type":"Random","Name":"Deck","Loop":true,"StateTags":["Deck"],"SubStates":["Deck_Alt_00","Deck_Alt_01","Deck_Alt_00","Deck_Alt_02","Deck_Alt_00","Deck_Alt_03","Deck_Alt_00"]},
+		{"Type":"Random","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"SubStates":["Deck_Alt_00","Deck_Alt_01","Deck_Alt_00","Deck_Alt_02","Deck_Alt_00","Deck_Alt_03","Deck_Alt_00"]},
+		{"Type":"Random","Name":"Shop","Loop":true,"StateTags":["Shop"],"SubStates":["Deck_Alt_00","Deck_Alt_01","Deck_Alt_00","Deck_Alt_02","Deck_Alt_00"]},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_stormwizard_drop | ec79f249-d132-7985-51c4-30958d05f9f7",
+			"TransOutTime":0.01,
+			"StartFrame":2,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/mini_stormwizard/sfx_mini_stormwizard_move | 0e32651a-899c-fbb8-a9df-db8050b210e1"}]
+		},
+		{"Type":"AnimClip","Name":"Deck_Alt_00","StateTags":["Deck","Collection","Shop"],"Animation":"sc3d/chr_stormwizard_idle | ec79f249-4e3a-e0c7-ee00-dc58ac097391"},
+		{"Type":"AnimClip","Name":"Deck_Alt_01","StateTags":["Deck","Collection","Shop"],"Animation":"sc3d/chr_stormwizard_idle_alt_01 | ec79f249-6eaa-7209-8ee3-2a1b7a4bcf4f"},
+		{"Type":"AnimClip","Name":"Deck_Alt_02","StateTags":["Deck","Collection","Shop"],"Animation":"sc3d/chr_stormwizard_idle_alt_02 | ec79f249-4f69-f7f0-cf49-34da490256f6"},
+		{"Type":"AnimClip","Name":"Deck_Alt_03","StateTags":["Deck","Collection","Shop"],"Animation":"sc3d/chr_stormwizard_idle_alt_03 | ec79f249-003c-f757-e022-a656547714e2"},
+		{"Type":"AnimClip","Name":"JumpMove_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_stormwizard_jump | ec79f249-f4c9-7b0d-5495-55e3866dcbbd","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":0,"EndFrame":0},
+		{"Type":"AnimClip","Name":"JumpMove_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_stormwizard_jump | ec79f249-f4c9-7b0d-5495-55e3866dcbbd","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":1,"EndFrame":14},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_stormwizard_jump | ec79f249-f4c9-7b0d-5495-55e3866dcbbd",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":15,
+			"EndFrame":15,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/mini_stormwizard/sfx_mini_stormwizard_move | 0e32651a-899c-fbb8-a9df-db8050b210e1"}]
+		},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_stormwizard_jump | ec79f249-f4c9-7b0d-5495-55e3866dcbbd","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":15,"EndFrame":15},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_stormwizard_jump | ec79f249-f4c9-7b0d-5495-55e3866dcbbd","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":16,"EndFrame":29},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_stormwizard_jump | ec79f249-f4c9-7b0d-5495-55e3866dcbbd",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":30,
+			"EndFrame":30,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/mini_stormwizard/sfx_mini_stormwizard_move | 0e32651a-899c-fbb8-a9df-db8050b210e1"}]
+		},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_stormwizard_jump | ec79f249-f4c9-7b0d-5495-55e3866dcbbd","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":0,"EndFrame":0},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_stormwizard_jump | ec79f249-f4c9-7b0d-5495-55e3866dcbbd","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":1,"EndFrame":14},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnLeft_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_stormwizard_jump | ec79f249-f4c9-7b0d-5495-55e3866dcbbd",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":15,
+			"EndFrame":15,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/mini_stormwizard/sfx_mini_stormwizard_move | 0e32651a-899c-fbb8-a9df-db8050b210e1"}]
+		},
+		{"Type":"AnimClip","Name":"TurnRight_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_stormwizard_jump | ec79f249-f4c9-7b0d-5495-55e3866dcbbd","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":15,"EndFrame":15},
+		{"Type":"AnimClip","Name":"TurnRight_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_stormwizard_jump | ec79f249-f4c9-7b0d-5495-55e3866dcbbd","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":16,"EndFrame":29},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnRight_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_stormwizard_jump | ec79f249-f4c9-7b0d-5495-55e3866dcbbd",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":30,
+			"EndFrame":30,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/mini_stormwizard/sfx_mini_stormwizard_move | 0e32651a-899c-fbb8-a9df-db8050b210e1"}]
+		},
+		{"Type":"Random","Name":"PrimarySkill","Loop":true,"Controller":"Skill","StateTags":["Combat"],"SubStates":["PrimarySkill_alt_00","PrimarySkill_alt_01"]},
+		{"Type":"AnimClip","Name":"OpenChest","StateTags":["Chest"],"Animation":"sc3d/chr_stormwizard_openchest | ec79f249-cb3b-2e61-ab9f-84f99876d455"},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove",
+			"Controller":"JumpMoveSeq",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_stormwizard_jump | ec79f249-f4c9-7b0d-5495-55e3866dcbbd",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":0,
+			"EndFrame":15
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2",
+			"Controller":"JumpMoveSeq",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_stormwizard_jump | ec79f249-f4c9-7b0d-5495-55e3866dcbbd",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":15,
+			"EndFrame":30
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnLeft",
+			"Controller":"JumpRotation",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_stormwizard_jump | ec79f249-f4c9-7b0d-5495-55e3866dcbbd",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":0,
+			"EndFrame":15
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnRight",
+			"Controller":"JumpRotation",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_stormwizard_jump | ec79f249-f4c9-7b0d-5495-55e3866dcbbd",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":15,
+			"EndFrame":30
+		}
+	],
+	"DefaultState":"Idle"
+}

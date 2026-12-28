@@ -1,0 +1,8 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_battleboxer_def_super_hit | 21fb952f-e390-3e73-2327-f4c108a46cda","FollowPosition":true,"FollowBone":"hip","Offset":{},"ComponentScale":1},
+		{"Type":"screen_shake","ShakeTime":0.1,"ShakeMaxIntensity":0.4},
+		{"Type":"particle_emitter","Layer":4,"SimulationSpace":1,"ParticleEmitter":"fx/particles/daggerthrower_def_skill_hit_particle | 21fb952f-a5d8-f557-659f-12fa4866443d","FollowPosition":true,"FollowBone":"hip","Offset":{},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/minis_battleboxer/sfx_mini_battleboxer_skill_hit | 0e32651a-898f-eb83-8974-43f0aa949719"}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/GrandWarden_Beam | 49e9c85e-2f6d-44e1-8db0-9bbaaee7d0aa",
+			"TimeScale":1,
+			"Alpha":1,
+			"FlashWidth":200,
+			"FollowPosition":true,
+			"FollowBone":"Weapon_03",
+			"Offset":{},
+			"ComponentScale":1
+		}
+	]
+}

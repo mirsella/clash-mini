@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/hog_rider_smoke_06 | 49e9c85e-c5ae-43c9-8473-61974885f46a",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Wheel2_R",
+			"Offset":{},
+			"ComponentScale":1
+		}
+	]
+}

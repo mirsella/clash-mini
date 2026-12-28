@@ -1,0 +1,14 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":1,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.01,"c":1}]}
+		]
+	},
+	"render":{"globalScale":0.1,"scale":0.1,"color":[1,1,1],"alpha":1,"trailEnabled":true,"trailDuration":1,"trailWidth":1},
+	"movieclip":["sc/effects/trait_03_goblin_lv2_01 | 49e9c85e-261d-4cee-a284-de0b0e3f3536","sc/effects/trait_03_goblin_lv2_02 | 49e9c85e-ec58-4462-9654-b0cc22c1da83"]
+}

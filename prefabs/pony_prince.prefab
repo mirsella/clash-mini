@@ -1,0 +1,21 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_princepony_rig","uuid":"ec79f249-bbf2-f7d3-3b06-ec7ea8488fed"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_princepony_rig_lod1","uuid":"ec79f249-1edd-b9af-de7b-bd5f9178c74d"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_princepony_rig_lod2","uuid":"ec79f249-8bdb-b9ae-2b7a-bd5f9177c74d"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_prince_pony","uuid":"defe63bc-4ece-62ce-8ef7-2239c1c88d3b"}
+				}
+			]
+		}
+	}
+}

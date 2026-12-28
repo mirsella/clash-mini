@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","BlendMode":1,"Layer":5,"ParticleEmitter":"fx/particles/bd_twinkle_loop_04 | 21fb952f-2c5d-6e6c-ac21-c40c9488a98f","FollowPosition":true,"Offset":{},"ComponentScale":10},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"SWFClip":"sc/ui/icon_gold_s | 49e9c85e-448e-46a0-8e76-56fcc54ffbcc",
+			"TimeScale":1,
+			"Alpha":1,
+			"Offset":{},
+			"ComponentScale":80,
+			"Loop":true
+		}
+	]
+}

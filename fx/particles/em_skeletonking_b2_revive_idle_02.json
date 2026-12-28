@@ -1,0 +1,23 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":3,
+		"lifetime":0.1,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[{"__class":"SpawnRate","infinite":true,"duration":3,"spawnRate":4},{"__class":"SpawnLocation","spawnShape":2,"spawnMinSize":0.2,"spawnMaxSize":0.6}]
+	},
+	"render":{
+		"globalScale":0.02,
+		"scale":0.1,
+		"scaleJitter":0.01,
+		"color":[1,1,1],
+		"alpha":1,
+		"angle":10,
+		"angleJitter":90,
+		"trailEnabled":true,
+		"trailDuration":0.1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/skeletonking_steampunk_anim_electric_spread_parts_01 | 49e9c85e-1539-4f65-8985-62fd2a57fb45","sc/effects/skeletonking_steampunk_anim_electric_spread_parts_02 | 49e9c85e-d424-40bf-a235-8fceaa7120b1","sc/effects/skeletonking_steampunk_anim_electric_spread_parts_03 | 49e9c85e-3826-45e1-8a6c-4cfb51b1f2b5"]
+}

@@ -1,0 +1,7 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/swordsman_space_em_slash01 | 21fb952f-5405-63f4-b4a9-e4c4f5a1e7b9","Offset":{},"ComponentScale":1},
+		{"Type":"sub_effect","SubEffect":"fx/effects/swordsman_space_colorfilter01 | 9047f5ea-d845-64f8-b85e-8f443937d8aa","Offset":{},"ComponentScale":1,"ForcedLength":0.15},
+		{"Type":"sound","Sound":"soundbanks/skin_skyblade/sfx_hero_skyblade_atk_hit | 0e32651a-4997-0be3-817b-dfad7304da40"}
+	]
+}

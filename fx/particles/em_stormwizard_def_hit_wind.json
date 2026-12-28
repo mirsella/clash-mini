@@ -1,0 +1,25 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"emitterDelay":0.05,
+		"lifetime":1.2,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.011,
+		"scale":[0,1.1145834,0,0.90885425,0.5,0.95],
+		"color":[1,1,1],
+		"alpha":1,
+		"angle":180,
+		"angleJitter":10,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/storm_polish_main02 | 49e9c85e-e8a0-4d8c-b66b-8a852b96e53b"]
+}

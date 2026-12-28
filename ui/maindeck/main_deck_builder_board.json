@@ -1,0 +1,35 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"MainDeckBuilderBoard",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"resource_mc":"sc/ui/deckbuild_card_board | 49e9c85e-ff83-4c3f-8ca9-5bc48e88a965",
+				"children":[
+					{
+						"name":"deckbuild_cards",
+						"type":1,
+						"children":[
+							{
+								"name":"deckbuild_card_board",
+								"type":4,
+								"children":[
+									{
+										"name":"_clip",
+										"type":1,
+										"children":[
+											{"name":"deckbuild_board","type":1,"children":[{"name":"icon","type":1},{"name":"selected","type":1}]}
+										]
+									}
+								],
+								"binds":[{"n":"click_sound","t":3,"v":"ui_mistyforest_choose_mini"}]
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

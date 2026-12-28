@@ -1,0 +1,25 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":0.1,
+		"mass":1,
+		"spawnPointOffset":{},
+		"followEmitter":true,
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":3,
+		"color":[1,1,1],
+		"loopMovieClip":true,
+		"trailEnabled":true,
+		"trailDuration":0.5,
+		"trailWidth":[2,0],
+		"trailReference":"fx/images/acy_stargazer_trail02 | d4e8ed75-f8d8-babc-18ab-a738fe7c8db6",
+		"blendMode":2
+	},
+	"movieclip":["sc/effects/generic_glow001 | 49e9c85e-017f-4977-8b73-31493f9d8b1f"]
+}

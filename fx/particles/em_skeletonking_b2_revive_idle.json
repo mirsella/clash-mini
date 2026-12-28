@@ -1,0 +1,17 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{"maxParticleCount":1,"lifetime":0.6,"mass":1,"spawnPointOffset":{},"components":[{"__class":"SpawnRate","duration":3,"spawnRate":3}]},
+	"render":{
+		"globalScale":0.02,
+		"scale":0.6,
+		"scaleJitter":0.1,
+		"color":[1,1,1],
+		"alpha":1,
+		"angle":10,
+		"angleJitter":360,
+		"trailEnabled":true,
+		"trailDuration":0.1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/skeletonking_steampunk_spread_03 | 49e9c85e-91c3-42db-8d0a-f370fc432fee"]
+}

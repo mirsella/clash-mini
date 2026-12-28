@@ -1,0 +1,17 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"SWFClip":"sc/effects/bd_glare_red | 49e9c85e-9f23-41f5-ab14-9db6675ad09f",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Hand_R",
+			"Offset":{"z":0.033333335},
+			"ComponentScale":1
+		},
+		{"Type":"screen_shake","ShakeTime":0.1,"ShakeMaxIntensity":0.05}
+	]
+}

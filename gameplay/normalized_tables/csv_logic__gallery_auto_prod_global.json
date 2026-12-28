@@ -1,0 +1,26 @@
+[
+  {
+    "GalleryLevel": 1,
+    "MaxAutoProdTime": 10,
+    "WildUnitFragmentGrowSpeed": -1000,
+    "GoldGrowSpeed": 1
+  },
+  {
+    "GalleryLevel": 2,
+    "MaxAutoProdTime": 15,
+    "WildUnitFragmentGrowSpeed": -2000,
+    "GoldGrowSpeed": 2
+  },
+  {
+    "GalleryLevel": 3,
+    "MaxAutoProdTime": 20,
+    "WildUnitFragmentGrowSpeed": -3000,
+    "GoldGrowSpeed": 3
+  },
+  {
+    "GalleryLevel": 100,
+    "MaxAutoProdTime": 25,
+    "WildUnitFragmentGrowSpeed": -5000,
+    "GoldGrowSpeed": 5
+  }
+]

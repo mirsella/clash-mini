@@ -1,0 +1,8 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/p_grandwarden_soul | 21fb952f-4ead-2787-8ef7-4f0df56a5819","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/p_grandwarden_trail_particle | 21fb952f-96e1-3454-16ed-6b507e89e466","Offset":{},"ComponentScale":1},
+		{"Type":"swf","v":1,"Layer":5,"SWFClip":"sc/effects/grandwarden_gaindamage_head_sub01 | 49e9c85e-44d5-4e92-b2ef-c7cfc7e94672","TimeScale":1,"Alpha":1,"Offset":{},"ComponentScale":0.4},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/p_grandwarden_soul_trail | 21fb952f-692d-78b7-890a-15ee835e47f3","Offset":{},"ComponentScale":1}
+	]
+}

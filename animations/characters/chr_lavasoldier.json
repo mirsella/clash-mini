@@ -1,0 +1,47 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"StateTags":["Default"],"Animation":"sc3d/chr_lavagolem_idle | ec79f249-96e6-4856-969f-03842be310d4","TransInTime":0.099999994,"TransOutTime":0.099999994},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_lavagolem_attack | ec79f249-8c5f-472c-acc3-603ea761a758",
+			"TransInTime":0.01,
+			"TransOutTime":0.19999999,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":40},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":36},
+				{"Event":"Effect","Effect":"fx/effects/lavasoldier_atk_drop | 9047f5ea-5237-6bf2-b2f7-b07f0e990a52","Frame":36}
+			]
+		},
+		{"Type":"AnimClip","Name":"Victory","StateTags":["Combat"],"Animation":"sc3d/chr_lavagolem_victory | ec79f249-f495-4914-9439-693d853832c6"},
+		{"Type":"AnimClip","Name":"JumpMove","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_lavagolem_jump_l | ec79f249-87dc-4b07-8770-e92593141559","TransInTime":0.049999997,"TransOutTime":0.049999997},
+		{"Type":"AnimClip","Name":"JumpMove2","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_lavagolem_jump_r | ec79f249-a138-4c61-a1d2-37ff433fba32","TransInTime":0.049999997,"TransOutTime":0.049999997},
+		{"Type":"AnimClip","Name":"TurnLeft","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_lavagolem_jump_l | ec79f249-87dc-4b07-8770-e92593141559","TransInTime":0.049999997,"TransOutTime":0.049999997},
+		{"Type":"AnimClip","Name":"TurnRight","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_lavagolem_jump_r | ec79f249-a138-4c61-a1d2-37ff433fba32","TransInTime":0.049999997,"TransOutTime":0.049999997},
+		{"Type":"AnimClip","Name":"Stunned","StateTags":["Combat"],"Animation":"sc3d/chr_goldengiant_dizzy | ec79f249-5824-4c78-b871-d7bcfda9422e"},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_goldengiant_knockout | ec79f249-a0e6-4940-804d-f231ea6179ad"},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_goldengiant_knockout | ec79f249-a0e6-4940-804d-f231ea6179ad"},
+		{"Type":"AnimClip","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"Animation":"sc3d/chr_lavagolem_idle | ec79f249-96e6-4856-969f-03842be310d4","TransInTime":0.099999994,"TransOutTime":0.099999994},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_goldengiant_knockout | ec79f249-a0e6-4940-804d-f231ea6179ad"},
+		{"Type":"AnimClip","Name":"Drop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_lavagolem_idle | ec79f249-96e6-4856-969f-03842be310d4","TransInTime":0.099999994,"TransOutTime":0.099999994},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_lavagolem_idle | ec79f249-96e6-4856-969f-03842be310d4","TransInTime":0.099999994,"TransOutTime":0.099999994},
+		{
+			"Type":"AnimClip",
+			"Name":"Spawn",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_lavasoldier_spawn | ec79f249-c77c-4347-87ed-79dec7c55929",
+			"TransOutTime":0.02,
+			"Events":[
+				{"Event":"Marker","Name":"effect_frame","Frame":1},
+				{"Event":"Effect","Effect":"fx/effects/lavadrop_soldier_spawn | 9047f5ea-7fe3-6c5f-9fcf-06e3a142bf12","Frame":1},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":45},
+				{"Event":"Effect","Effect":"fx/effects/lavasoldier_born | 9047f5ea-9b1c-6dbb-bb2f-bc18296f475c","Frame":45}
+			]
+		},
+		{"Type":"AnimClip","Name":"OpenChest","Loop":true,"StateTags":["Chest"],"Animation":"sc3d/chr_lavagolem_idle | ec79f249-96e6-4856-969f-03842be310d4","TransInTime":0.099999994,"TransOutTime":0.099999994}
+	],
+	"DefaultState":"Idle"
+}

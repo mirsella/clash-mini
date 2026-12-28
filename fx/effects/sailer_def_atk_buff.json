@@ -1,0 +1,67 @@
+{
+	"Components":[
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/sailer_projectile_buff | ec79f249-3cb7-f927-5c84-1df587e3642e",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{"g":0.73333335,"b":1},
+			"ModelFresnelStrength":11,
+			"ModelFresnelIOR":1.2,
+			"HideShadow":true,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Hip",
+			"Offset":{"x":0.3,"z":0.5},
+			"ComponentScale":0.14
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"GroundBasis":true,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"Offset":{"z":-1},
+			"ComponentScale":1
+		},
+		{"Type":"particle_emitter","FollowPosition":true,"FollowBone":"Root","Offset":{},"ComponentScale":1},
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/sailer_projectile_buff | ec79f249-3cb7-f927-5c84-1df587e3642e",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{"g":0.73333335,"b":1},
+			"ModelFresnelStrength":11,
+			"ModelFresnelIOR":1.2,
+			"HideShadow":true,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Hip",
+			"Offset":{"x":-0.3,"z":0.5},
+			"ComponentScale":0.12
+		},
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/sailer_projectile_buff | ec79f249-3cb7-f927-5c84-1df587e3642e",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{"g":0.73333335,"b":1},
+			"ModelFresnelStrength":11,
+			"ModelFresnelIOR":1.2,
+			"HideShadow":true,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Hip",
+			"Offset":{"z":1.05},
+			"ComponentScale":0.2
+		},
+		{
+			"Type":"color_filter",
+			"Additive":{"g":0.39215687,"b":0.78431374,"a":1},
+			"Multiplicative":{"r":0.5882353,"g":0.5882353,"b":0.78431374,"a":1},
+			"FadeOutTime":1,
+			"Loop":true
+		}
+	]
+}

@@ -1,0 +1,132 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"Idle_alt_00",
+			"StateTags":["Default","Collection","Deck","Shop"],
+			"Animation":"sc3d/chr_grandwarden_skin_starlock_idle | ec79f249-9bed-652e-bbbe-07cf1c19593e",
+			"Events":[{"Event":"Effect","Effect":"fx/effects/grandwarden_b1_bookidle_anim | 9047f5ea-4c50-697b-8cec-a54dcbc47b86","Frame":1}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Idle_alt_01",
+			"StateTags":["Collection","Deck","Shop","Default"],
+			"Animation":"sc3d/chr_grandwarden_skin_starlock_idle_alt_01 | ec79f249-2396-e156-c3d5-2771a2f4bd9c",
+			"Events":[{"Event":"Effect","Effect":"fx/effects/grandwarden_b1_book_f180_anim | 9047f5ea-ba98-f10e-5a4e-4837da228f5f","Frame":1}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Idle_alt_02",
+			"StateTags":["Collection","Deck","Shop","Default"],
+			"Animation":"sc3d/chr_grandwarden_skin_starlock_idle_alt_02 | ec79f249-b697-e157-76d7-2771a2f5bd9c",
+			"Events":[{"Event":"Effect","Effect":"fx/effects/grandwarden_b1_book_anim | 9047f5ea-de99-6d02-3ee0-cab15436142d","Frame":1}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Leaderboard",
+			"Loop":true,
+			"StateTags":["Leaderboard"],
+			"Animation":"sc3d/chr_grandwarden_skin_starlock_trophyroad_idle | ec79f249-7836-242a-1899-c7f32032d433",
+			"Events":[{"Event":"Effect","Effect":"fx/effects/grandwarden_b1_bookidle_anim | 9047f5ea-4c50-697b-8cec-a54dcbc47b86","Frame":1}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Special",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_grandwarden_skin_starlock_skill | ec79f249-ee69-eab6-0ed8-9b7d05b28083",
+			"TransInTime":0.02,
+			"TransOutTime":0.049999997,
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":22},{"Event":"Effect","Effect":"fx/effects/grandwarden_b1_bookidle_anim | 9047f5ea-4c50-697b-8cec-a54dcbc47b86","Frame":1},{"Event":"Audio","Sound":"soundbanks/skin_starlock/sfx_hero_skin_starlock_skill | 0e32651a-81e1-82c3-baa5-63465279855f"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Special2",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_grandwarden_skin_starlock_skill2 | ec79f249-54a5-a49c-f46d-d06f54bb860f",
+			"TransInTime":0.02,
+			"TransOutTime":0.049999997,
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":22},{"Event":"Audio","Sound":"soundbanks/skin_starlock/sfx_hero_skin_starlock_skill | 0e32651a-81e1-82c3-baa5-63465279855f","Frame":10}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Levelup",
+			"Loop":true,
+			"StateTags":["Collection"],
+			"Animation":"sc3d/chr_grandwarden_skin_starlock_lvlup | ec79f249-acd3-6584-4cc0-1ab0dd7ab3fc",
+			"Events":[{"Event":"Effect","Effect":"fx/effects/grandwarden_b1_book_anim | 9047f5ea-de99-6d02-3ee0-cab15436142d","Frame":1}]
+		},
+		{"Type":"AnimClip","Name":"Victory_in","StateTags":["Combat"],"Animation":"sc3d/chr_grandwarden_skin_starlock_victory | ec79f249-5de4-6ae3-5da5-ceefb70c3afe"},
+		{"Type":"AnimClip","Name":"Victory_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_grandwarden_skin_starlock_victory | ec79f249-5de4-6ae3-5da5-ceefb70c3afe","StartFrame":60,"EndFrame":120},
+		{"Type":"AnimClip","Name":"OpenChest_in","StateTags":["Chest"],"Animation":"sc3d/chr_grandwarden_skin_starlock_openchest | ec79f249-8a46-7f8c-aae7-00180f602ff9"},
+		{"Type":"Sequence","Name":"Victory","StateTags":["Combat"],"SubStates":["Victory_in","Victory_loop"]},
+		{"Type":"AnimClip","Name":"OpenChest_loop","Loop":true,"StateTags":["Chest"],"Animation":"sc3d/chr_grandwarden_skin_starlock_openchest | ec79f249-8a46-7f8c-aae7-00180f602ff9","StartFrame":80,"EndFrame":320},
+		{"Type":"AnimClip","Name":"JumpMove","StateTags":["Combat"],"Animation":"sc3d/chr_grandwarden_skin_starlock_jump | ec79f249-15fb-bd34-756a-00e0342b5f74","EndFrame":30,"Events":[{"Event":"Audio","Sound":"soundbanks/skin_starlock/sfx_hero_skin_starlock_drop | 0e32651a-43d1-0af3-50c5-17d883b6d509"}]},
+		{"Type":"AnimClip","Name":"JumpMove2","StateTags":["Combat"],"Animation":"sc3d/chr_grandwarden_skin_starlock_jump | ec79f249-15fb-bd34-756a-00e0342b5f74","EndFrame":30,"Events":[{"Event":"Audio","Sound":"soundbanks/skin_starlock/sfx_hero_skin_starlock_drop | 0e32651a-43d1-0af3-50c5-17d883b6d509"}]},
+		{"Type":"AnimClip","Name":"TurnLeft","StateTags":["Combat"],"Animation":"sc3d/chr_grandwarden_skin_starlock_jump | ec79f249-15fb-bd34-756a-00e0342b5f74","EndFrame":30},
+		{"Type":"AnimClip","Name":"TurnRight","StateTags":["Combat"],"Animation":"sc3d/chr_grandwarden_skin_starlock_jump | ec79f249-15fb-bd34-756a-00e0342b5f74","EndFrame":30},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_in","Stunned_loop"]},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_grandwarden_skin_starlock_drop | ec79f249-44c9-aebe-04cd-14d7469cf8fa",
+			"TransOutTime":0.01,
+			"StartFrame":0,
+			"EndFrame":0,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_hero_nature_pick | 9047f5ea-99c6-6d79-b952-e563d3396923"}]
+		},
+		{"Type":"AnimClip","Name":"Drop_landing","StateTags":["Combat"],"Animation":"sc3d/chr_grandwarden_skin_starlock_drop | ec79f249-44c9-aebe-04cd-14d7469cf8fa","StartFrame":1,"Events":[{"Event":"Audio","Sound":"soundbanks/skin_starlock/sfx_hero_skin_starlock_drop | 0e32651a-43d1-0af3-50c5-17d883b6d509"}]},
+		{"Type":"Random","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02"]},
+		{"Type":"Random","Name":"Deck","Loop":true,"StateTags":["Deck"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02"]},
+		{"Type":"AnimClip","Name":"Stunned_in","StateTags":["Combat"],"Animation":"sc3d/chr_grandwarden_skin_starlock_dizzy | ec79f249-e98c-343c-e90d-3147a0ef3424"},
+		{"Type":"AnimClip","Name":"Stunned_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_grandwarden_skin_starlock_dizzy | ec79f249-e98c-343c-e90d-3147a0ef3424","StartFrame":25,"EndFrame":25},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_grandwarden_skin_starlock_knockout | ec79f249-49f3-a137-499e-86c45528ce39"},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_grandwarden_skin_starlock_knockout | ec79f249-49f3-a137-499e-86c45528ce39"},
+		{"Type":"Random","Name":"Shop","Loop":true,"StateTags":["Shop"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02"]},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_grandwarden_skin_starlock_knockout | ec79f249-49f3-a137-499e-86c45528ce39"},
+		{"Type":"Random","Name":"PrimarySkill","Loop":true,"Controller":"Skill","StateTags":["Combat"],"SubStates":["PrimarySkill_alt_00","PrimarySkill_alt_01"]},
+		{"Type":"Random","Name":"Idle","Loop":true,"StateTags":["Default"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02"]},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill_alt_00",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_grandwarden_skin_starlock_attack | ec79f249-9520-a821-953a-7380712ba6ff",
+			"TransInTime":0.1,
+			"TransOutTime":0.1,
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":20},{"Event":"Audio","Sound":"soundbanks/skin_starlock/sfx_hero_skin_starlock_atk | 0e32651a-1e7b-8bf9-cc9a-77b9b934e56e","Frame":15}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill_alt_01",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_grandwarden_skin_starlock_attack_alt_01 | ec79f249-515f-726f-11a9-b9f33ae62513",
+			"TransInTime":0.1,
+			"TransOutTime":0.1,
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":20},{"Event":"Audio","Sound":"soundbanks/skin_starlock/sfx_hero_skin_starlock_atk | 0e32651a-1e7b-8bf9-cc9a-77b9b934e56e","Frame":15}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"CollectionEnter",
+			"StateTags":["Collection"],
+			"Animation":"sc3d/chr_grandwarden_skin_starlock_collection_enter | ec79f249-2575-ac4e-25db-7c7a802bc371",
+			"Events":[{"Event":"Effect","Effect":"fx/effects/grandwarden_b1_book_anim | 9047f5ea-de99-6d02-3ee0-cab15436142d","Frame":1},{"Event":"Effect","Effect":"fx/effects/grandwarden_starlock_collection_sfx | 9047f5ea-199a-61bd-d9a1-821c4b8521e8"}]
+		},
+		{"Type":"Sequence","Name":"OpenChest","StateTags":["Chest"],"SubStates":["OpenChest_in","OpenChest_loop"]},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_holding",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_grandwarden_skin_starlock_drop | ec79f249-44c9-aebe-04cd-14d7469cf8fa",
+			"TransOutTime":0.01,
+			"StartFrame":0,
+			"EndFrame":0,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/skin_starlock/sfx_hero_skin_starlock_pick | 0e32651a-5ff6-de3b-f3ec-24a72cccbf5d"}]
+		}
+	],
+	"DefaultState":"Idle"
+}

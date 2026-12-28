@@ -1,0 +1,3 @@
+{
+	"Components":[{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_miner_def_atk_hit_shovel_01 | 21fb952f-74c7-6c34-b417-d82f4378eee7","Offset":{"z":0.33333334},"ComponentScale":1},{"Type":"sound","Sound":"soundbanks/minis_miner_borebot/sfx_mini_skin_borebot_atk_hit_01 | 0e32651a-d5d3-4735-b529-d88cd1acd625"}]
+}

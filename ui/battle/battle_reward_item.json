@@ -1,0 +1,36 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"resource_mc":"sc/ui_ingame/item_result_info_anim | 49e9c85e-1096-4d78-b53e-e3537e22b4d3",
+				"children":[
+					{
+						"name":"item",
+						"type":1,
+						"children":[{"name":"text_item","type":2},{"name":"text_value","type":2},{"name":"icon_placeholder","type":1}]
+					}
+				]
+			},
+			{
+				"name":"hit_area",
+				"type":2,
+				"binds":[
+					{"n":"width","t":2,"v":400},
+					{"n":"height","t":2,"v":60},
+					{"n":"x","t":2,"v":-200},
+					{"n":"y","t":2,"v":-30}
+				]
+			}
+		],
+		"comps":[
+			{
+				"_t":"Layout",
+				"x":{"anchor_min":0.5,"anchor_max":0.5,"offset_max":460,"affect_size":true},
+				"y":{"anchor_min":0.5,"anchor_max":0.5,"offset_max":120,"affect_size":true}
+			}
+		]
+	}
+}

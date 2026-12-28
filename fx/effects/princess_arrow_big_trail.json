@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_princess_aoe_projectile_trail_01 | 21fb952f-c78e-62c9-2765-43f807f69502","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_princess_aoe_projectile_atk_01 | 21fb952f-2b3c-7599-0bb6-c04c3b62bafc","Offset":{"z":0.15},"ComponentScale":1}
+	]
+}

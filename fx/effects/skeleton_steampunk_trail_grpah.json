@@ -1,0 +1,38 @@
+{
+	"nodes":[
+		{
+			"__class":"Asset|Movieclip reference",
+			"id":1009582336,
+			"inputs":{"Time":{"id":1009582337},"size":{"id":1009582339}},
+			"outputs":{"Texture":{"id":1009582338}},
+			"movieclip":{"lastKnownPath":"sc/effects/skeletonking_steampunk_aura_trail_01","uuid":"49e9c85e-457e-4e1a-a93f-3dce90445b9a"},
+			"nodePos":{"x":505,"y":391}
+		},
+		{
+			"__class":"Time|Time",
+			"id":584188160,
+			"inputs":{"Reset":{"id":584188161}},
+			"outputs":{
+				"Time":{"id":584188162},
+				"DTime":{"id":584188163},
+				"DTime 0-1":{"id":584188164},
+				"DTime 0-360":{"id":584188165},
+				"sin(DTime)":{"id":584188166},
+				"cos(DTime)":{"id":584188167}
+			},
+			"nodePos":{"x":225,"y":245}
+		},
+		{
+			"__class":"Output|Texture",
+			"id":1284833536,
+			"inputs":{"Texture":{"id":1284833537}},
+			"outputs":{},
+			"uuid":"ba52ef9b-9b14-05ea-3b30-063a7cdb0880",
+			"name":"texture0",
+			"uwrap":2,
+			"vwrap":2,
+			"nodePos":{"x":816,"y":483}
+		}
+	],
+	"links":[{"o":1009582338,"i":1284833537},{"o":584188162,"i":1009582337}]
+}

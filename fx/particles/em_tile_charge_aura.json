@@ -1,0 +1,29 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":3,
+		"lifetime":0.5,
+		"lifetimeJitter":0.2,
+		"mass":1,
+		"spawnPointOffset":{"z":0.5},
+		"components":[
+			{"__class":"SpawnLocation","spawnShape":1,"spawnMinSize":0.2,"spawnMaxSize":0.2},
+			{"__class":"SpawnVelocityComponent","velocity":[0,0,0.5]},
+			{"__class":"SpawnRate","duration":0.5,"spawnRate":60}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":0.07,
+		"scaleJitter":0.01,
+		"color":[1,1,1],
+		"alpha":[0.41145837,0.35677087,0.5390625,0.5104167,0,1],
+		"loopMovieClip":true,
+		"alphaFadeout":0.3,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/effects/aura_charge_particles_01 | 49e9c85e-417d-4448-a4c8-52f746685b99","sc/effects/aura_charge_particles_02 | 49e9c85e-2f83-4f27-ac77-6b4f62753114"]
+}

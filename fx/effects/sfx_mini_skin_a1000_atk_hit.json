@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"swf","v":1,"Layer":3,"TimeScale":1,"Alpha":1,"Offset":{},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/minis_archer_a1000/sfx_mini_skin_a1000_atk_hit | 0e32651a-24c2-4244-84af-19b6b5b7df5b"}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":50,
+		"emitterDelay":0.05,
+		"lifetime":0.5,
+		"lifetimeJitter":0.1,
+		"mass":1,
+		"spawnPointOffset":{"z":0.5},
+		"gravity":[0,-5,-15],
+		"components":[
+			{"__class":"SpawnRate","duration":0.05,"spawnRate":250},
+			{"__class":"SpawnLocation","spawnShape":1,"spawnMaxSize":0.15},
+			{"__class":"SpawnVelocityComponent","velocity":[0,-7,6],"velocityJitter":[0,25,0]},
+			{"__class":"Deceleration","deceleration":[20,30,0]},
+			{"__class":"Drag","dragCoeffecient":300},
+			{"__class":"SpawnCone","direction":[0,10,2],"directionJitterAngle":1,"velocity":-2,"velocityJitter":1.7}
+		]
+	},
+	"render":{
+		"globalScale":0.013,
+		"scale":[0.6458334,-0.026041657,0.953125,0.5338542,0.4,0],
+		"scaleJitter":0.15,
+		"color":[1,1,1],
+		"alpha":1,
+		"angleJitter":40,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/pinch_waterball_ani01_1 | 49e9c85e-8405-45db-bc60-1500b363f4fd","sc/effects/pinch_waterball_ani01_2 | 49e9c85e-f771-4377-a769-31ec389764ea","sc/effects/pinch_waterball_ani02_1 | 49e9c85e-3296-40bf-8d96-cbd90c009005","sc/effects/pinch_waterball_ani02_2 | 49e9c85e-bf30-498c-be9e-e3df8140a130"]
+}

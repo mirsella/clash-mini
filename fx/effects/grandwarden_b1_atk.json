@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/grandwarden_b1_atk_sta10 | 49e9c85e-4518-4aa9-9fbd-12ff46f23db8",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Weapon_03",
+			"Offset":{"z":0.35},
+			"ComponentScale":1.1
+		}
+	]
+}

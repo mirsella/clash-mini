@@ -1,0 +1,10 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"IconFragment",
+		"resource_mc":"sc/ui_icons/icon_unit_fragment_base | 49e9c85e-1f49-43d0-80b8-d18f6ed65acc",
+		"children":[
+			{"name":"_clip","type":1,"children":[{"name":"icon_placeholder","type":1}]}
+		]
+	}
+}

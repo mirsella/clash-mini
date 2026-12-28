@@ -1,0 +1,20 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_battlehealer_b1_wing_01 | 21fb952f-b476-e589-f4b6-a464bab6c18e",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Wing_02_L",
+			"Offset":{},
+			"ComponentScale":1,
+			"Loop":true
+		},
+		{"Type":"particle_emitter","SimulationSpace":1,"ParticleEmitter":"fx/particles/em_battlehealer_b1_wing_02 | 21fb952f-6d7b-e58c-0dbc-a464bab9c18e","FollowPosition":true,"FollowAngle":true,"FollowBone":"Wing_02_L","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","SimulationSpace":1,"ParticleEmitter":"fx/particles/em_battlehealer_b1_wing_01 | 21fb952f-b476-e589-f4b6-a464bab6c18e","FollowPosition":true,"FollowAngle":true,"FollowBone":"Wing_02_R","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","SimulationSpace":1,"ParticleEmitter":"fx/particles/em_battlehealer_b1_wing_02 | 21fb952f-6d7b-e58c-0dbc-a464bab9c18e","FollowPosition":true,"FollowAngle":true,"FollowBone":"Wing_02_R","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_battlehealer_b1_wing_04 | 21fb952f-fb71-e586-dbb1-a464bab3c18e","FollowPosition":true,"FollowAngle":true,"FollowBone":"Wing_02_L","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_battlehealer_b1_wing_04 | 21fb952f-fb71-e586-dbb1-a464bab3c18e","FollowPosition":true,"FollowAngle":true,"FollowBone":"Wing_02_R","Offset":{},"ComponentScale":1}
+	]
+}

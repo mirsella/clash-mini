@@ -1,0 +1,35 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/fx_blink_common_05_blue | 49e9c85e-c855-4f27-b5ab-a4d9cdf0ade3",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"Offset":{},
+			"ComponentScale":1,
+			"AllyOnly":true
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/fx_blink_common_05_red | 49e9c85e-009a-4b11-aefd-12a7f95e8b36",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"Offset":{},
+			"ComponentScale":1,
+			"EnemyOnly":true
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/swordsman_space_em_symbol_particle01_02 | 21fb952f-587c-6ad8-98a9-0c8104c4fad8","Offset":{"z":0.1},"ComponentScale":1,"StartTime":0.8},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/swordsman_space_em_symbol_particle02_02 | 21fb952f-4bfb-614b-8bdc-baaded8583d4","Offset":{"z":0.1},"ComponentScale":1,"StartTime":0.9},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/swordsman_space_em_ability_spark01 | 21fb952f-fe31-6c7e-beb8-6cecfd1ba133","Offset":{"z":0.1},"ComponentScale":1,"StartTime":0.1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/swordsman_space_em_symbol_particle01 | 21fb952f-4534-6b45-85fc-f1ac0a2937cf","Offset":{"z":0.1},"ComponentScale":1,"StartTime":0.1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/swordsman_space_em_symbol_particle02 | 21fb952f-8c2f-6b2c-acf7-f1ac0a2637cf","Offset":{"z":0.1},"ComponentScale":1,"StartTime":0.2},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/swordsman_space_em_glow_particle01 | 21fb952f-7eb1-639e-9e45-76d613724ee3","Offset":{"z":0.1},"ComponentScale":1,"Loop":true},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/swordsman_space_em_glow_particle02 | 21fb952f-0375-6843-8339-a9e3a7fa9a61","Offset":{"z":0.1},"ComponentScale":1,"Loop":true}
+	]
+}

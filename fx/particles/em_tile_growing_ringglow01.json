@@ -1,0 +1,15 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{"maxParticleCount":2,"lifetime":1,"mass":1,"spawnPointOffset":{},"components":[{"__class":"SpawnBurst"},{"__class":"SpawnRate","infinite":true,"spawnRate":3}]},
+	"render":{
+		"globalScale":0.01,
+		"scale":0.6,
+		"color":[1,0.8,0.5],
+		"alpha":1,
+		"loopMovieClip":true,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/effects/fx_ring_01 | 49e9c85e-1244-436d-966b-f29b7667dd34"]
+}

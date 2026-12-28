@@ -1,0 +1,45 @@
+{
+	"Components":[
+		{
+			"Type":"fresnel",
+			"Alpha":1,
+			"FresnelColor":{"g":1,"b":0.11372549},
+			"FresnelStrength":20,
+			"FresnelIOR":1.3,
+			"FresnelFadeOutTime":0.5,
+			"ForcedLength":0.15
+		},
+		{
+			"Type":"color_filter",
+			"Additive":{"r":0.17254902,"g":1},
+			"Multiplicative":{"r":0.80784315,"g":1,"b":0.1882353},
+			"FadeOutTime":0.08,
+			"ForcedLength":0.1
+		},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_villager_b1_heal_glow | 21fb952f-ba49-76fd-1ae1-12c43b0a3a67","FollowPosition":true,"FollowAngle":true,"Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_villager_b1_heal_ground | 21fb952f-e0f3-22de-40cd-8c65c918f202","FollowPosition":true,"FollowAngle":true,"Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_villager_b1_heal_light | 21fb952f-c939-3712-c939-d5e48d5fde50","FollowPosition":true,"FollowAngle":true,"Offset":{},"ComponentScale":1},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_villager_b1_heal_firework02 | 21fb952f-40be-ed19-40cf-2a99e93595ee",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.5},
+			"ComponentScale":1.15,
+			"StartTime":0.25
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_villager_b1_heal_twinkle | 21fb952f-8d32-ea5f-0df8-b76735951f3c",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.25},
+			"ComponentScale":1,
+			"StartTime":0.22
+		}
+	]
+}

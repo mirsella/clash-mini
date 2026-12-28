@@ -1,0 +1,21 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_witch_rig","uuid":"ec79f249-237b-32f2-83fa-693ead130d24"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_witch_rig_lod1","uuid":"ec79f249-ad2b-27df-6d0f-58b5b069a3f6"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_witch_rig_lod2","uuid":"ec79f249-f426-27dc-540a-58b5b066a3f6"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_witch","uuid":"defe63bc-af9e-446f-afcf-cce6cbbb631d"}
+				}
+			]
+		}
+	}
+}

@@ -1,0 +1,7 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/board_unity_drop_emitter | 21fb952f-2e08-626e-aef3-a419b2e71a8e","Offset":{},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/c_p_boss_lava/c_p_boss_lava_move_fall | 0e32651a-6ea3-406e-ae6f-3d32687c1229"},
+		{"Type":"screen_shake","ShakeTime":0.2,"ShakeMaxIntensity":0.010000001}
+	]
+}

@@ -1,0 +1,18 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"DeckElixirTotalClip",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"resource_mc":"sc/ui/item_main_total_elixr | 49e9c85e-a52f-4fdb-b1c9-58af4972d28a",
+				"children":[
+					{"name":"warning","type":1,"children":[{"name":"txt","type":2}]},
+					{"name":"text","type":1,"children":[{"name":"txt_num","type":2}]}
+				]
+			}
+		],
+		"binds":[{"n":"hint_clip","t":3,"v":"_clip/warning"},{"n":"avg_cost_field","t":3,"v":"_clip/text/txt_num"}]
+	}
+}

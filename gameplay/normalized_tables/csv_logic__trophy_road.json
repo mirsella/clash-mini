@@ -1,0 +1,2154 @@
+[
+  {
+    "Name": "BaseRoad",
+    "TID": null,
+    "Trophy": 0,
+    "RewardChest": "shop_miniHero_BarbarianKing_fragment_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 20,
+    "RewardChest": "shop_unit_speargoblin_fragment_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 40,
+    "RewardChest": "shop_miniHero_BarbarianKing_fragment_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 60,
+    "RewardChest": "shop_gold_2000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 90,
+    "RewardChest": "GachaTicket1_5",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 120,
+    "RewardChest": "shop_unit_DaggerThrower_fragment_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 150,
+    "RewardChest": "shop_skin_SpearGoblinBuccaneer",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 180,
+    "RewardChest": "shop_unit_Miner_fragment_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 210,
+    "RewardChest": "shop_miniHero_ArcherQueen_fragment_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 250,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 290,
+    "RewardChest": "GachaTicket2_5",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 330,
+    "RewardChest": "WildUnitFragment_bunch_40",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 370,
+    "RewardChest": "shop_avatar_gold_medal",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 410,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 485,
+    "RewardChest": "GachaTicket1_5",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 560,
+    "RewardChest": "WildUnitFragment_bunch_40",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 635,
+    "RewardChest": "shop_gold_5000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 710,
+    "RewardChest": "shop_avatar_legendary_medal",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 800,
+    "RewardChest": "shop_skin_RoyalChampionShelly",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": "Road_s6",
+    "TID": null,
+    "Trophy": 900,
+    "RewardChest": "crown2_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1000,
+    "RewardChest": "starshard_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1100,
+    "RewardChest": "crown2_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1200,
+    "RewardChest": "reset_gold_500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1300,
+    "RewardChest": "CC_50",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1400,
+    "RewardChest": "crown2_20",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1550,
+    "RewardChest": "starshard_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1700,
+    "RewardChest": "reset_gold_500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1850,
+    "RewardChest": "CC_100",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2000,
+    "RewardChest": "crown2_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2200,
+    "RewardChest": "starshard_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2400,
+    "RewardChest": "crown2_20",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2600,
+    "RewardChest": "reset_gold_500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2800,
+    "RewardChest": "starshard_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 3000,
+    "RewardChest": "CC_100",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": "Road_s7",
+    "TID": null,
+    "Trophy": 900,
+    "RewardChest": "crown2_80",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1000,
+    "RewardChest": "SeasonPoints_50",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1100,
+    "RewardChest": "starshard_60",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1200,
+    "RewardChest": "reset_gold_5000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1300,
+    "RewardChest": "CC_1500",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1400,
+    "RewardChest": "crown2_80",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1550,
+    "RewardChest": "SeasonPoints_50",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1700,
+    "RewardChest": "starshard_60",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1850,
+    "RewardChest": "reset_gold_5000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2000,
+    "RewardChest": "shop_skin_ValkyrieSiren",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2200,
+    "RewardChest": "crown2_80",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2400,
+    "RewardChest": "starshard_60",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2600,
+    "RewardChest": "SeasonPoints_50",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2800,
+    "RewardChest": "reset_gold_5000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 3000,
+    "RewardChest": "shop_avatar_skully",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": "Road_s7_1",
+    "TID": null,
+    "Trophy": 900,
+    "RewardChest": "crown2_80",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1000,
+    "RewardChest": "SeasonPoints_50",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1100,
+    "RewardChest": "starshard_60",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1200,
+    "RewardChest": "reset_gold_5000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1300,
+    "RewardChest": "CC_1500",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1400,
+    "RewardChest": "crown2_80",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1550,
+    "RewardChest": "SeasonPoints_50",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1700,
+    "RewardChest": "starshard_60",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1850,
+    "RewardChest": "reset_gold_5000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2000,
+    "RewardChest": "shop_skin_ValkyrieSiren",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2200,
+    "RewardChest": "crown2_80",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2400,
+    "RewardChest": "starshard_60",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2600,
+    "RewardChest": "SeasonPoints_50",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2800,
+    "RewardChest": "reset_gold_5000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 3000,
+    "RewardChest": "shop_avatar_skully",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": "Road_s7_2",
+    "TID": null,
+    "Trophy": 900,
+    "RewardChest": "crown2_80",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1000,
+    "RewardChest": "SeasonPoints_50",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1100,
+    "RewardChest": "starshard_60",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1200,
+    "RewardChest": "reset_gold_5000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1300,
+    "RewardChest": "CC_1500",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1400,
+    "RewardChest": "crown2_80",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1550,
+    "RewardChest": "SeasonPoints_50",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1700,
+    "RewardChest": "starshard_60",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1850,
+    "RewardChest": "reset_gold_5000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2000,
+    "RewardChest": "shop_skin_GoldengiantDiver",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2200,
+    "RewardChest": "crown2_80",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2400,
+    "RewardChest": "starshard_60",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2600,
+    "RewardChest": "SeasonPoints_50",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2800,
+    "RewardChest": "reset_gold_5000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 3000,
+    "RewardChest": "shop_avatar_onfire",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": "Road_s7_3",
+    "TID": null,
+    "Trophy": 900,
+    "RewardChest": "crown2_80",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1000,
+    "RewardChest": "SeasonPoints_50",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1100,
+    "RewardChest": "starshard_60",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1200,
+    "RewardChest": "reset_gold_5000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1300,
+    "RewardChest": "CC_1500",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1400,
+    "RewardChest": "crown2_80",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1550,
+    "RewardChest": "SeasonPoints_50",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1700,
+    "RewardChest": "starshard_60",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1850,
+    "RewardChest": "reset_gold_5000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2000,
+    "RewardChest": "shop_skin_SkeletonGuard_BootyBarry",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2200,
+    "RewardChest": "crown2_80",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2400,
+    "RewardChest": "starshard_60",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2600,
+    "RewardChest": "SeasonPoints_50",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2800,
+    "RewardChest": "reset_gold_5000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 3000,
+    "RewardChest": "shop_avatar_frozen",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": "Road_s7_4",
+    "TID": null,
+    "Trophy": 900,
+    "RewardChest": "crown2_80",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1000,
+    "RewardChest": "SeasonPoints_50",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1100,
+    "RewardChest": "starshard_60",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1200,
+    "RewardChest": "reset_gold_5000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1300,
+    "RewardChest": "CC_1500",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1400,
+    "RewardChest": "crown2_80",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1550,
+    "RewardChest": "SeasonPoints_50",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1700,
+    "RewardChest": "starshard_60",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1850,
+    "RewardChest": "reset_gold_5000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2000,
+    "RewardChest": "CC_300",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2200,
+    "RewardChest": "crown2_80",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2400,
+    "RewardChest": "starshard_60",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2600,
+    "RewardChest": "SeasonPoints_50",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2800,
+    "RewardChest": "reset_gold_5000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 3000,
+    "RewardChest": "CC_300",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": "Road_s7_5",
+    "TID": null,
+    "Trophy": 900,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1000,
+    "RewardChest": "SeasonPoints_50",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1100,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1200,
+    "RewardChest": "shop_gold_5000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1300,
+    "RewardChest": "CC_bunch_1500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1400,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1500,
+    "RewardChest": "SeasonPoints_50",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1600,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1700,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1800,
+    "RewardChest": "shop_gold_5000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1900,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2000,
+    "RewardChest": "CC_bunch_300",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2100,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2200,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2300,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2400,
+    "RewardChest": "SeasonPoints_50",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2550,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2700,
+    "RewardChest": "shop_gold_5000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2850,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 3000,
+    "RewardChest": "CC_bunch_300",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": "Road_s7_6",
+    "TID": null,
+    "Trophy": 900,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1000,
+    "RewardChest": "SeasonPoints_50",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1100,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1200,
+    "RewardChest": "shop_gold_5000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1300,
+    "RewardChest": "CC_bunch_1500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1400,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1500,
+    "RewardChest": "SeasonPoints_50",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1600,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1700,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1800,
+    "RewardChest": "shop_gold_5000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1900,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2000,
+    "RewardChest": "CC_bunch_300",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2100,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2200,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2300,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2400,
+    "RewardChest": "SeasonPoints_50",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2550,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2700,
+    "RewardChest": "shop_gold_5000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2850,
+    "RewardChest": "shop_gold_3000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 3000,
+    "RewardChest": "CC_bunch_300",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": "Road_u8_1",
+    "TID": null,
+    "Trophy": 900,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1000,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1100,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1200,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1300,
+    "RewardChest": "GachaTicket1_5",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1400,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1500,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1600,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1700,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1800,
+    "RewardChest": "shop_skin_Swordsman_LeagueSwordsman",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1900,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2000,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2100,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2200,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2300,
+    "RewardChest": "GachaTicket2_5",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2400,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2550,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2700,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2850,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 3000,
+    "RewardChest": "shop_avatar_league_swordfish",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": "Road_u8_2",
+    "TID": null,
+    "Trophy": 900,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1000,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1100,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1200,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1300,
+    "RewardChest": "GachaTicket1_5",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1400,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1500,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1600,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1700,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1800,
+    "RewardChest": "shop_skin_GiantSkeleton_LeagueGiantSkeleton",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1900,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2000,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2100,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2200,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2300,
+    "RewardChest": "GachaTicket2_5",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2400,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2550,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2700,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2850,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 3000,
+    "RewardChest": "shop_avatar_league_bomb",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": "Road_u8_3",
+    "TID": null,
+    "Trophy": 900,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1000,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1100,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1200,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1300,
+    "RewardChest": "GachaTicket1_5",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1400,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1500,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1600,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1700,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1800,
+    "RewardChest": "shop_skin_Fisherman_LeagueFisherman",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1900,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2000,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2100,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2200,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2300,
+    "RewardChest": "GachaTicket2_5",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2400,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2550,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2700,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2850,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 3000,
+    "RewardChest": "shop_avatar_league_anchor",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": "Road_u8_4",
+    "TID": null,
+    "Trophy": 900,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1000,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1100,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1200,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1300,
+    "RewardChest": "GachaTicket1_5",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1400,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1500,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1600,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1700,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1800,
+    "RewardChest": "GachaTicket1_5",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1900,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2000,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2100,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2200,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2300,
+    "RewardChest": "GachaTicket2_5",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2400,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2550,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2700,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2850,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 3000,
+    "RewardChest": "GachaTicket1_5",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": "Road_u8_5",
+    "TID": null,
+    "Trophy": 900,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1000,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1100,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1200,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1300,
+    "RewardChest": "GachaTicket1_5",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1400,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1500,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1600,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1700,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1800,
+    "RewardChest": "GachaTicket1_5",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1900,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2000,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2100,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2200,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2300,
+    "RewardChest": "GachaTicket2_5",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2400,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2550,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2700,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2850,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 3000,
+    "RewardChest": "GachaTicket1_5",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": "Road_u8_6",
+    "TID": null,
+    "Trophy": 900,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1000,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1100,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1200,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1300,
+    "RewardChest": "GachaTicket1_5",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1400,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1500,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1600,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1700,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1800,
+    "RewardChest": "GachaTicket1_5",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 1900,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2000,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2100,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2200,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2300,
+    "RewardChest": "GachaTicket2_5",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2400,
+    "RewardChest": "WildUnitFragment_bunch_10",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2550,
+    "RewardChest": "shop_gold_2500",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2700,
+    "RewardChest": "WildUnitFragment_bunch_20",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 2850,
+    "RewardChest": "shop_gold_4000",
+    "ValuableReward": null,
+    "UnlockedBoard": null
+  },
+  {
+    "Name": null,
+    "TID": null,
+    "Trophy": 3000,
+    "RewardChest": "GachaTicket1_5",
+    "ValuableReward": true,
+    "UnlockedBoard": null
+  }
+]

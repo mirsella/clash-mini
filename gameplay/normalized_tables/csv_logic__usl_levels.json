@@ -1,0 +1,1322 @@
+[
+  {
+    "Name": "1",
+    "ExpToNextLevel": 1,
+    "PoolUnlocked": "Pool_1",
+    "UnlocksTID": null,
+    "RandomMinLevel": 1,
+    "RandomMaxLevel": 4
+  },
+  {
+    "Name": "2",
+    "ExpToNextLevel": 2,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 1,
+    "RandomMaxLevel": 4
+  },
+  {
+    "Name": "3",
+    "ExpToNextLevel": 3,
+    "PoolUnlocked": "Pool_2",
+    "UnlocksTID": null,
+    "RandomMinLevel": 1,
+    "RandomMaxLevel": 4
+  },
+  {
+    "Name": "4",
+    "ExpToNextLevel": 3,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 1,
+    "RandomMaxLevel": 4
+  },
+  {
+    "Name": "5",
+    "ExpToNextLevel": 3,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 1,
+    "RandomMaxLevel": 4
+  },
+  {
+    "Name": "6",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 1,
+    "RandomMaxLevel": 4
+  },
+  {
+    "Name": "7",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 1,
+    "RandomMaxLevel": 4
+  },
+  {
+    "Name": "8",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 1,
+    "RandomMaxLevel": 4
+  },
+  {
+    "Name": "9",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 1,
+    "RandomMaxLevel": 4
+  },
+  {
+    "Name": "10",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": "Pool_3",
+    "UnlocksTID": null,
+    "RandomMinLevel": 1,
+    "RandomMaxLevel": 6
+  },
+  {
+    "Name": "11",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 1,
+    "RandomMaxLevel": 6
+  },
+  {
+    "Name": "12",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 1,
+    "RandomMaxLevel": 7
+  },
+  {
+    "Name": "13",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 1,
+    "RandomMaxLevel": 7
+  },
+  {
+    "Name": "14",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 1,
+    "RandomMaxLevel": 7
+  },
+  {
+    "Name": "15",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 1,
+    "RandomMaxLevel": 7
+  },
+  {
+    "Name": "16",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 1,
+    "RandomMaxLevel": 7
+  },
+  {
+    "Name": "17",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 1,
+    "RandomMaxLevel": 7
+  },
+  {
+    "Name": "18",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 2,
+    "RandomMaxLevel": 7
+  },
+  {
+    "Name": "19",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 2,
+    "RandomMaxLevel": 7
+  },
+  {
+    "Name": "20",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": "Pool_4",
+    "UnlocksTID": null,
+    "RandomMinLevel": 2,
+    "RandomMaxLevel": 7
+  },
+  {
+    "Name": "21",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 2,
+    "RandomMaxLevel": 7
+  },
+  {
+    "Name": "22",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 2,
+    "RandomMaxLevel": 7
+  },
+  {
+    "Name": "23",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 2,
+    "RandomMaxLevel": 7
+  },
+  {
+    "Name": "24",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 2,
+    "RandomMaxLevel": 7
+  },
+  {
+    "Name": "25",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 2,
+    "RandomMaxLevel": 7
+  },
+  {
+    "Name": "26",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 3,
+    "RandomMaxLevel": 7
+  },
+  {
+    "Name": "27",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 3,
+    "RandomMaxLevel": 7
+  },
+  {
+    "Name": "28",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 3,
+    "RandomMaxLevel": 7
+  },
+  {
+    "Name": "29",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 3,
+    "RandomMaxLevel": 7
+  },
+  {
+    "Name": "30",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 3,
+    "RandomMaxLevel": 9
+  },
+  {
+    "Name": "31",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 3,
+    "RandomMaxLevel": 9
+  },
+  {
+    "Name": "32",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 3,
+    "RandomMaxLevel": 9
+  },
+  {
+    "Name": "33",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 3,
+    "RandomMaxLevel": 9
+  },
+  {
+    "Name": "34",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 3,
+    "RandomMaxLevel": 9
+  },
+  {
+    "Name": "35",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 3,
+    "RandomMaxLevel": 9
+  },
+  {
+    "Name": "36",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 4,
+    "RandomMaxLevel": 9
+  },
+  {
+    "Name": "37",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 4,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "38",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 4,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "39",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 4,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "40",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 4,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "41",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 4,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "42",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 4,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "43",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 4,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "44",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 4,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "45",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": "Pool_5",
+    "UnlocksTID": null,
+    "RandomMinLevel": 4,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "46",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 4,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "47",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 4,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "48",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 5,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "49",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 5,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "50",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 5,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "51",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 5,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "52",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 5,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "53",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 5,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "54",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 5,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "55",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 5,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "56",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 5,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "57",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 5,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "58",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 5,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "59",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 5,
+    "RandomMaxLevel": 10
+  },
+  {
+    "Name": "60",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 5,
+    "RandomMaxLevel": 11
+  },
+  {
+    "Name": "61",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 5,
+    "RandomMaxLevel": 11
+  },
+  {
+    "Name": "62",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 5,
+    "RandomMaxLevel": 11
+  },
+  {
+    "Name": "63",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 6,
+    "RandomMaxLevel": 11
+  },
+  {
+    "Name": "64",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 6,
+    "RandomMaxLevel": 12
+  },
+  {
+    "Name": "65",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 6,
+    "RandomMaxLevel": 12
+  },
+  {
+    "Name": "66",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 6,
+    "RandomMaxLevel": 12
+  },
+  {
+    "Name": "67",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 6,
+    "RandomMaxLevel": 12
+  },
+  {
+    "Name": "68",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 6,
+    "RandomMaxLevel": 12
+  },
+  {
+    "Name": "69",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 6,
+    "RandomMaxLevel": 12
+  },
+  {
+    "Name": "70",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 6,
+    "RandomMaxLevel": 12
+  },
+  {
+    "Name": "71",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 6,
+    "RandomMaxLevel": 12
+  },
+  {
+    "Name": "72",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 6,
+    "RandomMaxLevel": 12
+  },
+  {
+    "Name": "73",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 6,
+    "RandomMaxLevel": 12
+  },
+  {
+    "Name": "74",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 6,
+    "RandomMaxLevel": 12
+  },
+  {
+    "Name": "75",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 6,
+    "RandomMaxLevel": 12
+  },
+  {
+    "Name": "76",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 6,
+    "RandomMaxLevel": 12
+  },
+  {
+    "Name": "77",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 6,
+    "RandomMaxLevel": 12
+  },
+  {
+    "Name": "78",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 7,
+    "RandomMaxLevel": 12
+  },
+  {
+    "Name": "79",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 7,
+    "RandomMaxLevel": 13
+  },
+  {
+    "Name": "80",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 7,
+    "RandomMaxLevel": 13
+  },
+  {
+    "Name": "81",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 7,
+    "RandomMaxLevel": 13
+  },
+  {
+    "Name": "82",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 7,
+    "RandomMaxLevel": 13
+  },
+  {
+    "Name": "83",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 7,
+    "RandomMaxLevel": 13
+  },
+  {
+    "Name": "84",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 7,
+    "RandomMaxLevel": 13
+  },
+  {
+    "Name": "85",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": "Pool_6",
+    "UnlocksTID": null,
+    "RandomMinLevel": 7,
+    "RandomMaxLevel": 13
+  },
+  {
+    "Name": "86",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 7,
+    "RandomMaxLevel": 13
+  },
+  {
+    "Name": "87",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 7,
+    "RandomMaxLevel": 13
+  },
+  {
+    "Name": "88",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 7,
+    "RandomMaxLevel": 13
+  },
+  {
+    "Name": "89",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 7,
+    "RandomMaxLevel": 13
+  },
+  {
+    "Name": "90",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 7,
+    "RandomMaxLevel": 13
+  },
+  {
+    "Name": "91",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 7,
+    "RandomMaxLevel": 13
+  },
+  {
+    "Name": "92",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 7,
+    "RandomMaxLevel": 13
+  },
+  {
+    "Name": "93",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 7,
+    "RandomMaxLevel": 13
+  },
+  {
+    "Name": "94",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 7,
+    "RandomMaxLevel": 13
+  },
+  {
+    "Name": "95",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 7,
+    "RandomMaxLevel": 13
+  },
+  {
+    "Name": "96",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 8,
+    "RandomMaxLevel": 13
+  },
+  {
+    "Name": "97",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 8,
+    "RandomMaxLevel": 13
+  },
+  {
+    "Name": "98",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 8,
+    "RandomMaxLevel": 14
+  },
+  {
+    "Name": "99",
+    "ExpToNextLevel": 4,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 8,
+    "RandomMaxLevel": 14
+  },
+  {
+    "Name": "100",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 8,
+    "RandomMaxLevel": 14
+  },
+  {
+    "Name": "101",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 8,
+    "RandomMaxLevel": 14
+  },
+  {
+    "Name": "102",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 8,
+    "RandomMaxLevel": 14
+  },
+  {
+    "Name": "103",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 8,
+    "RandomMaxLevel": 14
+  },
+  {
+    "Name": "104",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 8,
+    "RandomMaxLevel": 14
+  },
+  {
+    "Name": "105",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 8,
+    "RandomMaxLevel": 14
+  },
+  {
+    "Name": "106",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 8,
+    "RandomMaxLevel": 14
+  },
+  {
+    "Name": "107",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 8,
+    "RandomMaxLevel": 14
+  },
+  {
+    "Name": "108",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 8,
+    "RandomMaxLevel": 14
+  },
+  {
+    "Name": "109",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 8,
+    "RandomMaxLevel": 14
+  },
+  {
+    "Name": "110",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 8,
+    "RandomMaxLevel": 14
+  },
+  {
+    "Name": "111",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 9,
+    "RandomMaxLevel": 14
+  },
+  {
+    "Name": "112",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 9,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "113",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 9,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "114",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 9,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "115",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 9,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "116",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 9,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "117",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 9,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "118",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 9,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "119",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 9,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "120",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 9,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "121",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 9,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "122",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 9,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "123",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 9,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "124",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 9,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "125",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 10,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "126",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 10,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "127",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 10,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "128",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 10,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "129",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 10,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "130",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 10,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "131",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 10,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "132",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 10,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "133",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 10,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "134",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 10,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "135",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 10,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "136",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 10,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "137",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 10,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "138",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 10,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "139",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 11,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "140",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 11,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "141",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 11,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "142",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 11,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "143",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 11,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "144",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 11,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "145",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 11,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "146",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 11,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "147",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 11,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "148",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 11,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "149",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 11,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "150",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 11,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "151",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 11,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "152",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 11,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "153",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 11,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "154",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 11,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "155",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 11,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "156",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 12,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "157",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 12,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "158",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 12,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "159",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 12,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "160",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 12,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "161",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 12,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "162",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 12,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "163",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 12,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "164",
+    "ExpToNextLevel": 5,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 12,
+    "RandomMaxLevel": 15
+  },
+  {
+    "Name": "165",
+    "ExpToNextLevel": 0,
+    "PoolUnlocked": null,
+    "UnlocksTID": null,
+    "RandomMinLevel": 12,
+    "RandomMaxLevel": 15
+  }
+]

@@ -1,0 +1,26 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/bd_burn_fire_normal_green | 21fb952f-cb85-3c13-eb53-f2b31c306218","FollowPosition":true,"FollowBone":"Head2","Offset":{},"ComponentScale":0.75},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_skeletonking_lobby_test | 21fb952f-5980-f19a-19d6-748e8417bc12","FollowPosition":true,"FollowBone":"Head2","Offset":{},"ComponentScale":0.12},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"ParticleEmitter":"fx/particles/em_skeletonking_lobby_test_02 | 21fb952f-bca3-f11e-7cde-4385a9095634",
+			"FollowPosition":true,
+			"FollowBone":"Head2",
+			"Offset":{"z":0.5},
+			"ComponentScale":0.12,
+			"ForcedLength":5.3
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"ParticleEmitter":"fx/particles/em_skeletonking_lobby_test_02_burst | 21fb952f-1d6b-6fc0-ddf1-aaa213a87682",
+			"FollowPosition":true,
+			"FollowBone":"Head2",
+			"Offset":{"z":0.5},
+			"ComponentScale":0.12,
+			"StartTime":5.3
+		}
+	]
+}

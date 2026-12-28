@@ -1,0 +1,17 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":30,
+		"emitterDelay":0.05,
+		"lifetime":0.3,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnRate","infinite":true,"spawnRate":4},
+			{"__class":"SpawnLocation","spawnShape":1,"spawnMinSize":0.15,"spawnMaxSize":0.2},
+			{"__class":"CurlNoise","frequency":3,"strength":3}
+		]
+	},
+	"render":{"globalScale":0.01,"scale":0.5,"color":[1,1,1],"alpha":1,"trailEnabled":true,"trailDuration":1,"trailWidth":1},
+	"movieclip":["sc/effects/Arcade_twinkle01 | 49e9c85e-bda8-4dea-bad6-186feb81b101","sc/effects/Arcade_twinkle02 | 49e9c85e-0572-49e3-9b5c-f742c6bef428","sc/effects/Arcade_twinkle03 | 49e9c85e-edfc-488f-a8ef-f2ecd17c1b76"]
+}

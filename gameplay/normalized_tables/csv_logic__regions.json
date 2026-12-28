@@ -1,0 +1,2090 @@
+[
+  {
+    "Name": "_EU",
+    "TID": "TID_EUROPE",
+    "DisplayName": "Europe",
+    "IsCountry": false,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "_NA",
+    "TID": "TID_NORTH_AMERICA",
+    "DisplayName": "North America",
+    "IsCountry": false,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "_SA",
+    "TID": "TID_SOUTH_AMERICA",
+    "DisplayName": "South America",
+    "IsCountry": false,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "_AS",
+    "TID": "TID_ASIA",
+    "DisplayName": "Asia",
+    "IsCountry": false,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "_AU",
+    "TID": "TID_OCEANIA",
+    "DisplayName": "Oceania",
+    "IsCountry": false,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "_AF",
+    "TID": "TID_AFRICA",
+    "DisplayName": "Africa",
+    "IsCountry": false,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "_INT",
+    "TID": "TID_INTERNATIONAL",
+    "DisplayName": "International",
+    "IsCountry": false,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "AF",
+    "TID": "TID_AFGHANISTAN",
+    "DisplayName": "Afghanistan",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "AX",
+    "TID": "TID_ALAND_ISLANDS",
+    "DisplayName": "Åland Islands",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "AL",
+    "TID": "TID_ALBANIA",
+    "DisplayName": "Albania",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "DZ",
+    "TID": "TID_ALGERIA",
+    "DisplayName": "Algeria",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "AS",
+    "TID": "TID_AMERICAN_SAMOA",
+    "DisplayName": "American Samoa",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "AD",
+    "TID": "TID_ANDORRA",
+    "DisplayName": "Andorra",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "AO",
+    "TID": "TID_ANGOLA",
+    "DisplayName": "Angola",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "AI",
+    "TID": "TID_ANGUILLA",
+    "DisplayName": "Anguilla",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "AQ",
+    "TID": "TID_ANTARCTICA",
+    "DisplayName": "Antarctica",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "AG",
+    "TID": "TID_ANTIGUA_AND_BARBUDA",
+    "DisplayName": "Antigua and Barbuda",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "AR",
+    "TID": "TID_ARGENTINA",
+    "DisplayName": "Argentina",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "AM",
+    "TID": "TID_ARMENIA",
+    "DisplayName": "Armenia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "AW",
+    "TID": "TID_ARUBA",
+    "DisplayName": "Aruba",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "AC",
+    "TID": "TID_ASCENSION_ISLAND",
+    "DisplayName": "Ascension Island",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "AU",
+    "TID": "TID_AUSTRALIA",
+    "DisplayName": "Australia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "AT",
+    "TID": "TID_AUSTRIA",
+    "DisplayName": "Austria",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "AZ",
+    "TID": "TID_AZERBAIJAN",
+    "DisplayName": "Azerbaijan",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "BS",
+    "TID": "TID_BAHAMAS",
+    "DisplayName": "Bahamas",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "BH",
+    "TID": "TID_BAHRAIN",
+    "DisplayName": "Bahrain",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "BD",
+    "TID": "TID_BANGLADESH",
+    "DisplayName": "Bangladesh",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "BB",
+    "TID": "TID_BARBADOS",
+    "DisplayName": "Barbados",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "BY",
+    "TID": "TID_BELARUS",
+    "DisplayName": "Belarus",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "BE",
+    "TID": "TID_BELGIUM",
+    "DisplayName": "Belgium",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "BZ",
+    "TID": "TID_BELIZE",
+    "DisplayName": "Belize",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "BJ",
+    "TID": "TID_BENIN",
+    "DisplayName": "Benin",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "BM",
+    "TID": "TID_BERMUDA",
+    "DisplayName": "Bermuda",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "BT",
+    "TID": "TID_BHUTAN",
+    "DisplayName": "Bhutan",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "BO",
+    "TID": "TID_BOLIVIA",
+    "DisplayName": "Bolivia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "BA",
+    "TID": "TID_BOSNIA_AND_HERZEGOVINA",
+    "DisplayName": "Bosnia and Herzegovina",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "BW",
+    "TID": "TID_BOTSWANA",
+    "DisplayName": "Botswana",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "BV",
+    "TID": "TID_BOUVET_ISLAND",
+    "DisplayName": "Bouvet Island",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "BR",
+    "TID": "TID_BRAZIL",
+    "DisplayName": "Brazil",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "IO",
+    "TID": "TID_BRITISH_INDIAN_OCEAN_TERRITORY",
+    "DisplayName": "British Indian Ocean Territory",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "VG",
+    "TID": "TID_BRITISH_VIRGIN_ISLANDS",
+    "DisplayName": "British Virgin Islands",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "BN",
+    "TID": "TID_BRUNEI",
+    "DisplayName": "Brunei",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "BG",
+    "TID": "TID_BULGARIA",
+    "DisplayName": "Bulgaria",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "BF",
+    "TID": "TID_BURKINA_FASO",
+    "DisplayName": "Burkina Faso",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "BI",
+    "TID": "TID_BURUNDI",
+    "DisplayName": "Burundi",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "KH",
+    "TID": "TID_CAMBODIA",
+    "DisplayName": "Cambodia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "CM",
+    "TID": "TID_CAMEROON",
+    "DisplayName": "Cameroon",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "CA",
+    "TID": "TID_CANADA",
+    "DisplayName": "Canada",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "IC",
+    "TID": "TID_CANARY_ISLANDS",
+    "DisplayName": "Canary Islands",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "CV",
+    "TID": "TID_CAPE_VERDE",
+    "DisplayName": "Cape Verde",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "BQ",
+    "TID": "TID_CARIBBEAN_NETHERLANDS",
+    "DisplayName": "Caribbean Netherlands",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "KY",
+    "TID": "TID_CAYMAN_ISLANDS",
+    "DisplayName": "Cayman Islands",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "CF",
+    "TID": "TID_CENTRAL_AFRICAN_REPUBLIC",
+    "DisplayName": "Central African Republic",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "EA",
+    "TID": "TID_CEUTA_AND_MELILLA",
+    "DisplayName": "Ceuta and Melilla",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "TD",
+    "TID": "TID_CHAD",
+    "DisplayName": "Chad",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "CL",
+    "TID": "TID_CHILE",
+    "DisplayName": "Chile",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "CN",
+    "TID": "TID_CHINA",
+    "DisplayName": "China",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "CX",
+    "TID": "TID_CHRISTMAS_ISLAND",
+    "DisplayName": "Christmas Island",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "CC",
+    "TID": "TID_COCOS_KEELING_ISLANDS",
+    "DisplayName": "Cocos (Keeling) Islands",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "CO",
+    "TID": "TID_COLOMBIA",
+    "DisplayName": "Colombia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "KM",
+    "TID": "TID_COMOROS",
+    "DisplayName": "Comoros",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "CG",
+    "TID": "TID_CONGO_DRC",
+    "DisplayName": "Congo (DRC)",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "CD",
+    "TID": "TID_CONGO_REPUBLIC",
+    "DisplayName": "Congo (Republic)",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "CK",
+    "TID": "TID_COOK_ISLANDS",
+    "DisplayName": "Cook Islands",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "CR",
+    "TID": "TID_COSTA_RICA",
+    "DisplayName": "Costa Rica",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "CI",
+    "TID": "TID_COTE_DIVOIRE",
+    "DisplayName": "Côte d’Ivoire",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "HR",
+    "TID": "TID_CROATIA",
+    "DisplayName": "Croatia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "CU",
+    "TID": "TID_CUBA",
+    "DisplayName": "Cuba",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "CW",
+    "TID": "TID_CURACAO",
+    "DisplayName": "Curaçao",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "CY",
+    "TID": "TID_CYPRUS",
+    "DisplayName": "Cyprus",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "CZ",
+    "TID": "TID_CZECH_REPUBLIC",
+    "DisplayName": "Czech Republic",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "DK",
+    "TID": "TID_DENMARK",
+    "DisplayName": "Denmark",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "DG",
+    "TID": "TID_DIEGO_GARCIA",
+    "DisplayName": "Diego Garcia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "DJ",
+    "TID": "TID_DJIBOUTI",
+    "DisplayName": "Djibouti",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "DM",
+    "TID": "TID_DOMINICA",
+    "DisplayName": "Dominica",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "DO",
+    "TID": "TID_DOMINICAN_REPUBLIC",
+    "DisplayName": "Dominican Republic",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "EC",
+    "TID": "TID_ECUADOR",
+    "DisplayName": "Ecuador",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "EG",
+    "TID": "TID_EGYPT",
+    "DisplayName": "Egypt",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "SV",
+    "TID": "TID_EL_SALVADOR",
+    "DisplayName": "El Salvador",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "GQ",
+    "TID": "TID_EQUATORIAL_GUINEA",
+    "DisplayName": "Equatorial Guinea",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "ER",
+    "TID": "TID_ERITREA",
+    "DisplayName": "Eritrea",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "EE",
+    "TID": "TID_ESTONIA",
+    "DisplayName": "Estonia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "ET",
+    "TID": "TID_ETHIOPIA",
+    "DisplayName": "Ethiopia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "FK",
+    "TID": "TID_FALKLAND_ISLANDS",
+    "DisplayName": "Falkland Islands",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "FO",
+    "TID": "TID_FAROE_ISLANDS",
+    "DisplayName": "Faroe Islands",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "FJ",
+    "TID": "TID_FIJI",
+    "DisplayName": "Fiji",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "FI",
+    "TID": "TID_FINLAND",
+    "DisplayName": "Finland",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "FR",
+    "TID": "TID_FRANCE",
+    "DisplayName": "France",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "GF",
+    "TID": "TID_FRENCH_GUIANA",
+    "DisplayName": "French Guiana",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "PF",
+    "TID": "TID_FRENCH_POLYNESIA",
+    "DisplayName": "French Polynesia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "TF",
+    "TID": "TID_FRENCH_SOUTHERN_TERRITORIES",
+    "DisplayName": "French Southern Territories",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "GA",
+    "TID": "TID_GABON",
+    "DisplayName": "Gabon",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "GM",
+    "TID": "TID_GAMBIA",
+    "DisplayName": "Gambia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "GE",
+    "TID": "TID_GEORGIA",
+    "DisplayName": "Georgia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "DE",
+    "TID": "TID_GERMANY",
+    "DisplayName": "Germany",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "GH",
+    "TID": "TID_GHANA",
+    "DisplayName": "Ghana",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "GI",
+    "TID": "TID_GIBRALTAR",
+    "DisplayName": "Gibraltar",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "GR",
+    "TID": "TID_GREECE",
+    "DisplayName": "Greece",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "GL",
+    "TID": "TID_GREENLAND",
+    "DisplayName": "Greenland",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "GD",
+    "TID": "TID_GRENADA",
+    "DisplayName": "Grenada",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "GP",
+    "TID": "TID_GUADELOUPE",
+    "DisplayName": "Guadeloupe",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "GU",
+    "TID": "TID_GUAM",
+    "DisplayName": "Guam",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "GT",
+    "TID": "TID_GUATEMALA",
+    "DisplayName": "Guatemala",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "GG",
+    "TID": "TID_GUERNSEY",
+    "DisplayName": "Guernsey",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "GN",
+    "TID": "TID_GUINEA",
+    "DisplayName": "Guinea",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "GW",
+    "TID": "TID_GUINEA-BISSAU",
+    "DisplayName": "Guinea-Bissau",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "GY",
+    "TID": "TID_GUYANA",
+    "DisplayName": "Guyana",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "HT",
+    "TID": "TID_HAITI",
+    "DisplayName": "Haiti",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "HM",
+    "TID": "TID_HEARD_MCDONALD_ISLANDS",
+    "DisplayName": "Heard & McDonald Islands",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "HN",
+    "TID": "TID_HONDURAS",
+    "DisplayName": "Honduras",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "HK",
+    "TID": "TID_HONG_KONG",
+    "DisplayName": "Hong Kong",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "HU",
+    "TID": "TID_HUNGARY",
+    "DisplayName": "Hungary",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "IS",
+    "TID": "TID_ICELAND",
+    "DisplayName": "Iceland",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "IN",
+    "TID": "TID_INDIA",
+    "DisplayName": "India",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "ID",
+    "TID": "TID_INDONESIA",
+    "DisplayName": "Indonesia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "IR",
+    "TID": "TID_IRAN",
+    "DisplayName": "Iran",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "IQ",
+    "TID": "TID_IRAQ",
+    "DisplayName": "Iraq",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "IE",
+    "TID": "TID_IRELAND",
+    "DisplayName": "Ireland",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "IM",
+    "TID": "TID_ISLE_OF_MAN",
+    "DisplayName": "Isle of Man",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "IL",
+    "TID": "TID_ISRAEL",
+    "DisplayName": "Israel",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "IT",
+    "TID": "TID_ITALY",
+    "DisplayName": "Italy",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "JM",
+    "TID": "TID_JAMAICA",
+    "DisplayName": "Jamaica",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "JP",
+    "TID": "TID_JAPAN",
+    "DisplayName": "Japan",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "JE",
+    "TID": "TID_JERSEY",
+    "DisplayName": "Jersey",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "JO",
+    "TID": "TID_JORDAN",
+    "DisplayName": "Jordan",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "KZ",
+    "TID": "TID_KAZAKHSTAN",
+    "DisplayName": "Kazakhstan",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "KE",
+    "TID": "TID_KENYA",
+    "DisplayName": "Kenya",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "KI",
+    "TID": "TID_KIRIBATI",
+    "DisplayName": "Kiribati",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "XK",
+    "TID": "TID_KOSOVO",
+    "DisplayName": "Kosovo",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "KW",
+    "TID": "TID_KUWAIT",
+    "DisplayName": "Kuwait",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "KG",
+    "TID": "TID_KYRGYZSTAN",
+    "DisplayName": "Kyrgyzstan",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "LA",
+    "TID": "TID_LAOS",
+    "DisplayName": "Laos",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "LV",
+    "TID": "TID_LATVIA",
+    "DisplayName": "Latvia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "LB",
+    "TID": "TID_LEBANON",
+    "DisplayName": "Lebanon",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "LS",
+    "TID": "TID_LESOTHO",
+    "DisplayName": "Lesotho",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "LR",
+    "TID": "TID_LIBERIA",
+    "DisplayName": "Liberia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "LY",
+    "TID": "TID_LIBYA",
+    "DisplayName": "Libya",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "LI",
+    "TID": "TID_LIECHTENSTEIN",
+    "DisplayName": "Liechtenstein",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "LT",
+    "TID": "TID_LITHUANIA",
+    "DisplayName": "Lithuania",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "LU",
+    "TID": "TID_LUXEMBOURG",
+    "DisplayName": "Luxembourg",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "MO",
+    "TID": "TID_MACAU",
+    "DisplayName": "Macau",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "MK",
+    "TID": "TID_MACEDONIA_FYROM",
+    "DisplayName": "Macedonia (FYROM)",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "MG",
+    "TID": "TID_MADAGASCAR",
+    "DisplayName": "Madagascar",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "MW",
+    "TID": "TID_MALAWI",
+    "DisplayName": "Malawi",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "MY",
+    "TID": "TID_MALAYSIA",
+    "DisplayName": "Malaysia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "MV",
+    "TID": "TID_MALDIVES",
+    "DisplayName": "Maldives",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "ML",
+    "TID": "TID_MALI",
+    "DisplayName": "Mali",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "MT",
+    "TID": "TID_MALTA",
+    "DisplayName": "Malta",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "MH",
+    "TID": "TID_MARSHALL_ISLANDS",
+    "DisplayName": "Marshall Islands",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "MQ",
+    "TID": "TID_MARTINIQUE",
+    "DisplayName": "Martinique",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "MR",
+    "TID": "TID_MAURITANIA",
+    "DisplayName": "Mauritania",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "MU",
+    "TID": "TID_MAURITIUS",
+    "DisplayName": "Mauritius",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "YT",
+    "TID": "TID_MAYOTTE",
+    "DisplayName": "Mayotte",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "MX",
+    "TID": "TID_MEXICO",
+    "DisplayName": "Mexico",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "FM",
+    "TID": "TID_MICRONESIA",
+    "DisplayName": "Micronesia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "MD",
+    "TID": "TID_MOLDOVA",
+    "DisplayName": "Moldova",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "MC",
+    "TID": "TID_MONACO",
+    "DisplayName": "Monaco",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "MN",
+    "TID": "TID_MONGOLIA",
+    "DisplayName": "Mongolia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "ME",
+    "TID": "TID_MONTENEGRO",
+    "DisplayName": "Montenegro",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "MS",
+    "TID": "TID_MONTSERRAT",
+    "DisplayName": "Montserrat",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "MA",
+    "TID": "TID_MOROCCO",
+    "DisplayName": "Morocco",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "MZ",
+    "TID": "TID_MOZAMBIQUE",
+    "DisplayName": "Mozambique",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "MM",
+    "TID": "TID_MYANMAR_BURMA",
+    "DisplayName": "Myanmar (Burma)",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "NA",
+    "TID": "TID_NAMIBIA",
+    "DisplayName": "Namibia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "NR",
+    "TID": "TID_NAURU",
+    "DisplayName": "Nauru",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "NP",
+    "TID": "TID_NEPAL",
+    "DisplayName": "Nepal",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "NL",
+    "TID": "TID_NETHERLANDS",
+    "DisplayName": "Netherlands",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "NC",
+    "TID": "TID_NEW_CALEDONIA",
+    "DisplayName": "New Caledonia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "NZ",
+    "TID": "TID_NEW_ZEALAND",
+    "DisplayName": "New Zealand",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "NI",
+    "TID": "TID_NICARAGUA",
+    "DisplayName": "Nicaragua",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "NE",
+    "TID": "TID_NIGER",
+    "DisplayName": "Niger",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "NG",
+    "TID": "TID_NIGERIA",
+    "DisplayName": "Nigeria",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "NU",
+    "TID": "TID_NIUE",
+    "DisplayName": "Niue",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "NF",
+    "TID": "TID_NORFOLK_ISLAND",
+    "DisplayName": "Norfolk Island",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "KP",
+    "TID": "TID_NORTH_KOREA",
+    "DisplayName": "North Korea",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "MP",
+    "TID": "TID_NORTHERN_MARIANA_ISLANDS",
+    "DisplayName": "Northern Mariana Islands",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "NO",
+    "TID": "TID_NORWAY",
+    "DisplayName": "Norway",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "OM",
+    "TID": "TID_OMAN",
+    "DisplayName": "Oman",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "PK",
+    "TID": "TID_PAKISTAN",
+    "DisplayName": "Pakistan",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "PW",
+    "TID": "TID_PALAU",
+    "DisplayName": "Palau",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "PS",
+    "TID": "TID_PALESTINE",
+    "DisplayName": "Palestine",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "PA",
+    "TID": "TID_PANAMA",
+    "DisplayName": "Panama",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "PG",
+    "TID": "TID_PAPUA_NEW_GUINEA",
+    "DisplayName": "Papua New Guinea",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "PY",
+    "TID": "TID_PARAGUAY",
+    "DisplayName": "Paraguay",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "PE",
+    "TID": "TID_PERU",
+    "DisplayName": "Peru",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "PH",
+    "TID": "TID_PHILIPPINES",
+    "DisplayName": "Philippines",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "PN",
+    "TID": "TID_PITCAIRN_ISLANDS",
+    "DisplayName": "Pitcairn Islands",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "PL",
+    "TID": "TID_POLAND",
+    "DisplayName": "Poland",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "PT",
+    "TID": "TID_PORTUGAL",
+    "DisplayName": "Portugal",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "PR",
+    "TID": "TID_PUERTO_RICO",
+    "DisplayName": "Puerto Rico",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "QA",
+    "TID": "TID_QATAR",
+    "DisplayName": "Qatar",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "RE",
+    "TID": "TID_REUNION",
+    "DisplayName": "Réunion",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "RO",
+    "TID": "TID_ROMANIA",
+    "DisplayName": "Romania",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "RU",
+    "TID": "TID_RUSSIA",
+    "DisplayName": "Russia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "RW",
+    "TID": "TID_RWANDA",
+    "DisplayName": "Rwanda",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "BL",
+    "TID": "TID_SAINT_BARTHELEMY",
+    "DisplayName": "Saint Barthélemy",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "SH",
+    "TID": "TID_SAINT_HELENA",
+    "DisplayName": "Saint Helena",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "KN",
+    "TID": "TID_SAINT_KITTS_AND_NEVIS",
+    "DisplayName": "Saint Kitts and Nevis",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "LC",
+    "TID": "TID_SAINT_LUCIA",
+    "DisplayName": "Saint Lucia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "MF",
+    "TID": "TID_SAINT_MARTIN",
+    "DisplayName": "Saint Martin",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "PM",
+    "TID": "TID_SAINT_PIERRE_AND_MIQUELON",
+    "DisplayName": "Saint Pierre and Miquelon",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "WS",
+    "TID": "TID_SAMOA",
+    "DisplayName": "Samoa",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "SM",
+    "TID": "TID_SAN_MARINO",
+    "DisplayName": "San Marino",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "ST",
+    "TID": "TID_SAO_TOME_AND_PRINCIPE",
+    "DisplayName": "São Tomé and Príncipe",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "SA",
+    "TID": "TID_SAUDI_ARABIA",
+    "DisplayName": "Saudi Arabia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "SN",
+    "TID": "TID_SENEGAL",
+    "DisplayName": "Senegal",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "RS",
+    "TID": "TID_SERBIA",
+    "DisplayName": "Serbia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "SC",
+    "TID": "TID_SEYCHELLES",
+    "DisplayName": "Seychelles",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "SL",
+    "TID": "TID_SIERRA_LEONE",
+    "DisplayName": "Sierra Leone",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "SG",
+    "TID": "TID_SINGAPORE",
+    "DisplayName": "Singapore",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "SX",
+    "TID": "TID_SINT_MAARTEN",
+    "DisplayName": "Sint Maarten",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "SK",
+    "TID": "TID_SLOVAKIA",
+    "DisplayName": "Slovakia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "SI",
+    "TID": "TID_SLOVENIA",
+    "DisplayName": "Slovenia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "SB",
+    "TID": "TID_SOLOMON_ISLANDS",
+    "DisplayName": "Solomon Islands",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "SO",
+    "TID": "TID_SOMALIA",
+    "DisplayName": "Somalia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "ZA",
+    "TID": "TID_SOUTH_AFRICA",
+    "DisplayName": "South Africa",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "KR",
+    "TID": "TID_SOUTH_KOREA",
+    "DisplayName": "South Korea",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "SS",
+    "TID": "TID_SOUTH_SUDAN",
+    "DisplayName": "South Sudan",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "ES",
+    "TID": "TID_SPAIN",
+    "DisplayName": "Spain",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "LK",
+    "TID": "TID_SRI_LANKA",
+    "DisplayName": "Sri Lanka",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "VC",
+    "TID": "TID_ST_VINCENT_GRENADINES",
+    "DisplayName": "St. Vincent & Grenadines",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "SD",
+    "TID": "TID_SUDAN",
+    "DisplayName": "Sudan",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "SR",
+    "TID": "TID_SURINAME",
+    "DisplayName": "Suriname",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "SJ",
+    "TID": "TID_SVALBARD_AND_JAN_MAYEN",
+    "DisplayName": "Svalbard and Jan Mayen",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "SZ",
+    "TID": "TID_SWAZILAND",
+    "DisplayName": "Swaziland",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "SE",
+    "TID": "TID_SWEDEN",
+    "DisplayName": "Sweden",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "CH",
+    "TID": "TID_SWITZERLAND",
+    "DisplayName": "Switzerland",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "SY",
+    "TID": "TID_SYRIA",
+    "DisplayName": "Syria",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "TW",
+    "TID": "TID_TAIWAN",
+    "DisplayName": "Taiwan",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "TJ",
+    "TID": "TID_TAJIKISTAN",
+    "DisplayName": "Tajikistan",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "TZ",
+    "TID": "TID_TANZANIA",
+    "DisplayName": "Tanzania",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "TH",
+    "TID": "TID_THAILAND",
+    "DisplayName": "Thailand",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "TL",
+    "TID": "TID_TIMOR-LESTE",
+    "DisplayName": "Timor-Leste",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "TG",
+    "TID": "TID_TOGO",
+    "DisplayName": "Togo",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "TK",
+    "TID": "TID_TOKELAU",
+    "DisplayName": "Tokelau",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "TO",
+    "TID": "TID_TONGA",
+    "DisplayName": "Tonga",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "TT",
+    "TID": "TID_TRINIDAD_AND_TOBAGO",
+    "DisplayName": "Trinidad and Tobago",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "TA",
+    "TID": "TID_TRISTAN_DA_CUNHA",
+    "DisplayName": "Tristan da Cunha",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "TN",
+    "TID": "TID_TUNISIA",
+    "DisplayName": "Tunisia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "TR",
+    "TID": "TID_TURKEY",
+    "DisplayName": "Turkey",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "TM",
+    "TID": "TID_TURKMENISTAN",
+    "DisplayName": "Turkmenistan",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "TC",
+    "TID": "TID_TURKS_AND_CAICOS_ISLANDS",
+    "DisplayName": "Turks and Caicos Islands",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "TV",
+    "TID": "TID_TUVALU",
+    "DisplayName": "Tuvalu",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "UM",
+    "TID": "TID_US_OUTLYING_ISLANDS",
+    "DisplayName": "U.S. Outlying Islands",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "VI",
+    "TID": "TID_US_VIRGIN_ISLANDS",
+    "DisplayName": "U.S. Virgin Islands",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "UG",
+    "TID": "TID_UGANDA",
+    "DisplayName": "Uganda",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "UA",
+    "TID": "TID_UKRAINE",
+    "DisplayName": "Ukraine",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "AE",
+    "TID": "TID_UNITED_ARAB_EMIRATES",
+    "DisplayName": "United Arab Emirates",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "GB",
+    "TID": "TID_UNITED_KINGDOM",
+    "DisplayName": "United Kingdom",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "US",
+    "TID": "TID_UNITED_STATES",
+    "DisplayName": "United States",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "UY",
+    "TID": "TID_URUGUAY",
+    "DisplayName": "Uruguay",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "UZ",
+    "TID": "TID_UZBEKISTAN",
+    "DisplayName": "Uzbekistan",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "VU",
+    "TID": "TID_VANUATU",
+    "DisplayName": "Vanuatu",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "VA",
+    "TID": "TID_VATICAN_CITY",
+    "DisplayName": "Vatican City",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "VE",
+    "TID": "TID_VENEZUELA",
+    "DisplayName": "Venezuela",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "VN",
+    "TID": "TID_VIETNAM",
+    "DisplayName": "Vietnam",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "WF",
+    "TID": "TID_WALLIS_AND_FUTUNA",
+    "DisplayName": "Wallis and Futuna",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "EH",
+    "TID": "TID_WESTERN_SAHARA",
+    "DisplayName": "Western Sahara",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "YE",
+    "TID": "TID_YEMEN",
+    "DisplayName": "Yemen",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "ZM",
+    "TID": "TID_ZAMBIA",
+    "DisplayName": "Zambia",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  },
+  {
+    "Name": "ZW",
+    "TID": "TID_ZIMBABWE",
+    "DisplayName": "Zimbabwe",
+    "IsCountry": true,
+    "RegionPopup": true,
+    "AgeRestriction": null
+  }
+]

@@ -1,0 +1,72 @@
+{
+	"Components":[
+		{
+			"Type":"fresnel",
+			"FresnelColor":{"r":0.15686275,"g":0.43137255,"b":0.84313726,"a":1},
+			"FresnelStrength":10,
+			"FresnelIOR":1.2,
+			"FresnelFadeOutTime":0.5,
+			"Loop":true
+		},
+		{
+			"Type":"fresnel",
+			"AlphaFadeOutTime":0.5,
+			"FresnelColor":{"r":1,"g":0.49803922,"b":0.21176471,"a":1},
+			"FresnelStrength":20,
+			"FresnelIOR":1.2,
+			"FresnelFadeOutTime":0.2,
+			"ForcedLength":0.5
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_villager_b1_spdup_glow | 21fb952f-9c68-a672-fc91-a51d18a09201",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"ComponentScale":1,
+			"StartTime":0.05
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_villager_b1_spdup_ground | 21fb952f-5ec6-310c-beea-ab343d2fff6b",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"ComponentScale":1,
+			"StartTime":0.05
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_villager_b1_spdup_light | 21fb952f-8f10-2c48-4f50-885dce7689fb",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"ComponentScale":1,
+			"StartTime":0.05
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_villager_b1_spdup_confetti01 | 21fb952f-82cb-6fa5-62c1-a7afac8363b3","FollowPosition":true,"FollowBone":"Spine1","Offset":{},"ComponentScale":0.3,"StartTime":0.05},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_villager_b1_spdup_confetti02 | 21fb952f-efc9-6fa4-afbf-a7afac8263b3","FollowPosition":true,"FollowBone":"Spine1","Offset":{},"ComponentScale":0.3,"StartTime":0.05},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_villager_b1_spdup_particle | 21fb952f-9f39-f2ba-ff96-47df3ba38e49","FollowPosition":true,"Offset":{},"ComponentScale":1,"StartTime":0.08},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_villager_b1_spdup_optical | 21fb952f-9302-3e2a-b3d0-524cf4d90d05","FollowPosition":true,"FollowBone":"Spine1","Offset":{},"ComponentScale":1},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_villager_b1_spdup_circle | 21fb952f-69fb-e951-0922-ca71813d488e",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.2},
+			"AbsoluteOffset":true,
+			"ComponentScale":1,
+			"StartTime":0.1,
+			"Loop":true
+		}
+	]
+}

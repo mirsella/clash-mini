@@ -1,0 +1,27 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":20,
+		"emitterDelay":0.05,
+		"lifetime":0.25,
+		"mass":1,
+		"spawnPointOffset":{},
+		"followEmitter":true,
+		"emitterLoop":true,
+		"components":[{"__class":"SpawnRate","infinite":true,"spawnRate":16}]
+	},
+	"render":{
+		"globalScale":0.013,
+		"scale":[0.59375,0.0052083433,0.9453125,0.5338542,0.9,1.2],
+		"color":[1,1,1],
+		"alpha":[0.015625,0.7317709,0.5494792,0.8932292,0.75,0.3],
+		"angle":270,
+		"orientToDirection":true,
+		"loopMovieClip":true,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1,
+		"billboardAlign":2
+	},
+	"movieclip":["sc/effects/pinch_seawave01_1 | 49e9c85e-f92d-43e4-b624-9b907be4e5b3","sc/effects/pinch_seawave01_2 | 49e9c85e-6c1f-43d1-9ef3-b3a3c61352f0","sc/effects/pinch_seawave02 | 49e9c85e-c6dd-4bc5-9425-95acbb999641"]
+}

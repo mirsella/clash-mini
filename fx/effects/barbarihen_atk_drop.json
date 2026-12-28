@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"swf","v":1,"Layer":3,"TimeScale":1,"Alpha":1,"Offset":{},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/c_p_barbarians/c_p_barbari-hen_atk_drop | 0e32651a-4431-4d84-8449-55a08715ed45"}
+	]
+}

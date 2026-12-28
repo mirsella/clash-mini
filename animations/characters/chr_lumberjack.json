@@ -1,0 +1,101 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle_alt_00","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_lumberjack_idle | ec79f249-4056-44e0-a0e6-0ec3d537a246"},
+		{"Type":"AnimClip","Name":"Idle_alt_01","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_lumberjack_idle_alt_01 | ec79f249-abe6-e634-4b34-874e1a81d1dd"},
+		{"Type":"AnimClip","Name":"Idle_alt_02","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_lumberjack_idle_alt_02 | ec79f249-3ee8-e635-fe35-874e1a82d1dd"},
+		{"Type":"AnimClip","Name":"Idle_alt_03","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_lumberjack_idle_alt_03 | ec79f249-d1e9-e636-b137-874e1a83d1dd"},
+		{"Type":"AnimClip","Name":"Idle_alt_04","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_lumberjack_idle_alt_04 | ec79f249-64eb-e637-6439-874e1a84d1dd"},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_lumberjack_attack | ec79f249-be3a-4f3e-bede-bc7393e23531",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":30},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":2},
+				{"Event":"Effect","Effect":"fx/effects/sfx_mini_lumberjack_atk_cast | 9047f5ea-0081-6940-80ab-21543bab1571","Frame":2},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":30},
+				{"Event":"Effect","Effect":"fx/effects/sfx_mini_lumberjack_atk | 9047f5ea-1a50-621a-9a64-e6020783602a","Frame":30}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveUp",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_lumberjack_attack | ec79f249-be3a-4f3e-bede-bc7393e23531",
+			"Events":[
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":2},
+				{"Event":"Effect","Effect":"fx/effects/lumberjack_skill_throw | 9047f5ea-2831-6748-886c-9fd1032bcdfd","Frame":2},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":11},
+				{"Event":"Effect","Effect":"fx/effects/sfx_mini_lumberjack_skill | 9047f5ea-2dcf-64ed-ad98-f0048a6e159b","Frame":11},
+				{"Event":"Marker","Name":"attack_frame","Frame":15}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialLoop",
+			"Loop":true,
+			"Controller":"Skill_Loop",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_lumberjack_attack | ec79f249-be3a-4f3e-bede-bc7393e23531",
+			"Events":[
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":2},
+				{"Event":"Effect","Effect":"fx/effects/lumberjack_skill_throw | 9047f5ea-2831-6748-886c-9fd1032bcdfd","Frame":2},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":11},
+				{"Event":"Marker","Name":"attack_frame","Frame":5}
+			]
+		},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{"Type":"Sequence","Name":"Victory","Loop":true,"StateTags":["Combat"],"SubStates":["Victory_in","Victory_loop"]},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_start","Stunned_loop"]},
+		{"Type":"AnimClip","Name":"Stunned_start","StateTags":["Combat"],"Animation":"sc3d/chr_lumberjack_dizzy | ec79f249-de44-421e-9e42-623e9a8d4b2f"},
+		{"Type":"AnimClip","Name":"Stunned_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_lumberjack_dizzy | ec79f249-de44-421e-9e42-623e9a8d4b2f","StartFrame":28,"EndFrame":28},
+		{"Type":"Random","Name":"Idle","Loop":true,"StateTags":["Default"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_00"]},
+		{
+			"Type":"Random",
+			"Name":"Deck",
+			"Loop":true,
+			"StateTags":["Deck"],
+			"SubStates":["Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_04","Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_00"]
+		},
+		{
+			"Type":"Random",
+			"Name":"Shop",
+			"Loop":true,
+			"StateTags":["Shop"],
+			"SubStates":["Idle_alt_00","Idle_alt_03","Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_03","Idle_alt_00","Idle_alt_00"]
+		},
+		{
+			"Type":"Random",
+			"Name":"CollectionView",
+			"Loop":true,
+			"StateTags":["Collection"],
+			"SubStates":["Idle_alt_00","Idle_alt_03","Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_04","Idle_alt_00","Idle_alt_02","Idle_alt_00"]
+		},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_lumberjack_konckout | ec79f249-9b84-fef1-3bf4-ae77603c89a8"},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_lumberjack_konckout | ec79f249-9b84-fef1-3bf4-ae77603c89a8"},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_lumberjack_konckout | ec79f249-9b84-fef1-3bf4-ae77603c89a8"},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_lumberjack_drop | ec79f249-e3f4-4b63-a326-717a77711f21",
+			"StartFrame":1,
+			"EndFrame":27,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_mini_lumberjack_move | 9047f5ea-dd9f-6f5d-9d4a-67d24e4120eb"}]
+		},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_lumberjack_drop | ec79f249-e3f4-4b63-a326-717a77711f21","StartFrame":0,"EndFrame":0},
+		{"Type":"AnimClip","Name":"OpenChest","StateTags":["Chest"],"Animation":"sc3d/chr_lumberjack_openchest | ec79f249-7244-6f59-1299-a82b4c4720bd"},
+		{"Type":"AnimClip","Name":"Victory_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_lumberjack_victory | ec79f249-b212-4372-b22d-e884865f245c","StartFrame":115,"EndFrame":155},
+		{"Type":"AnimClip","Name":"Victory_in","StateTags":["Combat"],"Animation":"sc3d/chr_lumberjack_victory | ec79f249-b212-4372-b22d-e884865f245c"},
+		{"Type":"AnimClip","Name":"JumpMove","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_lumberjack_jump | ec79f249-1dad-fb40-fd2b-846a8e2ea9af","EndFrame":15},
+		{"Type":"AnimClip","Name":"JumpMove2","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_lumberjack_jump | ec79f249-1dad-fb40-fd2b-846a8e2ea9af","StartFrame":16,"EndFrame":30},
+		{"Type":"AnimClip","Name":"TurnLeft","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_lumberjack_jump | ec79f249-1dad-fb40-fd2b-846a8e2ea9af","StartFrame":0,"EndFrame":15},
+		{"Type":"AnimClip","Name":"TurnRight","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_lumberjack_jump | ec79f249-1dad-fb40-fd2b-846a8e2ea9af","StartFrame":15,"EndFrame":30}
+	],
+	"DefaultState":"Idle"
+}

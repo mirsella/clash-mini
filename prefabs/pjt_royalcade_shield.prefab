@@ -1,0 +1,30 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{"objectType":5002,"m_mesh":{"lastKnownPath":"sc3d/pjt_royalcade_shield_rig","uuid":"ec79f249-cfd5-a062-cf94-4e7c34b596aa"}},
+				{
+					"objectType":5003,
+					"m_targettedMaterials":["royalchampion_skin_royalcade.001",":reserved:AllMaterial"],
+					"m_fresnelMask":1,
+					"m_fresnelStrength":10,
+					"m_IOR":1.18,
+					"m_diffuseColor":{"x":1,"y":1,"z":1},
+					"m_ambientColor":{"x":1,"y":1,"z":1},
+					"m_fresnelColor":{"x":1,"y":0.882353},
+					"m_specularColor":{"x":1,"y":1,"z":1},
+					"m_rimColor":{"x":1,"y":1,"z":1},
+					"m_specularBoardColor":{"x":1,"y":1,"z":1},
+					"m_teamColor":{"x":1,"y":1,"z":1},
+					"m_emissionColor":{"x":1,"y":1,"z":1}
+				}
+			]
+		}
+	}
+}

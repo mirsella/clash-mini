@@ -1,0 +1,3 @@
+{
+	"root":{"type":1,"resource_mc":"sc/ui_gallery/gallery_set_skin_proto | 49e9c85e-1aa6-4089-96cf-85acb078e7c2","children":[{"name":"placeholder","type":1,"resource_mc":"sc/ui_gallery/gallery_set_scene_proto | 49e9c85e-1649-4303-a806-8c8d3f86ca01","override_placeholder":true}]}
+}

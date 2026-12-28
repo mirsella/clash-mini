@@ -1,0 +1,8 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/pinkfury_spehit_lv5_crack01 | 21fb952f-2732-bb02-878e-01b3351a02da","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/pinkfury_spehit_lv5_rock01 | 21fb952f-7b96-e30a-1b7d-37a1210dfb82","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","BlendMode":1,"Layer":4,"ParticleEmitter":"fx/particles/pinkfury_spehit_lv5_crackglow01 | 21fb952f-1fb7-e5ea-5fd7-232667e85eae","Offset":{},"ComponentScale":0.45},
+		{"Type":"sound","Sound":"soundbanks/hero_pinkfury/sfx_hero_pinkfury_skill_hit | 0e32651a-5f31-c8f9-89b9-67c85e79b4a0"}
+	]
+}

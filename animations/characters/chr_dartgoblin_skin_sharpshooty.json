@@ -1,0 +1,139 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"Idle_alt_00",
+			"StateTags":["Default","Deck","Collection","Shop"],
+			"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_idle | ec79f249-f016-f4fe-f0ae-0faebf041f41",
+			"TransInTime":0.099999994,
+			"TransOutTime":0.099999994,
+			"StartFrame":0,
+			"EndFrame":100
+		},
+		{"Type":"AnimClip","Name":"Idle_alt_01","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_idle_alt_01 | ec79f249-c4cb-2432-0438-01c0f4049774"},
+		{"Type":"AnimClip","Name":"Idle_alt_02","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_idle_alt_02 | ec79f249-9923-63dd-b9ff-5056f881232f"},
+		{"Type":"AnimClip","Name":"Idle_alt_03","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_idle_alt_03 | ec79f249-72d5-7fa3-7243-a769ef94fbe4"},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_attack | ec79f249-6e2a-2bfc-ce0d-85ab3477ae3a",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":24},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":24},
+				{"Event":"Audio","Sound":"soundbanks/skin_sharpshooty/sfx_mini_skin_sharpshooty_atk_cast | 0e32651a-fccf-3d0f-fce0-4e9825f8bd90"},
+				{"Event":"Audio","Sound":"soundbanks/skin_sharpshooty/sfx_mini_skin_sharpshooty_atk_shot | 0e32651a-2363-6f75-03bc-a9e5a9399da4","Frame":20}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SecondarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_skill | ec79f249-b592-7f2f-35d2-a26d3d0fbb20",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":12},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":12},
+				{"Event":"Audio","Sound":"soundbanks/skin_sharpshooty/sfx_mini_skin_sharpshooty_atk_shot | 0e32651a-2363-6f75-03bc-a9e5a9399da4","Frame":10}
+			]
+		},
+		{"Type":"AnimClip","Name":"Victory_in","StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_victory | ec79f249-02b0-7bb4-2206-309e3130670e","BaseSpeed":1.5},
+		{"Type":"AnimClip","Name":"Victory_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_victory | ec79f249-02b0-7bb4-2206-309e3130670e","BaseSpeed":1.5,"StartFrame":3,"EndFrame":57},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialLoop",
+			"Loop":true,
+			"Controller":"Skill_Loop",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_skill | ec79f249-b592-7f2f-35d2-a26d3d0fbb20",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":12},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":12},
+				{"Event":"Audio","Sound":"soundbanks/skin_sharpshooty/sfx_mini_skin_sharpshooty_atk_shot | 0e32651a-2363-6f75-03bc-a9e5a9399da4","Frame":12}
+			]
+		},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_start","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_jump | ec79f249-1a9d-a13b-daf3-b95033168ce8","StartFrame":0,"EndFrame":1},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_in_air","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_jump | ec79f249-1a9d-a13b-daf3-b95033168ce8","StartFrame":2,"EndFrame":13},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnLeft_jump_landing",
+			"Controller":"JumpRotation",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_jump | ec79f249-1a9d-a13b-daf3-b95033168ce8",
+			"StartFrame":14,
+			"EndFrame":15,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/skin_sharpshooty/sfx_mini_skin_sharpshooty_move | 0e32651a-51e9-3421-9144-daae6f341840"}]
+		},
+		{"Type":"AnimClip","Name":"TurnRight_jump_start","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_jump | ec79f249-1a9d-a13b-daf3-b95033168ce8","StartFrame":15,"EndFrame":16},
+		{"Type":"AnimClip","Name":"TurnRight_jump_in_air","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_jump | ec79f249-1a9d-a13b-daf3-b95033168ce8","StartFrame":17,"EndFrame":28},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnRight_jump_landing",
+			"Controller":"JumpRotation",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_jump | ec79f249-1a9d-a13b-daf3-b95033168ce8",
+			"StartFrame":29,
+			"EndFrame":30,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/skin_sharpshooty/sfx_mini_skin_sharpshooty_move | 0e32651a-51e9-3421-9144-daae6f341840"}]
+		},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_dizzy | ec79f249-4e60-be53-6ec1-81c1d5f24fd2"},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_dizzy | ec79f249-4e60-be53-6ec1-81c1d5f24fd2","StartFrame":15,"EndFrame":15},
+		{"Type":"Sequence","Name":"Stunned","Loop":true,"StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_knockout | ec79f249-a2c4-fab5-0287-ce03d76ad9fd","EndFrame":7},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_knockout | ec79f249-a2c4-fab5-0287-ce03d76ad9fd","EndFrame":7},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_knockout | ec79f249-a2c4-fab5-0287-ce03d76ad9fd","EndFrame":7},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_drop | ec79f249-d355-7f0e-b3eb-06b403bd4add","StartFrame":0,"EndFrame":1},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_drop | ec79f249-d355-7f0e-b3eb-06b403bd4add",
+			"StartFrame":2,
+			"EndFrame":14,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/skin_sharpshooty/sfx_mini_skin_sharpshooty_move | 0e32651a-51e9-3421-9144-daae6f341840"}]
+		},
+		{"Type":"AnimClip","Name":"OpenChest","StateTags":["Chest"],"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_openchest | ec79f249-011a-fff2-01f8-5686969397d0","TransInTime":0.099999994,"TransOutTime":0.099999994},
+		{"Type":"AnimClip","Name":"JumpMove_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_jump | ec79f249-1a9d-a13b-daf3-b95033168ce8","StartFrame":0,"EndFrame":1},
+		{"Type":"AnimClip","Name":"JumpMove_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_jump | ec79f249-1a9d-a13b-daf3-b95033168ce8","StartFrame":2,"EndFrame":13},
+		{"Type":"Sequence","Name":"JumpMove","StateTags":["Combat"],"SubStates":["JumpMove_jump_start","JumpMove_jump_in_air","JumpMove_jump_landing"]},
+		{"Type":"Sequence","Name":"JumpMove2","StateTags":["Combat"],"SubStates":["JumpMove2_jump_start","JumpMove2_jump_in_air","JumpMove2_jump_landing"]},
+		{"Type":"Sequence","Name":"TurnLeft","StateTags":["Combat"],"SubStates":["TurnLeft_jump_start","TurnLeft_jump_in_air","TurnLeft_jump_landing"]},
+		{"Type":"Sequence","Name":"TurnRight","StateTags":["Combat"],"SubStates":["TurnRight_jump_start","TurnRight_jump_in_air","TurnRight_jump_landing"]},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_jump | ec79f249-1a9d-a13b-daf3-b95033168ce8",
+			"StartFrame":14,
+			"EndFrame":15,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/skin_sharpshooty/sfx_mini_skin_sharpshooty_move | 0e32651a-51e9-3421-9144-daae6f341840"}]
+		},
+		{"Type":"Sequence","Name":"Victory","StateTags":["Combat"],"SubStates":["Victory_in","Victory_loop"]},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_jump | ec79f249-1a9d-a13b-daf3-b95033168ce8","StartFrame":15,"EndFrame":16},
+		{"Type":"Random","Name":"Idle","Loop":true,"StateTags":["Default"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_02","Idle_alt_00"]},
+		{
+			"Type":"Random",
+			"Name":"Deck",
+			"Loop":true,
+			"StateTags":["Deck"],
+			"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_03","Idle_alt_00","Idle_alt_00"]
+		},
+		{"Type":"Random","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_00"]},
+		{"Type":"Random","Name":"Shop","Loop":true,"StateTags":["Shop"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_00"]},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_jump | ec79f249-1a9d-a13b-daf3-b95033168ce8","StartFrame":16,"EndFrame":28},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_dartgoblin_skin_sharpshooty_jump | ec79f249-1a9d-a13b-daf3-b95033168ce8",
+			"StartFrame":29,
+			"EndFrame":30,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/skin_sharpshooty/sfx_mini_skin_sharpshooty_move | 0e32651a-51e9-3421-9144-daae6f341840"}]
+		},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]}
+	],
+	"DefaultState":"Idle"
+}

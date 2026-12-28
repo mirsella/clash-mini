@@ -1,0 +1,28 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_grandwarden_b1_shieldbreak_electro01 | 21fb952f-a10d-6715-0163-b0f88c2d46a7",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"Offset":{"z":0.1},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.8
+		},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_grandwarden_b1_shieldbreak_groundglow01 | 21fb952f-ef26-205a-6fa0-afc3fbf77340","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_grandwarden_b1_shieldbreak_particle01 | 21fb952f-1720-21fb-f722-ec901dc819de","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_grandwarden_b1_shieldbreak_ring01 | 21fb952f-3384-3ee2-73e9-fc5d4db454f7","Offset":{"z":0.1},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_grandwarden_b1_shieldbreak_particle02 | 21fb952f-aa21-21fc-aa24-ec901dc919de","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/grandwarden_b1_shieldbreak_dome01 | 21fb952f-6316-7835-0310-5323fa508912","Offset":{},"ComponentScale":1.1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_grandwarden_b1_shieldbreak_impactring01 | 21fb952f-7db5-f98e-bd23-b3cff2535e8f","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_grandwarden_b1_shieldbreak_glass01 | 21fb952f-d27d-2262-b245-a45823b9b775","Offset":{},"ComponentScale":1},
+		{"Type":"sub_effect","SubEffect":"fx/effects/grandwarden_b1_shieldbreak_impact | 9047f5ea-9cea-7361-fcf1-18be9bc11c3e","Offset":{},"ComponentScale":1.5,"StartTime":0.05},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_grandwarden_b1_shieldbreak_symbol01 | 21fb952f-9df2-b031-bd36-37a9378a8e62","Offset":{},"ComponentScale":1},
+		{"Type":"screen_shake","ShakeTime":0.3,"ShakeMaxIntensity":0.03},
+		{"Type":"haptics"},
+		{"Type":"sound","Sound":"soundbanks/skin_starlock/sfx_hero_skin_starlock_skill_end | 0e32651a-fb0f-0284-7408-c26f7516399f"}
+	]
+}

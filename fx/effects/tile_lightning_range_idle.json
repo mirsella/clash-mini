@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","GroundBasis":true,"ParticleEmitter":"fx/particles/em_tile_lightning_range_idle | 21fb952f-ffc3-b353-bfed-5e5ec64d5027","FollowPosition":true,"Offset":{},"ComponentScale":1,"Loop":true},
+		{
+			"Type":"fresnel",
+			"AlphaFadeInTime":0.5,
+			"AlphaFadeOutTime":0.5,
+			"FresnelColor":{"g":0.52156866,"b":1,"a":1},
+			"FresnelStrength":5,
+			"FresnelIOR":1,
+			"FresnelFadeOutTime":0.2,
+			"ForcedLength":0.5
+		},
+		{"Type":"particle_emitter","SimulationSpace":1,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_tile_lightning | 21fb952f-1239-660f-329e-0e5f30a7c5f3","FollowPosition":true,"Offset":{},"ComponentScale":1,"Loop":true}
+	]
+}

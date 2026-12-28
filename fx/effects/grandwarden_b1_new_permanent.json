@@ -1,0 +1,49 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"SWFClip":"sc/effects/Starlock_front | 49e9c85e-c680-4b3d-a6b7-187ae802c3b5",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Weapon_03",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.7,
+			"Loop":true
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"SWFClip":"sc/effects/Starlock_back | 49e9c85e-8bf5-4ca2-8a12-2998550d3c21",
+			"TimeScale":1,
+			"Alpha":0.35,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Weapon_03",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.2,
+			"Loop":true
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_grandwarden_b1_permanent_particle01 | 21fb952f-c1e9-3705-21c4-f0ef18c171e2",
+			"FollowPosition":true,
+			"FollowBone":"Weapon_03",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1,
+			"Loop":true
+		},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_grandwarden_b1_permanent_cyber01 | 21fb952f-b28d-73f9-5203-a77c3f1e9df7","FollowPosition":true,"FollowBone":"Weapon_03","Offset":{},"AbsoluteOffset":true,"ComponentScale":1}
+	]
+}

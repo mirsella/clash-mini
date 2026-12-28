@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/gacha_particles_01_spread | 21fb952f-c627-b583-a697-ac1390dae0dc",
+			"FollowPosition":true,
+			"FollowBone":"Root_FX",
+			"Offset":{"z":1},
+			"ComponentScale":1,
+			"StartTime":0.2
+		},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/gacha_particles_01_gather_se | 21fb952f-6bf6-eec3-8b79-d68e07038a6b","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":2}
+	]
+}

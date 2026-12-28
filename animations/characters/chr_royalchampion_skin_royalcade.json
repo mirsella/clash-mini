@@ -1,0 +1,296 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle_alt_00","StateTags":["Default"],"Animation":"sc3d/chr_royalchampion_skin_royalcade_idle | ec79f249-e2bc-ae21-c217-70fc125fea96","EndFrame":100,"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_idle01 | 9047f5ea-0eec-7d28-cec2-b270d5f686c5"}]},
+		{"Type":"AnimClip","Name":"Idle_alt_01","StateTags":["Default"],"Animation":"sc3d/chr_royalchampion_skin_royalcade_idle_alt_01 | ec79f249-8a20-a058-6acc-1ede46a5e905","Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_idle02 | 9047f5ea-7bea-7d27-1bc1-b270d5f586c5"}]},
+		{"Type":"AnimClip","Name":"Idle_alt_02","StateTags":["Default"],"Animation":"sc3d/chr_royalchampion_skin_royalcade_idle_alt_02 | ec79f249-9b72-e7f2-db34-5e9a1accfcb6","Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_idle03 | 9047f5ea-e8e8-7d26-68bf-b270d5f486c5"}]},
+		{
+			"Type":"AnimClip",
+			"Name":"Deck_idle_alt_00",
+			"StateTags":["Default","Deck","Collection","Shop"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_deck_idle | ec79f249-32ed-e67b-3207-2c9990850780",
+			"EndFrame":100,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_idle04 | 9047f5ea-0de8-e649-cdc8-cf7fae6a2957"}]
+		},
+		{"Type":"AnimClip","Name":"Deck_idle_alt_01","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_royalchampion_skin_royalcade_deck_idle_alt_01 | ec79f249-5ab6-7377-da6b-f81dc88dde92","Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_idle02 | 9047f5ea-7bea-7d27-1bc1-b270d5f586c5"}]},
+		{"Type":"AnimClip","Name":"Deck_idle_alt_02","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_royalchampion_skin_royalcade_deck_idle_alt_02 | ec79f249-2b8c-a1ba-8bb3-61f4ae76b9ee","Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_idle01 | 9047f5ea-0eec-7d28-cec2-b270d5f686c5"}]},
+		{"Type":"AnimClip","Name":"Deck_idle_alt_03","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_royalchampion_skin_royalcade_deck_idle_alt_03 | ec79f249-cc03-7842-0cb8-0c75c1bc78fa","Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_idle03 | 9047f5ea-e8e8-7d26-68bf-b270d5f486c5"}]},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_attack | ec79f249-c017-3c0f-8054-c881c0902ded",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":22},
+				{"Event":"Effect","Effect":"fx/effects/royalchampion_b2_atk | 9047f5ea-9718-e6da-3706-46c29c2979f4","Frame":20},
+				{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"},
+				{"Event":"Audio","Sound":"soundbanks/skin_royalcade/sfx_hero_skin_royalcade_atk | 0e32651a-455c-6540-8539-f0ce7e27a91c"},
+				{"Event":"Audio","Sound":"soundbanks/skin_royalcade/sfx_hero_skin_royalcade_atk_wh | 0e32651a-c945-6198-49d3-9c2eb2266a04","Frame":19}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveUp",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_skill | ec79f249-e324-6051-8391-48a681c7c80d",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":25},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":25},
+				{"Event":"Effect","Effect":"fx/effects/royalchampion_b2_skill_atk | 9047f5ea-a1fa-792c-81de-a8a5892f51e9","Frame":25},
+				{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"},
+				{"Event":"Audio","Sound":"soundbanks/skin_royalcade/sfx_hero_skin_royalcade_skill_cast | 0e32651a-1098-62b9-d08c-24aaf24e78c9"}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Victory_in",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_victory | ec79f249-9879-76f0-d870-78d19f3bebc2",
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalchampion_arcade_victory | 9047f5ea-b3e7-6124-f36a-9e0124e2ad7e","Frame":1},{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Victory_loop",
+			"Loop":true,
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_victory | ec79f249-9879-76f0-d870-78d19f3bebc2",
+			"StartFrame":70,
+			"EndFrame":70,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove_jump_start",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_jump | ec79f249-10f5-60e4-b02e-97f5ac62b2d0",
+			"StartFrame":0,
+			"EndFrame":1,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove_jump_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_jump | ec79f249-10f5-60e4-b02e-97f5ac62b2d0",
+			"StartFrame":2,
+			"EndFrame":15,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_jump | ec79f249-10f5-60e4-b02e-97f5ac62b2d0",
+			"StartFrame":16,
+			"EndFrame":16,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"},{"Event":"Audio","Sound":"soundbanks/skin_royalcade/sfx_hero_skin_royalcade_drop_source | 0e32651a-3860-6ba9-7818-db9a2e8f4ae9"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2_jump_start",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_jump | ec79f249-10f5-60e4-b02e-97f5ac62b2d0",
+			"StartFrame":16,
+			"EndFrame":17,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2_jump_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_jump | ec79f249-10f5-60e4-b02e-97f5ac62b2d0",
+			"StartFrame":18,
+			"EndFrame":31,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_jump | ec79f249-10f5-60e4-b02e-97f5ac62b2d0",
+			"StartFrame":32,
+			"EndFrame":32,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"},{"Event":"Audio","Sound":"soundbanks/skin_royalcade/sfx_hero_skin_royalcade_drop_source | 0e32651a-3860-6ba9-7818-db9a2e8f4ae9"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnLeft_jump_start",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_jump | ec79f249-10f5-60e4-b02e-97f5ac62b2d0",
+			"StartFrame":0,
+			"EndFrame":1,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnLeft_jump_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_jump | ec79f249-10f5-60e4-b02e-97f5ac62b2d0",
+			"StartFrame":2,
+			"EndFrame":15,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnLeft_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_jump | ec79f249-10f5-60e4-b02e-97f5ac62b2d0",
+			"StartFrame":16,
+			"EndFrame":16,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"},{"Event":"Audio","Sound":"soundbanks/skin_royalcade/sfx_hero_skin_royalcade_drop_source | 0e32651a-3860-6ba9-7818-db9a2e8f4ae9"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnRight_jump_start",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_jump | ec79f249-10f5-60e4-b02e-97f5ac62b2d0",
+			"StartFrame":16,
+			"EndFrame":17,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnRight_jump_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_jump | ec79f249-10f5-60e4-b02e-97f5ac62b2d0",
+			"StartFrame":18,
+			"EndFrame":31,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnRight_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_jump | ec79f249-10f5-60e4-b02e-97f5ac62b2d0",
+			"StartFrame":32,
+			"EndFrame":32,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"},{"Event":"Audio","Sound":"soundbanks/skin_royalcade/sfx_hero_skin_royalcade_drop_source | 0e32651a-3860-6ba9-7818-db9a2e8f4ae9"}]
+		},
+		{"Type":"AnimClip","Name":"Stunned_in","StateTags":["Combat"],"Animation":"sc3d/chr_royalchampion_skin_royalcade_dizzy | ec79f249-0c94-e4a9-cc9e-99a27f63c516","Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_stun_loop | 9047f5ea-2e3a-e51c-0ece-6caab5d940c9"}]},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_in","Stunned_loop"]},
+		{
+			"Type":"AnimClip",
+			"Name":"Stunned_loop",
+			"Loop":true,
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_dizzy | ec79f249-0c94-e4a9-cc9e-99a27f63c516",
+			"StartFrame":15,
+			"EndFrame":15,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_stun_loop | 9047f5ea-2e3a-e51c-0ece-6caab5d940c9"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"KnockedUp",
+			"Loop":true,
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_knockout | ec79f249-ace9-bdc0-6cd0-500b76657930",
+			"EndFrame":7,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_stun_loop | 9047f5ea-2e3a-e51c-0ece-6caab5d940c9"}]
+		},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_royalchampion_skin_royalcade_knockout | ec79f249-ace9-bdc0-6cd0-500b76657930","EndFrame":7,"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"}]},
+		{
+			"Type":"AnimClip",
+			"Name":"Death",
+			"Loop":true,
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_knockout | ec79f249-ace9-bdc0-6cd0-500b76657930",
+			"EndFrame":7,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_stun_loop | 9047f5ea-2e3a-e51c-0ece-6caab5d940c9"}]
+		},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_royalchampion_skin_royalcade_drop | ec79f249-6d2d-600d-adf0-90fe177f9cd2","Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"}]},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_drop | ec79f249-6d2d-600d-adf0-90fe177f9cd2",
+			"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_hero_champion_drop | 9047f5ea-b7ac-66b7-b7c8-7c19615fb8a4"},{"Event":"Effect","Effect":"fx/effects/royalchampion_arcade_drop | 9047f5ea-c6fa-701d-86f4-7f2bbb1cff62"},{"Event":"Audio","Sound":"soundbanks/skin_royalcade/sfx_hero_skin_royalcade_drop | 0e32651a-38ac-fa52-58b7-dfd0a3efd7a4"},{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"}]
+		},
+		{"Type":"AnimClip","Name":"Levelup_in","StateTags":["Collection"],"Animation":"sc3d/chr_royalchampion_skin_royalcade_lvlup | ec79f249-9511-a618-b5a4-a940bc42b2e8","Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"}]},
+		{
+			"Type":"AnimClip",
+			"Name":"Levelup_loop",
+			"Loop":true,
+			"StateTags":["Collection"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_lvlup | ec79f249-9511-a618-b5a4-a940bc42b2e8",
+			"StartFrame":83,
+			"EndFrame":83,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"}]
+		},
+		{"Type":"AnimClip","Name":"OpenChest_in","StateTags":["Chest"],"Animation":"sc3d/chr_royalchampion_skin_royalcade_openchest | ec79f249-c7c5-e297-67f3-c53c58a20114","Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"}]},
+		{
+			"Type":"AnimClip",
+			"Name":"OpenChest_loop",
+			"Loop":true,
+			"StateTags":["Chest"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_openchest | ec79f249-c7c5-e297-67f3-c53c58a20114",
+			"StartFrame":100,
+			"EndFrame":100,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"}]
+		},
+		{"Type":"Sequence","Name":"OpenChest","StateTags":["Chest"],"SubStates":["OpenChest_in","OpenChest_loop"]},
+		{"Type":"Sequence","Name":"Levelup","StateTags":["Collection"],"SubStates":["Levelup_in","Levelup_loop"]},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{"Type":"Sequence","Name":"Victory","StateTags":["Combat"],"SubStates":["Victory_in","Victory_loop"]},
+		{"Type":"Random","Name":"Idle","Loop":true,"StateTags":["Default"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_02"]},
+		{"Type":"Random","Name":"Deck","Loop":true,"StateTags":["Deck"],"SubStates":["Deck_idle_alt_00","Deck_idle_alt_00","Deck_idle_alt_01","Deck_idle_alt_02","Deck_idle_alt_03","Deck_idle_alt_00"]},
+		{"Type":"Random","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"SubStates":["Deck_idle_alt_00","Deck_idle_alt_00","Deck_idle_alt_01","Deck_idle_alt_02","Deck_idle_alt_03","Deck_idle_alt_00"]},
+		{"Type":"Random","Name":"Shop","Loop":true,"StateTags":["Shop"],"SubStates":["Deck_idle_alt_00","Deck_idle_alt_00","Deck_idle_alt_01","Deck_idle_alt_02","Deck_idle_alt_00"]},
+		{
+			"Type":"AnimClip",
+			"Name":"CollectionEnter",
+			"StateTags":["Collection"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_collectionenter | ec79f249-4cfd-7995-ac1a-7b48cb7dd92d",
+			"Events":[
+				{"Event":"Effect","Effect":"fx/effects/royalchampion_b2_lobby_c1 | 9047f5ea-8625-b11c-66a0-26b660148ae5","NotLooped":true},
+				{"Event":"Effect","Effect":"fx/effects/royalchampion_b2_lobby_c2 | 9047f5ea-f323-b11b-b39e-26b660138ae5","Frame":165,"NotLooped":true},
+				{"Event":"Effect","Effect":"fx/effects/royalchampion_b2_lobby_c3 | 9047f5ea-6022-b11a-009d-26b660128ae5","Frame":245,"NotLooped":true},
+				{"Event":"Effect","Effect":"fx/effects/royalchampion_b2_lobby_c4 | 9047f5ea-652d-b121-e5a8-26b660198ae5","Frame":260,"NotLooped":true},
+				{"Event":"Effect","Effect":"fx/effects/royalcade_facial_collectionenter | 9047f5ea-cfeb-b795-6f05-7fecd52d3205"}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove",
+			"Controller":"JumpMoveSeq",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_jump | ec79f249-10f5-60e4-b02e-97f5ac62b2d0",
+			"StartFrame":0,
+			"EndFrame":15,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalchampion_arcade_jump | 9047f5ea-8bfc-23d4-6b04-15778b8745ba"},{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2",
+			"Controller":"JumpMoveSeq",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_jump | ec79f249-10f5-60e4-b02e-97f5ac62b2d0",
+			"StartFrame":15,
+			"EndFrame":30,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalchampion_arcade_jump | 9047f5ea-8bfc-23d4-6b04-15778b8745ba"},{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnLeft",
+			"Controller":"JumpRotation",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_jump | ec79f249-10f5-60e4-b02e-97f5ac62b2d0",
+			"StartFrame":0,
+			"EndFrame":15,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnRight",
+			"Controller":"JumpRotation",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_royalchampion_skin_royalcade_jump | ec79f249-10f5-60e4-b02e-97f5ac62b2d0",
+			"StartFrame":15,
+			"EndFrame":30,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/royalcade_facial_loop | 9047f5ea-51aa-7a1a-315f-32302ae093e1"}]
+		}
+	],
+	"DefaultState":"Idle"
+}

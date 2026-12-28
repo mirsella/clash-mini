@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_villager_b1_victory_confetti_01 | 21fb952f-47a5-7705-e7f3-fc165f10131f","Offset":{},"ComponentScale":0.3},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_villager_b1_victory_confetti_02 | 21fb952f-daa6-7706-9af5-fc165f11131f","Offset":{},"ComponentScale":0.3}
+	]
+}

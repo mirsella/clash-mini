@@ -1,0 +1,28 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":60,
+		"lifetime":1,
+		"lifetimeJitter":0.2,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnRate","infinite":true,"duration":1,"spawnRate":15},
+			{"__class":"SpawnPlanar","spawnMinSize":-0.6,"spawnMaxSize":0.6,"randomAngle":true},
+			{"__class":"Deceleration","deceleration":[0,0,5]}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":0.04,
+		"scaleJitter":0.02,
+		"color":[1,1,1],
+		"alpha":1,
+		"alphaFadeout":0.3,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1,
+		"billboardAlign":1
+	},
+	"movieclip":["sc/effects/Countopus_splash_front | 49e9c85e-3436-4b35-864c-beaf4be71c34","sc/effects/Countopus_splash_back | 49e9c85e-4e62-41be-bd7e-0109084ca03c"]
+}

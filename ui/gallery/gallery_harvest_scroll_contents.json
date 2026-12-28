@@ -1,0 +1,44 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"clip",
+				"type":1,
+				"resource_mc":"sc/ui_gallery/summary_pop_text01 | 49e9c85e-1287-421a-82cb-1db1fc5cc653",
+				"children":[
+					{
+						"name":"summary_1",
+						"type":1,
+						"children":[
+							{"name":"text_property","type":2},
+							{"name":"text_name","type":2,"binds":[{"n":"tid","t":3,"v":"TID_GALLERY_PIGGYBANK_RANDOM_REWARD_CAP"}]}
+						]
+					},
+					{
+						"name":"summary_2",
+						"type":1,
+						"children":[
+							{"name":"text_property","type":2},
+							{"name":"text_name","type":2,"binds":[{"n":"tid","t":3,"v":"TID_GALLERY_PIGGYBANK_RANDOM_REWARD_GOLD_TITLE"}]}
+						]
+					},
+					{
+						"name":"summary_3",
+						"type":1,
+						"children":[
+							{"name":"text_property","type":2},
+							{"name":"text_name","type":2,"binds":[{"n":"tid","t":3,"v":"TID_GALLERY_PIGGYBANK_RANDOM_REWARD_REFRESH_TIME"}]}
+						]
+					},
+					{"name":"summary_reward_title","type":1},
+					{
+						"name":"scrollarea",
+						"type":5,
+						"binds":[{"n":"horizontal"},{"n":"vertical","v":true},{"n":"pinch"},{"n":"pan","v":true},{"n":"mask","v":true}]
+					}
+				]
+			}
+		]
+	}
+}

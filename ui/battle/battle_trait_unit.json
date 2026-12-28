@@ -1,0 +1,16 @@
+{
+	"root":{
+		"type":4,
+		"code_class":"BattleTraitUnit",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"children":[
+					{"name":"unit","type":1},
+					{"name":"cost","type":1,"children":[{"name":"txt","type":2}]}
+				]
+			}
+		]
+	}
+}

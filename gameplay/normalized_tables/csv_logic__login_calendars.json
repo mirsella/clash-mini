@@ -1,0 +1,422 @@
+[
+  {
+    "Name": "Starter_28",
+    "CalendarType": "Starter",
+    "Infinite": null,
+    "Rewards": "U8_F28_W1_D1"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W1_D2"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W1_D3"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W1_D4"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W1_D5"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W1_D6"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W1_D7"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W2_D1"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W2_D2"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W2_D3"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W2_D4"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W2_D5"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W2_D6"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W2_D7"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W3_D1"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W3_D2"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W3_D3"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W3_D4"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W3_D5"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W3_D6"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W3_D7"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W4_D1"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W4_D2"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W4_D3"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W4_D4"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W4_D5"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W4_D6"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W4_D7"
+  },
+  {
+    "Name": "Infinite_7",
+    "CalendarType": "Normal",
+    "Infinite": true,
+    "Rewards": "U8_I7_D1"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_I7_D2"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_I7_D3"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_I7_D4"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_I7_D5"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_I7_D6"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_I7_D7"
+  },
+  {
+    "Name": "U7_Starter_28",
+    "CalendarType": "Starter",
+    "Infinite": null,
+    "Rewards": "U8_F28_W1_D1"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W1_D2"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W1_D3"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W1_D4"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W1_D5"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W1_D6"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W1_D7"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W2_D1"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W2_D2"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W2_D3"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W2_D4"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W2_D5"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W2_D6"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W2_D7"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W3_D1"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W3_D2"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W3_D3"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W3_D4"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W3_D5"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W3_D6"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W3_D7"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W4_D1"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W4_D2"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W4_D3"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W4_D4"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W4_D5"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W4_D6"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_F28_W4_D7"
+  },
+  {
+    "Name": "U7_Infinite_7",
+    "CalendarType": "Normal",
+    "Infinite": true,
+    "Rewards": "U8_I7_D1"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_I7_D2"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_I7_D3"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_I7_D4"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_I7_D5"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_I7_D6"
+  },
+  {
+    "Name": null,
+    "CalendarType": null,
+    "Infinite": null,
+    "Rewards": "U8_I7_D7"
+  }
+]

@@ -1,0 +1,23 @@
+{
+	"Components":[
+		{"Type":"sub_effect","SubEffect":"fx/effects/atk_state_sound | 9047f5ea-37a3-6317-971f-3bc48c689767","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"ParticleEmitter":"fx/particles/bd_dmgup_fire_normal | 21fb952f-29a1-71cd-29ba-26cbe7b36a60",
+			"FollowPosition":true,
+			"FollowBone":"Hip",
+			"Offset":{"z":0.1},
+			"ComponentScale":1.1,
+			"Loop":true
+		},
+		{
+			"Type":"fresnel",
+			"FresnelColor":{"r":0.89411765,"g":0.023529412,"a":1},
+			"FresnelStrength":5,
+			"FresnelIOR":1.5,
+			"FresnelFadeInTime":0.1,
+			"FresnelFadeOutTime":0.5
+		}
+	]
+}

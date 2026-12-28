@@ -1,0 +1,21 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_skeletonguard_skin_praetorian_rig","uuid":"ec79f249-20a3-735a-2008-150ad1bc6cdd"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_skeletonguard_skin_praetorian_rig_lod1","uuid":"ec79f249-d3ca-a04d-f372-137010d1c414"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_skeletonguard_skin_praetorian_rig_lod2","uuid":"ec79f249-66cc-a04e-a674-137010d2c414"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_skeletonguard_skin_praetorian","uuid":"defe63bc-fa50-425a-9a77-242a6969c463"}
+				}
+			]
+		}
+	}
+}

@@ -1,0 +1,25 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_royalchampion_b2_lobby_c5 | 21fb952f-0e88-3ee8-eee1-d5d025a5bd64",
+			"FollowPosition":true,
+			"FollowBone":"Root",
+			"Offset":{"y":8,"z":0.42},
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_royalchampion_b2_lobby_c1 | 21fb952f-5a8e-3eec-bae8-d5d025a9bd64",
+			"FollowPosition":true,
+			"FollowBone":"Root",
+			"Offset":{"y":8,"z":3.5},
+			"ComponentScale":0.7,
+			"StartTime":3
+		}
+	]
+}

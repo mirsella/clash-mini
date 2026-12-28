@@ -1,0 +1,24 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"BattleDraftWaiting",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"resource_mc":"sc/ui_ingame/draft_waiting_grp | 49e9c85e-9e19-49ee-a36b-b7cccddc770d",
+				"comps":[
+					{
+						"_t":"Layout",
+						"x":{"anchor_min":0.5,"anchor_max":0.5,"pivot":0.5},
+						"y":{"anchor_min":1,"offset_min":-150,"anchor_max":1,"pivot":1}
+					}
+				]
+			}
+		],
+		"comps":[
+			{"_t":"Layout","x":{"anchor_max":1},"y":{"anchor_max":1}},
+			{"_t":"CanvasScaler","scale":{"mode":1,"ref_size":{"x":590,"y":1277}}}
+		]
+	}
+}

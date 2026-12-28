@@ -1,0 +1,18 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/bd_cleave_golden_01 | 49e9c85e-9953-4ae2-81ec-075958d3590e",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Root",
+			"Offset":{"z":1},
+			"ComponentScale":1.5
+		}
+	]
+}

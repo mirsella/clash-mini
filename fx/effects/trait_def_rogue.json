@@ -1,0 +1,47 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Trait_Rogue_Ani | 49e9c85e-416d-4abe-8690-d725a6c1b846",
+			"TimeScale":0.7,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.1},
+			"ComponentScale":1.1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_trait_def_09_lv1_rogue_01 | 21fb952f-40f5-ad3e-804b-87394e55d867",
+			"FollowPosition":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.1},
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_trait_def_09_lv1_rogue_02 | 21fb952f-f9f9-ad41-9950-87394e58d867",
+			"FollowPosition":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.1},
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_trait_def_rogue_lv1 | 21fb952f-3ea9-7f0e-1e44-680150aad530",
+			"FollowPosition":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.1},
+			"ComponentScale":1
+		},
+		{"Type":"sound","Sound":"soundbanks/ui_bat/sfx_trait_def_rogue | 0e32651a-72ea-e78a-b250-263e3df821fc"}
+	]
+}

@@ -1,0 +1,20 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/magicball_heal_backgr | 49e9c85e-fb52-4fb3-b1ed-08beba62a339",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"fx",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{"Type":"sound","Sound":"soundbanks/skin_astral/sfx_hero_skin_astral_skill_healing_hit | 0e32651a-be67-45de-9ef1-db20a4476380"}
+	]
+}

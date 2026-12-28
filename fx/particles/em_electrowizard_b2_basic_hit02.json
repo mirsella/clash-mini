@@ -1,0 +1,23 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"emitterDelay":0.01,
+		"lifetime":0.55,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[{"__class":"SpawnPlanar"},{"__class":"SpawnRate","duration":0.7,"spawnRate":10}]
+	},
+	"render":{
+		"globalScale":0.008,
+		"scale":[0.45833334,0.23958334,0.9635417,0.5651042,0.8,0.45],
+		"color":[1,1,1],
+		"alpha":1,
+		"angleJitter":360,
+		"rotationSpeed":20,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/electrowizard_b2_basic_hit | 49e9c85e-2b61-4dd0-8890-3a983bad1065","sc/effects/electrowizard_b2_basic_hit01 | 49e9c85e-5aff-4dc1-88e4-4555b9c02ece","sc/effects/electrowizard_b2_basic_hit02 | 49e9c85e-a37c-4bde-b303-2c93254bdad2"]
+}

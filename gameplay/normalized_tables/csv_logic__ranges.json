@@ -1,0 +1,310 @@
+[
+  {
+    "Name": "Range0",
+    "RangeType": "chessboard",
+    "MinRange": 0,
+    "MaxRange": 0,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Range1",
+    "RangeType": "chessboard",
+    "MinRange": 0,
+    "MaxRange": 1,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Range2",
+    "RangeType": "chessboard",
+    "MinRange": 0,
+    "MaxRange": 2,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Range3",
+    "RangeType": "chessboard",
+    "MinRange": 0,
+    "MaxRange": 3,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Range4",
+    "RangeType": "chessboard",
+    "MinRange": 0,
+    "MaxRange": 4,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Range5",
+    "RangeType": "chessboard",
+    "MinRange": 0,
+    "MaxRange": 5,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Range6",
+    "RangeType": "chessboard",
+    "MinRange": 0,
+    "MaxRange": 6,
+    "RangeParam": 0
+  },
+  {
+    "Name": "RangeInfinite",
+    "RangeType": "chessboard",
+    "MinRange": 0,
+    "MaxRange": 12,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Manhattan1",
+    "RangeType": "manhattan",
+    "MinRange": 0,
+    "MaxRange": 1,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Manhattan2",
+    "RangeType": "manhattan",
+    "MinRange": 0,
+    "MaxRange": 2,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Cross2",
+    "RangeType": "cross",
+    "MinRange": 0,
+    "MaxRange": 2,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Cross3",
+    "RangeType": "cross",
+    "MinRange": 0,
+    "MaxRange": 3,
+    "RangeParam": 0
+  },
+  {
+    "Name": "CrossInfinite",
+    "RangeType": "cross",
+    "MinRange": 0,
+    "MaxRange": 12,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Cross4",
+    "RangeType": "cross",
+    "MinRange": 0,
+    "MaxRange": 4,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Cross1",
+    "RangeType": "cross",
+    "MinRange": 0,
+    "MaxRange": 1,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Line2",
+    "RangeType": "line",
+    "MinRange": 0,
+    "MaxRange": 2,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Line1",
+    "RangeType": "line",
+    "MinRange": 0,
+    "MaxRange": 1,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Line3",
+    "RangeType": "line",
+    "MinRange": 0,
+    "MaxRange": 3,
+    "RangeParam": 0
+  },
+  {
+    "Name": "LineInfinite",
+    "RangeType": "line",
+    "MinRange": 0,
+    "MaxRange": 12,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Ring3",
+    "RangeType": "chessboard",
+    "MinRange": 1,
+    "MaxRange": 2,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Manhattan0",
+    "RangeType": "manhattan",
+    "MinRange": 0,
+    "MaxRange": 0,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Ring1",
+    "RangeType": "chessboard",
+    "MinRange": 1,
+    "MaxRange": 1,
+    "RangeParam": 0
+  },
+  {
+    "Name": "XAxis1",
+    "RangeType": "x_axis",
+    "MinRange": 0,
+    "MaxRange": 1,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Line4",
+    "RangeType": "line",
+    "MinRange": 0,
+    "MaxRange": 4,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Manhattan3",
+    "RangeType": "manhattan",
+    "MinRange": 0,
+    "MaxRange": 3,
+    "RangeParam": 0
+  },
+  {
+    "Name": "XAxis2",
+    "RangeType": "x_axis",
+    "MinRange": 0,
+    "MaxRange": 2,
+    "RangeParam": 0
+  },
+  {
+    "Name": "YAxis1",
+    "RangeType": "y_axis",
+    "MinRange": 0,
+    "MaxRange": 1,
+    "RangeParam": 0
+  },
+  {
+    "Name": "YAxis2",
+    "RangeType": "x_axis",
+    "MinRange": 0,
+    "MaxRange": 2,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Manhattan4",
+    "RangeType": "manhattan",
+    "MinRange": 0,
+    "MaxRange": 4,
+    "RangeParam": 0
+  },
+  {
+    "Name": "BuilidngcounterRange",
+    "RangeType": "chessboard",
+    "MinRange": 2,
+    "MaxRange": 6,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Rectangle2x3",
+    "RangeType": "line",
+    "MinRange": 1,
+    "MaxRange": 2,
+    "RangeParam": 1
+  },
+  {
+    "Name": "Rectangle4x3",
+    "RangeType": "line",
+    "MinRange": 1,
+    "MaxRange": 4,
+    "RangeParam": 1
+  },
+  {
+    "Name": "Line5",
+    "RangeType": "line",
+    "MinRange": 0,
+    "MaxRange": 5,
+    "RangeParam": 0
+  },
+  {
+    "Name": "LineReverse1",
+    "RangeType": "line_reversed",
+    "MinRange": 1,
+    "MaxRange": 1,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Manhattan2Ring",
+    "RangeType": "manhattan",
+    "MinRange": 1,
+    "MaxRange": 2,
+    "RangeParam": 0
+  },
+  {
+    "Name": "XAxis1Ring",
+    "RangeType": "x_axis",
+    "MinRange": 1,
+    "MaxRange": 1,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Line6",
+    "RangeType": "line",
+    "MinRange": 0,
+    "MaxRange": 6,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Rectangle3x3",
+    "RangeType": "line",
+    "MinRange": 1,
+    "MaxRange": 3,
+    "RangeParam": 1
+  },
+  {
+    "Name": "RangeInfiniteRing",
+    "RangeType": "chessboard",
+    "MinRange": 1,
+    "MaxRange": 12,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Manhattan5",
+    "RangeType": "manhattan",
+    "MinRange": 0,
+    "MaxRange": 5,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Manhattan6",
+    "RangeType": "manhattan",
+    "MinRange": 0,
+    "MaxRange": 6,
+    "RangeParam": 0
+  },
+  {
+    "Name": "DynamicRect",
+    "RangeType": "dynamic_offset",
+    "MinRange": 0,
+    "MaxRange": 3,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Manhattan7",
+    "RangeType": "manhattan",
+    "MinRange": 0,
+    "MaxRange": 6,
+    "RangeParam": 0
+  },
+  {
+    "Name": "Manhattan8",
+    "RangeType": "manhattan",
+    "MinRange": 0,
+    "MaxRange": 8,
+    "RangeParam": 0
+  }
+]

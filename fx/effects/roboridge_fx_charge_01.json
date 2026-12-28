@@ -1,0 +1,8 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/effects/em_roboridge_charge_01 | 21fb952f-83bf-615b-63d4-1bb345d26634","FollowPosition":true,"Offset":{},"ComponentScale":0.25},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/effects/em_roboridge_charge_02 | 21fb952f-4772-a78a-871c-61063b40af48","FollowPosition":true,"Offset":{},"ComponentScale":0.25},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/effects/em_roboridge_charge_03 | 21fb952f-b470-a789-d41a-61063b3faf48","FollowPosition":true,"Offset":{},"ComponentScale":0.25},
+		{"Type":"sound","Sound":"soundbanks/ui_board/ui_bat_board_roboridge_beam | 0e32651a-165d-aea2-7692-0b96f9d05915"}
+	]
+}

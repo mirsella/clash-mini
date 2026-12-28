@@ -1,0 +1,33 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_archerqueen_skin_queentron_rig","uuid":"ec79f249-a1f1-4641-815a-36b0edd93c7b"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_archerqueen_skin_queentron_rig","uuid":"ec79f249-a1f1-4641-815a-36b0edd93c7b"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_archerqueen_skin_queentron_rig","uuid":"ec79f249-a1f1-4641-815a-36b0edd93c7b"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_archerqueen_skin_queentron","uuid":"defe63bc-3f05-429f-9f37-3feb0d864a03"}
+				},
+				{
+					"objectType":5003,
+					"m_specularStrength":1.5,
+					"m_diffuseColor":{"x":1,"y":1,"z":1},
+					"m_ambientColor":{"x":1,"y":1,"z":1},
+					"m_fresnelColor":{"x":1,"y":1,"z":1},
+					"m_specularColor":{"x":1,"y":1,"z":1},
+					"m_rimColor":{"x":1,"y":1,"z":1},
+					"m_specularBoardColor":{"x":1,"y":1,"z":1},
+					"m_teamColor":{"x":1,"y":1,"z":1},
+					"m_emissionColor":{"x":1,"y":1,"z":1}
+				}
+			]
+		}
+	}
+}

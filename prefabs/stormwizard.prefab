@@ -1,0 +1,21 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_stormwizard_rig","uuid":"ec79f249-9fb3-31d2-ff24-39993f89ba7d"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_stormwizard_rig_lod1","uuid":"ec79f249-c998-31ea-8974-87a40491e083"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_stormwizard_rig_lod2","uuid":"ec79f249-1094-31e7-706f-87a4048ee083"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_stormwizard","uuid":"defe63bc-f2c5-a7e8-529e-19cb03c34236"}
+				}
+			]
+		}
+	}
+}

@@ -1,0 +1,21 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_apprenticemonk_rig","uuid":"ec79f249-6d02-2947-2dd4-21969284e0cb"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_apprenticemonk_rig_lod1","uuid":"ec79f249-f77b-ef7e-17d7-43e8831f474b"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_apprenticemonk_rig_lod2","uuid":"ec79f249-8a7d-ef7f-cad8-43e88320474b"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_apprenticemonk","uuid":"defe63bc-6892-2fd4-6849-3e803a904b71"}
+				}
+			]
+		}
+	}
+}

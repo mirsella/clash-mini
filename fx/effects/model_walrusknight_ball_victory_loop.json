@@ -1,0 +1,3 @@
+{
+	"Components":[{"Type":"model","ModelMesh":"sc3d/fx_knight_skin_walrusknight_ball_victory_loop | ec79f249-bf24-78cc-df5f-560ca2373063","ModelFresnelColor":{},"FollowPosition":true,"FollowAngle":true,"FollowScale":true,"Offset":{},"ComponentScale":1,"Loop":true}]
+}

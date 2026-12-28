@@ -1,0 +1,7 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"CollectionEnter","Animation":"sc3d/bg_warthogrider_anim | ec79f249-ed76-2e61-ed19-973d33845059","StartFrame":50,"EndFrame":350},
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"StateTags":["Default"],"Animation":"sc3d/bg_warthogrider_anim | ec79f249-ed76-2e61-ed19-973d33845059","StartFrame":350,"EndFrame":350}
+	],
+	"DefaultState":"Idle"
+}

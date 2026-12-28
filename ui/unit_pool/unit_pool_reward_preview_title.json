@@ -1,0 +1,9 @@
+{
+	"root":{
+		"type":3,
+		"resource_mc":"sc/ui_home_usl/popup_unit_pool_tittle | 49e9c85e-da57-4960-b15e-32475350b06b",
+		"children":[
+			{"name":"_clip","type":1,"children":[{"name":"txt_tittle","type":2}]}
+		]
+	}
+}

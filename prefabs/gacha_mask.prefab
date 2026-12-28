@@ -1,0 +1,36 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{"objectType":5002,"m_mesh":{"lastKnownPath":"sc3d/mask_gachamachine_rig","uuid":"ec79f249-f84b-3a24-f845-373045150c3d"},"m_animation":{"lastKnownPath":"animations/prop_gacha_mask","uuid":"defe63bc-6cee-f066-8cf7-2cb892b2034d"}},
+				{
+					"objectType":5003,
+					"m_targettedMaterials":[":reserved:AllMaterial"],
+					"m_diffuseColor":{"x":0.18431373,"y":0.22352943,"z":0.40784317},
+					"m_ambientColor":{"x":1,"y":1,"z":1},
+					"m_fresnelColor":{"x":1,"y":1,"z":1},
+					"m_specularColor":{},
+					"m_rimColor":{"x":1,"y":1,"z":1},
+					"m_specularBoardColor":{},
+					"m_teamColor":{"x":1,"y":1,"z":1},
+					"m_emissionColor":{"x":1,"y":1,"z":1}
+				}
+			],
+			"children":[
+				{"name":"Node","pos":{},"rot":{},"scl":{"x":1,"y":1,"z":1}},
+				{
+					"name":"skylight.000",
+					"pos":{},
+					"rot":{"x":-56.4,"y":4.6000004,"z":-314.4},
+					"scl":{"x":1,"y":1,"z":1}
+				}
+			]
+		}
+	}
+}

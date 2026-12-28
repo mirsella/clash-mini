@@ -1,0 +1,29 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":100,
+		"emitterDelay":0.05,
+		"lifetime":0.6,
+		"lifetimeJitter":0.1,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnLocation","spawnShape":1,"spawnMinSize":0.3,"spawnMaxSize":0.5},
+			{"__class":"CurlNoise","frequency":1,"strength":1},
+			{"__class":"SpawnRate","duration":0.85,"spawnRate":12}
+		]
+	},
+	"render":{
+		"globalScale":0.007,
+		"scale":[0.7786459,0.020833343,0.9557292,0.5338542,1,1.5],
+		"scaleJitter":0.1,
+		"color":[1,1,1],
+		"alpha":[0.45052084,0.044270843,0.7682292,0.6119792,1,0],
+		"angle":180,
+		"loopMovieClip":true,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/bubble_animation | 49e9c85e-8d2f-4381-a946-5bb7a0f4d450"]
+}

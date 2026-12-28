@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","BlendMode":1,"Layer":4,"ParticleEmitter":"fx/particles/bd_undying_active | 21fb952f-cfc2-608f-8f6b-c27d60883a80","FollowBone":"bones","Offset":{},"ComponentScale":1,"Loop":true},
+		{"Type":"sound","Sound":"soundbanks/ui_bat/ui_bat_prop_underhealing_loop | 0e32651a-55ff-4d95-958c-f67bf125e552","KillSoundOnEnd":true,"Loop":true}
+	]
+}

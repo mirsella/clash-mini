@@ -1,0 +1,9 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_hogrider_001_dash_trail_02 | 21fb952f-6471-7600-2499-4206537abbe8","FollowPosition":true,"FollowAngle":true,"FollowBone":"Wheel","Offset":{},"ComponentScale":0.6},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_hogrider_001_dash_trail_03 | 21fb952f-07ba-2e2b-877f-587e3a554789","FollowPosition":true,"FollowAngle":true,"FollowBone":"Wheel","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_hogrider_001_particle_trail_01 | 21fb952f-9fde-fbc0-bfcf-83318842a1c5","FollowPosition":true,"FollowAngle":true,"FollowBone":"Wheel","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_hogrider_001_particle_trail_03 | 21fb952f-c5e1-fbc2-25d3-83318844a1c5","FollowPosition":true,"FollowAngle":true,"FollowBone":"Wheel","Offset":{},"ComponentScale":1.5},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_hogrider_001_particle_trail_02 | 21fb952f-32e0-fbc1-72d1-83318843a1c5","FollowPosition":true,"FollowAngle":true,"FollowBone":"Wheel","Offset":{},"ComponentScale":2}
+	]
+}

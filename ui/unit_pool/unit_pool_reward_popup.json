@@ -1,0 +1,46 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"clip",
+				"type":1,
+				"resource_mc":"sc/ui_home_usl/popup_pool_unlock | 49e9c85e-1025-440a-9d1e-9cb9f0f988bf",
+				"children":[
+					{
+						"name":"pool_R",
+						"type":1,
+						"children":[
+							{
+								"name":"top_placeholder",
+								"type":1,
+								"children":[
+									{"name":"text_num","type":2},
+									{"name":"clip_pool_name","type":1,"children":[{"name":"txt","type":2}]},
+									{"name":"text_description","type":2},
+									{"name":"text_clashmini","type":1}
+								]
+							}
+						]
+					},
+					{
+						"name":"pool_L",
+						"type":1,
+						"children":[
+							{
+								"name":"top_placeholder",
+								"type":1,
+								"children":[
+									{"name":"text_num","type":2},
+									{"name":"clip_pool_name","type":1,"children":[{"name":"txt","type":2}]},
+									{"name":"text_description","type":2},
+									{"name":"text_clashmini","type":1}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,43 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"trait",
+				"type":1,
+				"resource_mc":"sc/ui_ingame/tips_trait_grp_anim | 49e9c85e-56b5-454c-81a1-5bf2f1fe3a57",
+				"children":[
+					{
+						"name":"container",
+						"type":1,
+						"children":[
+							{"name":"icon","type":1,"children":[{"name":"placeholder_icon","type":1}]},
+							{
+								"name":"info",
+								"type":1,
+								"children":[
+									{"name":"text_name","type":2},
+									{"name":"trait_detail_1","type":1,"children":[{"name":"text_num_white","type":2},{"name":"text_describe_white","type":2}]},
+									{"name":"trait_detail_2","type":1,"children":[{"name":"text_num_white","type":2},{"name":"text_describe_white","type":2}]},
+									{"name":"trait_unit_1","base":"ui/unit_pool/trait_popover_item | 69679a2e-2efe-2363-eebb-072bcf2a54c5","type":4},
+									{"name":"trait_unit_2","base":"ui/unit_pool/trait_popover_item | 69679a2e-2efe-2363-eebb-072bcf2a54c5","type":4},
+									{"name":"trait_unit_3","base":"ui/unit_pool/trait_popover_item | 69679a2e-2efe-2363-eebb-072bcf2a54c5","type":4},
+									{"name":"trait_unit_4","base":"ui/unit_pool/trait_popover_item | 69679a2e-2efe-2363-eebb-072bcf2a54c5","type":4},
+									{"name":"trait_unit_5","base":"ui/unit_pool/trait_popover_item | 69679a2e-2efe-2363-eebb-072bcf2a54c5","type":4},
+									{"name":"trait_unit_6","base":"ui/unit_pool/trait_popover_item | 69679a2e-2efe-2363-eebb-072bcf2a54c5","type":4},
+									{"name":"trait_unit_7","base":"ui/unit_pool/trait_popover_item | 69679a2e-2efe-2363-eebb-072bcf2a54c5","type":4},
+									{"name":"trait_unit_8","base":"ui/unit_pool/trait_popover_item | 69679a2e-2efe-2363-eebb-072bcf2a54c5","type":4},
+									{"name":"trait_unit_9","base":"ui/unit_pool/trait_popover_item | 69679a2e-2efe-2363-eebb-072bcf2a54c5","type":4},
+									{"name":"trait_unit_10","base":"ui/unit_pool/trait_popover_item | 69679a2e-2efe-2363-eebb-072bcf2a54c5","type":4},
+									{"name":"trait_unit_11","base":"ui/unit_pool/trait_popover_item | 69679a2e-2efe-2363-eebb-072bcf2a54c5","type":4},
+									{"name":"trait_unit_12","base":"ui/unit_pool/trait_popover_item | 69679a2e-2efe-2363-eebb-072bcf2a54c5","type":4}
+								]
+							},
+							{"name":"pivot_bottom_left","type":1}
+						]
+					}
+				]
+			}
+		]
+	}
+}

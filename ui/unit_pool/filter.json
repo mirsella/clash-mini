@@ -1,0 +1,43 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"UnitTagFilterDropdown",
+		"resource_mc":"sc/ui_home_usl/item_sorting | 49e9c85e-b8f4-44d1-a325-db4c0e067baa",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"children":[
+					{"name":"button","type":4,"children":[{"name":"_clip","type":1}]},
+					{
+						"name":"clip_filter",
+						"type":1,
+						"children":[
+							{"name":"txt_filter","type":2,"binds":[{"n":"tid","t":3,"v":"TID_USL_FILTER"}]}
+						],
+						"binds":[{"n":"interactive"}]
+					},
+					{
+						"name":"trait_area",
+						"type":1,
+						"children":[
+							{
+								"name":"scroll_area",
+								"type":5,
+								"binds":[{"n":"horizontal"},{"n":"vertical","v":true},{"n":"pinch"},{"n":"pan","v":true},{"n":"mask","v":true}]
+							}
+						]
+					},
+					{"name":"clip_selected_trait","base":"ui/unit_pool/filter_trait_item | 69679a2e-ab5d-3b6d-eb54-46249eb8094c","type":4},
+					{"name":"button_close","type":4,"children":[{"name":"_clip","type":1}]}
+				]
+			}
+		],
+		"binds":[
+			{"n":"main_button","t":3,"v":"_clip/button"},
+			{"n":"close_button","t":3,"v":"_clip/button_close"},
+			{"n":"current_filter_item","t":3,"v":"_clip/clip_selected_trait"},
+			{"n":"scroll_area","t":3,"v":"_clip/trait_area/scroll_area"}
+		]
+	}
+}

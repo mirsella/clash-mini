@@ -1,0 +1,39 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":2,
+		"lifetime":0.45,
+		"lifetimeJitter":0.15,
+		"mass":1,
+		"spawnPointOffset":{"z":0.1},
+		"components":[
+			{"__class":"CurlNoise","frequency":1,"strength":1},
+			{
+				"__class":"SpawnPlanar",
+				"spawnMinSize":0.15,
+				"spawnMaxSize":0.2,
+				"maxAngle":360,
+				"minSpeedXY":[0.06770834,0.7083334,0.049479187,1.0416667,-0.5,0.5],
+				"maxSpeedXY":[0,0.8723959,0,1.0416667,0.5,0.5],
+				"minSpeedZ":[0,0.6302084,0.11979169,0.9791667,-0.5,0.5],
+				"maxSpeedZ":[0,0.8958334,0.07291669,1.0416667,0.5,0.5],
+				"randomAngle":true
+			},
+			{"__class":"SpawnRate","duration":0.1,"spawnRate":60}
+		]
+	},
+	"render":{
+		"globalScale":0.005,
+		"scale":0.75,
+		"scaleJitter":0.2,
+		"color":[0.47395834,0.0052083433,0.4557292,0.7994792,[0.5,1,0.5],[0.5,1,0.5]],
+		"alpha":1,
+		"angleJitter":360,
+		"alphaFadeout":0.2,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/effects/alcolyte_proj_parti05 | 49e9c85e-e811-4a8c-a6f5-e08dbb8c4a04"]
+}

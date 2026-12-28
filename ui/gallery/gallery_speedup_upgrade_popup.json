@@ -1,0 +1,29 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"speedup_upgrade_popup",
+				"type":1,
+				"resource_mc":"sc/ui_gallery/item_confirm_pop | 49e9c85e-d364-4701-899e-43961e33ceb0",
+				"children":[
+					{
+						"name":"text",
+						"type":1,
+						"children":[
+							{"name":"txt_cost_prompt","type":2,"binds":[{"n":"color_code","v":true}]}
+						]
+					},
+					{
+						"name":"button_yes",
+						"type":4,
+						"children":[
+							{"name":"_clip","type":1,"children":[{"name":"cost","base":"ui/common/shop_cost_widget | 69679a2e-c9d0-6f09-8992-190a63ab1273","type":3}]}
+						]
+					},
+					{"name":"bg","type":1,"children":[{"name":"btn_close","type":4}]}
+				]
+			}
+		]
+	}
+}

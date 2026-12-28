@@ -1,0 +1,15 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_skeletonking_b2_lt_02 | 21fb952f-4800-35db-68bf-2378bd77cda1",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"root",
+			"Offset":{},
+			"ComponentScale":0.85
+		}
+	]
+}

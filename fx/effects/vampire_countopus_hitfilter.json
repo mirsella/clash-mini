@@ -1,0 +1,14 @@
+{
+	"Components":[
+		{"Type":"color_filter","Additive":{"g":0.58431375,"b":1},"Multiplicative":{"g":0.5294118,"b":1},"FadeOutTime":0.1,"ForcedLength":0.1},
+		{
+			"Type":"fresnel",
+			"FresnelColor":{"r":0.84705883,"g":0.3254902,"b":1},
+			"FresnelStrength":20,
+			"FresnelIOR":1.3,
+			"FresnelFadeOutTime":0.3,
+			"ForcedLength":0.3
+		},
+		{"Type":"sound","Sound":"soundbanks/skin_countopus/sfx_hero_skin_countopus_hit | 0e32651a-2721-5dd7-5ff8-34e2ce08a43e"}
+	]
+}

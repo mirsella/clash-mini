@@ -1,0 +1,3 @@
+{
+	"Components":[{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/wavemaster_b1_hit_normal | 21fb952f-cab0-6baa-aaa2-40bc49190a4d","Offset":{},"ComponentScale":0.79999995},{"Type":"sound","Sound":"soundbanks/bat_hit/bat_hit_slash | 0e32651a-90e3-4d10-9063-5ed3ed9beeff"}]
+}

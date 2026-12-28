@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/gfx_tracer_string | 49e9c85e-a89d-4e32-a938-c650b406cb29",
+			"TimeScale":1,
+			"Alpha":1,
+			"FlashWidth":170,
+			"Offset":{},
+			"ComponentScale":1,
+			"Loop":true
+		}
+	]
+}

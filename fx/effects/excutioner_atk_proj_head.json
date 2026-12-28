@@ -1,0 +1,17 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/sc_executioner_axe_proj_01 | 49e9c85e-0901-4971-ba02-1174a59674a6",
+			"TimeScale":1.6,
+			"Alpha":1,
+			"FollowPosition":true,
+			"Offset":{"z":0.05},
+			"ComponentScale":0.6,
+			"Loop":true
+		}
+	]
+}

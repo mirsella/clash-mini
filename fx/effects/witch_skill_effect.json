@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/fx_blink_common_04 | 49e9c85e-0994-465a-879d-9ea6876026fd",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"fx",
+			"Offset":{},
+			"ComponentScale":1
+		}
+	]
+}

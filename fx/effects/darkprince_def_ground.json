@@ -1,0 +1,7 @@
+{
+	"Components":[
+		{"Type":"screen_shake","ShakeTime":0.3,"ShakeMaxIntensity":0.040000003},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_darkprince_def_ground | 21fb952f-b9bf-2f23-f97a-67d66c453cdd","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_darkprince_def_ground_rock | 21fb952f-63ce-ebdc-23cf-5dd57628d27d","Offset":{},"ComponentScale":1}
+	]
+}

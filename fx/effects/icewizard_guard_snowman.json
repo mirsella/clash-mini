@@ -1,0 +1,44 @@
+{
+	"Components":[
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/fx_snowman_anim | ec79f249-eee3-695e-4e3c-d1a0af60df56",
+			"ModelAlpha":1,
+			"ModelAlphaFadeDir":true,
+			"ModelFresnelColor":{"g":0.3254902,"b":0.5568628,"a":1},
+			"ModelFresnelStrength":10,
+			"ModelFresnelIOR":1.3,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Hip",
+			"Offset":{"y":-0.05},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.75
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_icewizard_guard_snowman_optical | 21fb952f-2295-f4db-62a3-a1ac4506488e",
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Hip",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_icewizard_guard_snowman_arura | 21fb952f-7903-f014-1929-0792b52e34ab","Offset":{},"ComponentScale":1.07},
+		{"Type":"particle_emitter","Layer":5,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_icewizard_guard_oneshot_snow | 21fb952f-4a74-fc7f-6aec-f50fa0ee5944","Offset":{},"ComponentScale":1.15},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_icewizard_guard_snowman_twinkle | 21fb952f-ba73-68ee-dab8-52d682cf1aa4","Offset":{},"ComponentScale":1},
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"ParticleEmitter":"fx/particles/bd_snowball_hit | 21fb952f-50e1-6930-b08c-123b8f195c09",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"Offset":{},
+			"ComponentScale":1,
+			"StartTime":0.5
+		}
+	]
+}

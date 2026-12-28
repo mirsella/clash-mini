@@ -1,0 +1,14 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":2,
+		"lifetime":0.5,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{"globalScale":0.008,"scale":1,"scaleJitter":0.1,"color":[1,1,1],"alpha":1,"alphaFadeout":0.1,"trailWidth":1},
+	"movieclip":["sc/effects/swordman_space_ulti_cast02 | 49e9c85e-724d-41c1-b34c-03e8b1770c14"]
+}

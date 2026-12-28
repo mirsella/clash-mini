@@ -1,0 +1,70 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"BattleTraitDetails",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"resource_mc":"sc/ui_ingame/tips_trait_grp_anim | 49e9c85e-56b5-454c-81a1-5bf2f1fe3a57",
+				"children":[
+					{
+						"name":"container",
+						"type":1,
+						"children":[
+							{
+								"name":"info",
+								"type":1,
+								"children":[
+									{"name":"text_name","type":2},
+									{
+										"name":"trait_detail_1",
+										"type":1,
+										"children":[
+											{"name":"text_num","type":2},
+											{"name":"text_describe","type":2},
+											{"name":"text_num_gray","type":2},
+											{"name":"text_describe_gray","type":2},
+											{"name":"text_num_white","type":2},
+											{"name":"text_describe_white","type":2}
+										]
+									},
+									{
+										"name":"trait_detail_2",
+										"type":1,
+										"children":[
+											{"name":"text_num","type":2},
+											{"name":"text_describe","type":2},
+											{"name":"text_num_gray","type":2},
+											{"name":"text_describe_gray","type":2},
+											{"name":"text_num_white","type":2},
+											{"name":"text_describe_white","type":2}
+										]
+									},
+									{"name":"trait_unit_1","base":"ui/battle/battle_trait_unit | 69679a2e-698d-3743-699e-cde356fdf612","type":4},
+									{"name":"trait_unit_2","base":"ui/battle/battle_trait_unit | 69679a2e-698d-3743-699e-cde356fdf612","type":4},
+									{"name":"trait_unit_3","base":"ui/battle/battle_trait_unit | 69679a2e-698d-3743-699e-cde356fdf612","type":4},
+									{"name":"trait_unit_4","base":"ui/battle/battle_trait_unit | 69679a2e-698d-3743-699e-cde356fdf612","type":4},
+									{"name":"trait_unit_5","base":"ui/battle/battle_trait_unit | 69679a2e-698d-3743-699e-cde356fdf612","type":4},
+									{"name":"trait_unit_6","base":"ui/battle/battle_trait_unit | 69679a2e-698d-3743-699e-cde356fdf612","type":4},
+									{"name":"trait_unit_7","base":"ui/battle/battle_trait_unit | 69679a2e-698d-3743-699e-cde356fdf612","type":4},
+									{"name":"trait_unit_8","base":"ui/battle/battle_trait_unit | 69679a2e-698d-3743-699e-cde356fdf612","type":4},
+									{"name":"trait_unit_9","base":"ui/battle/battle_trait_unit | 69679a2e-698d-3743-699e-cde356fdf612","type":4},
+									{"name":"trait_unit_10","base":"ui/battle/battle_trait_unit | 69679a2e-698d-3743-699e-cde356fdf612","type":4},
+									{"name":"trait_unit_11","base":"ui/battle/battle_trait_unit | 69679a2e-698d-3743-699e-cde356fdf612","type":4},
+									{"name":"trait_unit_12","base":"ui/battle/battle_trait_unit | 69679a2e-698d-3743-699e-cde356fdf612","type":4}
+								]
+							},
+							{"name":"icon","type":1,"children":[{"name":"placeholder_icon","type":1}]}
+						]
+					}
+				],
+				"comps":[{"_t":"Layout","x":{"pivot":0.5},"y":{"pivot":0.5}}]
+			}
+		],
+		"comps":[
+			{"_t":"Layout","x":{"anchor_max":1},"y":{"anchor_max":1}},
+			{"_t":"CanvasScaler","scale":{"mode":1,"ref_size":{"x":590,"y":1277}}}
+		]
+	}
+}

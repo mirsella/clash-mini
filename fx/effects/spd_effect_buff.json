@@ -1,0 +1,63 @@
+{
+	"Components":[
+		{"Type":"sound","Sound":"soundbanks/hero_pinkfury/sfx_hero_pinkfury_skill_buff | 0e32651a-a7e1-8227-55c3-5cb6212576f9"},
+		{
+			"Type":"fresnel",
+			"FresnelColor":{"r":1,"g":0.05882353,"b":0.54509807,"a":1},
+			"FresnelStrength":20,
+			"FresnelIOR":1.2,
+			"FresnelFadeOutTime":0.5,
+			"Loop":true
+		},
+		{"Type":"color_filter","Additive":{},"Multiplicative":{"r":0.5372549,"g":0.29803923,"b":0.47058824}},
+		{
+			"Type":"swf",
+			"v":1,
+			"BlendMode":1,
+			"Layer":3,
+			"SWFClip":"sc/effects/Furry_Buff_loop02 | 49e9c85e-8c2f-4141-a5c0-54442356e700",
+			"TimeScale":1,
+			"Alpha":0.6,
+			"FollowPosition":true,
+			"FollowScale":true,
+			"FollowBone":"chest_s",
+			"Offset":{"z":0.2},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.1,
+			"Loop":true
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"BlendMode":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Furry_Buff_front02 | 49e9c85e-708a-42d2-98fa-c4791e8810e4",
+			"TimeScale":1,
+			"Alpha":0.6,
+			"FollowPosition":true,
+			"FollowScale":true,
+			"FollowBone":"chest_s",
+			"Offset":{"z":0.2},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.1,
+			"Loop":true
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":3,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/Furry_SpdUp_Ground | 49e9c85e-5322-4c2c-86d0-6763b8a14c32",
+			"TimeScale":1,
+			"Alpha":0.4,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.75,
+			"Loop":true
+		},
+		{"Type":"sub_effect","SubEffect":"fx/effects/pinkfury_spd_impact_lv1 | 9047f5ea-b22a-ab20-92a3-5e806dd8131b","FollowPosition":true,"FollowBone":"Spine1","Offset":{},"ComponentScale":1}
+	]
+}

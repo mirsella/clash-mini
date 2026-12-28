@@ -1,0 +1,24 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":1.5,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.005,
+		"scale":1,
+		"color":[1,1,1],
+		"alpha":1,
+		"loopMovieClip":true,
+		"alphaFadeout":1,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/drop_main_color_01 | 49e9c85e-a5e6-42fc-8e90-c0d940d6a872","sc/effects/drop_main_color_02 | 49e9c85e-ed0e-4073-96d7-54d1055a590c","sc/effects/drop_main_color_03 | 49e9c85e-4c38-478d-b88c-b15c4fcc9834"]
+}

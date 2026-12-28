@@ -1,0 +1,45 @@
+{
+	"Components":[
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/dagger_fx | ec79f249-4e6c-6bac-cee9-fcaf5f3de1c5",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{},
+			"HideShadow":true,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.8
+		},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/daggerthrower_def_trail | 21fb952f-6fa0-63ae-2f7b-372666299c1a","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/trail_mesh_m | ec79f249-89b8-e80a-49fd-c3e3bf836691",
+			"FaceClip":"sc/effects/thrower_trail01 | 49e9c85e-0334-4e3b-96c6-df011aa7a4f1",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{},
+			"HideShadow":true,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.4
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"BlendMode":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/water_glow_weak | 49e9c85e-f502-4677-84ea-4210946bd988",
+			"TimeScale":1,
+			"Alpha":0.07,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1,
+			"Loop":true
+		}
+	]
+}

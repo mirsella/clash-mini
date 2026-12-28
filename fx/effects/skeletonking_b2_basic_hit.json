@@ -1,0 +1,14 @@
+{
+	"Components":[
+		{
+			"Type":"fresnel",
+			"FresnelColor":{"g":1,"b":1,"a":1},
+			"FresnelStrength":10,
+			"FresnelIOR":1.8,
+			"FresnelFadeOutTime":0.25,
+			"ForcedLength":0.1
+		},
+		{"Type":"sound","Sound":"soundbanks/hero_skeletonking/sfx_hero_skeleton_atk_hit_cri | 0e32651a-69d3-c85b-498b-1b5723f27f90"},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/effects/em_skeletonking_b2_basic_hit01 | 21fb952f-e762-7f10-0779-0cb786eed57e","Offset":{},"ComponentScale":1.6}
+	]
+}

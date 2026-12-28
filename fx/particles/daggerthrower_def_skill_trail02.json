@@ -1,0 +1,24 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":2,
+		"mass":1,
+		"spawnPointOffset":{},
+		"followEmitter":true,
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.01,
+		"scale":1,
+		"color":[1,1,1],
+		"alpha":1,
+		"trailEnabled":true,
+		"trailDuration":0.45,
+		"trailWidth":15,
+		"trailReference":"fx/images/acy_daggerthrower_trail03 | d4e8ed75-9e69-2d1d-1e71-5b2a14e955fe"
+	},
+	"movieclip":["sc/effects/Nurse_heartbeat_random_not | 49e9c85e-9144-41d7-bb5e-2f7a2d363775"]
+}

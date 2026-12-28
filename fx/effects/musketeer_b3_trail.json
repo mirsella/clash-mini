@@ -1,0 +1,41 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/Commando_trail_bullet | 49e9c85e-8dcf-4b8e-87dd-824746b8c42b",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.15
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_musketeer_b3_trail_line | 21fb952f-9e28-eb42-fe80-50923c5c823d",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"Offset":{},
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_musketeer_b3_trail_particle | 21fb952f-716b-6fca-51b3-270c5a787791",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		}
+	]
+}

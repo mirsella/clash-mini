@@ -1,0 +1,32 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/atk_guide_grounds | 49e9c85e-b38e-4495-bbcf-10b0039f6ff5",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Root",
+			"Offset":{"z":0.7},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.8
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/atk_guide_optical | 49e9c85e-d55d-42f7-aa16-c691d491fb0a",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Root",
+			"Offset":{"z":0.75},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.2
+		}
+	]
+}

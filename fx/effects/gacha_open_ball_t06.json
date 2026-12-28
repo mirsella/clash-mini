@@ -1,0 +1,27 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":3,"ParticleEmitter":"fx/particles/em_gacha_t6_backgr | 21fb952f-6902-2173-0908-d34cc39e88fb","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":10},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_gacha_t6_beam02 | 21fb952f-321c-f49d-9244-86b651c7dd79","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":0.6},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_gacha_t6_light | 21fb952f-7d30-b7ea-1d13-7471c722ddfc","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":0.45},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_gacha_t6_beam01 | 21fb952f-0c94-636e-ac11-fe39e052434f","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":1.3},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_gacha_t6_particles | 21fb952f-7a0f-f231-3aa7-bc6eab3c6074","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":0.7},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_gacha_t6_aura | 21fb952f-4bed-bb83-ebd8-99119a19659b","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":1.65},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_gacha_t6_glow | 21fb952f-ee9b-771c-ee52-30f3f80775ad","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":3},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_gacha_t5_optical | 21fb952f-384a-3c00-d835-5340e392da36","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":1.5,"StartTime":0.45},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_gacha_t6_rainbow | 21fb952f-e7c2-b2c4-2742-6a0ff8362cab","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":3.5},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_gacha_t6_inline | 21fb952f-9aa9-b776-3a3f-e72faa438bb6","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":3},
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/gacha_m | ec79f249-a536-7837-05fc-bcf3cdf5d2d8",
+			"FaceClip":"sc/effects/Guard_Fractal | 49e9c85e-be0f-4c75-b279-e7b84e0db474",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{},
+			"FollowPosition":true,
+			"FollowBone":"Root_FX",
+			"Offset":{},
+			"ComponentScale":5,
+			"ForcedLength":0.8
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_gacha_t6_twirl | 21fb952f-b37a-b617-938f-aa66aeed18e0","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":3,"StartTime":0.35}
+	]
+}

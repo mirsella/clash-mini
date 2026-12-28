@@ -1,0 +1,43 @@
+{
+	"root":{
+		"type":4,
+		"code_class":"BattleRoyaleAvatar",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"resource_mc":"sc/ui_ingame/rumble_player_info_enemy | 49e9c85e-27b8-4573-896d-5bad2418216b",
+				"children":[
+					{"name":"placeholder_chat_bubble","type":1},
+					{"name":"vfx_fire","type":1,"children":[{"name":"FX_0_ui_fire_avatar_win_streak_fx","type":2}]},
+					{
+						"name":"avatar",
+						"type":1,
+						"children":[{"name":"icon_placeholder","type":1},{"name":"death","type":1},{"name":"ready_icon","type":1}]
+					},
+					{"name":"hp_01","type":1},
+					{"name":"hp_02","type":1},
+					{"name":"hp_03","type":1},
+					{
+						"name":"elixir",
+						"type":1,
+						"children":[
+							{
+								"name":"clip_count_anim",
+								"type":1,
+								"children":[
+									{"name":"clip_count","type":1,"children":[{"name":"txt","type":2}]}
+								]
+							},
+							{"name":"vfx_circle_reward","type":1}
+						]
+					},
+					{"name":"icon_trophy","type":1,"children":[{"name":"icon_placeholder","type":1},{"name":"trophy_num","type":1}]},
+					{"name":"player_name","type":1,"children":[{"name":"txt","type":2}]},
+					{"name":"elixir_add","type":1,"children":[{"name":"txt_elixir_add","type":2}]}
+				]
+			}
+		],
+		"binds":[{"n":"fold_width","t":2,"v":60},{"n":"unfold_width","t":2,"v":160}]
+	}
+}

@@ -1,0 +1,690 @@
+[
+  {
+    "Name": "Update7",
+    "Rotation": "Jumppad;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Charge;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "ElectroPower;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Clone;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Jumppad;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Invisible;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Charge;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Clone;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Healing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Jumppad;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Invisible;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Clone;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "ElectroPower;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Healing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Charge;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Jumppad;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Invisible;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "ElectroPower;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Charge;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "DevilTrade;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Jumppad;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Invisible;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "ElectroPower;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Clone;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "DevilTrade;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Healing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Jumppad;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Charge;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "DevilTrade;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "ElectroPower;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Jumppad;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Curse;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Invisible;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Collector;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Clone;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "ElectroPower;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "DevilTrade;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "ElectroPower;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Collector;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Charge;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Curse;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "DevilTrade;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Jumppad;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Healing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Collector;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Curse;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Clone;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Growing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "ElectroPower;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Jumppad;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Invisible;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Collector;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Growing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Healing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "ElectroPower;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Charge;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Collector;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Curse;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Invisible;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "DevilTrade;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Charge;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Collector;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Jumppad;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Growing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Invisible;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Clone;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Charge;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "DevilTrade;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Curse;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Invisible;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Healing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Jumppad;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "ElectroPower;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Collector;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Charge;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "ElectroPower;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Jumppad;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Clone;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Healing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "DevilTrade;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Growing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Invisible;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Curse;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "ElectroPower;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Collector;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Jumppad;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Clone;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Healing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Growing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Invisible;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Charge;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "DevilTrade;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "ElectroPower;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Collector;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Jumppad;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Curse;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Clone;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Healing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "DevilTrade;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Charge;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Collector;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Invisible;NoElement"
+  },
+  {
+    "Name": "Combine1",
+    "Rotation": "Invisible;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Collector;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Clone;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "ElectroPower;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "DevilTrade;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Jumppad;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Collector;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Charge;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Curse;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "DevilTrade;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Jumppad;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Healing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Collector;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Curse;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Clone;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Growing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "ElectroPower;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Charge;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Invisible;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Collector;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Growing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Healing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "ElectroPower;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Charge;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Collector;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Curse;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Invisible;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "DevilTrade;NoElement"
+  },
+  {
+    "Name": "Combine2",
+    "Rotation": "Healing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Collector;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Jumppad;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Growing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Invisible;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Clone;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Charge;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "DevilTrade;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Curse;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Invisible;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Healing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Jumppad;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "ElectroPower;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "DevilTrade;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Charge;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "ElectroPower;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Jumppad;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Clone;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Healing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "DevilTrade;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Growing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Invisible;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Curse;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "ElectroPower;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Collector;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Jumppad;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Clone;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Healing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Growing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Invisible;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Charge;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "DevilTrade;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "ElectroPower;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Growing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Jumppad;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Curse;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Clone;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Healing;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "DevilTrade;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Charge;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Collector;NoElement"
+  },
+  {
+    "Name": null,
+    "Rotation": "Invisible;NoElement"
+  }
+]

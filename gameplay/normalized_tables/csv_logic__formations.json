@@ -1,0 +1,446 @@
+[
+  {
+    "Name": "default",
+    "GridX": 2,
+    "GridY": 3,
+    "Tags": "common"
+  },
+  {
+    "Name": null,
+    "GridX": 3,
+    "GridY": 3,
+    "Tags": "all"
+  },
+  {
+    "Name": null,
+    "GridX": 1,
+    "GridY": 3,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 4,
+    "GridY": 3,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": null,
+    "GridY": 3,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 3,
+    "GridY": null,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 2,
+    "GridY": 2,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 2,
+    "GridY": 1,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 2,
+    "GridY": null,
+    "Tags": null
+  },
+  {
+    "Name": "left",
+    "GridX": 4,
+    "GridY": 3,
+    "Tags": "common"
+  },
+  {
+    "Name": null,
+    "GridX": 3,
+    "GridY": 3,
+    "Tags": "all"
+  },
+  {
+    "Name": null,
+    "GridX": 2,
+    "GridY": 3,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 1,
+    "GridY": 3,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 1,
+    "GridY": 2,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 2,
+    "GridY": 2,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 3,
+    "GridY": 2,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 4,
+    "GridY": 2,
+    "Tags": null
+  },
+  {
+    "Name": "right",
+    "GridX": 1,
+    "GridY": 3,
+    "Tags": "common"
+  },
+  {
+    "Name": null,
+    "GridX": null,
+    "GridY": 3,
+    "Tags": "all"
+  },
+  {
+    "Name": null,
+    "GridX": 2,
+    "GridY": 3,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 3,
+    "GridY": 3,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 1,
+    "GridY": 2,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": null,
+    "GridY": 2,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 2,
+    "GridY": 2,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 3,
+    "GridY": 2,
+    "Tags": null
+  },
+  {
+    "Name": "corner",
+    "GridX": 4,
+    "GridY": 3,
+    "Tags": "common"
+  },
+  {
+    "Name": null,
+    "GridX": null,
+    "GridY": 3,
+    "Tags": "all"
+  },
+  {
+    "Name": null,
+    "GridX": 3,
+    "GridY": 2,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 1,
+    "GridY": 2,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 2,
+    "GridY": 2,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 1,
+    "GridY": 1,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 3,
+    "GridY": 1,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 4,
+    "GridY": null,
+    "Tags": null
+  },
+  {
+    "Name": "center",
+    "GridX": 2,
+    "GridY": 3,
+    "Tags": "common"
+  },
+  {
+    "Name": null,
+    "GridX": 2,
+    "GridY": 2,
+    "Tags": "all"
+  },
+  {
+    "Name": null,
+    "GridX": 3,
+    "GridY": 3,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 1,
+    "GridY": 3,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 4,
+    "GridY": 3,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": null,
+    "GridY": 3,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 1,
+    "GridY": 2,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 3,
+    "GridY": 2,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 1,
+    "GridY": 1,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 3,
+    "GridY": 1,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 2,
+    "GridY": 1,
+    "Tags": null
+  },
+  {
+    "Name": "leftFocus",
+    "GridX": 4,
+    "GridY": 3,
+    "Tags": "common"
+  },
+  {
+    "Name": null,
+    "GridX": 4,
+    "GridY": 2,
+    "Tags": "all"
+  },
+  {
+    "Name": null,
+    "GridX": 3,
+    "GridY": 3,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 2,
+    "GridY": 3,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 1,
+    "GridY": 3,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": null,
+    "GridY": 3,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 3,
+    "GridY": null,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 4,
+    "GridY": null,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 3,
+    "GridY": 2,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 3,
+    "GridY": 1,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 4,
+    "GridY": 1,
+    "Tags": null
+  },
+  {
+    "Name": "newbieFrontline",
+    "GridX": 2,
+    "GridY": 3,
+    "Tags": "newbie"
+  },
+  {
+    "Name": null,
+    "GridX": 3,
+    "GridY": 3,
+    "Tags": "all"
+  },
+  {
+    "Name": null,
+    "GridX": 1,
+    "GridY": 3,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 4,
+    "GridY": 3,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": null,
+    "GridY": 3,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 2,
+    "GridY": 2,
+    "Tags": null
+  },
+  {
+    "Name": "newbieBackline",
+    "GridX": 2,
+    "GridY": null,
+    "Tags": "newbie"
+  },
+  {
+    "Name": null,
+    "GridX": 3,
+    "GridY": null,
+    "Tags": "all"
+  },
+  {
+    "Name": null,
+    "GridX": 1,
+    "GridY": null,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 4,
+    "GridY": null,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 4,
+    "GridY": 1,
+    "Tags": null
+  },
+  {
+    "Name": "antiCountess",
+    "GridX": 2,
+    "GridY": 3,
+    "Tags": "common"
+  },
+  {
+    "Name": null,
+    "GridX": 1,
+    "GridY": 2,
+    "Tags": "antiCountess"
+  },
+  {
+    "Name": null,
+    "GridX": 4,
+    "GridY": null,
+    "Tags": "expert"
+  },
+  {
+    "Name": null,
+    "GridX": 3,
+    "GridY": 3,
+    "Tags": "all"
+  },
+  {
+    "Name": null,
+    "GridX": 1,
+    "GridY": 3,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 3,
+    "GridY": 2,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 3,
+    "GridY": null,
+    "Tags": null
+  },
+  {
+    "Name": null,
+    "GridX": 4,
+    "GridY": 1,
+    "Tags": null
+  }
+]

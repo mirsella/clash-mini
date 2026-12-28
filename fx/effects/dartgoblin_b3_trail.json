@@ -1,0 +1,30 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/Commando_Move_Final | 49e9c85e-c9bb-4679-8dd8-e5c75256f4a8",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":10
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"ParticleEmitter":"fx/particles/em_dartgoblin_b3_trailsmoke | 21fb952f-b76e-7213-f792-d32a17910d56",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		}
+	]
+}

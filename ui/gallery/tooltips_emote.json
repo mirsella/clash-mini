@@ -1,0 +1,24 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"tooltips",
+				"type":1,
+				"resource_mc":"sc/ui_gallery/pop_gallery_emote | 49e9c85e-f5e1-4c07-ac2d-4be3f56f74d9",
+				"children":[
+					{
+						"name":"container",
+						"type":1,
+						"children":[
+							{"name":"text_title","type":2},
+							{"name":"text_description","type":2},
+							{"name":"icon","type":1,"children":[{"name":"icon_placeholder","type":1}]},
+							{"name":"text_name","type":2}
+						]
+					}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/bd_spark_hit_01 | 21fb952f-57de-64b7-b7fd-96c6a407eab1",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Hip",
+			"Offset":{},
+			"ComponentScale":1,
+			"ForcedLength":0.002
+		},
+		{"Type":"sound","Sound":"soundbanks/minis_speargoblin_candyelf/sfx_mini_skin_candyelf_atk_hit | 0e32651a-6641-d045-c676-cb9d3dda5cf3"}
+	]
+}

@@ -1,0 +1,38 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/hogrider_smoke_cloud_cover_01_front | 49e9c85e-dbc8-431f-ac0d-894615e49d37",
+			"TimeScale":0.6,
+			"Alpha":1,
+			"Offset":{"z":1},
+			"ComponentScale":1,
+			"ForcedLength":4
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/hogrider_smoke_cloud_cover_01_front_cover | 49e9c85e-36ae-4be9-84c9-6a7eafc0c848",
+			"TimeScale":0.2,
+			"Alpha":1,
+			"Offset":{"z":1},
+			"ComponentScale":3,
+			"StartTime":3.2
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":3,
+			"SWFClip":"sc/effects/hogrider_smoke_cloud_cover_01_back | 49e9c85e-df86-42da-9914-239fa57a5199",
+			"TimeScale":0.4,
+			"Alpha":1,
+			"Offset":{"z":1},
+			"ComponentScale":1,
+			"ForcedLength":4
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/hogrider_lobby_twinkle | 21fb952f-16fa-3c6f-b6f5-6c739c447171","Offset":{},"ComponentScale":0.5,"ForcedLength":4}
+	]
+}

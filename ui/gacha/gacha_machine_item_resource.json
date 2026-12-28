@@ -1,0 +1,16 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"gacha_machine_item_resource",
+				"type":1,
+				"resource_mc":"sc/ui/gacha_machine_item_resource | 49e9c85e-d47a-4bbe-a973-0126508a02dd",
+				"children":[
+					{"name":"placeholder","type":1,"children":[{"name":"area","type":2}]},
+					{"name":"num","type":1,"children":[{"name":"txt_num","type":2}]}
+				]
+			}
+		]
+	}
+}

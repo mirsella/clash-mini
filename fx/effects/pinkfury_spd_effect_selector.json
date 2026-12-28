@@ -1,0 +1,59 @@
+{
+	"Components":[
+		{
+			"Type":"blackboard_sub_effect",
+			"SubEffect":"fx/effects/pinkfury_spd_effect_lv1 | 9047f5ea-c5c7-f3f5-4511-c4ea79c15f8a",
+			"BlackboardKey":"speed",
+			"Min":1,
+			"Max":1,
+			"MinInclusive":true,
+			"MaxInclusive":true,
+			"UpdateAfterStart":true,
+			"Loop":true
+		},
+		{
+			"Type":"blackboard_sub_effect",
+			"SubEffect":"fx/effects/pinkfury_spd_effect_lv2 | 9047f5ea-0cc3-f3f2-2c0c-c4ea79be5f8a",
+			"BlackboardKey":"speed",
+			"Min":2,
+			"Max":2,
+			"MinInclusive":true,
+			"MaxInclusive":true,
+			"UpdateAfterStart":true,
+			"Loop":true
+		},
+		{
+			"Type":"blackboard_sub_effect",
+			"SubEffect":"fx/effects/pinkfury_spd_effect_lv3 | 9047f5ea-9fc4-f3f3-df0d-c4ea79bf5f8a",
+			"BlackboardKey":"speed",
+			"Min":3,
+			"Max":3,
+			"MinInclusive":true,
+			"MaxInclusive":true,
+			"UpdateAfterStart":true,
+			"Loop":true
+		},
+		{
+			"Type":"blackboard_sub_effect",
+			"SubEffect":"fx/effects/pinkfury_spd_effect_lv4 | 9047f5ea-e6bf-f3f0-c608-c4ea79bc5f8a",
+			"BlackboardKey":"speed",
+			"Min":4,
+			"Max":4,
+			"MinInclusive":true,
+			"MaxInclusive":true,
+			"UpdateAfterStart":true,
+			"Loop":true
+		},
+		{
+			"Type":"blackboard_sub_effect",
+			"SubEffect":"fx/effects/pinkfury_spd_effect_lv5 | 9047f5ea-79c1-f3f1-790a-c4ea79bd5f8a",
+			"BlackboardKey":"speed",
+			"Min":5,
+			"Max":999,
+			"MinInclusive":true,
+			"MaxInclusive":true,
+			"UpdateAfterStart":true,
+			"Loop":true
+		}
+	]
+}

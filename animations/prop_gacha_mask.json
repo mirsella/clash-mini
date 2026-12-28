@@ -1,0 +1,7 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"mask_on","Loop":true,"Animation":"sc3d/mask_gachamachine_animation | ec79f249-940a-7380-b4be-48a6b49bb371","StartFrame":10,"EndFrame":10},
+		{"Type":"AnimClip","Name":"mask_off","Loop":true,"Animation":"sc3d/mask_gachamachine_animation | ec79f249-940a-7380-b4be-48a6b49bb371","StartFrame":0,"EndFrame":0}
+	],
+	"DefaultState":"mask_on"
+}

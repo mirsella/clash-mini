@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/skeletonking_main_fx_02_leg | 49e9c85e-0dd0-4bf7-871b-69227791b46a",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Thigh_L",
+			"Offset":{},
+			"ComponentScale":0.35
+		}
+	]
+}

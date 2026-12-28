@@ -1,0 +1,19 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/warden_space_casting | 49e9c85e-b73e-44a4-bced-83580da05461",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Hand_L",
+			"Offset":{"y":0.2},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.85
+		}
+	]
+}

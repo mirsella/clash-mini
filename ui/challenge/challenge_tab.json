@@ -1,0 +1,32 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"challenge_tab",
+				"type":1,
+				"resource_mc":"sc/ui_challenge/challenge_tab | 49e9c85e-3dc8-4bea-b957-2a0fe487f10b",
+				"children":[
+					{"name":"text_event_tab","type":2},
+					{"name":"text_event_tab_02","type":2},
+					{"name":"text_event_tab_03","type":2},
+					{
+						"name":"dot_placeholder",
+						"type":1,
+						"children":[
+							{
+								"name":"dot_inner",
+								"type":1,
+								"children":[
+									{"name":"dot_green","type":1,"children":[{"name":"txt","type":2}]},
+									{"name":"dot_red","type":1,"children":[{"name":"txt","type":2}]},
+									{"name":"dot_gift","type":1}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

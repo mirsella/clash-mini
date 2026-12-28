@@ -1,0 +1,240 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle","StateTags":["Default"],"Animation":"sc3d/chr_villager_skin_starlead_idle | ec79f249-8f52-30c1-cfcc-356487670929","EndFrame":100},
+		{"Type":"AnimClip","Name":"Deck_Idle_alt_00","StateTags":["Deck","Collection","Shop"],"Animation":"sc3d/chr_villager_skin_starlead_deck_idle | ec79f249-cfde-3b76-af30-063b636872a4","EndFrame":100},
+		{"Type":"AnimClip","Name":"Deck_Idle_alt_01","StateTags":["Deck","Collection","Shop"],"Animation":"sc3d/chr_villager_skin_starlead_deck_idle_alt_01 | ec79f249-ef97-f0bb-cf43-312118d17064"},
+		{"Type":"AnimClip","Name":"Deck_Idle_alt_02","StateTags":["Deck","Collection","Shop"],"Animation":"sc3d/chr_villager_skin_starlead_deck_idle_alt_02 | ec79f249-8299-f0bc-8245-312118d27064"},
+		{
+			"Type":"AnimClip",
+			"Name":"Deck_Idle_alt_03",
+			"StateTags":["Deck","Collection","Shop"],
+			"Animation":"sc3d/chr_villager_skin_starlead_deck_idle_alt_03 | ec79f249-159b-f0bd-3547-312118d37064",
+			"Events":[
+				{"Event":"Effect","Effect":"fx/effects/villager_b1_victory_confetti | 9047f5ea-ff2f-b364-7f1e-2616981fec96","Frame":227},
+				{"Event":"Effect","Effect":"fx/effects/villager_b1_victory_flare | 9047f5ea-e567-23ec-c574-1141f30070f1","Frame":227},
+				{"Event":"Effect","Effect":"fx/effects/villager_b1_victory_weapon | 9047f5ea-e755-357f-0751-eb432b53c3fe","Frame":227},
+				{"Event":"Effect","Effect":"fx/effects/villager_b1_victory_ground | 9047f5ea-9866-ee8a-f847-c8e5933a9803","Frame":227},
+				{"Event":"Effect","Effect":"fx/effects/villager_b1_victory_confetti_particle | 9047f5ea-ba40-fb76-9ab0-bb09820a5fc9","Frame":60},
+				{"Event":"Effect","Effect":"fx/effects/villager_b1_victory_circle | 9047f5ea-2fab-f0aa-cf8f-6426b105bb74","Frame":60}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Deck_Idle_alt_04",
+			"StateTags":["Deck","Collection","Shop"],
+			"Animation":"sc3d/chr_villager_skin_starlead_deck_idle_alt_04 | ec79f249-1090-f0b6-503b-312118cc7064",
+			"Events":[
+				{"Event":"Effect","Effect":"fx/effects/villager_b1_victory_confetti | 9047f5ea-ff2f-b364-7f1e-2616981fec96","Frame":180},
+				{"Event":"Effect","Effect":"fx/effects/villager_b1_victory_flare | 9047f5ea-e567-23ec-c574-1141f30070f1","Frame":210},
+				{"Event":"Effect","Effect":"fx/effects/villager_b1_victory_ground | 9047f5ea-9866-ee8a-f847-c8e5933a9803","Frame":210},
+				{"Event":"Effect","Effect":"fx/effects/villager_b1_victory_line | 9047f5ea-957f-f345-55d1-7d919e5c12fb","Frame":210},
+				{"Event":"Effect","Effect":"fx/effects/villager_b1_victory_confetti_particle | 9047f5ea-ba40-fb76-9ab0-bb09820a5fc9","Frame":75},
+				{"Event":"Effect","Effect":"fx/effects/villager_b1_victory_circle | 9047f5ea-2fab-f0aa-cf8f-6426b105bb74","Frame":75}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_villager_skin_starlead_attack | ec79f249-01d0-eb59-21c8-f4657d1f79c1",
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":20},{"Event":"Audio","Sound":"soundbanks/skin_villager_starlad/sfx_minis_skin_starlead_atk | 0e32651a-5180-6d05-f175-2f2745e103dd"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SecondarySkill",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_villager_skin_starlead_attack_fast | ec79f249-60c3-f56d-2093-1acf02a5a53b",
+			"EndFrame":18,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/skin_villager_starlad/sfx_minis_skin_starlead_skill_cast | 0e32651a-ac73-2a18-0c65-39b6f71558c3"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialLoop",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_villager_skin_starlead_skill | ec79f249-c2df-bedd-0209-7f20cf455e9c",
+			"Events":[{"Event":"Audio","Sound":"soundbanks/mini_villager/sfx_mini_villager_skill_cast | 0e32651a-9fad-686d-1f22-fa923ef7626b"},{"Event":"Effect","Effect":"fx/effects/villager_b1_skill_heroko | 9047f5ea-14aa-66d4-f4b6-7d68528de6f1"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Victory_alt_00",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_villager_skin_starlead_deck_idle_alt_03 | ec79f249-159b-f0bd-3547-312118d37064",
+			"StartFrame":5,
+			"EndFrame":315,
+			"Events":[
+				{"Event":"Effect","Effect":"fx/effects/villager_b1_victory_confetti | 9047f5ea-ff2f-b364-7f1e-2616981fec96","Frame":227},
+				{"Event":"Effect","Effect":"fx/effects/villager_b1_victory_flare | 9047f5ea-e567-23ec-c574-1141f30070f1","Frame":227},
+				{"Event":"Effect","Effect":"fx/effects/villager_b1_victory_weapon | 9047f5ea-e755-357f-0751-eb432b53c3fe","Frame":172},
+				{"Event":"Effect","Effect":"fx/effects/villager_b1_victory_ground | 9047f5ea-9866-ee8a-f847-c8e5933a9803","Frame":227},
+				{"Event":"Effect","Effect":"fx/effects/villager_b1_victory_confetti_particle | 9047f5ea-ba40-fb76-9ab0-bb09820a5fc9","Frame":60},
+				{"Event":"Effect","Effect":"fx/effects/villager_b1_victory_circle | 9047f5ea-2fab-f0aa-cf8f-6426b105bb74","Frame":60}
+			]
+		},
+		{"Type":"AnimClip","Name":"Victory_alt_01","StateTags":["Combat"],"Animation":"sc3d/chr_villager_skin_starlead_deck_idle_alt_04 | ec79f249-1090-f0b6-503b-312118cc7064","StartFrame":76},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_villager_skin_starlead_dizzy | ec79f249-6557-6190-851d-d6713bd2b312"},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_villager_skin_starlead_dizzy | ec79f249-6557-6190-851d-d6713bd2b312","StartFrame":21,"EndFrame":21},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_villager_skin_starlead_knockout | ec79f249-cd04-372f-ed82-c62e6e0a5f94","EndFrame":7},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_villager_skin_starlead_knockout | ec79f249-cd04-372f-ed82-c62e6e0a5f94","EndFrame":7},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{
+			"Type":"Random",
+			"Name":"Deck",
+			"Loop":true,
+			"StateTags":["Deck"],
+			"SubStates":["Deck_Idle_alt_00","Deck_Idle_alt_01","Deck_Idle_alt_00","Deck_Idle_alt_02","Deck_Idle_alt_03","Deck_Idle_alt_04","Deck_Idle_alt_00","Deck_Idle_alt_00"]
+		},
+		{
+			"Type":"Random",
+			"Name":"Shop",
+			"Loop":true,
+			"StateTags":["Shop"],
+			"SubStates":["Deck_Idle_alt_00","Deck_Idle_alt_01","Deck_Idle_alt_02","Deck_Idle_alt_03","Deck_Idle_alt_04","Deck_Idle_alt_00","Deck_Idle_alt_00","Deck_Idle_alt_00"]
+		},
+		{
+			"Type":"Random",
+			"Name":"CollectionView",
+			"Loop":true,
+			"StateTags":["Collection"],
+			"SubStates":["Deck_Idle_alt_00","Deck_Idle_alt_01","Deck_Idle_alt_02","Deck_Idle_alt_03","Deck_Idle_alt_04","Deck_Idle_alt_00","Deck_Idle_alt_00","Deck_Idle_alt_00"]
+		},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_villager_skin_starlead_knockout | ec79f249-cd04-372f-ed82-c62e6e0a5f94","EndFrame":7},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_villager_skin_starlead_drop | ec79f249-308f-ec60-1002-b0bcf20ad375","StartFrame":0,"EndFrame":0},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_villager_skin_starlead_drop | ec79f249-308f-ec60-1002-b0bcf20ad375",
+			"StartFrame":1,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/skin_villager_starlad/sfx_minis_skin_starlead_drop | 0e32651a-d498-35af-54be-e8ed64ef3d6e"},{"Event":"Effect","Effect":"fx/effects/villager_b1_drop | 9047f5ea-69b9-6d43-e98a-5d5cd202698e"}]
+		},
+		{"Type":"AnimClip","Name":"OpenChest_in","StateTags":["Chest"],"Animation":"sc3d/chr_villager_skin_starlead_openchest | ec79f249-b643-3fa8-f63c-93c6ee9a1976"},
+		{"Type":"AnimClip","Name":"OpenChest_loop","Loop":true,"StateTags":["Chest"],"Animation":"sc3d/chr_villager_skin_starlead_openchest | ec79f249-b643-3fa8-f63c-93c6ee9a1976","StartFrame":100,"EndFrame":100},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove_jump_start",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_villager_skin_starlead_jump | ec79f249-d185-a8df-51ca-11789f917562",
+			"StartFrame":0,
+			"EndFrame":2,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/villager_b1_jump | 9047f5ea-9867-6058-78bb-1e84c09b6d3d"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove_jump_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_villager_skin_starlead_jump | ec79f249-d185-a8df-51ca-11789f917562",
+			"StartFrame":3,
+			"EndFrame":13,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/villager_b1_jump | 9047f5ea-9867-6058-78bb-1e84c09b6d3d"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_villager_skin_starlead_jump | ec79f249-d185-a8df-51ca-11789f917562",
+			"StartFrame":14,
+			"EndFrame":15,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/skin_villager_starlad/sfx_minis_skin_starlead_move | 0e32651a-4c32-715d-4c2f-6ffb1c8f7140"}]
+		},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_villager_skin_starlead_jump | ec79f249-d185-a8df-51ca-11789f917562","StartFrame":16,"EndFrame":17},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2_jump_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_villager_skin_starlead_jump | ec79f249-d185-a8df-51ca-11789f917562",
+			"StartFrame":18,
+			"EndFrame":28,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/villager_b1_jump | 9047f5ea-9867-6058-78bb-1e84c09b6d3d"}]
+		},
+		{"Type":"Sequence","Name":"OpenChest","StateTags":["Chest"],"SubStates":["OpenChest_in","OpenChest_loop"]},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_villager_skin_starlead_jump | ec79f249-d185-a8df-51ca-11789f917562",
+			"StartFrame":29,
+			"EndFrame":30,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/skin_villager_starlad/sfx_minis_skin_starlead_move | 0e32651a-4c32-715d-4c2f-6ffb1c8f7140"}]
+		},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_villager_skin_starlead_jump | ec79f249-d185-a8df-51ca-11789f917562","StartFrame":0,"EndFrame":2},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnLeft_jump_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_villager_skin_starlead_jump | ec79f249-d185-a8df-51ca-11789f917562",
+			"StartFrame":3,
+			"EndFrame":13,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/villager_b1_jump | 9047f5ea-9867-6058-78bb-1e84c09b6d3d"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnLeft_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_villager_skin_starlead_jump | ec79f249-d185-a8df-51ca-11789f917562",
+			"StartFrame":14,
+			"EndFrame":15,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/skin_villager_starlad/sfx_minis_skin_starlead_move | 0e32651a-4c32-715d-4c2f-6ffb1c8f7140"}]
+		},
+		{"Type":"AnimClip","Name":"TurnRight_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_villager_skin_starlead_jump | ec79f249-d185-a8df-51ca-11789f917562","StartFrame":16,"EndFrame":17},
+		{"Type":"AnimClip","Name":"TurnRight_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_villager_skin_starlead_jump | ec79f249-d185-a8df-51ca-11789f917562","StartFrame":18,"EndFrame":28},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnRight_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_villager_skin_starlead_jump | ec79f249-d185-a8df-51ca-11789f917562",
+			"StartFrame":29,
+			"EndFrame":30,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/skin_villager_starlad/sfx_minis_skin_starlead_move | 0e32651a-4c32-715d-4c2f-6ffb1c8f7140"}]
+		},
+		{"Type":"Random","Name":"Victory","Loop":true,"StateTags":["Combat"],"SubStates":["Victory_alt_00","Victory_alt_01"]},
+		{
+			"Type":"AnimClip",
+			"Name":"CollectionEnter",
+			"StateTags":["Collection"],
+			"Animation":"sc3d/chr_villager_skin_starlead_collectionenter | ec79f249-d52e-f4ce-15a1-4d7f7eb5062c",
+			"Events":[
+				{"Event":"Effect","Effect":"fx/effects/villager_b1_collect_01 | 9047f5ea-c856-a8ce-0877-2ec0762971c3","Frame":8},
+				{"Event":"Effect","Effect":"fx/effects/villager_b1_collect_02 | 9047f5ea-815b-a8d1-217c-2ec0762c71c3","Frame":84},
+				{"Event":"Effect","Effect":"fx/effects/villager_b1_collect_03 | 9047f5ea-ee59-a8d0-6e7a-2ec0762b71c3","Frame":125},
+				{"Event":"Effect","Effect":"fx/effects/villager_b1_collect_04 | 9047f5ea-a75e-a8d3-877f-2ec0762e71c3","Frame":169}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove",
+			"Controller":"JumpMoveSeq",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_villager_skin_starlead_jump | ec79f249-d185-a8df-51ca-11789f917562",
+			"StartFrame":0,
+			"EndFrame":15,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/villager_b1_jump | 9047f5ea-9867-6058-78bb-1e84c09b6d3d"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2",
+			"Controller":"JumpMoveSeq",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_villager_skin_starlead_jump | ec79f249-d185-a8df-51ca-11789f917562",
+			"StartFrame":15,
+			"EndFrame":30,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/villager_b1_jump | 9047f5ea-9867-6058-78bb-1e84c09b6d3d"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnLeft",
+			"Controller":"JumpRotation",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_villager_skin_starlead_jump | ec79f249-d185-a8df-51ca-11789f917562",
+			"StartFrame":0,
+			"EndFrame":15,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/villager_b1_jump | 9047f5ea-9867-6058-78bb-1e84c09b6d3d"}]
+		},
+		{"Type":"AnimClip","Name":"TurnRight","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_villager_skin_starlead_jump | ec79f249-d185-a8df-51ca-11789f917562","StartFrame":15,"EndFrame":30}
+	],
+	"DefaultState":"Idle"
+}

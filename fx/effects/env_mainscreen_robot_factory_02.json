@@ -1,0 +1,17 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"BlendMode":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/fx_spotlight_06_white | 49e9c85e-a5ee-426a-8fee-4c78a84202dc",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"Offset":{},
+			"ComponentScale":12,
+			"Loop":true
+		}
+	]
+}

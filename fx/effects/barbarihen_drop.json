@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"swf","v":1,"Layer":3,"TimeScale":1,"Alpha":1,"Offset":{},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/c_p_barbarians/c_p_barbari-hen_set_fx | 0e32651a-dd21-4a7d-bd8f-2244b13188e9"}
+	]
+}

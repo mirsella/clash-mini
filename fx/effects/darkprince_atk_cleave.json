@@ -1,0 +1,9 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/wavemaster_b1_spe_hit | 21fb952f-0153-6681-81b9-5fad0553fc8c","FollowPosition":true,"FollowBone":"Hip","Offset":{},"ComponentScale":0.9},
+		{"Type":"particle_emitter","Layer":6,"ParticleEmitter":"fx/particles/em_darkprince_def_cleave | 21fb952f-df2d-376d-9f97-e3828fbcd041","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_darkprince_def_cleave_particles | 21fb952f-8ba5-3eb8-4bf4-319df1b56f7d","Offset":{},"ComponentScale":1},
+		{"Type":"screen_shake","ShakeTime":0.1,"ShakeMaxIntensity":0.1},
+		{"Type":"sound","Sound":"soundbanks/minis_darkprince/sfx_mini_darkprince_skill_atk_hit_c | 0e32651a-4103-2f97-61f0-04eec0364f93"}
+	]
+}

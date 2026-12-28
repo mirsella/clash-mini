@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/skeletonking_main_fx_03_body | 49e9c85e-890b-4b6e-a1e9-8b21cc072b21",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Spine1",
+			"Offset":{},
+			"ComponentScale":0.35
+		}
+	]
+}

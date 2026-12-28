@@ -1,0 +1,26 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"content",
+				"type":1,
+				"resource_mc":"sc/ui_home_usl/item_tips_collectibles | 49e9c85e-2128-4f33-b2dc-d04582972bfd",
+				"children":[
+					{
+						"name":"icon",
+						"type":1,
+						"children":[
+							{"name":"icon_placeholder","type":1,"children":[{"name":"area","type":2}]}
+						]
+					},
+					{
+						"name":"clip_text",
+						"type":1,
+						"children":[{"name":"txt_desc","type":2},{"name":"txt_name","type":2},{"name":"txt_subname","type":2}]
+					}
+				]
+			}
+		]
+	}
+}

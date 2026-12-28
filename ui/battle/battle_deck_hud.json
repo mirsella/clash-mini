@@ -1,0 +1,51 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"resource_mc":"sc/ui_ingame/item_deck | 49e9c85e-5e84-4ec0-b650-4968658737c3",
+				"children":[
+					{
+						"name":"container",
+						"type":1,
+						"children":[
+							{"name":"unit_3","base":"ui/battle/battle_deck_unit | 69679a2e-a2ed-694b-e29b-bde16c1837bb","type":4},
+							{"name":"unit_2","base":"ui/battle/battle_deck_unit | 69679a2e-a2ed-694b-e29b-bde16c1837bb","type":4},
+							{"name":"unit_1","base":"ui/battle/battle_deck_unit | 69679a2e-a2ed-694b-e29b-bde16c1837bb","type":4},
+							{
+								"name":"button_refresh",
+								"type":4,
+								"children":[
+									{
+										"name":"_clip",
+										"type":1,
+										"children":[
+											{"name":"count","type":1,"children":[{"name":"reroll_count","type":2}]}
+										]
+									}
+								]
+							},
+							{"name":"button_ready","type":4,"children":[{"name":"_clip","type":1}],"binds":[{"n":"click_sound","t":3,"v":"ui_battle_ready_buttom"}]},
+							{"name":"sell_area","type":1,"children":[{"name":"txt","type":2}],"binds":[{"n":"interactive"}]},
+							{"name":"btn_cancel","type":4,"binds":[{"n":"click_sound","t":3,"v":"ui_battle_ready_buttom_cancel"}]},
+							{"name":"txt_waiting","type":1}
+						]
+					}
+				],
+				"comps":[
+					{
+						"_t":"Layout",
+						"x":{"anchor_min":1,"offset_min":-25,"anchor_max":1,"pivot":1},
+						"y":{"anchor_min":1,"offset_min":-124,"anchor_max":1,"pivot":1}
+					}
+				]
+			}
+		],
+		"comps":[
+			{"_t":"Layout","x":{"anchor_max":1},"y":{"anchor_max":1}},
+			{"_t":"CanvasScaler","scale":{"mode":1,"ref_size":{"x":590,"y":1277},"auto_weight":true}}
+		]
+	}
+}

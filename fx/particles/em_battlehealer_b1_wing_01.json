@@ -1,0 +1,30 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":20,
+		"lifetime":0.3,
+		"mass":1,
+		"spawnPointOffset":{"z":-0.1},
+		"components":[
+			{"__class":"SpawnRate","infinite":true,"spawnRate":10},
+			{"__class":"SpawnVelocityComponent","velocity":[0,0,-1],"velocityJitter":[0,0,-1]},
+			{"__class":"SpawnLocation","spawnShape":1,"spawnMinSize":0.03}
+		]
+	},
+	"render":{
+		"globalScale":0.05,
+		"scale":0.05,
+		"scaleJitter":0.002,
+		"color":[0.5130209,0.07552084,0.9635417,0.4244792,[1,0.7,0.5],[1,0,1]],
+		"alpha":[0,1],
+		"orientToDirection":true,
+		"loopMovieClip":true,
+		"alphaFadeout":0.1,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":1,
+		"billboardAlign":1
+	},
+	"movieclip":["sc/effects/Nebula_wing_lights | 49e9c85e-57a7-419e-b35a-fb8c0386494e","sc/effects/Nebula_wing_lights_02 | 49e9c85e-5347-43ad-8850-b46393c916cb","sc/effects/Nebula_wing_lights_03 | 49e9c85e-5756-413d-95c7-756ef2d7c227"]
+}

@@ -1,0 +1,17 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"clip",
+				"type":1,
+				"resource_mc":"sc/ui/trophy_road_reward_tier_under | 49e9c85e-9d88-4c71-9359-77f14e5a38f6",
+				"children":[
+					{"name":"value","type":2},
+					{"name":"bg_common_ribbon_anim","type":1,"children":[{"name":"bg_common_ribbon_all","type":1}]},
+					{"name":"bg_line","type":1}
+				]
+			}
+		]
+	}
+}

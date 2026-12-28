@@ -1,0 +1,15 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_stormwizard_def_skillatk | 21fb952f-9506-f057-3519-2bf862e10763",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Spine1",
+			"Offset":{"y":-0.3},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.8
+		}
+	]
+}

@@ -1,0 +1,417 @@
+{
+  "csv_client/autohints": {
+    "path": "data/csv_decoded/csv_client/autohints.csv",
+    "fields": 4,
+    "rows": 7
+  },
+  "csv_client/boombox": {
+    "path": "data/csv_decoded/csv_client/boombox.csv",
+    "fields": 23,
+    "rows": 22
+  },
+  "csv_client/client_globals": {
+    "path": "data/csv_decoded/csv_client/client_globals.csv",
+    "fields": 7,
+    "rows": 569
+  },
+  "csv_client/credits": {
+    "path": "data/csv_decoded/csv_client/credits.csv",
+    "fields": 2,
+    "rows": 0
+  },
+  "csv_client/health_bars": {
+    "path": "data/csv_decoded/csv_client/health_bars.csv",
+    "fields": 8,
+    "rows": 4
+  },
+  "csv_client/helpshift": {
+    "path": "data/csv_decoded/csv_client/helpshift.csv",
+    "fields": 2,
+    "rows": 5
+  },
+  "csv_client/hints": {
+    "path": "data/csv_decoded/csv_client/hints.csv",
+    "fields": 17,
+    "rows": 33
+  },
+  "csv_client/locales": {
+    "path": "data/csv_decoded/csv_client/locales.csv",
+    "fields": 19,
+    "rows": 7
+  },
+  "csv_client/skin_overrides": {
+    "path": "data/csv_decoded/csv_client/skin_overrides.csv",
+    "fields": 31,
+    "rows": 145
+  },
+  "csv_client/sorted_regions/CNT_regions": {
+    "path": "data/csv_decoded/csv_client/sorted_regions/CNT_regions.csv",
+    "fields": 2,
+    "rows": 0
+  },
+  "csv_client/sorted_regions/CN_regions": {
+    "path": "data/csv_decoded/csv_client/sorted_regions/CN_regions.csv",
+    "fields": 2,
+    "rows": 0
+  },
+  "csv_client/sorted_regions/JP_regions": {
+    "path": "data/csv_decoded/csv_client/sorted_regions/JP_regions.csv",
+    "fields": 2,
+    "rows": 0
+  },
+  "csv_client/sorted_regions/KR_regions": {
+    "path": "data/csv_decoded/csv_client/sorted_regions/KR_regions.csv",
+    "fields": 2,
+    "rows": 0
+  },
+  "csv_logic/achievements": {
+    "path": "data/csv_decoded/csv_logic/achievements.csv",
+    "fields": 12,
+    "rows": 0
+  },
+  "csv_logic/alliance_badges": {
+    "path": "data/csv_decoded/csv_logic/alliance_badges.csv",
+    "fields": 4,
+    "rows": 5
+  },
+  "csv_logic/alliance_roles": {
+    "path": "data/csv_decoded/csv_logic/alliance_roles.csv",
+    "fields": 12,
+    "rows": 5
+  },
+  "csv_logic/area_effect_objects": {
+    "path": "data/csv_decoded/csv_logic/area_effect_objects.csv",
+    "fields": 50,
+    "rows": 157
+  },
+  "csv_logic/arenas": {
+    "path": "data/csv_decoded/csv_logic/arenas.csv",
+    "fields": 17,
+    "rows": 6
+  },
+  "csv_logic/autochess_buff": {
+    "path": "data/csv_decoded/csv_logic/autochess_buff.csv",
+    "fields": 29,
+    "rows": 22
+  },
+  "csv_logic/autochess_economy": {
+    "path": "data/csv_decoded/csv_logic/autochess_economy.csv",
+    "fields": 57,
+    "rows": 143
+  },
+  "csv_logic/battle_passes": {
+    "path": "data/csv_decoded/csv_logic/battle_passes.csv",
+    "fields": 15,
+    "rows": 1060
+  },
+  "csv_logic/battle_task_rewards": {
+    "path": "data/csv_decoded/csv_logic/battle_task_rewards.csv",
+    "fields": 35,
+    "rows": 262
+  },
+  "csv_logic/billing_packages": {
+    "path": "data/csv_decoded/csv_logic/billing_packages.csv",
+    "fields": 12,
+    "rows": 77
+  },
+  "csv_logic/board_element_arena": {
+    "path": "data/csv_decoded/csv_logic/board_element_arena.csv",
+    "fields": 3,
+    "rows": 26
+  },
+  "csv_logic/board_element_rotation": {
+    "path": "data/csv_decoded/csv_logic/board_element_rotation.csv",
+    "fields": 2,
+    "rows": 172
+  },
+  "csv_logic/board_element_rules": {
+    "path": "data/csv_decoded/csv_logic/board_element_rules.csv",
+    "fields": 8,
+    "rows": 4
+  },
+  "csv_logic/board_elements": {
+    "path": "data/csv_decoded/csv_logic/board_elements.csv",
+    "fields": 34,
+    "rows": 23
+  },
+  "csv_logic/board_waves": {
+    "path": "data/csv_decoded/csv_logic/board_waves.csv",
+    "fields": 12,
+    "rows": 82
+  },
+  "csv_logic/board_waves_balance": {
+    "path": "data/csv_decoded/csv_logic/board_waves_balance.csv",
+    "fields": 12,
+    "rows": 0
+  },
+  "csv_logic/board_waves_guidance": {
+    "path": "data/csv_decoded/csv_logic/board_waves_guidance.csv",
+    "fields": 12,
+    "rows": 55
+  },
+  "csv_logic/board_waves_pve": {
+    "path": "data/csv_decoded/csv_logic/board_waves_pve.csv",
+    "fields": 12,
+    "rows": 899
+  },
+  "csv_logic/board_waves_testing": {
+    "path": "data/csv_decoded/csv_logic/board_waves_testing.csv",
+    "fields": 12,
+    "rows": 8
+  },
+  "csv_logic/board_waves_tutorial": {
+    "path": "data/csv_decoded/csv_logic/board_waves_tutorial.csv",
+    "fields": 12,
+    "rows": 54
+  },
+  "csv_logic/bot_configs": {
+    "path": "data/csv_decoded/csv_logic/bot_configs.csv",
+    "fields": 5,
+    "rows": 177
+  },
+  "csv_logic/bot_decks": {
+    "path": "data/csv_decoded/csv_logic/bot_decks.csv",
+    "fields": 17,
+    "rows": 637
+  },
+  "csv_logic/bot_waves": {
+    "path": "data/csv_decoded/csv_logic/bot_waves.csv",
+    "fields": 10,
+    "rows": 0
+  },
+  "csv_logic/card_rerolls": {
+    "path": "data/csv_decoded/csv_logic/card_rerolls.csv",
+    "fields": 7,
+    "rows": 1
+  },
+  "csv_logic/card_rolls": {
+    "path": "data/csv_decoded/csv_logic/card_rolls.csv",
+    "fields": 7,
+    "rows": 12
+  },
+  "csv_logic/character_buffs": {
+    "path": "data/csv_decoded/csv_logic/character_buffs.csv",
+    "fields": 200,
+    "rows": 625
+  },
+  "csv_logic/character_tag": {
+    "path": "data/csv_decoded/csv_logic/character_tag.csv",
+    "fields": 8,
+    "rows": 24
+  },
+  "csv_logic/characters": {
+    "path": "data/csv_decoded/csv_logic/characters.csv",
+    "fields": 107,
+    "rows": 121
+  },
+  "csv_logic/characters_heroes": {
+    "path": "data/csv_decoded/csv_logic/characters_heroes.csv",
+    "fields": 107,
+    "rows": 24
+  },
+  "csv_logic/clan_levels": {
+    "path": "data/csv_decoded/csv_logic/clan_levels.csv",
+    "fields": 3,
+    "rows": 4
+  },
+  "csv_logic/collectible_progress_rewards": {
+    "path": "data/csv_decoded/csv_logic/collectible_progress_rewards.csv",
+    "fields": 4,
+    "rows": 42
+  },
+  "csv_logic/content_tests": {
+    "path": "data/csv_decoded/csv_logic/content_tests.csv",
+    "fields": 8,
+    "rows": 21
+  },
+  "csv_logic/emotes": {
+    "path": "data/csv_decoded/csv_logic/emotes.csv",
+    "fields": 13,
+    "rows": 199
+  },
+  "csv_logic/exp_levels": {
+    "path": "data/csv_decoded/csv_logic/exp_levels.csv",
+    "fields": 4,
+    "rows": 60
+  },
+  "csv_logic/formations": {
+    "path": "data/csv_decoded/csv_logic/formations.csv",
+    "fields": 4,
+    "rows": 74
+  },
+  "csv_logic/gallery_auto_prod_global": {
+    "path": "data/csv_decoded/csv_logic/gallery_auto_prod_global.csv",
+    "fields": 4,
+    "rows": 4
+  },
+  "csv_logic/game_modes": {
+    "path": "data/csv_decoded/csv_logic/game_modes.csv",
+    "fields": 22,
+    "rows": 87
+  },
+  "csv_logic/globals": {
+    "path": "data/csv_decoded/csv_logic/globals.csv",
+    "fields": 7,
+    "rows": 337
+  },
+  "csv_logic/league_rank_point_curves": {
+    "path": "data/csv_decoded/csv_logic/league_rank_point_curves.csv",
+    "fields": 13,
+    "rows": 23
+  },
+  "csv_logic/locations": {
+    "path": "data/csv_decoded/csv_logic/locations.csv",
+    "fields": 28,
+    "rows": 14
+  },
+  "csv_logic/login_calendars": {
+    "path": "data/csv_decoded/csv_logic/login_calendars.csv",
+    "fields": 4,
+    "rows": 70
+  },
+  "csv_logic/login_rewards": {
+    "path": "data/csv_decoded/csv_logic/login_rewards.csv",
+    "fields": 3,
+    "rows": 105
+  },
+  "csv_logic/npcs": {
+    "path": "data/csv_decoded/csv_logic/npcs.csv",
+    "fields": 22,
+    "rows": 7
+  },
+  "csv_logic/player_avatars": {
+    "path": "data/csv_decoded/csv_logic/player_avatars.csv",
+    "fields": 9,
+    "rows": 84
+  },
+  "csv_logic/projectiles": {
+    "path": "data/csv_decoded/csv_logic/projectiles.csv",
+    "fields": 64,
+    "rows": 119
+  },
+  "csv_logic/ranges": {
+    "path": "data/csv_decoded/csv_logic/ranges.csv",
+    "fields": 5,
+    "rows": 44
+  },
+  "csv_logic/rarities": {
+    "path": "data/csv_decoded/csv_logic/rarities.csv",
+    "fields": 2,
+    "rows": 6
+  },
+  "csv_logic/regions": {
+    "path": "data/csv_decoded/csv_logic/regions.csv",
+    "fields": 6,
+    "rows": 261
+  },
+  "csv_logic/resources": {
+    "path": "data/csv_decoded/csv_logic/resources.csv",
+    "fields": 21,
+    "rows": 20
+  },
+  "csv_logic/season_rewards": {
+    "path": "data/csv_decoded/csv_logic/season_rewards.csv",
+    "fields": 3,
+    "rows": 193
+  },
+  "csv_logic/seasonal_character_mapping": {
+    "path": "data/csv_decoded/csv_logic/seasonal_character_mapping.csv",
+    "fields": 3,
+    "rows": 48
+  },
+  "csv_logic/shop_modules": {
+    "path": "data/csv_decoded/csv_logic/shop_modules.csv",
+    "fields": 11,
+    "rows": 55
+  },
+  "csv_logic/shop_rotations": {
+    "path": "data/csv_decoded/csv_logic/shop_rotations.csv",
+    "fields": 3,
+    "rows": 759
+  },
+  "csv_logic/skill_type": {
+    "path": "data/csv_decoded/csv_logic/skill_type.csv",
+    "fields": 5,
+    "rows": 5
+  },
+  "csv_logic/skin_confs": {
+    "path": "data/csv_decoded/csv_logic/skin_confs.csv",
+    "fields": 38,
+    "rows": 166
+  },
+  "csv_logic/special_claimables": {
+    "path": "data/csv_decoded/csv_logic/special_claimables.csv",
+    "fields": 3,
+    "rows": 1
+  },
+  "csv_logic/starting_choices": {
+    "path": "data/csv_decoded/csv_logic/starting_choices.csv",
+    "fields": 9,
+    "rows": 13
+  },
+  "csv_logic/support_heroes": {
+    "path": "data/csv_decoded/csv_logic/support_heroes.csv",
+    "fields": 12,
+    "rows": 28
+  },
+  "csv_logic/tournament_tiers": {
+    "path": "data/csv_decoded/csv_logic/tournament_tiers.csv",
+    "fields": 27,
+    "rows": 0
+  },
+  "csv_logic/trophy_road": {
+    "path": "data/csv_decoded/csv_logic/trophy_road.csv",
+    "fields": 6,
+    "rows": 269
+  },
+  "csv_logic/usl_levels": {
+    "path": "data/csv_decoded/csv_logic/usl_levels.csv",
+    "fields": 6,
+    "rows": 165
+  },
+  "csv_logic/usl_pool_chest_rewards": {
+    "path": "data/csv_decoded/csv_logic/usl_pool_chest_rewards.csv",
+    "fields": 2,
+    "rows": 117
+  },
+  "csv_logic/usl_unit_progressions": {
+    "path": "data/csv_decoded/csv_logic/usl_unit_progressions.csv",
+    "fields": 11,
+    "rows": 900
+  },
+  "localization/cns": {
+    "path": "data/csv_decoded/localization/cns.csv",
+    "fields": 2,
+    "rows": 4146
+  },
+  "localization/es": {
+    "path": "data/csv_decoded/localization/es.csv",
+    "fields": 2,
+    "rows": 4146
+  },
+  "localization/texts": {
+    "path": "data/csv_decoded/localization/texts.csv",
+    "fields": 2,
+    "rows": 4146
+  },
+  "localization/texts_patch": {
+    "path": "data/csv_decoded/localization/texts_patch.csv",
+    "fields": 3,
+    "rows": 0
+  },
+  "tilemaps/tilemap_chess": {
+    "path": "data/csv_decoded/tilemaps/tilemap_chess.csv",
+    "fields": 6,
+    "rows": 8
+  },
+  "tilemaps/tilemap_chess_7x10": {
+    "path": "data/csv_decoded/tilemaps/tilemap_chess_7x10.csv",
+    "fields": 8,
+    "rows": 10
+  },
+  "tilemaps/tilemap_chess_7x8": {
+    "path": "data/csv_decoded/tilemaps/tilemap_chess_7x8.csv",
+    "fields": 8,
+    "rows": 8
+  }
+}

@@ -1,0 +1,48 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Trait_Saint_high_Ani | 49e9c85e-2473-45aa-840f-e478e41df516",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.1},
+			"ComponentScale":1.1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_trait_def_05_lv2_saint_01 | 21fb952f-2aa7-62b2-8a6d-4d281ebb6afc",
+			"FollowPosition":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.1},
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_trait_def_05_lv2_saint_02 | 21fb952f-97a5-62b1-d76b-4d281eba6afc",
+			"FollowPosition":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.1},
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_trait_def_saint | 21fb952f-07ff-7045-c7ab-d1bb327c19c2",
+			"FollowPosition":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.1},
+			"ComponentScale":1
+		},
+		{"Type":"particle_emitter","Layer":3,"ParticleEmitter":"fx/particles/trait_light_yellow | 21fb952f-bc92-e915-7c15-f10f0ab1d17f","Offset":{},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/ui_bat/sfx_trait_def_saint_h | 0e32651a-3e92-eb16-be34-98e9c343cdb4"}
+	]
+}

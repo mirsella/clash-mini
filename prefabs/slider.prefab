@@ -1,0 +1,21 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_icewizard_skin_slider_rig","uuid":"ec79f249-d1ea-3e62-5101-ab8efbb45429"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_icewizard_skin_slider_rig_lod1","uuid":"ec79f249-0a48-3c28-aa52-356f36b10e64"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_icewizard_skin_slider_rig_lod2","uuid":"ec79f249-1b9a-a3c2-1bec-5a4605d80d6f"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_icewizard_skin_slider","uuid":"defe63bc-0076-3da7-a0e9-cdd67c88cc4f"}
+				}
+			]
+		}
+	}
+}

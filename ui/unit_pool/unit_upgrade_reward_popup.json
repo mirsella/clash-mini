@@ -1,0 +1,17 @@
+{
+	"root":{
+		"type":3,
+		"resource_mc":"sc/ui_home_usl/item_unit_upgrade | 49e9c85e-2d4b-4f58-b155-48700d3d9da5",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"children":[
+					{"name":"icon","type":1,"children":[{"name":"icon_placeholder","type":2}]},
+					{"name":"clip_text","type":1,"children":[{"name":"text","type":2}]},
+					{"name":"clip_level_up","type":1}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,50 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_trait_def_ranger_glow | 21fb952f-6474-207d-04f5-9ec647a24ed7",
+			"FollowPosition":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.1},
+			"ComponentScale":1
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Trait_Ranger_Ani | 49e9c85e-f397-4fe4-8019-cd0f6aad961d",
+			"TimeScale":0.7,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.1},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.1,
+			"StartTime":0.2
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_trait_def_06_lv1_ranger_01 | 21fb952f-0cbf-f730-0c50-775581ec5a5d",
+			"FollowPosition":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.1},
+			"ComponentScale":1
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_trait_def_06_lv1_ranger_02 | 21fb952f-c5c3-f733-2555-775581ef5a5d","FollowPosition":true,"FollowBone":"Spine1","Offset":{"z":0.1},"ComponentScale":1},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_trait_def_ranger_lv1 | 21fb952f-cd54-2b89-edd6-408346c6748c",
+			"FollowPosition":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.1},
+			"ComponentScale":1
+		},
+		{"Type":"sound","Sound":"soundbanks/ui_bat/sfx_trait_def_ranger | 0e32651a-f542-e794-7593-540b2744857c"}
+	]
+}

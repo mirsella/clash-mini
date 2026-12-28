@@ -1,0 +1,36 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":6,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/Countopus_Slash | 49e9c85e-f89d-4311-8745-c13758ebd424",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Root",
+			"Offset":{"z":0.5},
+			"ComponentScale":0.7
+		},
+		{"Type":"screen_shake","ShakeTime":0.1,"ShakeMaxIntensity":0.010000001},
+		{"Type":"particle_emitter","Layer":6,"ParticleEmitter":"fx/particles/em_vampire_countopus_dash_linger01 | 21fb952f-d64e-60b6-b63f-7025fabf66f3","FollowPosition":true,"FollowAngle":true,"Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_vampire_countopus_dash_water02 | 21fb952f-9a9d-62ba-ba2f-099b3c8280cc","FollowPosition":true,"FollowAngle":true,"Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","BlendMode":1,"Layer":5,"ParticleEmitter":"fx/particles/em_vampire_countopus_dash_twinkle01 | 21fb952f-1430-6454-94c4-67c1f9c511f1","FollowPosition":true,"FollowAngle":true,"Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_vampire_countopus_dash_water01 | 21fb952f-079c-6207-872e-099b3c8180cc","FollowPosition":true,"FollowAngle":true,"Offset":{},"ComponentScale":1},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":6,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/Countopus_Ground01 | 49e9c85e-d90e-4730-932a-51a7c89b9eab",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"z":-0.5},
+			"ComponentScale":0.7
+		}
+	]
+}

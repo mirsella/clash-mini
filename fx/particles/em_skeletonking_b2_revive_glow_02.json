@@ -1,0 +1,23 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":5,
+		"lifetime":0.7,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.03,
+		"scale":[0.3359375,0.013020843,1,0.79166675,0.1,1],
+		"color":[1,1,1],
+		"alpha":[0.390625,0.013020843,1,0.75260425,0,1],
+		"trailEnabled":true,
+		"trailDuration":0.1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/effects/skeletonking_steampunk_ringglow_02 | 49e9c85e-9a79-427f-ac40-5d041e1b7554"]
+}

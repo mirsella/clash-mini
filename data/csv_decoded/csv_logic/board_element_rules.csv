@@ -1,0 +1,6 @@
+Name,VisibleTurn,StartTurn,EndTurn,RandomBoardElementPerGame,SameElementForAllTiles,SamePositionForBoth,SamePositionForAllRounds
+string,int,int,int,boolean,boolean,boolean,boolean
+Arena1Rule1,1,1,,TRUE,FALSE,TRUE,TRUE
+NoElementRule,,,,FALSE,FALSE,TRUE,FALSE
+MultiTileRule,1,1,,TRUE,TRUE,TRUE,TRUE
+,3,3,,,,,

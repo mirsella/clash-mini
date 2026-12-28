@@ -1,0 +1,15 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":0.8,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]},
+			{"__class":"SpawnLocation","spawnShape":1,"spawnMaxSize":0.1}
+		]
+	},
+	"render":{"globalScale":0.01,"scale":1.2,"color":[1,1,1],"alpha":1,"trailEnabled":true,"trailDuration":1,"trailWidth":1},
+	"movieclip":["sc/effects/sword_skillhit001 | 49e9c85e-d85d-4433-bae7-f87d3b155169","sc/effects/sword_skillhit002 | 49e9c85e-c02f-45dc-9a96-a23969d1b0c2"]
+}

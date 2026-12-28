@@ -1,0 +1,17 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{"maxParticleCount":5,"lifetime":0.13,"mass":1,"spawnPointOffset":{},"followEmitter":true,"components":[{"__class":"SpawnRate","duration":0.7,"spawnRate":5}]},
+	"render":{
+		"globalScale":0.015,
+		"scale":1,
+		"color":[1,1,1],
+		"alpha":0.6,
+		"angleJitter":20,
+		"orientToDirection":true,
+		"trailEnabled":true,
+		"trailDuration":0.1,
+		"trailWidth":1,
+		"trailHeadOrTails":true
+	},
+	"movieclip":["sc/effects/swordman_space_ulti_slash03 | 49e9c85e-ffea-4a14-93ea-bedba1922e41","sc/effects/swordman_space_ulti_slash03_02 | 49e9c85e-1c3d-42f3-ac80-a6373cb9aaab"]
+}

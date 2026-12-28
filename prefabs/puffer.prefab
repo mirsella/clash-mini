@@ -1,0 +1,21 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_fisherman_skin_puffer_rig","uuid":"ec79f249-b7cc-f17f-d703-d33d3047e764"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_fisherman_skin_puffer_rig_lod1","uuid":"ec79f249-bccb-b2bf-fc5c-7ab1ac4ab66b"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_fisherman_skin_puffer_rig_lod2","uuid":"ec79f249-f103-f2ed-1127-792b91c41450"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_fisherman","uuid":"defe63bc-135a-e9a8-f315-980c8f6dc6ca"}
+				}
+			]
+		}
+	}
+}

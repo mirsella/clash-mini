@@ -1,0 +1,9 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_icewizard_penguin_ability_spark | 21fb952f-49ab-6e09-895f-f5ef7795fab5","Offset":{},"ComponentScale":0.8},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/battleboxer_def_atk_crack | 21fb952f-949b-ba58-34ae-1ed6b0c02990","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_icewizard_penguin_ability_lightpillar | 21fb952f-ac2c-614c-8ce9-a418332cb53b","Offset":{"z":0.2},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/skin_articmage/sfx_arcticmage_skill | 0e32651a-cd68-42ad-ad86-f649228b4697"},
+		{"Type":"particle_emitter","Layer":5,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_battleboxer_def_atk_lightning | 21fb952f-21ad-f441-e151-478dc0e33db4","Offset":{},"ComponentScale":1}
+	]
+}

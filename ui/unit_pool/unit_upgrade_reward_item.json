@@ -1,0 +1,17 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"children":[
+					{"name":"txt","type":2},
+					{"name":"reward_icon","base":"ui/common/inventory_display_single | 69679a2e-96c2-204c-f673-92540b13d72b","type":3,"binds":[{"n":"icon_rescale_to_bounds","v":true}]},
+					{"name":"reward_icon_small","base":"ui/common/inventory_display_single | 69679a2e-96c2-204c-f673-92540b13d72b","type":3,"binds":[{"n":"icon_rescale_to_bounds","v":true}]},
+					{"name":"bg_txt","type":1}
+				]
+			}
+		]
+	}
+}

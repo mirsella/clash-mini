@@ -1,0 +1,7 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"CollectionEnter","Animation":"sc3d/chr_villager_collectionenter | ec79f249-36c0-7c14-3628-bfc9481b996f"},
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"StateTags":["Default"],"Animation":"sc3d/chr_villager_collectionenter | ec79f249-36c0-7c14-3628-bfc9481b996f","StartFrame":130,"EndFrame":130}
+	],
+	"DefaultState":"Idle"
+}

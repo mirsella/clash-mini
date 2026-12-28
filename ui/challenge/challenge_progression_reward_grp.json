@@ -1,0 +1,24 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"EventMilestone",
+		"children":[
+			{
+				"name":"progression_item_grp",
+				"type":1,
+				"resource_mc":"sc/ui_challenge/progression_item_grp | 49e9c85e-2173-4716-9a4d-65a2d599e3a8",
+				"children":[
+					{"name":"text_value","type":2},
+					{"name":"item","type":4,"children":[{"name":"_clip","type":1}]},
+					{"name":"ruler","type":1}
+				]
+			}
+		],
+		"binds":[
+			{"n":"reward_button","t":3,"v":"progression_item_grp/item"},
+			{"n":"reward_holder","t":3,"v":"progression_item_grp/item/_clip"},
+			{"n":"milestone_text","t":3,"v":"progression_item_grp/text_value"},
+			{"n":"ruler","t":3,"v":"progression_item_grp/ruler"}
+		]
+	}
+}

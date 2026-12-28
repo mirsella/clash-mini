@@ -1,0 +1,15 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_tile_transform_smoke | 21fb952f-7a90-e0e1-da65-0e2d5340757a",
+			"FollowPosition":true,
+			"FollowBone":"Hip",
+			"Offset":{"z":-0.2},
+			"ComponentScale":1
+		},
+		{"Type":"particle_emitter","BlendMode":1,"Layer":5,"SimulationSpace":1,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_tile_transform_flash | 21fb952f-15f2-a9e7-f50e-09d39acd1fce","Offset":{},"ComponentScale":1}
+	]
+}

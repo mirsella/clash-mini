@@ -1,0 +1,39 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/sc_executioner_axe_proj_02 | 49e9c85e-1ed2-4bc6-ab81-8f30aa791d3d",
+			"TimeScale":1.6,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"z":0.06},
+			"ComponentScale":0.75,
+			"Loop":true
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_excutioner_skill_trail | 21fb952f-5a30-7d3b-ba57-8c95aff03fd6",
+			"FollowPosition":true,
+			"Offset":{"z":0.05},
+			"ComponentScale":0.27,
+			"Loop":true
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_hogrider_001_particle_trail_02 | 21fb952f-32e0-fbc1-72d1-83318843a1c5",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"ComponentScale":2,
+			"ForcedLength":2,
+			"Loop":true
+		}
+	]
+}

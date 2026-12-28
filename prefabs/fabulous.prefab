@@ -1,0 +1,37 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_prince_skin_fabulous_rig","uuid":"ec79f249-6b64-48cb-8b30-f682d157254a"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_prince_skin_fabulous_rig_lod1","uuid":"ec79f249-cef3-ee69-ee69-c4cc9dd2c350"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_prince_skin_fabulous_rig_lod2","uuid":"ec79f249-af67-a06a-af65-aaa6988d9ff4"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_prince_skin_fabulous","uuid":"defe63bc-f5f5-6595-95be-8409edb5ce5c"}
+				},
+				{
+					"objectType":5003,
+					"m_targettedMaterials":[":reserved:AllMaterial"],
+					"m_metalness":1,
+					"m_roughness":0.5,
+					"m_specularStrength":1.5,
+					"m_diffuseColor":{"x":1,"y":1,"z":1},
+					"m_ambientColor":{"x":1,"y":1,"z":1},
+					"m_fresnelColor":{"x":1,"y":1,"z":1},
+					"m_specularColor":{"x":1,"y":1,"z":1},
+					"m_rimColor":{"x":1,"y":1,"z":1},
+					"m_specularBoardColor":{"x":1,"y":1,"z":1},
+					"m_teamColor":{"x":1,"y":1,"z":1},
+					"m_emissionColor":{"x":1,"y":1,"z":1},
+					"m_reflectionTexPath":"sc3d/sky_mipmaps5"
+				}
+			]
+		}
+	}
+}

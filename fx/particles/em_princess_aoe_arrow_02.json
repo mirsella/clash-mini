@@ -1,0 +1,25 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":5,
+		"lifetime":1,
+		"lifetimeJitter":0.15,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnPlanar","spawnMinSize":0.2,"spawnMaxSize":0.4,"maxAngle":360,"randomAngle":true},
+			{"__class":"SpawnRate","duration":0.3,"spawnRate":3,"spawnRateJitter":1}
+		]
+	},
+	"render":{
+		"globalScale":0.012,
+		"scale":0.5,
+		"scaleJitter":0.05,
+		"color":[1,1,1],
+		"alpha":1,
+		"angleJitter":15,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/princess_aoe_arrow_02 | 49e9c85e-9cd2-4fe5-8fb3-9adb490f4c33","sc/effects/princess_aoe_arrow_01 | 49e9c85e-78e2-4134-960b-d3e90d04efd8","sc/effects/princess_aoe_arrow_01_02 | 49e9c85e-2e16-4c9f-9798-2e5e2cb0c0e7","sc/effects/princess_aoe_arrow_02_02 | 49e9c85e-034e-4529-9a5b-210fb8967704"]
+}

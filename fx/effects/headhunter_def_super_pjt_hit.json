@@ -1,0 +1,22 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/headhunter_pierce_atk_pjt_hit | 21fb952f-2388-7962-c3fb-d27e4bf2d600","Offset":{},"ComponentScale":0.5},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/headhunter_pierce_atk_pjt_hit_02 | 21fb952f-5a0b-fb8c-faf3-848692c22bfd","FollowPosition":true,"FollowAngle":true,"Offset":{},"ComponentScale":0.3},
+		{"Type":"particle_emitter","ParticleEmitter":"fx/particles/headhunter_def_atk_smoke_hit | 21fb952f-25b7-2130-45df-1838674b10b8","Offset":{},"ComponentScale":1},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/headhunter_super_hit | 49e9c85e-900e-43c6-ae73-b1d7e240ae6e",
+			"TimeScale":0.7,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Hip",
+			"Offset":{},
+			"ComponentScale":0.6
+		},
+		{"Type":"screen_shake","ShakeTime":0.05,"ShakeMaxIntensity":0.2},
+		{"Type":"sound","Sound":"soundbanks/minis_headhunter/sfx_mini_headhunter_skill_hit | 0e32651a-9f99-e7ef-ff41-cce2613dd804"}
+	]
+}

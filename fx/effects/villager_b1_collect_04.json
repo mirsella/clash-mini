@@ -1,0 +1,86 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Villager_3rd_Fullglow | 49e9c85e-30ce-43ff-bbab-154e9f24d00b",
+			"TimeScale":0.75,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Spine1",
+			"Offset":{},
+			"ComponentScale":0.25
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/SpaceImpact | 49e9c85e-88a4-4fd8-bf01-b9fd4ad8a37b",
+			"TimeScale":2.5,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.2},
+			"ComponentScale":1.7
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Villager_3rd_particle | 49e9c85e-7e6b-46b8-89a1-8412308e08ed",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowBone":"Head1",
+			"Offset":{"z":0.25},
+			"ComponentScale":0.19,
+			"StartTime":0.05
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Villager_3rd_Impact | 49e9c85e-8fed-43a6-bce3-27dab0c85635",
+			"TimeScale":0.65,
+			"Alpha":1,
+			"FollowBone":"Head1",
+			"Offset":{"z":0.45},
+			"ComponentScale":0.2,
+			"StartTime":0.08
+		},
+		{
+			"Type":"particle_emitter",
+			"BlendMode":1,
+			"Layer":3,
+			"ParticleEmitter":"fx/particles/em_villager_b1_collect_particle02 | 21fb952f-9b20-ef91-db73-3e51f5587f89",
+			"FollowBone":"Head1",
+			"Offset":{"z":0.45},
+			"ComponentScale":0.8,
+			"StartTime":0.05
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":3,
+			"SWFClip":"sc/effects/Villager_3rd_Ballcap | 49e9c85e-8601-4dd5-a433-091a9d35bed5",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowBone":"Head1",
+			"Offset":{"x":-0.05,"z":0.99},
+			"ComponentScale":0.21,
+			"StartTime":0.02
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":3,
+			"SWFClip":"sc/effects/Villager_3rd_capImpact | 49e9c85e-e58b-4f1a-a161-648ff6e2fd2d",
+			"TimeScale":0.65,
+			"Alpha":1,
+			"FollowBone":"Head1",
+			"Offset":{"x":-0.05,"z":0.99},
+			"ComponentScale":0.12,
+			"StartTime":0.23
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":5,
+		"lifetime":3,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[{"__class":"SpawnRate","infinite":true,"spawnRate":3},{"__class":"SpawnPlanar","spawnMaxSize":0.6,"maxAngle":5,"randomAngle":true}]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":[0.0078125,0.5520834,0.4010417,0.9713542,0.02,0.12],
+		"scaleJitter":0.01,
+		"color":[0.1,0.5,1],
+		"alpha":[0,0.5],
+		"angleJitter":2,
+		"rotationSpeedJitter":2,
+		"alphaFadeout":0.3,
+		"trailEnabled":true,
+		"trailDuration":0.12,
+		"trailWidth":15,
+		"blendMode":2
+	},
+	"movieclip":["sc/effects/Countopus_Shop_lights | 49e9c85e-e349-4c57-a956-dd85b4b8e3c3"]
+}

@@ -1,0 +1,8 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{"name":"_clip","type":1,"resource_mc":"sc/ui/set_activity_game_start | 49e9c85e-b1bb-4899-b3af-f447b04ecdfb","children":[{"name":"clip_banner","type":1},{"name":"clip_txt","type":1}]}
+		]
+	}
+}

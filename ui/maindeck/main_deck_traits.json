@@ -1,0 +1,29 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"BattleTraitList",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"resource_mc":"sc/ui/item_tips_trait_grp | 49e9c85e-1218-4d25-9644-4cee33b91e65",
+				"children":[
+					{
+						"name":"traits",
+						"type":1,
+						"children":[
+							{"name":"trait_5","base":"ui/maindeck/main_deck_trait | 69679a2e-4705-3d92-c799-fa4adeaaffad","type":4,"children":[{"name":"_clip","type":1}]},
+							{"name":"trait_4","base":"ui/maindeck/main_deck_trait | 69679a2e-4705-3d92-c799-fa4adeaaffad","type":4,"children":[{"name":"_clip","type":1}]},
+							{"name":"trait_3","base":"ui/maindeck/main_deck_trait | 69679a2e-4705-3d92-c799-fa4adeaaffad","type":4,"children":[{"name":"_clip","type":1}]},
+							{"name":"trait_2","base":"ui/maindeck/main_deck_trait | 69679a2e-4705-3d92-c799-fa4adeaaffad","type":4,"children":[{"name":"_clip","type":1}]},
+							{"name":"trait_1","base":"ui/maindeck/main_deck_trait | 69679a2e-4705-3d92-c799-fa4adeaaffad","type":4,"children":[{"name":"_clip","type":1}]},
+							{"name":"trait_7","base":"ui/maindeck/main_deck_trait | 69679a2e-4705-3d92-c799-fa4adeaaffad","type":4,"children":[{"name":"_clip","type":1}]},
+							{"name":"trait_6","base":"ui/maindeck/main_deck_trait | 69679a2e-4705-3d92-c799-fa4adeaaffad","type":4,"children":[{"name":"_clip","type":1}]},
+							{"name":"trait_8","base":"ui/maindeck/main_deck_trait | 69679a2e-4705-3d92-c799-fa4adeaaffad","type":4,"children":[{"name":"_clip","type":1}]}
+						]
+					}
+				]
+			}
+		]
+	}
+}

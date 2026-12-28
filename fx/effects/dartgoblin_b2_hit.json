@@ -1,0 +1,76 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_dartgoblin_b2_hit_glow01 | 21fb952f-eb05-6d2b-ab70-400188084302",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.1},
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_dartgoblin_b2_hit_fractal01 | 21fb952f-39a3-6799-99fa-b0ae1ecb931d",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.1},
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_dartgoblin_b2_hit_impact01 | 21fb952f-f8e6-6358-9806-0a231a55ad03",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Spine1",
+			"Offset":{},
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_dartgoblin_b2_hit_blackhole01 | 21fb952f-ad22-676d-ad70-2fded771d2da",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.1},
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_dartgoblin_b2_hit_slash01 | 21fb952f-190e-6319-99ec-7dbe723c2a29",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.1},
+			"ComponentScale":1
+		},
+		{
+			"Type":"color_filter",
+			"Additive":{"r":0.23137255,"g":0.015686275,"b":0.23137255},
+			"Multiplicative":{"r":0.22352941,"g":0.02745098,"b":0.14117648},
+			"FadeOutTime":0.05,
+			"ForcedLength":0.2
+		},
+		{
+			"Type":"fresnel",
+			"FresnelColor":{"r":0.47843137,"g":0.2627451,"b":1},
+			"FresnelStrength":20,
+			"FresnelIOR":1.3,
+			"FresnelFadeOutTime":0.3,
+			"ForcedLength":0.3
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_dartgoblin_b2_hit_spark01 | 21fb952f-b845-6778-b874-efa175527f04","Offset":{"z":0.1},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/skin_graxle/sfx_mini_skin_graxle_atk_hit | 0e32651a-1ec7-1dc3-41dd-a30383d95c3f"}
+	]
+}

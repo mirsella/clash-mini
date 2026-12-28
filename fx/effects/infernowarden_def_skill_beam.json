@@ -1,0 +1,21 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"SWFClip":"sc/effects/inferno_loop | 49e9c85e-da26-4215-9fb0-112b5cfc5eb7",
+			"TimeScale":1,
+			"Alpha":1,
+			"FlashWidth":200,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Weapon2_R",
+			"FollowTargetBone":"Spine2",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1,
+			"Loop":true
+		}
+	]
+}

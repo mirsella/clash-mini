@@ -1,0 +1,9 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle","Animation":"sc3d/be_undying_idle | ec79f249-32ed-44d2-92a4-215eb2a911a0","Events":[{"Event":"Effect","Effect":"fx/effects/undying_idle | 9047f5ea-9a81-6a5a-9a88-3022372aec10","Frame":1}]},
+		{"Type":"AnimClip","Name":"Trigger","Animation":"sc3d/be_undying_active | ec79f249-b66c-4596-96cf-e3dda3be80ea","Events":[{"Event":"Effect","Effect":"fx/effects/undying_tirgger | 9047f5ea-fe1b-62be-be5f-6079c879b937"}]},
+		{"Type":"AnimClip","Name":"Stepon","Loop":true,"Animation":"sc3d/be_undying_stepon | ec79f249-7fc2-4b7f-bf30-4a281312b151","Events":[{"Event":"Effect","Effect":"fx/effects/undying_active | 9047f5ea-4204-6542-822d-6435b9a583cf","NotLooped":true}]},
+		{"Type":"AnimClip","Name":"Stepoff","Animation":"sc3d/be_undying_stepoff | ec79f249-2d39-41ad-ad20-ff1c4f83f43e","Events":[{"Event":"Effect","Effect":"fx/effects/undying_idle | 9047f5ea-9a81-6a5a-9a88-3022372aec10","Frame":1}]},
+		{"Type":"AnimClip","Name":"Deploy","Animation":"sc3d/be_undying_deploy | ec79f249-fbfb-42fb-bb6f-ce7781c0b41a","Events":[{"Event":"Effect","Effect":"fx/effects/undying_idle | 9047f5ea-9a81-6a5a-9a88-3022372aec10","Frame":1}]}
+	]
+}

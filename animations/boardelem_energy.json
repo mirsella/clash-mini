@@ -1,0 +1,25 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"Idle",
+			"Loop":true,
+			"Animation":"sc3d/be_energy_idle | ec79f249-c215-41e2-a24c-31dbae2bebfa",
+			"Events":[{"Event":"Marker","Name":"ambient_effect","Frame":1},{"Event":"Effect","Effect":"fx/effects/energy_pad_ambient | 9047f5ea-a0ef-6e60-a041-3828a2badf25","Frame":1}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Trigger",
+			"Loop":true,
+			"Animation":"sc3d/be_energy_idle | ec79f249-c215-41e2-a24c-31dbae2bebfa",
+			"Events":[{"Event":"Marker","Name":"activate_effect","Frame":1},{"Event":"Effect","Effect":"fx/effects/energy_pad_stepon | 9047f5ea-0bfc-66cb-8be3-6ed4f26e42b6","Frame":1}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Stepon",
+			"Loop":true,
+			"Animation":"sc3d/be_energy_idle | ec79f249-c215-41e2-a24c-31dbae2bebfa",
+			"Events":[{"Event":"Marker","Name":"activate_effect","Frame":1},{"Event":"Effect","Effect":"fx/effects/energy_pad_stepon | 9047f5ea-0bfc-66cb-8be3-6ed4f26e42b6","Frame":1}]
+		}
+	]
+}

@@ -1,0 +1,27 @@
+{
+	"root":{
+		"type":4,
+		"resource_mc":"sc/ui_home_usl/item_unit_detail_skin | 49e9c85e-cb2b-4b32-b99e-9ea25a457f9e",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"children":[
+					{"name":"text_name","type":2},
+					{"name":"bg_big","type":1},
+					{"name":"lock","type":1},
+					{"name":"check","type":1},
+					{
+						"name":"icon_state",
+						"type":1,
+						"children":[
+							{"name":"icon_unit","type":1,"children":[{"name":"unit_image_placeholder","type":1},{"name":"placeholder_unit_bg","type":1}]}
+						]
+					},
+					{"name":"bg_portrait","type":1,"children":[{"name":"bg_small","type":1}]},
+					{"name":"dot","base":"ui/common/generic_red_dot | 69679a2e-b95d-39f0-596d-1555cfcbb644","type":3,"binds":[{"n":"dot_mode","t":1,"v":3}]}
+				]
+			}
+		]
+	}
+}

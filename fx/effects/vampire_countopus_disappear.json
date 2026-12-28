@@ -1,0 +1,12 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_vampire_countopus_disappear_front01 | 21fb952f-c358-6ec3-8312-3a76bca90b2b","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_vampire_countopus_disappear_back01 | 21fb952f-773f-6ef7-b74e-dd256951eec7","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_vampire_countopus_disappear_glow01 | 21fb952f-0986-6da9-a91e-ee02dfe9b84d","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_vampire_countopus_disappear_glow02 | 21fb952f-5081-6d90-9019-ee02dfe6b84d","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"ParticleEmitter":"fx/particles/em_vampire_countopus_disappear_ripple01 | 21fb952f-04f2-6c24-a492-3ed25b2eefcb","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_vampire_countopus_disappear_wave01 | 21fb952f-7d72-667d-bde1-8ce01e4bb43a","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_vampire_countopus_disappear_middle01 | 21fb952f-f9bb-6179-b945-2a03086f5547","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_vampire_countopus_disappear_shadow01 | 21fb952f-e0ec-6900-809b-5fd6cb14baa0","Offset":{},"ComponentScale":1}
+	]
+}

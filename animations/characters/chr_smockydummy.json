@@ -1,0 +1,13 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"StateTags":["Default"],"Animation":"sc3d/chr_smockydummy_idle | ec79f249-bc1a-a72a-7cfa-53f734cbae18"},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_smockydummy_knockout | ec79f249-1e3d-f197-be9c-5ae465fe8c7c","EndFrame":7},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_smockydummy_knockout | ec79f249-1e3d-f197-be9c-5ae465fe8c7c","EndFrame":7},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_smockydummy_knockout | ec79f249-1e3d-f197-be9c-5ae465fe8c7c","EndFrame":7},
+		{"Type":"AnimClip","Name":"Spawn","StateTags":["Combat"],"Animation":"sc3d/chr_smockydummy_spawn | ec79f249-bbfd-2090-fb5b-ccd439bb3c4f"},
+		{"Type":"AnimClip","Name":"Hit_01","StateTags":["Combat"],"Animation":"sc3d/chr_smockydummy_hit1 | ec79f249-1e91-27b8-be60-7dd9f1cc4cd3"},
+		{"Type":"AnimClip","Name":"Hit_02","StateTags":["Combat"],"Animation":"sc3d/chr_smockydummy_hit2 | ec79f249-ff9b-b57d-ff0b-d762d84542a6"},
+		{"Type":"Random","Name":"Hit","Loop":true,"StateTags":["Combat"],"SubStates":["Hit_01","Hit_02"]}
+	],
+	"DefaultState":"Idle"
+}

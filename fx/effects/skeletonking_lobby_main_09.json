@@ -1,0 +1,17 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/skeletonking_main_fx_04_main | 49e9c85e-c3e7-42ff-8146-c890f430ae50",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Root",
+			"Offset":{},
+			"ComponentScale":0.35
+		},
+		{"Type":"screen_shake","ShakeTime":0.25,"ShakeMaxIntensity":0.05}
+	]
+}

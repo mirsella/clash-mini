@@ -1,0 +1,28 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":50,
+		"lifetime":0.25,
+		"lifetimeJitter":0.1,
+		"mass":1,
+		"spawnPointOffset":{"y":2},
+		"components":[
+			{"__class":"SpawnRate","infinite":true,"duration":0.6,"spawnRate":100},
+			{"__class":"SpawnPlanar","spawnMaxSize":0.15,"maxAngle":360,"minSpeedXY":1,"maxSpeedXY":4,"randomAngle":true},
+			{"__class":"SpawnVelocityComponent","velocity":[0,-4,0]},
+			{"__class":"Deceleration","deceleration":[10,10,0]}
+		]
+	},
+	"render":{
+		"globalScale":0.03,
+		"scale":[0.046875,0.34114587,0.25,0.9010417,0.8,2.3],
+		"scaleJitter":0.2,
+		"color":[0.4609375,-0.010416627,0.28125,0.7604167,[1,0.55,0.1],[1,0,0]],
+		"alpha":[0.3046875,-0.002604127,0,1.0260417,0.62,0.08],
+		"angleJitter":360,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/dust_symbol | 49e9c85e-2aef-4df1-907a-9c6c7e95118e"]
+}

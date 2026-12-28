@@ -1,0 +1,23 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":0.95,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.007,
+		"scale":1,
+		"color":[1,1,1],
+		"alpha":1,
+		"angle":180,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/ice_guard_groundsnow | 49e9c85e-93bc-41de-bff9-750f8a6976f1","sc/effects/ice_guard_groundsnow02 | 49e9c85e-b2e3-4474-978f-18b203533fc5","sc/effects/ice_guard_groundsnow03 | 49e9c85e-326f-413e-8d95-c0fe48d5da64","sc/effects/iceguard_groundsnow_1 | 49e9c85e-963d-4888-ab05-35997c92af54","sc/effects/iceguard_groundsnow_2 | 49e9c85e-4baa-4ae9-9274-05c3b64ebfdf","sc/effects/iceguard_groundsnow_3 | 49e9c85e-2d89-4eb6-bddf-2cd1ee55957e","sc/effects/ice_guard_groundsnow04 | 49e9c85e-18f4-45e9-8668-d1613f583b4c","sc/effects/iceguard_groundsnow_4 | 49e9c85e-84be-493b-866c-7bd23063f946"]
+}

@@ -1,0 +1,36 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/skeletonking_main_fx_05_hand | 49e9c85e-de89-4d77-9867-ee444439d78b",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Hand_L",
+			"Offset":{"z":0.1},
+			"ComponentScale":0.35
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_skeletonking_lobby_hand_02_burst | 21fb952f-aa76-a25e-0a32-70c645b06132",
+			"FollowPosition":true,
+			"FollowBone":"Hand_L",
+			"Offset":{"y":-0.1,"z":0.3},
+			"ComponentScale":0.1,
+			"StartTime":0.7
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"ParticleEmitter":"fx/particles/em_skeletonking_lobby_spark | 21fb952f-fe0e-a71a-de2f-3091777631b6",
+			"FollowPosition":true,
+			"FollowBone":"Hand_L",
+			"Offset":{"z":0.3},
+			"ComponentScale":0.5,
+			"StartTime":0.2
+		}
+	]
+}

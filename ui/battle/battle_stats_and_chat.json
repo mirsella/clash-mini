@@ -1,0 +1,180 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"resource_mc":"sc/ui_ingame/ingame_secondary_buttons_anim | 49e9c85e-7402-41f3-8c65-0c3503e38e08",
+				"children":[
+					{
+						"name":"container",
+						"type":1,
+						"children":[
+							{
+								"name":"btn_chaticon",
+								"type":4,
+								"children":[
+									{
+										"name":"_clip",
+										"type":1,
+										"children":[
+											{
+												"name":"chat_popup",
+												"type":1,
+												"children":[
+													{
+														"name":"item_01",
+														"type":4,
+														"children":[
+															{"name":"_clip","type":1,"children":[{"name":"text","type":2}]}
+														]
+													},
+													{
+														"name":"item_02",
+														"type":4,
+														"children":[
+															{"name":"_clip","type":1,"children":[{"name":"text","type":2}]}
+														]
+													},
+													{
+														"name":"item_03",
+														"type":4,
+														"children":[
+															{"name":"_clip","type":1,"children":[{"name":"text","type":2}]}
+														]
+													},
+													{
+														"name":"item_04",
+														"type":4,
+														"children":[
+															{"name":"_clip","type":1,"children":[{"name":"text","type":2}]}
+														]
+													},
+													{
+														"name":"item_05",
+														"type":4,
+														"children":[
+															{"name":"_clip","type":1,"children":[{"name":"text","type":2}]}
+														]
+													},
+													{
+														"name":"item_06",
+														"type":4,
+														"children":[
+															{"name":"_clip","type":1,"children":[{"name":"text","type":2}]}
+														]
+													}
+												]
+											}
+										]
+									}
+								]
+							},
+							{
+								"name":"btn_counticon",
+								"type":4,
+								"children":[
+									{
+										"name":"_clip",
+										"type":1,
+										"children":[
+											{
+												"name":"count_popup",
+												"type":1,
+												"children":[
+													{
+														"name":"panel",
+														"type":1,
+														"children":[
+															{
+																"name":"units_6",
+																"type":1,
+																"children":[
+																	{"name":"unit_blue_1","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_blue_2","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_blue_3","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_blue_4","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_blue_5","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_blue_6","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_red_1","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_red_2","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_red_3","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_red_4","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_red_5","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_red_6","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3}
+																]
+															},
+															{
+																"name":"units_8",
+																"type":1,
+																"children":[
+																	{"name":"unit_blue_1","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_blue_2","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_blue_3","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_blue_4","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_blue_5","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_blue_6","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_blue_7","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_blue_8","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_red_1","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_red_2","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_red_3","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_red_4","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_red_5","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_red_6","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_red_7","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3},
+																	{"name":"unit_red_8","base":"ui/battle/battle_stats_item | 69679a2e-01c3-360c-0178-908d60ffabb5","type":3}
+																]
+															},
+															{"name":"text_name_1","type":2},
+															{"name":"text_name_2","type":2},
+															{"name":"text_title","type":2},
+															{
+																"name":"tab_03",
+																"type":4,
+																"children":[
+																	{"name":"_clip","type":1,"children":[{"name":"icon","type":1}]}
+																]
+															},
+															{
+																"name":"tab_02",
+																"type":4,
+																"children":[
+																	{"name":"_clip","type":1,"children":[{"name":"icon","type":1}]}
+																]
+															},
+															{
+																"name":"tab_01",
+																"type":4,
+																"children":[
+																	{"name":"_clip","type":1,"children":[{"name":"icon","type":1}]}
+																]
+															}
+														]
+													}
+												]
+											}
+										]
+									}
+								]
+							},
+							{"name":"btn_deckInfo","type":4}
+						]
+					}
+				],
+				"comps":[
+					{
+						"_t":"Layout",
+						"x":{"anchor_min":1,"offset_min":-25,"anchor_max":1,"pivot":1},
+						"y":{"anchor_min":1,"offset_min":-350,"anchor_max":1,"pivot":1}
+					}
+				]
+			}
+		],
+		"comps":[
+			{"_t":"Layout","x":{"anchor_max":1},"y":{"anchor_max":1}},
+			{"_t":"CanvasScaler","scale":{"mode":1,"ref_size":{"x":590,"y":1277}}}
+		]
+	}
+}

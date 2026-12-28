@@ -1,0 +1,20 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"SWFClip":"sc/effects/Infernowarden_beam_ani | 49e9c85e-436c-4ca4-8105-96f7547f7fd3",
+			"TimeScale":0.75,
+			"Alpha":1,
+			"FlashWidth":200,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Weapon2_R",
+			"FollowTargetBone":"Spine2",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		}
+	]
+}

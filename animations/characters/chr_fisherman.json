@@ -1,0 +1,92 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_fisherman_attack | ec79f249-696c-f874-29b1-a7f577f92630",
+			"TransInTime":0.5,
+			"TransOutTime":0.5,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":22},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":2},
+				{"Event":"Effect","Effect":"fx/effects/fisherman_atk_start | 9047f5ea-2eda-628e-8e33-4d93cbd3e04b","Frame":2},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":22},
+				{"Event":"Effect","Effect":"fx/effects/fisherman_atk_drop | 9047f5ea-235b-6bc3-8398-751ea7f748c3","Frame":22}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveUp",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_fisherman_skill_start | ec79f249-05b3-f31f-e5a0-6641493bffe5",
+			"TransInTime":0.049999997,
+			"Events":[{"Event":"Marker","Name":"sound_effect_frame","Frame":35},{"Event":"Effect","Effect":"fx/effects/fisherman_atk_skill_shot | 9047f5ea-2866-6488-8837-b2abde8f1d3f","Frame":35}]
+		},
+		{"Type":"AnimClip","Name":"SpecialLoop","Controller":"Skill","StateTags":["Combat"],"Animation":"sc3d/chr_fisherman_skill_loop | ec79f249-05d7-7410-65ea-ff37e1b954e8"},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveDown",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_fisherman_skill_end | ec79f249-fc1d-bb8b-7ced-604647925560",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":6},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":2},
+				{"Event":"Effect","Effect":"fx/effects/fisherman_atk_skill_hookback | 9047f5ea-b04e-60d0-90f5-c10d7dac2a88","Frame":2}
+			]
+		},
+		{"Type":"AnimClip","Name":"JumpMove_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_fisherman_jump | ec79f249-098a-a55b-29cf-1745f6cf1048","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":0,"EndFrame":0},
+		{"Type":"AnimClip","Name":"JumpMove_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_fisherman_jump | ec79f249-098a-a55b-29cf-1745f6cf1048","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":1,"EndFrame":14},
+		{"Type":"AnimClip","Name":"JumpMove_jump_landing","StateTags":["Combat"],"Animation":"sc3d/chr_fisherman_jump | ec79f249-098a-a55b-29cf-1745f6cf1048","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":15,"EndFrame":15},
+		{"Type":"Sequence","Name":"JumpMove","Controller":"JumpMoveSeq","StateTags":["Combat"],"SubStates":["JumpMove_jump_start","JumpMove_jump_in_air","JumpMove_jump_landing"]},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_fisherman_jump | ec79f249-098a-a55b-29cf-1745f6cf1048","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":15,"EndFrame":15},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_fisherman_jump | ec79f249-098a-a55b-29cf-1745f6cf1048","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":16,"EndFrame":29},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_landing","StateTags":["Combat"],"Animation":"sc3d/chr_fisherman_jump | ec79f249-098a-a55b-29cf-1745f6cf1048","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":30,"EndFrame":30},
+		{"Type":"Sequence","Name":"JumpMove2","Controller":"JumpMoveSeq","StateTags":["Combat"],"SubStates":["JumpMove2_jump_start","JumpMove2_jump_in_air","JumpMove2_jump_landing"]},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_fisherman_knockout | ec79f249-951b-761c-5575-78c61d08a6b8"},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_fisherman_knockout | ec79f249-951b-761c-5575-78c61d08a6b8"},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_fisherman_knockout | ec79f249-951b-761c-5575-78c61d08a6b8"},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_fisherman_drop | ec79f249-38e5-fae6-b83e-b79ac688eeb0",
+			"Events":[
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":7},
+				{"Event":"Effect","Effect":"fx/effects/fisherman_atk_skill_shot | 9047f5ea-2866-6488-8837-b2abde8f1d3f","Frame":7},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":26},
+				{"Event":"Effect","Effect":"fx/effects/fisherman_atk_skill_hookfall | 9047f5ea-a68b-69a6-a650-cf3e59b906b1","Frame":26}
+			]
+		},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_fisherman_drop_inair | ec79f249-7af8-7dbb-3a0d-b9df2a49bace"},
+		{"Type":"AnimClip","Name":"DeployedIdle","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_fisherman_drop | ec79f249-38e5-fae6-b83e-b79ac688eeb0","StartFrame":50,"EndFrame":50},
+		{"Type":"AnimClip","Name":"OpenChest","StateTags":["Chest"],"Animation":"sc3d/chr_fisherman_openchest | ec79f249-eeb1-e2d1-4e74-92ed660a177b"},
+		{"Type":"AnimClip","Name":"PickList","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_fisherman_idle | ec79f249-478c-2a76-275f-c233dec59d11"},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{"Type":"Sequence","Name":"Victory","StateTags":["Combat"],"SubStates":["Victory_Start","Victory_Loop"]},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_fisherman_jump | ec79f249-098a-a55b-29cf-1745f6cf1048","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":0,"EndFrame":0},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_fisherman_jump | ec79f249-098a-a55b-29cf-1745f6cf1048","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":1,"EndFrame":14},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_landing","StateTags":["Combat"],"Animation":"sc3d/chr_fisherman_jump | ec79f249-098a-a55b-29cf-1745f6cf1048","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":15,"EndFrame":15},
+		{"Type":"AnimClip","Name":"TurnRight_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_fisherman_jump | ec79f249-098a-a55b-29cf-1745f6cf1048","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":15,"EndFrame":15},
+		{"Type":"AnimClip","Name":"TurnRight_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_fisherman_jump | ec79f249-098a-a55b-29cf-1745f6cf1048","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":16,"EndFrame":29},
+		{"Type":"AnimClip","Name":"TurnRight_jump_landing","StateTags":["Combat"],"Animation":"sc3d/chr_fisherman_jump | ec79f249-098a-a55b-29cf-1745f6cf1048","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":30,"EndFrame":30},
+		{"Type":"Sequence","Name":"TurnLeft","Controller":"JumpRotation","StateTags":["Combat"],"SubStates":["TurnLeft_jump_start","TurnLeft_jump_in_air","TurnLeft_jump_landing"]},
+		{"Type":"Sequence","Name":"TurnRight","Controller":"JumpRotation","StateTags":["Combat"],"SubStates":["TurnRight_jump_start","TurnRight_jump_in_air","TurnRight_jump_landing"]},
+		{"Type":"AnimClip","Name":"Idle_alt_00","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_fisherman_idle | ec79f249-478c-2a76-275f-c233dec59d11"},
+		{"Type":"AnimClip","Name":"Idle_alt_01","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_fisherman_deck_alt_01 | ec79f249-d232-6a73-f29a-94daa45c980f"},
+		{"Type":"AnimClip","Name":"Idle_alt_02","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_fisherman_deck_alt_02 | ec79f249-3f31-6a72-3f99-94daa45b980f"},
+		{"Type":"Random","Name":"Idle","Loop":true,"StateTags":["Default"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_00"]},
+		{"Type":"Random","Name":"Deck","Loop":true,"StateTags":["Deck"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_00"]},
+		{"Type":"Random","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_00"]},
+		{"Type":"Random","Name":"Shop","Loop":true,"StateTags":["Shop"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_00"]},
+		{"Type":"AnimClip","Name":"Victory_Start","StateTags":["Combat"],"Animation":"sc3d/chr_fisherman_victory | ec79f249-0170-ea35-41d0-0fddc5673575","EndFrame":30},
+		{"Type":"AnimClip","Name":"Victory_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_fisherman_victory | ec79f249-0170-ea35-41d0-0fddc5673575","StartFrame":30,"EndFrame":50},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_fisherman_dizzy | ec79f249-6dc9-e1c1-ad30-5728baf880c5"},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_fisherman_dizzy | ec79f249-6dc9-e1c1-ad30-5728baf880c5","StartFrame":14,"EndFrame":14}
+	],
+	"DefaultState":"Idle"
+}

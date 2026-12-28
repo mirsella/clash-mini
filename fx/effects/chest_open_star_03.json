@@ -1,0 +1,10 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_chest_open_star_03_big | 21fb952f-6c0c-6d0c-8cc7-2df3cc806f1d","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_chest_open_star_03_small | 21fb952f-592a-6e99-99fe-5cdec9f6186b","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_chest_sparks_y | 21fb952f-a4f8-6f24-a46c-a0897ef211d9","Offset":{},"ForcedLength":0.020000001},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_chest_sparks_b | 21fb952f-553c-6035-b5b5-a0897e1d12d9","Offset":{},"ForcedLength":0.020000001},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_chest_open_star_03_big_r | 21fb952f-8106-60a1-a110-ba18d0a60f2b","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_chest_open_star_03_small_r | 21fb952f-6097-6160-a0d4-59103bd53c41","Offset":{},"ComponentScale":1}
+	]
+}

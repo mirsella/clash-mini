@@ -1,0 +1,29 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"clash",
+				"type":1,
+				"resource_mc":"sc/ui_ingame/item_clash | 49e9c85e-2cbc-460d-8fe5-2a07b400ac9f",
+				"comps":[{"_t":"Layout","x":{"anchor_min":0.5,"anchor_max":0.5,"pivot":0.5},"y":{"anchor_min":0.5,"anchor_max":0.5,"pivot":0.5}}]
+			},
+			{
+				"name":"frenzy_time",
+				"type":1,
+				"resource_mc":"sc/ui_ingame/notice_frenzy_time | 49e9c85e-1eb9-421d-8e8b-55bf0defa5d0",
+				"comps":[{"_t":"Layout","x":{"anchor_min":0.5,"anchor_max":0.5,"pivot":0.5},"y":{"anchor_min":0.5,"anchor_max":0.5,"pivot":0.5}}]
+			},
+			{
+				"name":"sudden_death",
+				"type":1,
+				"resource_mc":"sc/ui_ingame/notice_sudden_death | 49e9c85e-fdc0-4b19-ab75-1904dd9bbb80",
+				"comps":[{"_t":"Layout","x":{"anchor_min":0.5,"anchor_max":0.5,"pivot":0.5},"y":{"anchor_min":0.5,"anchor_max":0.5,"pivot":0.5}}]
+			}
+		],
+		"comps":[
+			{"_t":"Layout","x":{"anchor_max":1},"y":{"anchor_max":1}},
+			{"_t":"CanvasScaler","scale":{"mode":1,"ref_size":{"x":590,"y":1277}}}
+		]
+	}
+}

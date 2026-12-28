@@ -1,0 +1,110 @@
+[
+  {
+    "Name": "FirstMatch",
+    "FirsDeckChoiceIndex": 0,
+    "RollIndex": 0,
+    "Card1": "EliteArcherB1",
+    "Card2": null,
+    "Card3": null,
+    "Card4": null
+  },
+  {
+    "Name": null,
+    "FirsDeckChoiceIndex": 0,
+    "RollIndex": 1,
+    "Card1": "EliteArcherB1",
+    "Card2": null,
+    "Card3": null,
+    "Card4": null
+  },
+  {
+    "Name": null,
+    "FirsDeckChoiceIndex": 0,
+    "RollIndex": 2,
+    "Card1": "JEFFB1",
+    "Card2": "JEFFB1",
+    "Card3": "JEFFB1",
+    "Card4": null
+  },
+  {
+    "Name": "SecondMatch",
+    "FirsDeckChoiceIndex": 1,
+    "RollIndex": 0,
+    "Card1": "AngelB1",
+    "Card2": "MiniPekkaB1",
+    "Card3": null,
+    "Card4": null
+  },
+  {
+    "Name": null,
+    "FirsDeckChoiceIndex": 1,
+    "RollIndex": 1,
+    "Card1": "AngelB1",
+    "Card2": "MiniPekkaB1",
+    "Card3": null,
+    "Card4": null
+  },
+  {
+    "Name": null,
+    "FirsDeckChoiceIndex": 1,
+    "RollIndex": 2,
+    "Card1": "JEFFB1",
+    "Card2": "JEFFB1",
+    "Card3": "JEFFB1",
+    "Card4": null
+  },
+  {
+    "Name": null,
+    "FirsDeckChoiceIndex": 2,
+    "RollIndex": 0,
+    "Card1": "AngelB1",
+    "Card2": "MiniPekkaB1",
+    "Card3": null,
+    "Card4": null
+  },
+  {
+    "Name": null,
+    "FirsDeckChoiceIndex": 2,
+    "RollIndex": 1,
+    "Card1": "AngelB1",
+    "Card2": "MiniPekkaB1",
+    "Card3": null,
+    "Card4": null
+  },
+  {
+    "Name": null,
+    "FirsDeckChoiceIndex": 2,
+    "RollIndex": 2,
+    "Card1": "JEFFB1",
+    "Card2": "JEFFB1",
+    "Card3": "JEFFB1",
+    "Card4": null
+  },
+  {
+    "Name": null,
+    "FirsDeckChoiceIndex": 3,
+    "RollIndex": 0,
+    "Card1": "AngelB1",
+    "Card2": "MiniPekkaB1",
+    "Card3": null,
+    "Card4": null
+  },
+  {
+    "Name": null,
+    "FirsDeckChoiceIndex": 3,
+    "RollIndex": 1,
+    "Card1": "AngelB1",
+    "Card2": "MiniPekkaB1",
+    "Card3": null,
+    "Card4": null
+  },
+  {
+    "Name": null,
+    "FirsDeckChoiceIndex": 3,
+    "RollIndex": 2,
+    "Card1": "JEFFB1",
+    "Card2": "JEFFB1",
+    "Card3": "JEFFB1",
+    "Card4": null
+  }
+]

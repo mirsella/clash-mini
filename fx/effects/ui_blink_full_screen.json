@@ -1,0 +1,15 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/fx_blink_full_screen | 49e9c85e-d038-441f-bee3-79bde603ba70",
+			"TimeScale":1,
+			"Alpha":1,
+			"Offset":{},
+			"ComponentScale":100,
+			"Loop":true
+		}
+	]
+}

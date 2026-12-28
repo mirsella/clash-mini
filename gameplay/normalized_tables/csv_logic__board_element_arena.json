@@ -1,0 +1,132 @@
+[
+  {
+    "Name": "NoElement",
+    "BoardElementsRules": "NoElementRule",
+    "BoardElements": null
+  },
+  {
+    "Name": "ElementSet1",
+    "BoardElementsRules": "MultiTileRule",
+    "BoardElements": "ClonePad1"
+  },
+  {
+    "Name": null,
+    "BoardElementsRules": null,
+    "BoardElements": "ChargingEnergyPad"
+  },
+  {
+    "Name": null,
+    "BoardElementsRules": null,
+    "BoardElements": "JumpPad1"
+  },
+  {
+    "Name": null,
+    "BoardElementsRules": null,
+    "BoardElements": "HealingTemplePad"
+  },
+  {
+    "Name": "Clone",
+    "BoardElementsRules": "MultiTileRule",
+    "BoardElements": "ClonePad1"
+  },
+  {
+    "Name": "Charge",
+    "BoardElementsRules": "MultiTileRule",
+    "BoardElements": "ChargingEnergyPad"
+  },
+  {
+    "Name": "Jumppad",
+    "BoardElementsRules": "MultiTileRule",
+    "BoardElements": "JumpPad1"
+  },
+  {
+    "Name": "Shield",
+    "BoardElementsRules": "MultiTileRule",
+    "BoardElements": "HealingTemplePad"
+  },
+  {
+    "Name": "Healing",
+    "BoardElementsRules": "MultiTileRule",
+    "BoardElements": "HealingTemplePad"
+  },
+  {
+    "Name": "Undying",
+    "BoardElementsRules": "MultiTileRule",
+    "BoardElements": "UndyingPad"
+  },
+  {
+    "Name": "MultiTile",
+    "BoardElementsRules": "MultiTileRule",
+    "BoardElements": "ClonePad1"
+  },
+  {
+    "Name": "Invisible",
+    "BoardElementsRules": "MultiTileRule",
+    "BoardElements": "InvisibleTile"
+  },
+  {
+    "Name": "Spotlight",
+    "BoardElementsRules": "MultiTileRule",
+    "BoardElements": "SpotlightTile"
+  },
+  {
+    "Name": "ElectroPower",
+    "BoardElementsRules": "MultiTileRule",
+    "BoardElements": "ElectroPowerTile"
+  },
+  {
+    "Name": "DevilTrade",
+    "BoardElementsRules": "MultiTileRule",
+    "BoardElements": "DevilTradeTile"
+  },
+  {
+    "Name": "Frozen",
+    "BoardElementsRules": "MultiTileRule",
+    "BoardElements": "FrozenTile"
+  },
+  {
+    "Name": "SPDSurround",
+    "BoardElementsRules": "MultiTileRule",
+    "BoardElements": "SPDSurroundTile"
+  },
+  {
+    "Name": "Dark",
+    "BoardElementsRules": "MultiTileRule",
+    "BoardElements": "DarkTile"
+  },
+  {
+    "Name": "Growing",
+    "BoardElementsRules": "MultiTileRule",
+    "BoardElements": "RoundAddATKTile"
+  },
+  {
+    "Name": "Collector",
+    "BoardElementsRules": "MultiTileRule",
+    "BoardElements": "HitElixirTile"
+  },
+  {
+    "Name": "Dedication",
+    "BoardElementsRules": "MultiTileRule",
+    "BoardElements": "DedicationTile"
+  },
+  {
+    "Name": "Transform",
+    "BoardElementsRules": "MultiTileRule",
+    "BoardElements": "TransformTile"
+  },
+  {
+    "Name": "Unstoppable",
+    "BoardElementsRules": "MultiTileRule",
+    "BoardElements": "UnstoppableTile"
+  },
+  {
+    "Name": "Curse",
+    "BoardElementsRules": "MultiTileRule",
+    "BoardElements": "CurseTile"
+  },
+  {
+    "Name": "RandomBuff",
+    "BoardElementsRules": "MultiTileRule",
+    "BoardElements": "RandomBuffTile"
+  }
+]

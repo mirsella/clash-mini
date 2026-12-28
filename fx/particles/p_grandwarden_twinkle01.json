@@ -1,0 +1,32 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":4,
+		"lifetime":1,
+		"lifetimeJitter":0.3,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnRate","duration":0.1,"durationJitter":0.01,"spawnRate":200,"spawnRateJitter":20},
+			{"__class":"SpawnCone","direction":[0,0,1],"directionJitterAngle":45,"velocity":8,"velocityJitter":2},
+			{"__class":"Drag","dragCoeffecient":20000},
+			{"__class":"Deceleration","deceleration":[0.5,0.5,1]},
+			{"__class":"SpawnLocation","spawnShape":1,"spawnMinSize":0.45,"spawnMaxSize":0.5}
+		]
+	},
+	"render":{
+		"globalScale":0.033333335,
+		"scale":[0,-5.580729,0.4453125,0.7057295,0.13,0],
+		"scaleJitter":0.05,
+		"color":[1,0.6,0.8],
+		"alpha":0.8,
+		"angleJitter":360,
+		"rotationSpeedJitter":[0.15364584,0.8567709,0.4322917,0.9791667,-780,0],
+		"alphaFadeout":0.2,
+		"trailDuration":0.2,
+		"trailWidth":5,
+		"trailReference":"fx/images/trail_blue | d4e8ed75-8bb0-2932-ab26-dd2958fc8707",
+		"blendMode":2
+	},
+	"movieclip":["sc/effects/fx_twinkle_yellow | 49e9c85e-92b2-49d9-b8a9-d1fc927478b6","sc/effects/fx_twinkle_purple | 49e9c85e-6e94-40ae-820f-9c184d568ef5","sc/effects/fx_twinkle_indigo | 49e9c85e-babc-4723-8ea9-f8329cc18a0f"]
+}

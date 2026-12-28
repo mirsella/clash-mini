@@ -1,0 +1,18 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_royalrecruit_shield_buff_01 | 21fb952f-3e07-bc52-7eef-bc7b74830ce6","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_royalrecruit_shield_spark_01 | 21fb952f-1443-e9a2-341e-ca983038b9b2","Offset":{},"ComponentScale":1,"StartTime":0.15},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_royalrecruit_shield_ground_01 | 21fb952f-00f9-a4db-c004-0b897a35fc19","Offset":{},"ComponentScale":0.9},
+		{"Type":"sub_effect","SubEffect":"fx/effects/royalrecruit_colorfilter_01 | 9047f5ea-8859-7cca-c8e1-ffc682eef316","Offset":{},"ComponentScale":1,"ForcedLength":0.15},
+		{
+			"Type":"fresnel",
+			"AlphaFadeOutTime":0.1,
+			"AlphaFadeDir":true,
+			"FresnelColor":{"r":0.039215688,"g":0.78431374,"b":1,"a":1},
+			"FresnelStrength":6,
+			"FresnelIOR":1.1999999,
+			"FresnelFadeOutTime":0.1,
+			"ForcedLength":0.3
+		}
+	]
+}

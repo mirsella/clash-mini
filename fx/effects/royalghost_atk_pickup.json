@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"swf","v":1,"Layer":3,"TimeScale":1,"Alpha":1,"Offset":{},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/c_p_royalghost/c_p_royalghost_atk_pickup | 0e32651a-ae97-4a8e-8e57-b16ac4214044"}
+	]
+}

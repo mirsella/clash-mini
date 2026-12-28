@@ -1,0 +1,112 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle_alt_00","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_idle | ec79f249-564e-4776-b6c8-99d4610a3abc"},
+		{"Type":"AnimClip","Name":"Idle_alt_01","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_idle_alt_01 | ec79f249-002b-4f40-8031-c932109eccfb"},
+		{"Type":"AnimClip","Name":"Idle_alt_02","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_idle_alt_02 | ec79f249-b92f-4f59-9936-c93210a1ccfb"},
+		{
+			"Type":"AnimClip",
+			"Name":"Idle_alt_03",
+			"StateTags":["Default","Deck","Collection","Shop"],
+			"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_idle_alt_03 | ec79f249-262e-4fa6-a634-c93210a0ccfb",
+			"Events":[
+				{"Event":"Effect","Effect":"fx/effects/electrowizard_b2_skill_effect_big | 9047f5ea-f677-eeff-5685-74f421840bde","Frame":90},
+				{"Event":"Effect","Effect":"fx/effects/electrowizard_b2_skill_atk_hand_lfile | 9047f5ea-3eaf-6f7e-bed4-d1ec902acb8c","Frame":51},
+				{"Event":"Effect","Effect":"fx/effects/electrowizard_b2_skill_atk_hand_lfile | 9047f5ea-3eaf-6f7e-bed4-d1ec902acb8c","Frame":68},
+				{"Event":"Effect","Effect":"fx/effects/smoke_small | 9047f5ea-a462-7124-24d9-018051d23f18","Frame":115}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_attack | ec79f249-e8be-4728-a828-d499c24061ba",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":34},
+				{"Event":"Effect","Effect":"fx/effects/electrowizard_b2_basic_hitstrat_01 | 9047f5ea-54f1-69f4-b46e-1df84b8867c3","Frame":36},
+				{"Event":"Audio","Sound":"soundbanks/skin_electrowizard/sfx_mini_skin_electrowizard_atk_cast | 0e32651a-e7be-008a-6751-96887fd6c655"},
+				{"Event":"Audio","Sound":"soundbanks/skin_electrowizard/sfx_mini_skin_electrowizard_atk_hit | 0e32651a-3d9f-dde4-5dc7-4688de7953d6","Frame":36}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Victory_in",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_victory | ec79f249-a2e8-4d82-8237-5dcc3f26094a",
+			"Events":[{"Event":"Effect","Effect":"fx/effects/electrowizard_b2_skill_atk_hand_l | 9047f5ea-d9ad-6199-9906-d48efb129a66","Frame":50},{"Event":"Effect","Effect":"fx/effects/electrowizard_b2_skill_atk_hand_r | 9047f5ea-d935-69d9-999a-2bf5930e1cd7","Frame":50}]
+		},
+		{"Type":"AnimClip","Name":"Victory_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_victory | ec79f249-a2e8-4d82-8237-5dcc3f26094a","StartFrame":100,"EndFrame":100},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveUp",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_clash_skill | ec79f249-b739-4c37-b7ab-01a26156bcf1",
+			"Events":[{"Event":"Effect","Effect":"fx/effects/electrowizard_b2_skill_atk_hand_l | 9047f5ea-d9ad-6199-9906-d48efb129a66","Frame":18},{"Event":"Effect","Effect":"fx/effects/electrowizard_b2_skill_atk_hand_r | 9047f5ea-d935-69d9-999a-2bf5930e1cd7","Frame":18},{"Event":"Marker","Name":"attack_frame"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialLoop",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_skill | ec79f249-0127-4bc1-81a4-12d048ddfbc3",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":36},
+				{"Event":"Effect","Effect":"fx/effects/electrowizard_b2_skill_atk_hand_l2 | 9047f5ea-af7b-600f-8f7f-63996928a0b0","Frame":12},
+				{"Event":"Effect","Effect":"fx/effects/electrowizard_b2_skill_atk_hand_r2 | 9047f5ea-f1e0-6f51-913d-189969b047b0","Frame":12},
+				{"Event":"Effect","Effect":"fx/effects/electrowizard_skill_charge | 9047f5ea-f32c-66d3-9366-769f3ce96d1a","Frame":11},
+				{"Event":"Effect","Effect":"fx/effects/electrowizard_b2_skill_electro | 9047f5ea-1ea1-6e7e-be3f-cea5bce7bd25","Frame":36},
+				{"Event":"Audio","Sound":"soundbanks/skin_electrowizard/sfx_mini_skin_electrowizard_skill_cast | 0e32651a-96b7-cee9-76bf-4754f642bb09"},
+				{"Event":"Audio","Sound":"soundbanks/skin_electrowizard/sfx_mini_skin_electrowizard_skill_hit | 0e32651a-c21a-c495-22b6-4fb95519af4b","Frame":36}
+			]
+		},
+		{"Type":"AnimClip","Name":"JumpMove","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_jump | ec79f249-d80c-4eb8-b86e-ed9267b803c9"},
+		{"Type":"AnimClip","Name":"JumpMove2","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_jump | ec79f249-d80c-4eb8-b86e-ed9267b803c9"},
+		{"Type":"AnimClip","Name":"TurnLeft","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_jump | ec79f249-d80c-4eb8-b86e-ed9267b803c9"},
+		{"Type":"AnimClip","Name":"TurnRight","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_jump | ec79f249-d80c-4eb8-b86e-ed9267b803c9"},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_dizzy | ec79f249-3edf-4d1e-9ebf-01208cc4d2e3"},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_dizzy | ec79f249-3edf-4d1e-9ebf-01208cc4d2e3","StartFrame":20,"EndFrame":20},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_knockout | ec79f249-b482-43f4-b42d-823a2d24b288"},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_knockout | ec79f249-b482-43f4-b42d-823a2d24b288"},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{"Type":"Random","Name":"Idle","Loop":true,"StateTags":["Default"],"SubStates":["Idle_alt_01","Idle_alt_02","Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_00"]},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_knockout | ec79f249-b482-43f4-b42d-823a2d24b288"},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_drop | ec79f249-a940-4429-a98b-2a6b791ffe19","TransOutTime":0.5,"StartFrame":0,"EndFrame":0},
+		{"Type":"AnimClip","Name":"Drop_landing","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_drop | ec79f249-a940-4429-a98b-2a6b791ffe19","Events":[{"Event":"Audio","Sound":"soundbanks/skin_electrowizard/sfx_mini_skin_electrowizard_drop | 0e32651a-8a80-543a-0ab2-55eef37aa031"}]},
+		{"Type":"AnimClip","Name":"OpenChest_in","StateTags":["Chest"],"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_openchest | ec79f249-39da-4a79-b9f2-161abaae0f48"},
+		{"Type":"AnimClip","Name":"OpenChest_loop","Loop":true,"StateTags":["Chest"],"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_openchest | ec79f249-39da-4a79-b9f2-161abaae0f48","StartFrame":55,"EndFrame":55},
+		{"Type":"Sequence","Name":"Victory","Loop":true,"StateTags":["Combat"],"SubStates":["Victory_in","Victory_loop"]},
+		{"Type":"Sequence","Name":"OpenChest","StateTags":["Chest"],"SubStates":["OpenChest_in","OpenChest_loop"]},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{
+			"Type":"Random",
+			"Name":"Deck",
+			"Loop":true,
+			"StateTags":["Deck"],
+			"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_03","Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_01",
+				"Idle_alt_02"]
+		},
+		{
+			"Type":"Random",
+			"Name":"CollectionView",
+			"Loop":true,
+			"StateTags":["Collection"],
+			"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_03","Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_01",
+				"Idle_alt_02"]
+		},
+		{"Type":"Random","Name":"Shop","Loop":true,"StateTags":["Shop"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_03","Idle_alt_00","Idle_alt_00","Idle_alt_00"]},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_hording",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_electrowizard_skin_eelectrowizard_drop | ec79f249-a940-4429-a98b-2a6b791ffe19",
+			"TransOutTime":0.5,
+			"StartFrame":0,
+			"EndFrame":0,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/skin_electrowizard/sfx_mini_skin_electrowizard_pick | 0e32651a-86f7-ddad-c637-33494d6ea0db"}]
+		}
+	],
+	"DefaultState":"Idle"
+}

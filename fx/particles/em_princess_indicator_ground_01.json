@@ -1,0 +1,24 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":5,
+		"emitterDelay":0.001,
+		"lifetime":2,
+		"mass":1,
+		"spawnPointOffset":{"z":0.01},
+		"components":[
+			{"__class":"Ground"},
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.007,
+		"scale":1,
+		"color":[0.296875,0.48177087,0.8359375,0.97135425,[1,1,1],[1,1,1]],
+		"alpha":[0.33333334,0.33333334,0.6666667,0.6666667,0.6,0],
+		"trailDuration":0.1,
+		"trailWidth":1,
+		"billboardAlign":2
+	},
+	"movieclip":["sc/effects/princess_indicator_ground_01 | 49e9c85e-4d26-48b2-8514-48ae34a97286"]
+}

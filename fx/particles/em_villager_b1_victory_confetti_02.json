@@ -1,0 +1,33 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":20,
+		"lifetime":1,
+		"lifetimeJitter":1,
+		"mass":1,
+		"spawnPointOffset":{"z":0.6666667},
+		"gravity":[0,0,-25],
+		"components":[
+			{"__class":"SpawnRate","duration":0.1,"spawnRate":50},
+			{"__class":"Deceleration","deceleration":[20,20,20]},
+			{"__class":"SpawnPlanar","spawnMaxSize":0.5,"maxAngle":360,"minSpeedXY":3.3333335,"maxSpeedXY":11.666667,"minSpeedZ":11.666667,"maxSpeedZ":25,"randomAngle":true}
+		]
+	},
+	"render":{
+		"globalScale":0.005,
+		"scale":[0.9505209,0.020833343,1,0.5182292,3,0],
+		"scaleJitter":1,
+		"color":[1,1,1],
+		"alpha":[0.33333334,0.33333334,0.6666667,0.6666667,1,1],
+		"angle":30,
+		"angleJitter":-30,
+		"rotationSpeed":[0.33333334,0.33333334,0.6666667,0.6666667,0,0],
+		"rotationSpeedJitter":[0.33333334,0.33333334,0.6666667,0.6666667,0,0],
+		"tailLength":[0.33333334,0.33333334,0.6666667,0.6666667,0,0],
+		"tailLengthJitter":[0.33333334,0.33333334,0.6666667,0.6666667,0,0],
+		"loopMovieClip":true,
+		"trailDuration":1,
+		"trailWidth":[0.33333334,0.33333334,0.6666667,0.6666667,1,1]
+	},
+	"movieclip":["sc/effects/villager_confetti_pink | 49e9c85e-37a0-4b66-af86-d7dd25586b19","sc/effects/villager_confetti_S_redcolor_anim | 49e9c85e-7c89-47ff-871e-0f071b7d5620","sc/effects/villager_confetti_blue | 49e9c85e-d39b-476d-a6ad-3d548ffcab40"]
+}

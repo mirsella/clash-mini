@@ -1,0 +1,8 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/bd_lightgrid_01_red | 21fb952f-862a-6786-8679-2e02dcf66ecc","Offset":{},"ComponentScale":0.4,"EnemyOnly":true},
+		{"Type":"particle_emitter","Layer":3,"ParticleEmitter":"fx/particles/sharkbait_def_atk_crack | 21fb952f-9db8-fca7-bd04-af258d2773b6","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/sharkbait_spout_once_01_small | 21fb952f-39d8-e5ee-b9dd-2a8a45e99563","Offset":{},"ComponentScale":1},
+		{"Type":"sub_effect","SubEffect":"fx/effects/waterpad_effect2 | 9047f5ea-d326-6c73-b3bb-6ee8eafaf265","Offset":{},"ComponentScale":1,"ForcedLength":0.5}
+	]
+}

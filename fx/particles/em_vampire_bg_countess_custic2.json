@@ -1,0 +1,31 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":14,
+		"lifetime":0.6,
+		"mass":1,
+		"spawnPointOffset":{},
+		"followEmitter":true,
+		"components":[
+			{"__class":"SpawnRate","infinite":true,"spawnRate":7},
+			{"__class":"SpawnLocation","spawnShape":1,"spawnMaxSize":5},
+			{"__class":"SpawnCone","direction":[5,0,5],"velocity":16.666668}
+		]
+	},
+	"render":{
+		"globalScale":0.07,
+		"scale":[0.7,0.6],
+		"scaleJitter":0.1,
+		"color":[0,0.7,1],
+		"alpha":[0,0.5],
+		"angle":150,
+		"angleJitter":360,
+		"rotationSpeedJitter":20,
+		"alphaFadeout":0.2,
+		"trailEnabled":true,
+		"trailDuration":0.12,
+		"trailWidth":15,
+		"blendMode":2
+	},
+	"movieclip":["sc/effects/Countopus_Shop_coustic | 49e9c85e-183e-4c40-a9fa-611808271b99"]
+}

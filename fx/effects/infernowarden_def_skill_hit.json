@@ -1,0 +1,114 @@
+{
+	"Components":[
+		{
+			"Type":"color_filter",
+			"Additive":{"r":0.22352941,"g":0.08235294,"b":0.023529412},
+			"Multiplicative":{"r":0.41960785,"g":0.19607843,"b":0.078431375},
+			"FadeInTime":0.05,
+			"FadeOutTime":0.15,
+			"ForcedLength":0.15,
+			"Loop":true
+		},
+		{
+			"Type":"fresnel",
+			"Alpha":1,
+			"AlphaFadeOutTime":0.1,
+			"FresnelColor":{"r":1,"g":0.68235296,"b":0.3019608},
+			"FresnelStrength":15,
+			"FresnelIOR":1.2,
+			"FresnelFadeOutTime":0.1,
+			"ForcedLength":0.3,
+			"Loop":true
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_infernowarden_def_hit_skill_glow | 21fb952f-424d-2e33-e218-ca535fd225ff",
+			"FollowPosition":true,
+			"FollowBone":"Hip",
+			"Offset":{"z":0.2},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_infernowarden_def_hit_skill_particle | 21fb952f-e218-749f-4206-77aba597a18b",
+			"FollowPosition":true,
+			"FollowBone":"Hip",
+			"Offset":{"z":0.2},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.75
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_infernowarden_def_hit_skill_optical02 | 21fb952f-44fe-6417-84f4-282dc2fe6da1",
+			"FollowPosition":true,
+			"FollowBone":"Hip",
+			"Offset":{"z":0.2},
+			"AbsoluteOffset":true,
+			"ComponentScale":2
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_infernowarden_def_hit_skill_optical01 | 21fb952f-57c0-b7ff-b7e9-f275761ea490",
+			"FollowPosition":true,
+			"FollowBone":"Hip",
+			"Offset":{"z":0.2},
+			"AbsoluteOffset":true,
+			"ComponentScale":2
+		},
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/inferno_m | ec79f249-714d-31cc-71ef-276a6a92e5a4",
+			"FaceClip":"sc/effects/inferno_fractal | 49e9c85e-d834-4324-ae27-7dc77d037834",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{},
+			"HideShadow":true,
+			"FollowPosition":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.95,
+			"ForcedLength":0.6
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_infernowarden_def_hit_skill_fire | 21fb952f-5ca5-bf64-dc1c-8b3c1a0bb484",
+			"FollowPosition":true,
+			"FollowBone":"Hip",
+			"Offset":{"z":0.2},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.75
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"ParticleEmitter":"fx/particles/em_infernowarden_def_hit_skill_dust | 21fb952f-0c32-3d9b-2c65-8ca00d427471",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Hip",
+			"Offset":{"z":0.2},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_infernowarden_def_hit_skill_hit | 21fb952f-cd9c-2f36-4dfd-faea033869ad",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Hip",
+			"Offset":{"z":0.2},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		}
+	]
+}

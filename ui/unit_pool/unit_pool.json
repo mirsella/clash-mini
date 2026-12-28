@@ -1,0 +1,46 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"UnitPool",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"resource_mc":"sc/ui_home_usl/item_unitpool | 49e9c85e-1501-4fd7-b514-15d8bece388e",
+				"children":[
+					{"name":"unit_1","base":"ui/unit_pool/unit_pool_item | 69679a2e-a381-f56b-2361-4baad9398290","type":4},
+					{"name":"unit_2","base":"ui/unit_pool/unit_pool_item | 69679a2e-a381-f56b-2361-4baad9398290","type":4},
+					{"name":"unit_3","base":"ui/unit_pool/unit_pool_item | 69679a2e-a381-f56b-2361-4baad9398290","type":4},
+					{"name":"unit_4","base":"ui/unit_pool/unit_pool_item | 69679a2e-a381-f56b-2361-4baad9398290","type":4},
+					{"name":"unit_5","base":"ui/unit_pool/unit_pool_item | 69679a2e-a381-f56b-2361-4baad9398290","type":4},
+					{"name":"unit_6","base":"ui/unit_pool/unit_pool_item | 69679a2e-a381-f56b-2361-4baad9398290","type":4},
+					{"name":"unit_7","base":"ui/unit_pool/unit_pool_item | 69679a2e-a381-f56b-2361-4baad9398290","type":4},
+					{"name":"unit_8","base":"ui/unit_pool/unit_pool_item | 69679a2e-a381-f56b-2361-4baad9398290","type":4},
+					{"name":"unit_9","base":"ui/unit_pool/unit_pool_item | 69679a2e-a381-f56b-2361-4baad9398290","type":4},
+					{"name":"unit_10","base":"ui/unit_pool/unit_pool_item | 69679a2e-a381-f56b-2361-4baad9398290","type":4},
+					{"name":"unit_11","base":"ui/unit_pool/unit_pool_item | 69679a2e-a381-f56b-2361-4baad9398290","type":4},
+					{"name":"unit_12","base":"ui/unit_pool/unit_pool_item | 69679a2e-a381-f56b-2361-4baad9398290","type":4},
+					{
+						"name":"top",
+						"type":1,
+						"children":[
+							{
+								"name":"top_placeholder",
+								"type":1,
+								"children":[
+									{"name":"text_num","type":2},
+									{"name":"clip_pool_name","type":1,"children":[{"name":"txt","type":2}]},
+									{"name":"text_description","type":2},
+									{"name":"text_clashmini","type":1}
+								]
+							}
+						],
+						"binds":[{"n":"interactive"}]
+					},
+					{"name":"margin","type":1,"binds":[{"n":"interactive"}]}
+				]
+			}
+		],
+		"binds":[{"n":"pool_root","t":3,"v":"_clip"},{"n":"pool_title_parent","t":3,"v":"_clip/top"}]
+	}
+}

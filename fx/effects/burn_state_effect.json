@@ -1,0 +1,7 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/bd_burn_fire_normal | 21fb952f-f7c6-e88b-57b2-fa32738c964d","FollowPosition":true,"Offset":{},"ComponentScale":1,"Loop":true},
+		{"Type":"sub_effect","SubEffect":"fx/effects/burn_state_filter | 9047f5ea-b523-69d5-9523-0d8ba7c403c8","FollowPosition":true,"Offset":{},"ComponentScale":1,"Loop":true},
+		{"Type":"particle_emitter","BlendMode":1,"Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/bd_fireground02 | 21fb952f-a1ba-68e1-a1a5-b23b982b0845","FollowPosition":true,"Offset":{},"ComponentScale":1}
+	]
+}

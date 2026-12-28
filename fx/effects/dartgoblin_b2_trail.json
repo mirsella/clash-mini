@@ -1,0 +1,31 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/Villain_Head01 | 49e9c85e-7fe3-4853-bd59-aafba8debef2",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"ComponentScale":0.45,
+			"Loop":true
+		},
+		{"Type":"particle_emitter","Layer":4,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_dartgoblin_b2_trail01 | 21fb952f-de80-64fe-bebd-153afb5ac601","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_dartgoblin_b2_trail02 | 21fb952f-4b7f-644b-8bbc-153afb59c601",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_dartgoblin_b2_trail03 | 21fb952f-b87d-6498-98ba-153afb58c601","FollowPosition":true,"FollowAngle":true,"FollowScale":true,"Offset":{},"ComponentScale":1}
+	]
+}

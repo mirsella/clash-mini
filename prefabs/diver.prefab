@@ -1,0 +1,21 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_goldengiant_skin_diver_rig","uuid":"ec79f249-ac72-ace2-2cbb-259357a3cb51"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_goldengiant_skin_diver_rig_lod1","uuid":"ec79f249-77cd-f99e-97a8-84b9919de644"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_goldengiant_skin_diver_rig_lod2","uuid":"ec79f249-0acf-f99f-4aaa-84b9919ee644"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_goldengiant","uuid":"defe63bc-0241-4862-a2ad-ef0ceb71d01d"}
+				}
+			]
+		}
+	}
+}

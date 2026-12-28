@@ -1,0 +1,9 @@
+{
+	"root":{
+		"type":1,
+		"resource_mc":"sc/ui/trophy_road_legendary_segment_preview | 49e9c85e-b470-4e90-bff6-8206f514a34f",
+		"children":[
+			{"name":"txt","type":2,"binds":[{"n":"tid","t":3,"v":"TID_TROPHY_ROAD_ADVANCED_PREVIEW"}]}
+		]
+	}
+}

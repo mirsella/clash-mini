@@ -1,0 +1,16 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{"maxParticleCount":1,"lifetime":1,"mass":1,"spawnPointOffset":{},"components":[{"__class":"SpawnRate","duration":0.1,"spawnRate":60},{"__class":"SpawnVelocityComponent"}]},
+	"render":{
+		"globalScale":0.033333335,
+		"scale":[0.47395837,-1.1510416,0.6354167,0.98697925,0.2,0.1],
+		"color":[0.20052084,0.39583337,0.7682292,0.7760417,[1,1,1],[1,1,1]],
+		"angle":270,
+		"alphaFadeout":0.2,
+		"trailEnabled":true,
+		"trailDuration":0.3,
+		"trailWidth":[0.8177084,0.052083373,0.9322917,0.8385417,25,15],
+		"trailReference":"fx/images/lcs_grandwarden_b1_trail01 | d4e8ed75-c828-74f9-084b-1cec06ef1eec"
+	},
+	"movieclip":["sc/effects/grandwarden_gaindamageb_1_head | 49e9c85e-a5fd-42e6-ad5b-2a2b6d4ce294"]
+}

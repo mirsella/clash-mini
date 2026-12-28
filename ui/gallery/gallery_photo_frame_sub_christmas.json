@@ -1,0 +1,46 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"subframe_root",
+				"type":1,
+				"resource_mc":"sc/ui_gallery/diorama_christmas | 49e9c85e-a3d1-4cb6-8add-58800ef2ea68",
+				"children":[
+					{
+						"name":"scene_root",
+						"type":1,
+						"children":[
+							{"name":"build_1","type":1},
+							{"name":"build_2","type":1},
+							{"name":"build_3","type":1},
+							{"name":"build_4","type":1},
+							{"name":"build_5","type":1},
+							{"name":"build_6","type":1},
+							{"name":"build_7","type":1},
+							{"name":"build_8","type":1},
+							{"name":"build_9","type":1},
+							{"name":"build_10","type":1},
+							{"name":"build_11","type":1},
+							{"name":"build_12","type":1},
+							{"name":"build_13","type":1},
+							{"name":"build_14","type":1}
+						]
+					},
+					{
+						"name":"skin_root",
+						"type":1,
+						"children":[
+							{"name":"character_1","type":1,"children":[{"name":"char","type":1},{"name":"click_area","type":4}]},
+							{"name":"character_2","type":1,"children":[{"name":"char","type":1},{"name":"click_area","type":4}]},
+							{"name":"character_3","type":1,"children":[{"name":"char","type":1},{"name":"click_area","type":4}]},
+							{"name":"character_4","type":1,"children":[{"name":"char","type":1},{"name":"click_area","type":4}]},
+							{"name":"character_5","type":1,"children":[{"name":"char","type":1},{"name":"click_area","type":4}]},
+							{"name":"character_6","type":1,"children":[{"name":"char","type":1},{"name":"click_area","type":4}]}
+						]
+					}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,26 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":2,
+		"emitterDelay":0.01,
+		"lifetime":0.8,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnLocation","spawnShape":1,"spawnMaxSize":0.1},
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.015,
+		"scale":0.55,
+		"scaleJitter":0.9,
+		"color":[0.33333334,0.33333334,0.6666667,0.6666667,[1,1,1],[1,1,1]],
+		"alpha":[0.23177084,0.37239584,0.359375,0.97916675,1,0.3],
+		"angle":1,
+		"loopMovieClip":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/battlehealer_B1_meteor03 | 49e9c85e-cb47-43f9-945a-f63bcfa05fdf","sc/effects/battlehealer_B1_meteor04 | 49e9c85e-0df4-4b18-b690-c1de6254066d","sc/effects/battlehealer_B1_meteor01 | 49e9c85e-e595-434e-b476-da92a750a64b","sc/effects/battlehealer_B1_meteor02 | 49e9c85e-3ea2-4423-a768-99a21269828c"]
+}

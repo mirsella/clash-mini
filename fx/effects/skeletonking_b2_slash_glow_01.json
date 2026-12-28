@@ -1,0 +1,15 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"ParticleEmitter":"fx/effects/em_skeletonking_b2_slash_glow | 21fb952f-d7df-7e9b-b715-a8b37880959b",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Weapon2_R",
+			"Offset":{},
+			"ComponentScale":1
+		}
+	]
+}

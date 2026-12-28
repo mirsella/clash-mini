@@ -1,0 +1,45 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"RewardWidgetCommon",
+		"children":[
+			{
+				"name":"item_common_small",
+				"type":1,
+				"resource_mc":"sc/ui_challenge/item_common_small | 49e9c85e-93cb-48c7-9f5d-883ddcd01b9c",
+				"children":[
+					{
+						"name":"placeholder",
+						"type":1,
+						"children":[
+							{"name":"placeholder_icon","type":1,"children":[{"name":"area","type":2}]},
+							{"name":"placeholder_emote","type":1,"children":[{"name":"area","type":2}]},
+							{"name":"placeholder_emote_gif","type":1,"children":[{"name":"area","type":2}]},
+							{"name":"placeholder_character","type":1,"children":[{"name":"area","type":2}]},
+							{"name":"placeholder_avatar","type":1,"children":[{"name":"area","type":2}]},
+							{"name":"placeholder_board","type":1,"children":[{"name":"area","type":2}]}
+						]
+					},
+					{"name":"text_value","type":2},
+					{
+						"name":"bg",
+						"type":1,
+						"children":[
+							{"name":"stripe","type":1,"binds":[{"n":"interactive"}]}
+						]
+					}
+				]
+			}
+		],
+		"binds":[
+			{"n":"resource_count","t":3,"v":"item_common_small/text_value"},
+			{"n":"icon","t":3,"v":"item_common_small/placeholder/placeholder_icon"},
+			{"n":"icon_unit","t":3,"v":"item_common_small/placeholder/placeholder_character"},
+			{"n":"emote_gif","t":3,"v":"item_common_small/placeholder/placeholder_emote_gif"},
+			{"n":"emote_static","t":3,"v":"item_common_small/placeholder/placeholder_emote"},
+			{"n":"bg_avatar","t":3,"v":"item_common_small/placeholder/placeholder_avatar"},
+			{"n":"clip_root","t":3,"v":"item_common_small"},
+			{"n":"board","t":3,"v":"item_common_small/placeholder/placeholder_board"}
+		]
+	}
+}

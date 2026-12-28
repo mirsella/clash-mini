@@ -1,0 +1,29 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_battlemuchine_summon_bottom_01 | 21fb952f-906e-2f05-f0bc-50b2468e5b17","FollowBone":"0","Offset":{},"AbsoluteOffset":true,"ComponentScale":0.1},
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_battlemuchine_summon_ring_01 | 21fb952f-a379-216e-e3fc-5dd38d4af696",
+			"FollowBone":"0",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.1,
+			"StartTime":0.1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_battlemuchine_summon_smoke_back | 21fb952f-181e-3516-58a7-ce613a171498",
+			"FollowBone":"0",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.08,
+			"StartTime":0.3
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_battlemuchine_gear_02 | 21fb952f-73cc-7e69-f33a-1b4d1dc25e5d","FollowBone":"0","Offset":{},"AbsoluteOffset":true,"ComponentScale":0.035},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_battlemuchine_gizmo_elixir | 21fb952f-bf82-29b8-1f62-c685e87511b7","FollowBone":"0","Offset":{},"AbsoluteOffset":true,"ComponentScale":0.8,"StartTime":0.3}
+	]
+}

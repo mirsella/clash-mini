@@ -1,0 +1,89 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle_alt_00","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_knight_skin_chef_idle | ec79f249-0bb1-7afb-cbb2-5c2172cc77d9"},
+		{"Type":"AnimClip","Name":"Idle_alt_01","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_knight_skin_chef_idle_alt_01 | ec79f249-b155-a5b2-113e-b8d2b47dddb0"},
+		{"Type":"AnimClip","Name":"Idle_alt_02","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_knight_skin_chef_idle_alt_02 | ec79f249-7c86-e086-fc73-b958d0037fcc"},
+		{"Type":"AnimClip","Name":"Idle_alt_03","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_knight_skin_chef_idle_alt_03 | ec79f249-1bff-b94d-3b88-8013bffdd1ec"},
+		{"Type":"AnimClip","Name":"Idle_alt_04","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_knight_skin_chef_idle_alt_04 | ec79f249-be8c-2103-7e6b-a496aa47a261"},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_knight_skin_chef_attack | ec79f249-4920-384d-a992-1ea8e0668e74",
+			"TransInTime":0.099999994,
+			"TransOutTime":0.099999994,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":30},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":1},
+				{"Event":"Effect","Effect":"fx/effects/knight_atk_start | 9047f5ea-965a-6856-960d-7a44ac21c3d6","Frame":1},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":30},
+				{"Event":"Effect","Effect":"fx/effects/knight_atk_drop | 9047f5ea-ab74-6f2b-ab67-f0bcab960357","Frame":30}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialLoop",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_knight_skin_chef_skill | ec79f249-14b5-3f2a-b472-6255b20dcbd7",
+			"TransInTime":0.099999994,
+			"TransOutTime":0.099999994,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":20},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":10},
+				{"Event":"Effect","Effect":"fx/effects/knight_atk_skill | 9047f5ea-4f67-664f-8f8f-81a1f9c7ab95","Frame":10}
+			]
+		},
+		{"Type":"Sequence","Name":"JumpMove","Controller":"JumpMoveSeq","StateTags":["Combat"],"SubStates":["JumpMove_jump_start","JumpMove_jump_in_air","JumpMove_jump_landing"]},
+		{"Type":"AnimClip","Name":"JumpMove_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_knight_skin_chef_jump | ec79f249-29f7-ef31-2933-6167df1ff5d7","TransInTime":0.1,"TransOutTime":0.1,"StartFrame":0,"EndFrame":1},
+		{"Type":"AnimClip","Name":"JumpMove_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_knight_skin_chef_jump | ec79f249-29f7-ef31-2933-6167df1ff5d7","TransInTime":0.1,"TransOutTime":0.1,"StartFrame":2,"EndFrame":10},
+		{"Type":"AnimClip","Name":"JumpMove_jump_landing","StateTags":["Combat"],"Animation":"sc3d/chr_knight_skin_chef_jump | ec79f249-29f7-ef31-2933-6167df1ff5d7","TransInTime":0.1,"TransOutTime":0.1,"StartFrame":11,"EndFrame":12},
+		{"Type":"Sequence","Name":"JumpMove2","Controller":"JumpMoveSeq","StateTags":["Combat"],"SubStates":["JumpMove2_jump_start","JumpMove2_jump_in_air","JumpMove2_jump_landing"]},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_knight_skin_chef_jump | ec79f249-29f7-ef31-2933-6167df1ff5d7","TransInTime":0.1,"TransOutTime":0.1,"StartFrame":13,"EndFrame":14},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_knight_skin_chef_jump | ec79f249-29f7-ef31-2933-6167df1ff5d7","TransInTime":0.1,"TransOutTime":0.1,"StartFrame":15,"EndFrame":22},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_landing","StateTags":["Combat"],"Animation":"sc3d/chr_knight_skin_chef_jump | ec79f249-29f7-ef31-2933-6167df1ff5d7","TransInTime":0.1,"TransOutTime":0.1,"StartFrame":23,"EndFrame":24},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_knight_skin_chef_dizzy | ec79f249-c387-25a3-c301-291aa0c0dfe5"},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_knight_skin_chef_dizzy | ec79f249-c387-25a3-c301-291aa0c0dfe5","StartFrame":18,"EndFrame":18},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_knight_skin_chef_knockout | ec79f249-adcb-3211-0d10-5554c1baa43a"},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_knight_skin_chef_knockout | ec79f249-adcb-3211-0d10-5554c1baa43a"},
+		{"Type":"Sequence","Name":"Victory","StateTags":["Combat"],"SubStates":["Victory_Start","Victory_Loop"]},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_knight_skin_chef_drop | ec79f249-3c70-37d5-1c97-afe70b9bfc01","TransInTime":0.1,"StartFrame":0,"EndFrame":0},
+		{"Type":"AnimClip","Name":"Drop_landing","StateTags":["Combat"],"Animation":"sc3d/chr_knight_skin_chef_drop | ec79f249-3c70-37d5-1c97-afe70b9bfc01","TransInTime":0.1,"StartFrame":1,"EndFrame":20},
+		{"Type":"AnimClip","Name":"OpenChest_in","StateTags":["Chest"],"Animation":"sc3d/chr_knight_skin_chef_openchest | ec79f249-fca4-b87b-1c27-a03fae147d50"},
+		{"Type":"AnimClip","Name":"OpenChest_loop","Loop":true,"StateTags":["Chest"],"Animation":"sc3d/chr_knight_skin_chef_openchest | ec79f249-fca4-b87b-1c27-a03fae147d50","StartFrame":118,"EndFrame":118},
+		{"Type":"AnimClip","Name":"Victory_Start","StateTags":["Combat"],"Animation":"sc3d/chr_knight_skin_chef_victory | ec79f249-ef50-3df3-6ff5-5f4705a9f5eb","BaseSpeed":1.5},
+		{"Type":"AnimClip","Name":"Victory_in","StateTags":["Combat"],"Animation":"sc3d/chr_knight_skin_chef_victory | ec79f249-ef50-3df3-6ff5-5f4705a9f5eb"},
+		{"Type":"AnimClip","Name":"Victory_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_knight_skin_chef_victory | ec79f249-ef50-3df3-6ff5-5f4705a9f5eb","StartFrame":30,"EndFrame":30},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_knight_skin_chef_jump | ec79f249-29f7-ef31-2933-6167df1ff5d7","TransInTime":0.1,"TransOutTime":0.1,"StartFrame":0,"EndFrame":1},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_knight_skin_chef_jump | ec79f249-29f7-ef31-2933-6167df1ff5d7","TransInTime":0.1,"TransOutTime":0.1,"StartFrame":2,"EndFrame":10},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_landing","StateTags":["Combat"],"Animation":"sc3d/chr_knight_skin_chef_jump | ec79f249-29f7-ef31-2933-6167df1ff5d7","TransInTime":0.1,"TransOutTime":0.1,"StartFrame":11,"EndFrame":12},
+		{"Type":"AnimClip","Name":"TurnRight_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_knight_skin_chef_jump | ec79f249-29f7-ef31-2933-6167df1ff5d7","TransInTime":0.1,"TransOutTime":0.1,"StartFrame":13,"EndFrame":14},
+		{"Type":"AnimClip","Name":"TurnRight_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_knight_skin_chef_jump | ec79f249-29f7-ef31-2933-6167df1ff5d7","TransInTime":0.1,"TransOutTime":0.1,"StartFrame":15,"EndFrame":22},
+		{"Type":"Sequence","Name":"TurnLeft","Controller":"JumpRotation","StateTags":["Combat"],"SubStates":["JumpMove_jump_start","JumpMove_jump_in_air","JumpMove_jump_landing"]},
+		{"Type":"Sequence","Name":"TurnRight","Controller":"JumpRotation","StateTags":["Combat"],"SubStates":["JumpMove2_jump_start","JumpMove2_jump_in_air","JumpMove2_jump_landing"]},
+		{"Type":"Sequence","Name":"OpenChest","StateTags":["Chest"],"SubStates":["OpenChest_in","OpenChest_loop"]},
+		{"Type":"Random","Name":"Idle","Loop":true,"StateTags":["Default"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_00","Idle_alt_00"]},
+		{
+			"Type":"Random",
+			"Name":"Deck",
+			"Loop":true,
+			"StateTags":["Deck"],
+			"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_03","Idle_alt_04","Idle_alt_00","Idle_alt_00","Idle_alt_00"]
+		},
+		{
+			"Type":"Random",
+			"Name":"CollectionView",
+			"Loop":true,
+			"StateTags":["Collection"],
+			"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_03","Idle_alt_04","Idle_alt_00","Idle_alt_00","Idle_alt_00"]
+		},
+		{"Type":"Random","Name":"Shop","Loop":true,"StateTags":["Shop"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_00"]},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{"Type":"AnimClip","Name":"TurnRight_jump_landing","StateTags":["Combat"],"Animation":"sc3d/chr_knight_skin_chef_jump | ec79f249-29f7-ef31-2933-6167df1ff5d7","TransInTime":0.1,"TransOutTime":0.1,"StartFrame":23,"EndFrame":24}
+	],
+	"DefaultState":"Idle"
+}

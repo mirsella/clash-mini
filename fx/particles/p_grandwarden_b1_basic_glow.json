@@ -1,0 +1,24 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":0.95,
+		"mass":1,
+		"spawnPointOffset":{"z":0.15},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.015,
+		"scale":[0.47,0,0.745,0.715,1,0.7],
+		"color":[1,1,1],
+		"alpha":1,
+		"angleJitter":30,
+		"loopMovieClip":true,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/grandwarden_b1_glow01 | 49e9c85e-2db0-4d37-93b2-1541eda04e67"]
+}

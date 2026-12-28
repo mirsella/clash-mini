@@ -1,0 +1,79 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"StateTags":["Default"],"Animation":"sc3d/chr_battlehealer_skin_nebula_idle | ec79f249-20bc-e05f-a036-e8418df4ee3b","Events":[{"Event":"Effect","Effect":"fx/effects/battlehealer_b1_wing | 9047f5ea-8eb8-3d9f-0e97-893b25a75e3d"}]},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_battlehealer_skin_nebula_attack | ec79f249-8254-f7dc-a211-b0c6d03828dc",
+			"TransInTime":0.5,
+			"TransOutTime":0.5,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":25},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":2},
+				{"Event":"Effect","Effect":"fx/effects/battlehealer_atk_start | 9047f5ea-9c3f-699c-9cec-feefbae5f964","Frame":2},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":25},
+				{"Event":"Effect","Effect":"fx/effects/battlehealer_atk_drop | 9047f5ea-4d93-6bcd-8d99-6199bdf98a75","Frame":25},
+				{"Event":"Audio","Sound":"soundbanks/skin_nebula/sfx_mini_nebula_atk_cast | 0e32651a-b811-d961-cbbd-1d115665b21a","Frame":15}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveUp",
+			"Loop":true,
+			"Controller":"Skill_WindUp",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_battlehealer_skin_nebula_skill | ec79f249-2fb2-ac85-8f59-a90f4d42427e",
+			"StartFrame":0,
+			"EndFrame":16,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/skin_nebula/sfx_mini_nebula_skill | 0e32651a-2088-d980-b683-621829a0af50"}]
+		},
+		{"Type":"AnimClip","Name":"SpecialLoop","Loop":true,"Controller":"Skill_Loop","StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_skin_nebula_skill | ec79f249-2fb2-ac85-8f59-a90f4d42427e","StartFrame":17,"EndFrame":38},
+		{"Type":"AnimClip","Name":"SpecialWaveDown","Loop":true,"Controller":"Skill_WindDown","StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_skin_nebula_skill | ec79f249-2fb2-ac85-8f59-a90f4d42427e","StartFrame":39,"EndFrame":55},
+		{"Type":"AnimClip","Name":"JumpMove","Loop":true,"Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_skin_nebula_jump | ec79f249-1ef8-7d7d-5e8e-672e75eaee02"},
+		{"Type":"AnimClip","Name":"JumpMove2","Loop":true,"Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_skin_nebula_jump | ec79f249-1ef8-7d7d-5e8e-672e75eaee02"},
+		{"Type":"AnimClip","Name":"TurnLeft","Loop":true,"Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_skin_nebula_jump | ec79f249-1ef8-7d7d-5e8e-672e75eaee02"},
+		{"Type":"AnimClip","Name":"TurnRight","Loop":true,"Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_skin_nebula_jump | ec79f249-1ef8-7d7d-5e8e-672e75eaee02"},
+		{"Type":"AnimClip","Name":"Stunned_start","StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_skin_nebula_dizzy | ec79f249-4c8e-ac55-ccaa-385d5e3cbb5a","StartFrame":0,"EndFrame":13},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_battlehealer_skin_nebula_idle | ec79f249-20bc-e05f-a036-e8418df4ee3b"},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_skin_nebula_knockout | ec79f249-3682-7a82-5696-e2f554371f44"},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_holding",
+			"Loop":true,
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_battlehealer_skin_nebula_drop | ec79f249-0b4a-b215-6b7f-44d421b5b0ca",
+			"StartFrame":0,
+			"EndFrame":1,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/skin_nebula/sfx_mini_nebula_drop | 0e32651a-753e-066f-fb0a-6b3b773980a5","NotLooped":true}]
+		},
+		{"Type":"AnimClip","Name":"OpenChest","Loop":true,"StateTags":["Chest"],"Animation":"sc3d/chr_battlehealer_skin_nebula_openchest | ec79f249-07bc-6ce7-6759-40083b9cbc8f"},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_skin_nebula_knockout | ec79f249-3682-7a82-5696-e2f554371f44"},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_skin_nebula_drop | ec79f249-0b4a-b215-6b7f-44d421b5b0ca","StartFrame":0,"EndFrame":1},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_battlehealer_skin_nebula_drop | ec79f249-0b4a-b215-6b7f-44d421b5b0ca",
+			"StartFrame":0,
+			"EndFrame":0,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/skin_nebula/sfx_mini_nebula_pick | 0e32651a-5990-0632-8603-36e7898074b0"}]
+		},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{"Type":"AnimClip","Name":"Stunned_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_skin_nebula_dizzy | ec79f249-4c8e-ac55-ccaa-385d5e3cbb5a","StartFrame":14,"EndFrame":14},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_start","Stunned_loop"]},
+		{"Type":"AnimClip","Name":"Deck_Alt_00","StateTags":["Deck","Collection","Shop"],"Animation":"sc3d/chr_battlehealer_skin_nebula_idle | ec79f249-20bc-e05f-a036-e8418df4ee3b"},
+		{"Type":"AnimClip","Name":"Deck_Alt_01","StateTags":["Deck","Collection","Shop"],"Animation":"sc3d/chr_battlehealer_skin_nebula_deck_alt_01 | ec79f249-af50-b7d7-cfe3-db4fca0b8306"},
+		{"Type":"AnimClip","Name":"Deck_Alt_02","StateTags":["Deck","Collection","Shop"],"Animation":"sc3d/chr_battlehealer_skin_nebula_deck_alt_02 | ec79f249-4252-b7d8-82e5-db4fca0c8306"},
+		{"Type":"AnimClip","Name":"Deck_Alt_03","StateTags":["Deck","Collection","Shop"],"Animation":"sc3d/chr_battlehealer_skin_nebula_deck_alt_04 | ec79f249-d048-b7d2-50db-db4fca068306"},
+		{"Type":"Random","Name":"Deck","Loop":true,"StateTags":["Deck"],"SubStates":["Deck_Alt_00","Deck_Alt_01","Deck_Alt_00","Deck_Alt_02","Deck_Alt_00","Deck_Alt_03","Deck_Alt_00"]},
+		{"Type":"Random","Name":"Shop","Loop":true,"StateTags":["Shop"],"SubStates":["Deck_Alt_00","Deck_Alt_01","Deck_Alt_00","Deck_Alt_02","Deck_Alt_00","Deck_Alt_03","Deck_Alt_00"]},
+		{"Type":"Random","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"SubStates":["Deck_Alt_00","Deck_Alt_01","Deck_Alt_00","Deck_Alt_02","Deck_Alt_00","Deck_Alt_03","Deck_Alt_00"]},
+		{"Type":"AnimClip","Name":"Victory_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_skin_nebula_victory | ec79f249-0018-6746-80a3-dafec8271bbb","StartFrame":32,"EndFrame":92},
+		{"Type":"AnimClip","Name":"Victory_start","StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_skin_nebula_victory | ec79f249-0018-6746-80a3-dafec8271bbb","EndFrame":31},
+		{"Type":"Sequence","Name":"Victory","StateTags":["Combat"],"SubStates":["Victory_start","Victory_loop"]}
+	],
+	"DefaultState":"Idle"
+}

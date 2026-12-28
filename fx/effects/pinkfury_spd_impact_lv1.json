@@ -1,0 +1,27 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"BlendMode":1,
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/p_natureborn_b1_pushhit02 | 21fb952f-7c99-6b3c-bc60-b73476915ba5",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Spine1",
+			"Offset":{},
+			"ComponentScale":1.15
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/p_natureborn_b1_pushhit01 | 21fb952f-359e-6b55-9565-b73476945ba5",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Spine1",
+			"Offset":{},
+			"ComponentScale":1.15,
+			"ForcedLength":100
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/pinkfury_spd_impact01 | 21fb952f-2e2f-a05c-2ed6-04466084e293","FollowPosition":true,"FollowAngle":true,"FollowBone":"Spine1","Offset":{},"ComponentScale":1.15}
+	]
+}

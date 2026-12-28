@@ -1,0 +1,26 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":0.05,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"Ground"},
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.01,
+		"scale":[0.052083343,0.40364584,0.4166667,0.9947917,1.25,0.75],
+		"color":[0.40625,0.34114587,0.28125,0.9947917,[1,1,1],[1,0.8,1]],
+		"alpha":[0.8411459,0.005208373,0.6276042,0.99479175,1,0.2],
+		"angleJitter":360,
+		"loopMovieClip":true,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/effects/star_lights_glow01 | 49e9c85e-1763-4398-bd49-a2d59d46909f"]
+}

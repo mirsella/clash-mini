@@ -1,0 +1,62 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"StateTags":["Default"],"Animation":"sc3d/chr_minipekka_idle | ec79f249-b77c-bb07-97ab-350516b84431"},
+		{"Type":"AnimClip","Name":"Deck","Loop":true,"StateTags":["Deck"],"Animation":"sc3d/chr_minipekka_idle | ec79f249-b77c-bb07-97ab-350516b84431","TransInTime":0.01,"TransOutTime":0.01},
+		{"Type":"AnimClip","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"Animation":"sc3d/chr_minipekka_idle | ec79f249-b77c-bb07-97ab-350516b84431","TransInTime":0.01},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_minipekka_attack | ec79f249-59c1-725e-199a-69079c1df8f0",
+			"TransInTime":0.01,
+			"TransOutTime":0.01,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":18},
+				{"Event":"Effect","Effect":"fx/effects/minipekka_atk_pickup | 9047f5ea-28b9-6e08-8841-b613c19c828e","Frame":6},
+				{"Event":"Effect","Effect":"fx/effects/minipekka_atk_drop | 9047f5ea-0107-61a1-a1de-92cb3f5a3f8c","Frame":20}
+			]
+		},
+		{"Type":"AnimClip","Name":"SpecialWaveUp","Loop":true,"Controller":"Skill_WindUp","StateTags":["Combat"],"Animation":"sc3d/chr_minipekka_idle | ec79f249-b77c-bb07-97ab-350516b84431"},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove",
+			"Controller":"JumpMoveSeq",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_minipekka_jump | ec79f249-b995-6e88-d9ff-186032c250fa",
+			"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_mini_skin_helpfu_move | 9047f5ea-b961-6759-99b8-a915e8fd45dd","Frame":7}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2",
+			"Controller":"JumpMoveSeq",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_minipekka_jump | ec79f249-b995-6e88-d9ff-186032c250fa",
+			"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_mini_skin_helpfu_move | 9047f5ea-b961-6759-99b8-a915e8fd45dd","Frame":7}]
+		},
+		{"Type":"AnimClip","Name":"TurnLeft","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_minipekka_jump | ec79f249-b995-6e88-d9ff-186032c250fa","TransInTime":0.01,"TransOutTime":0.01},
+		{"Type":"AnimClip","Name":"TurnRight","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_minipekka_jump | ec79f249-b995-6e88-d9ff-186032c250fa","TransInTime":0.01,"TransOutTime":0.01},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_minipekka_knockout | ec79f249-8503-ed43-456d-751496d3050a"},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_minipekka_knockout | ec79f249-8503-ed43-456d-751496d3050a"},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_minipekka_knockout | ec79f249-8503-ed43-456d-751496d3050a"},
+		{"Type":"AnimClip","Name":"OpenChest","Loop":true,"StateTags":["Chest"],"Animation":"sc3d/chr_minipekka_idle | ec79f249-b77c-bb07-97ab-350516b84431","TransInTime":0.01},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_minipekka_drop_inair | ec79f249-2a59-f2d5-eabc-391c1af5d63e","StartFrame":0,"EndFrame":1},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_minipekka_drop | ec79f249-a854-6314-28b5-71cefd7a8cba",
+			"StartFrame":2,
+			"EndFrame":17,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_mini_skin_helpfu_drop | 9047f5ea-a9b0-61c9-8920-e7501ef627f5"}]
+		},
+		{"Type":"AnimClip","Name":"Victory_in","StateTags":["Combat"],"Animation":"sc3d/chr_minipekka_victroy | ec79f249-9767-fea1-7748-0f85de0d78ef","StartFrame":0,"EndFrame":31},
+		{"Type":"Sequence","Name":"Victory","Loop":true,"StateTags":["Combat"],"SubStates":["Victory_in","Victory_loop"]},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{"Type":"AnimClip","Name":"Victory_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_minipekka_victroy | ec79f249-9767-fea1-7748-0f85de0d78ef","StartFrame":31,"EndFrame":170},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_minipekka_dizzy | ec79f249-9d8a-20b2-dd37-c97492fd44ef"},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_minipekka_dizzy | ec79f249-9d8a-20b2-dd37-c97492fd44ef","StartFrame":19,"EndFrame":19}
+	],
+	"DefaultState":"Idle"
+}

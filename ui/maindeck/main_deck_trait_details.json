@@ -1,0 +1,70 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"MainDeckTraitDetails",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"resource_mc":"sc/ui/main_tips_trait_grp | 49e9c85e-4039-403d-8e19-e6132177e5c1",
+				"children":[
+					{
+						"name":"container",
+						"type":1,
+						"children":[
+							{
+								"name":"info",
+								"type":1,
+								"children":[
+									{"name":"text_name","type":2},
+									{
+										"name":"trait_detail_1",
+										"type":1,
+										"children":[
+											{"name":"text_num","type":2},
+											{"name":"text_describe","type":2},
+											{"name":"text_num_gray","type":2},
+											{"name":"text_describe_gray","type":2},
+											{"name":"text_num_white","type":2},
+											{"name":"text_describe_white","type":2}
+										]
+									},
+									{
+										"name":"trait_detail_2",
+										"type":1,
+										"children":[
+											{"name":"text_num","type":2},
+											{"name":"text_describe","type":2},
+											{"name":"text_num_gray","type":2},
+											{"name":"text_describe_gray","type":2},
+											{"name":"text_num_white","type":2},
+											{"name":"text_describe_white","type":2}
+										]
+									},
+									{"name":"trait_unit_1","base":"ui/maindeck/main_deck_trait_unit | 69679a2e-7685-b12b-b6f8-e653eca158bc","type":4},
+									{"name":"trait_unit_2","base":"ui/maindeck/main_deck_trait_unit | 69679a2e-7685-b12b-b6f8-e653eca158bc","type":4},
+									{"name":"trait_unit_3","base":"ui/maindeck/main_deck_trait_unit | 69679a2e-7685-b12b-b6f8-e653eca158bc","type":4},
+									{"name":"trait_unit_4","base":"ui/maindeck/main_deck_trait_unit | 69679a2e-7685-b12b-b6f8-e653eca158bc","type":4},
+									{"name":"trait_unit_5","base":"ui/maindeck/main_deck_trait_unit | 69679a2e-7685-b12b-b6f8-e653eca158bc","type":4},
+									{"name":"trait_unit_6","base":"ui/maindeck/main_deck_trait_unit | 69679a2e-7685-b12b-b6f8-e653eca158bc","type":4},
+									{"name":"trait_unit_8","base":"ui/maindeck/main_deck_trait_unit | 69679a2e-7685-b12b-b6f8-e653eca158bc","type":4},
+									{"name":"trait_unit_7","base":"ui/maindeck/main_deck_trait_unit | 69679a2e-7685-b12b-b6f8-e653eca158bc","type":4},
+									{"name":"trait_unit_9","base":"ui/maindeck/main_deck_trait_unit | 69679a2e-7685-b12b-b6f8-e653eca158bc","type":4},
+									{"name":"trait_unit_10","base":"ui/maindeck/main_deck_trait_unit | 69679a2e-7685-b12b-b6f8-e653eca158bc","type":4},
+									{"name":"trait_unit_11","base":"ui/maindeck/main_deck_trait_unit | 69679a2e-7685-b12b-b6f8-e653eca158bc","type":4},
+									{"name":"trait_unit_12","base":"ui/maindeck/main_deck_trait_unit | 69679a2e-7685-b12b-b6f8-e653eca158bc","type":4}
+								]
+							},
+							{"name":"icon","type":1,"children":[{"name":"placeholder_icon","type":1}]}
+						]
+					}
+				],
+				"comps":[{"_t":"Layout","x":{"pivot":0.5},"y":{"pivot":0.5}}]
+			}
+		],
+		"comps":[
+			{"_t":"Layout","x":{"anchor_max":1},"y":{"anchor_max":1}},
+			{"_t":"CanvasScaler","scale":{"mode":1,"ref_size":{"x":590,"y":1277}}}
+		]
+	}
+}

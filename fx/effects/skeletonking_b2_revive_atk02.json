@@ -1,0 +1,27 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_skeletonking_b2_atk02_slash02 | 21fb952f-bf10-73c0-bf4f-7965f1b5a862",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"Offset":{"z":0.3},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.7
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_skeletonking_b2_lt_02 | 21fb952f-4800-35db-68bf-2378bd77cda1",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"root",
+			"Offset":{},
+			"ComponentScale":0.85
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":0.2,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.01,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.05,
+		"scale":0.15,
+		"color":[1,1,0.5],
+		"alpha":1,
+		"angleJitter":360,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/battleboxer_def_atk_hit | 49e9c85e-d4bf-41bb-9d5e-0f12ba0047fc"]
+}

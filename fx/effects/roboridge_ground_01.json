@@ -1,0 +1,10 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/effects/em_roboridge_ground | 21fb952f-e432-64a9-e481-a8643e926796","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/effects/em_roboridge_ground | 21fb952f-e432-64a9-e481-a8643e926796","Offset":{"x":1},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/effects/em_roboridge_ground | 21fb952f-e432-64a9-e481-a8643e926796","Offset":{"x":2},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/effects/em_roboridge_ground | 21fb952f-e432-64a9-e481-a8643e926796","Offset":{"x":-1},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/effects/em_roboridge_ground | 21fb952f-e432-64a9-e481-a8643e926796","Offset":{"x":-2},"ComponentScale":1},
+		{"Type":"particle_emitter","ParticleEmitter":"fx/effects/em_roboridge_ground_parti | 21fb952f-da73-a78b-3a1e-61063b41af48","Offset":{},"ComponentScale":1}
+	]
+}

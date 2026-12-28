@@ -1,0 +1,104 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_promo_monk_trail_dust | 21fb952f-68e2-a114-e84a-e84d1dcd0b8e",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"y":0.7,"z":0.1},
+			"ComponentScale":1,
+			"StartTime":0.15
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/Monk_Projectile | 49e9c85e-9be0-428b-ad26-48af3789f1b0",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"z":0.1},
+			"ComponentScale":1,
+			"StartTime":0.08,
+			"Loop":true
+		},
+		{
+			"Type":"particle_emitter",
+			"BlendMode":1,
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_promo_monk_trail_dust_add | 21fb952f-6484-3f09-444b-4bccb6972d46",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"y":0.55,"z":0.1},
+			"ComponentScale":1,
+			"StartTime":0.15
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"ParticleEmitter":"fx/particles/em_promo_monk_trail_image | 21fb952f-e9f2-3cb9-295e-4b30fc27e5ba",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"y":0.5,"z":0.1},
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_promo_monk_trail_particle | 21fb952f-5e14-2749-1e70-aead8dc91c85",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1,
+			"StartTime":0.1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_promo_monk_trail_star | 21fb952f-f43d-6929-9428-c743dcfca88a",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1,
+			"StartTime":0.1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_promo_monk_trail_line01 | 21fb952f-4e0a-28d9-2edd-0cfdda65ec39",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"y":0.5},
+			"ComponentScale":0.6,
+			"StartTime":0.1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_promo_monk_trail_line02 | 21fb952f-b86f-68b0-d8ae-5ca98e3a5768",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"y":0.8},
+			"ComponentScale":0.7,
+			"StartTime":0.1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_promo_monk_trail_line03 | 21fb952f-4b71-68b1-8bb0-5ca98e3b5768",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"y":0.1},
+			"ComponentScale":0.6,
+			"StartTime":0.1
+		}
+	]
+}

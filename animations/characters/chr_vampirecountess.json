@@ -1,0 +1,78 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"StateTags":["Default"],"Animation":"sc3d/chr_vampirecountess_idle | ec79f249-a685-4e66-a6d5-8d0f7ae22dae"},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill_Alt_00",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_vampirecountess_attack | ec79f249-dcca-4c7c-bc35-6ae4e4949be9",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":24},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":24},
+				{"Event":"Effect","Effect":"fx/effects/sfx_hero_countess_atk | 9047f5ea-d709-63f7-b72b-be4a3ff0aad9","Frame":24}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill_Alt_01",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_vampirecountess_attack2 | ec79f249-e42d-46e4-a485-a8635525e73e",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":24},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":24},
+				{"Event":"Effect","Effect":"fx/effects/sfx_hero_countess_atk | 9047f5ea-d709-63f7-b72b-be4a3ff0aad9","Frame":24}
+			]
+		},
+		{"Type":"AnimClip","Name":"Victory_Start","StateTags":["Combat","Collection"],"Animation":"sc3d/chr_vampirecountess_victory | ec79f249-24e1-4c44-84a4-6d616286ffba","TransInTime":0.049999997},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveUp",
+			"Controller":"Skill_WindUp",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_vampirecountess_skill_start | ec79f249-509c-4f10-9010-cbda5a6cbc77",
+			"Events":[
+				{"Event":"Marker","Name":"effect_frame","Frame":14},
+				{"Event":"Effect","Effect":"fx/effects/vampire_def_ability_dash_disappear | 9047f5ea-cb20-6b6b-ab9c-95c67cab8a59","Frame":1},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":14},
+				{"Event":"Effect","Effect":"fx/effects/sfx_hero_countess_skill_cast | 9047f5ea-b63c-68d6-96d9-0864c1d93cad"}
+			]
+		},
+		{"Type":"AnimClip","Name":"SpecialLoop","Loop":true,"Controller":"Skill_Loop","StateTags":["Combat"],"Animation":"sc3d/chr_vampirecountess_skill | ec79f249-075a-4d87-8722-2252f9225960"},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveDown",
+			"Controller":"Skill_WindDown",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_vampirecountess_skill_end | ec79f249-d5d5-4a75-b5ef-0774d97a18ef",
+			"TransOutTime":0.049999997,
+			"Events":[
+				{"Event":"Marker","Name":"effect_frame","Frame":4},
+				{"Event":"Effect","Effect":"fx/effects/vampire_def_skill_dash_slash | 9047f5ea-be34-66fe-be81-97e07efe1f8f","Frame":8},
+				{"Event":"Effect","Effect":"fx/effects/vampire_def_ability_dash_appear | 9047f5ea-af7a-64ef-af2e-1dc572c9a6cd","Frame":5},
+				{"Event":"Effect","Effect":"fx/effects/sfx_hero_countess_skill_hit | 9047f5ea-62a2-6202-826b-94aa48d82069"}
+			]
+		},
+		{"Type":"AnimClip","Name":"JumpMove","Loop":true,"Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_vampirecountess_idle | ec79f249-a685-4e66-a6d5-8d0f7ae22dae"},
+		{"Type":"AnimClip","Name":"JumpMove2","Loop":true,"Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_vampirecountess_idle | ec79f249-a685-4e66-a6d5-8d0f7ae22dae"},
+		{"Type":"AnimClip","Name":"TurnLeft","Loop":true,"Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_vampirecountess_idle | ec79f249-a685-4e66-a6d5-8d0f7ae22dae"},
+		{"Type":"AnimClip","Name":"TurnRight","Loop":true,"Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_vampirecountess_idle | ec79f249-a685-4e66-a6d5-8d0f7ae22dae"},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_vampirecountess_dizzy | ec79f249-6822-4588-88e8-d175df4e2f37"},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_vampirecountess_knockout | ec79f249-7092-4d10-9089-1536d76231ed"},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_vampirecountess_knockout | ec79f249-7092-4d10-9089-1536d76231ed"},
+		{"Type":"AnimClip","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"Animation":"sc3d/chr_vampirecountess_idle | ec79f249-a685-4e66-a6d5-8d0f7ae22dae"},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_vampirecountess_knockout | ec79f249-7092-4d10-9089-1536d76231ed"},
+		{"Type":"AnimClip","Name":"Drop","StateTags":["Combat"],"Animation":"sc3d/chr_vampirecountess_drop | ec79f249-d955-43f9-b963-4ed9fed70913","Events":[{"Event":"Effect","Effect":"fx/effects/sfx_hero_countess_drop | 9047f5ea-6a68-6faa-aa43-9bcdb57479ef"}]},
+		{"Type":"AnimClip","Name":"OpenChest","Loop":true,"StateTags":["Chest"],"Animation":"sc3d/chr_vampirecountess_idle | ec79f249-a685-4e66-a6d5-8d0f7ae22dae"},
+		{"Type":"AnimClip","Name":"Leaderboard","Loop":true,"StateTags":["Leaderboard"],"Animation":"sc3d/chr_vampirecountess_trophyroad_idle | ec79f249-fd9d-47fd-bde0-0f0137fed68c"},
+		{"Type":"AnimClip","Name":"Victory_Loop","Loop":true,"StateTags":["Combat","Collection"],"Animation":"sc3d/chr_vampirecountess_victory | ec79f249-24e1-4c44-84a4-6d616286ffba","StartFrame":49,"EndFrame":49},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_vampirecountess_dizzy | ec79f249-6822-4588-88e8-d175df4e2f37","StartFrame":19,"EndFrame":19},
+		{"Type":"Sequence","Name":"Victory","StateTags":["Combat"],"SubStates":["Victory_Start","Victory_Loop"]},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{"Type":"Random","Name":"PrimarySkill","Loop":true,"StateTags":["Combat"],"SubStates":["PrimarySkill_Alt_00","PrimarySkill_Alt_01"]},
+		{"Type":"AnimClip","Name":"Tpose","Loop":true,"Animation":"sc3d/chr_vampirecountess_tpose | ec79f249-8394-4b03-8387-45fe982878f8"},
+		{"Type":"Sequence","Name":"Levelup","StateTags":["Collection"],"SubStates":["Victory_Start","Victory_Loop"]}
+	],
+	"DefaultState":"Idle"
+}

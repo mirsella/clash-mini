@@ -1,0 +1,13 @@
+{
+	"Components":[
+		{
+			"Type":"color_filter",
+			"Additive":{"r":1,"g":0.19607843,"a":1},
+			"Multiplicative":{"r":1,"g":1,"b":1,"a":1},
+			"FadeOutTime":0.2,
+			"ForcedLength":0.1,
+			"Loop":true
+		},
+		{"Type":"sound","Sound":"soundbanks/minis_minipeakka/sfx_mini_minipeaka_atk_hit | 0e32651a-c94e-4f29-a990-4168e89f3ca0","ForcedLength":0.1,"Loop":true}
+	]
+}

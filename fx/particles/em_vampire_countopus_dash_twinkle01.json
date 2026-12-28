@@ -1,0 +1,35 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":50,
+		"emitterDelay":0.1,
+		"lifetime":1.2,
+		"lifetimeJitter":0.2,
+		"mass":1,
+		"spawnPointOffset":{"z":1.5},
+		"gravity":[0,-14,0.5],
+		"components":[
+			{"__class":"SpawnRate","duration":0.05,"spawnRate":150},
+			{"__class":"SpawnLocation","spawnShape":1,"spawnMaxSize":0.1},
+			{"__class":"SpawnVelocityComponent","velocity":[0,-10,0],"velocityJitter":[0,23,0]},
+			{"__class":"Deceleration","deceleration":[45,45,0]},
+			{"__class":"Drag","dragCoeffecient":200},
+			{"__class":"SpawnCone","direction":[0,20,2],"directionJitterAngle":1,"velocity":-1.5,"velocityJitter":3}
+		]
+	},
+	"render":{
+		"globalScale":0.02,
+		"scale":0.4,
+		"scaleJitter":0.3,
+		"color":[[1,1,1],[0.1,1,1]],
+		"alpha":[0.671875,0.020833343,0.765625,0.5338542,1,0],
+		"angleJitter":360,
+		"rotationSpeedJitter":360,
+		"loopMovieClip":true,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/effects/Countopus_twinkle01 | 49e9c85e-f2b9-46f6-b11c-aa17275a584e","sc/effects/Countopus_twinkle02 | 49e9c85e-588f-42de-b895-1431e574bfd4"]
+}

@@ -1,0 +1,10 @@
+{
+  "characters": 102,
+  "heroes": 17,
+  "skins": 166,
+  "character_buffs": 625,
+  "projectiles": 119,
+  "decoded_tables": 83,
+  "normalized_tables": 83,
+  "schema_documentation_tables": 83
+}

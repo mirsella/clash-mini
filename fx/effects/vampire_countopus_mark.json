@@ -1,0 +1,9 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/bd_vampirefear_mark | 21fb952f-7488-6bf4-b493-5e12512b9e6f","FollowPosition":true,"Offset":{"z":0.33333334}},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_vampire_countopus_mark_shadow01 | 21fb952f-4bfd-66eb-ab35-173e5159131d","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_vampire_countopus_mark_glow01 | 21fb952f-2377-6723-a3d3-039ef186345a","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_vampire_countopus_mark_ripple01 | 21fb952f-60a9-6600-808d-b42ac849e59e","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_vampire_countopus_mark_bubble01 | 21fb952f-e10d-6d81-819d-2dbf58fc3231","Offset":{},"ComponentScale":1}
+	]
+}

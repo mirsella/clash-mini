@@ -1,0 +1,28 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_stormwizard_def_skill_ground | 21fb952f-55dd-26c5-35c4-811dee83173e","Offset":{},"ComponentScale":1},
+		{
+			"Type":"particle_emitter",
+			"BlendMode":1,
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_stormwizard_def_skill_ground_dust | 21fb952f-6675-ad86-e6a1-2421a3906af4",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.2
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_stormwizard_def_skill_ground_wind | 21fb952f-7466-2977-34e4-c0c01330ca6a",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		}
+	]
+}

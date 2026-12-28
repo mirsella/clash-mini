@@ -1,0 +1,97 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle_alt_00","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_giantskeleton_idle | ec79f249-2a14-40ca-8a5e-1c0782a73e0f","EndFrame":120},
+		{"Type":"AnimClip","Name":"Idle_alt_01","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_giantskeleton_idle_alt_01 | ec79f249-2ec0-2ce3-4e66-4a284f6ea0b9"},
+		{"Type":"AnimClip","Name":"Idle_alt_02","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_giantskeleton_idle_alt_02 | ec79f249-0f38-62e1-8fed-33d22325070d"},
+		{"Type":"AnimClip","Name":"Idle_alt_03","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_giantskeleton_idle_alt_03 | ec79f249-c0e8-362f-a079-a74e2e9ac6f8"},
+		{"Type":"AnimClip","Name":"Idle_alt_04","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_giantskeleton_idle_alt_04 | ec79f249-e17b-a6e6-a1c7-b1a25ae45238"},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_giantskeleton_attack | ec79f249-5849-4cd8-9893-21ca4e872a0b",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":22},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":5},
+				{"Event":"Effect","Effect":"fx/effects/sfx_mini_giantskeleton_cast | 9047f5ea-851f-6a05-85f5-591f85c27df8","Frame":5},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":22},
+				{"Event":"Audio","Sound":"soundbanks/minis_giantskeleton/sfx_mini_giantskeleton_atk | 0e32651a-dad8-d89c-7a0f-619c6c3587ca","Frame":20}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SecondarySkill",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_giantskeleton_deathattack | ec79f249-70fb-44b0-b08e-b9f0cb5106e0",
+			"Events":[
+				{"Event":"Marker","Name":"anticipation_effect","Frame":15},
+				{"Event":"Effect","Effect":"fx/effects/explosion_anticipation | 9047f5ea-a87a-6fa8-a89f-3107e4664a9b","Frame":15},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":3},
+				{"Event":"Effect","Effect":"fx/effects/sfx_mini_giantskeleton_bomb | 9047f5ea-d22b-6612-92ef-b47c7a247049","Frame":3}
+			]
+		},
+		{"Type":"AnimClip","Name":"Victory_start","StateTags":["Combat"],"Animation":"sc3d/chr_giantskeleton_victory | ec79f249-a04f-4b20-a0a7-bf20dfbfd21d","StartFrame":0,"EndFrame":47},
+		{"Type":"AnimClip","Name":"Victory_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_giantskeleton_victory | ec79f249-a04f-4b20-a0a7-bf20dfbfd21d","StartFrame":47},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove",
+			"Controller":"JumpMoveSeq",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_giantskeleton_jump | ec79f249-b4a1-72f0-1437-7c3749d2d8a4",
+			"EndFrame":38,
+			"Events":[{"Event":"Marker","Name":"drop_effect","Frame":21},{"Event":"Effect","Effect":"fx/effects/sfx_mini_giantskeleton_move | 9047f5ea-ab99-600b-8be6-78b7310f6aa7","Frame":21}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2",
+			"Controller":"JumpMoveSeq",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_giantskeleton_jump | ec79f249-b4a1-72f0-1437-7c3749d2d8a4",
+			"StartFrame":38,
+			"EndFrame":76,
+			"Events":[{"Event":"Marker","Name":"drop_effect","Frame":21},{"Event":"Effect","Effect":"fx/effects/sfx_mini_giantskeleton_move | 9047f5ea-ab99-600b-8be6-78b7310f6aa7","Frame":21}]
+		},
+		{"Type":"AnimClip","Name":"TurnLeft","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_giantskeleton_jump | ec79f249-b4a1-72f0-1437-7c3749d2d8a4"},
+		{"Type":"AnimClip","Name":"TurnRight","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_giantskeleton_jump | ec79f249-b4a1-72f0-1437-7c3749d2d8a4"},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_giantskeleton_dizzy | ec79f249-449d-4b44-84c7-c2d1789dc435"},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_giantskeleton_dizzy | ec79f249-449d-4b44-84c7-c2d1789dc435","StartFrame":19,"EndFrame":19},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_giantskeleton_knockout | ec79f249-2411-4624-a49d-e2bfd0d2b661"},
+		{"Type":"Sequence","Name":"Victory","Loop":true,"StateTags":["Combat"],"SubStates":["Victory_start","Victory_Loop"]},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_giantskeleton_knockout | ec79f249-2411-4624-a49d-e2bfd0d2b661"},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_giantskeleton_drop | ec79f249-0566-4d85-85f6-985b113fedcb",
+			"StartFrame":0,
+			"EndFrame":0,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_mini_giantskeleton_move | 9047f5ea-ab99-600b-8be6-78b7310f6aa7"}]
+		},
+		{"Type":"AnimClip","Name":"Drop_landing","StateTags":["Combat"],"Animation":"sc3d/chr_giantskeleton_drop | ec79f249-0566-4d85-85f6-985b113fedcb","Events":[{"Event":"Audio","Sound":"soundbanks/minis_giantskeleton/sfx_mini_giantskeleton_move | 0e32651a-9dfe-d097-3d14-bca0f203f38a"}]},
+		{"Type":"AnimClip","Name":"OpenChest_in","StateTags":["Chest"],"Animation":"sc3d/chr_giantskeleton_openchest | ec79f249-8b1d-e132-6b98-5afd7469c52f"},
+		{"Type":"AnimClip","Name":"OpenChest_loop","Loop":true,"StateTags":["Chest"],"Animation":"sc3d/chr_giantskeleton_openchest | ec79f249-8b1d-e132-6b98-5afd7469c52f","StartFrame":152,"EndFrame":152},
+		{"Type":"Sequence","Name":"OpenChest","StateTags":["Chest"],"SubStates":["OpenChest_in","OpenChest_loop"]},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{
+			"Type":"Random",
+			"Name":"Deck",
+			"Loop":true,
+			"StateTags":["Deck"],
+			"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_03","Idle_alt_00","Idle_alt_00","Idle_alt_04"]
+		},
+		{"Type":"Random","Name":"Shop","Loop":true,"StateTags":["Shop"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_01"]},
+		{"Type":"Random","Name":"Idle","Loop":true,"StateTags":["Default"],"SubStates":["Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_00"]},
+		{
+			"Type":"Random",
+			"Name":"CollectionView",
+			"Loop":true,
+			"StateTags":["Collection"],
+			"SubStates":["Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_00","Idle_alt_04","Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_03"]
+		}
+	],
+	"DefaultState":"Idle"
+}

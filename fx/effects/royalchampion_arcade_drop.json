@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":4,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_royalchampion_arcade_drop | 21fb952f-92ba-3a9e-d2e0-50b24160b5b8","Offset":{},"ComponentScale":1.25},
+		{"Type":"particle_emitter","Layer":4,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_royalchampion_drop_ground | 21fb952f-efd8-b6df-afd6-1d9b28a73dbf","Offset":{},"ComponentScale":1}
+	]
+}

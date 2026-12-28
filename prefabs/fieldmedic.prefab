@@ -1,0 +1,21 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_battlehealer_skin_fieldmedic_rig","uuid":"ec79f249-f9fe-7e49-3979-598c499360f2"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_battlehealer_skin_fieldmedic_rig_lod1","uuid":"ec79f249-23d1-a988-c3e1-ad117868c549"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_battlehealer_skin_fieldmedic_rig_lod2","uuid":"ec79f249-b6d2-a989-76e3-ad117869c549"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_battlehealer_skin_fieldmedic","uuid":"defe63bc-a838-b527-08f1-289015e52386"}
+				}
+			]
+		}
+	}
+}

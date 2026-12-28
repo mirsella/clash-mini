@@ -1,0 +1,28 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":5,
+		"lifetime":0.8,
+		"lifetimeJitter":0.3,
+		"mass":1,
+		"spawnPointOffset":{"z":-0.5},
+		"components":[
+			{"__class":"SpawnRate","duration":0.1,"durationJitter":0.01,"spawnRate":50},
+			{"__class":"SpawnCone","direction":[0,0,1],"velocity":10,"velocityJitter":5},
+			{"__class":"Deceleration","deceleration":[0,0,1]},
+			{"__class":"SpawnLocation","spawnShape":1,"spawnMinSize":0.45,"spawnMaxSize":0.55},
+			{"__class":"Drag","dragCoeffecient":15000}
+		]
+	},
+	"render":{
+		"globalScale":0.03,
+		"scale":[0,-2.486979,0.3385417,-0.97395825,0.2,0.05],
+		"scaleJitter":0.03,
+		"color":[1,1,1],
+		"alpha":1,
+		"alphaFadeout":0.5,
+		"trailDuration":0.2,
+		"trailWidth":5
+	},
+	"movieclip":["sc/effects/particle_rectangle_cyberarrow01 | 49e9c85e-9abc-4530-a201-8502f7315f8d","sc/effects/particle_rectangle_cyberarrow02 | 49e9c85e-9c0b-4106-a454-73126a9dcc8f","sc/effects/particle_rectangle_cyberarrow03 | 49e9c85e-a9c5-423e-8c8e-cd4822a13297"]
+}

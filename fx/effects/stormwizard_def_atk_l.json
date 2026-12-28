@@ -1,0 +1,26 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_stormwizard_def_atk_glow | 21fb952f-e6ef-2401-a6e0-2e9df482bd83",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Finger3_L",
+			"Offset":{"z":0.1},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.5
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_stormwizard_def_atk_wind | 21fb952f-1d8d-e18e-5da8-efc47d73512b",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Finger3_L",
+			"Offset":{"z":0.1},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.35
+		}
+	]
+}

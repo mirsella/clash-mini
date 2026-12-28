@@ -1,0 +1,10 @@
+{
+	"Components":[
+		{"Type":"blackboard_sub_effect","SubEffect":"fx/effects/pinkfury_special_hit_lv1 | 9047f5ea-c5ea-7f4b-ef22-a6f26ba4acb8","BlackboardKey":"elixir","Min":1,"Max":1,"MinInclusive":true,"MaxInclusive":true},
+		{"Type":"blackboard_sub_effect","SubEffect":"fx/effects/pinkfury_special_hit_lv2 | 9047f5ea-8651-bd5c-4648-3a04de9b2bbd","BlackboardKey":"elixir","Min":2,"Max":2,"MinInclusive":true,"MaxInclusive":true},
+		{"Type":"blackboard_sub_effect","SubEffect":"fx/effects/pinkfury_special_hit_lv3 | 9047f5ea-1953-bd5d-f949-3a04de9c2bbd","BlackboardKey":"elixir","Min":3,"Max":3,"MinInclusive":true,"MaxInclusive":true},
+		{"Type":"blackboard_sub_effect","SubEffect":"fx/effects/pinkfury_special_hit_lv4 | 9047f5ea-ac54-bd5e-ac4b-3a04de9d2bbd","BlackboardKey":"elixir","Min":4,"Max":4,"MinInclusive":true,"MaxInclusive":true},
+		{"Type":"blackboard_sub_effect","SubEffect":"fx/effects/pinkfury_special_hit_lv5 | 9047f5ea-3f56-bd5f-5f4d-3a04de9e2bbd","BlackboardKey":"elixir","Min":5,"Max":999,"MinInclusive":true,"MaxInclusive":true},
+		{"Type":"blackboard_sub_effect","SubEffect":"fx/effects/pinkfury_basic_hit | 9047f5ea-8684-2526-a6c9-bd5b89e5c92f","BlackboardKey":"elixir","MinInclusive":true,"MaxInclusive":true}
+	]
+}

@@ -1,0 +1,24 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":2,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"Ground"},
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.008,
+		"scale":[0.48177084,0.0052083433,0.6588542,0.6822917,2,2.1],
+		"color":[0.40625,0.34114587,0.28125,0.9947917,[1,1,1],[1,1,0.5]],
+		"alpha":[0.27864584,0.41145834,0.5416667,0.9791667,1,0],
+		"angleJitter":360,
+		"loopMovieClip":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/SpearGoblin_B4_atk_hit_bot03 | 49e9c85e-ef98-424a-b39f-77f930ac66f6"]
+}

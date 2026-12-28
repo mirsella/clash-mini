@@ -1,0 +1,135 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle_alt_00","StateTags":["Default","Collection","Deck","Shop"],"Animation":"sc3d/chr_vampirecountess_skin_countopus_idle | ec79f249-7b9f-bc33-1baa-3662f82a5721"},
+		{"Type":"AnimClip","Name":"Idle_alt_01","StateTags":["Collection","Deck","Shop","Default"],"Animation":"sc3d/chr_vampirecountess_skin_countopus_idle_alt_01 | ec79f249-8381-be95-233c-43cc981dacd6"},
+		{"Type":"AnimClip","Name":"Idle_alt_02","StateTags":["Collection","Deck","Shop","Default"],"Animation":"sc3d/chr_vampirecountess_skin_countopus_idle_alt_02 | ec79f249-1683-be96-d63d-43cc981eacd6"},
+		{"Type":"AnimClip","Name":"Idle_alt_03","StateTags":["Collection","Deck","Shop","Default"],"Animation":"sc3d/chr_vampirecountess_skin_countopus_idle_alt_03 | ec79f249-a984-be97-893f-43cc981facd6"},
+		{"Type":"AnimClip","Name":"Idle_alt_04","StateTags":["Collection","Deck","Shop","Default"],"Animation":"sc3d/chr_vampirecountess_skin_countopus_idle_alt_04 | ec79f249-3c86-be98-3c41-43cc9820acd6"},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill_Alt_00",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_vampirecountess_skin_countopus_attack_alt_01 | ec79f249-3145-e5f1-f13c-f951074b269f",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":24},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":24},
+				{"Event":"Audio","Sound":"soundbanks/skin_countopus/sfx_hero_skin_countopus_atk | 0e32651a-3a44-11ec-ae02-e7c9cdc746af","Frame":15}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill_Alt_01",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_vampirecountess_skin_countopus_attack | ec79f249-7597-a2ae-f5a6-90d4f90b89eb",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":24},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":24},
+				{"Event":"Audio","Sound":"soundbanks/skin_countopus/sfx_hero_skin_countopus_atk | 0e32651a-3a44-11ec-ae02-e7c9cdc746af","Frame":15}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveUp",
+			"Controller":"Skill_WindUp",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_vampirecountess_skin_countopus_skill | ec79f249-4e7a-2968-eec9-12cc76b2d062",
+			"StartFrame":0,
+			"EndFrame":17,
+			"Events":[{"Event":"Marker","Name":"effect_frame","Frame":14},{"Event":"Effect","Effect":"fx/effects/vampire_countopus_disappear | 9047f5ea-2a2a-686a-aa9f-45f580fbe557","Frame":1},{"Event":"Audio","Sound":"soundbanks/skin_countopus/sfx_hero_skin_countopus_skill | 0e32651a-a686-01a6-de84-df029931f3b3"}]
+		},
+		{"Type":"AnimClip","Name":"SpecialLoop","Loop":true,"Controller":"Skill_Loop","StateTags":["Combat"],"Animation":"sc3d/chr_vampirecountess_skin_countopus_skill | ec79f249-4e7a-2968-eec9-12cc76b2d062","StartFrame":17,"EndFrame":63},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveDown",
+			"Controller":"Skill_WindDown",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_vampirecountess_skin_countopus_skill | ec79f249-4e7a-2968-eec9-12cc76b2d062",
+			"TransOutTime":0.049999997,
+			"StartFrame":63,
+			"EndFrame":145,
+			"Events":[{"Event":"Marker","Name":"effect_frame","Frame":4},{"Event":"Effect","Effect":"fx/effects/vampire_countopus_dashslash | 9047f5ea-8ad7-612a-aa72-510adba99d97","Frame":8},{"Event":"Effect","Effect":"fx/effects/vampire_countopus_disappear | 9047f5ea-2a2a-686a-aa9f-45f580fbe557"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove",
+			"Loop":true,
+			"Controller":"JumpMoveSeq",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_vampirecountess_skin_countopus_jump | ec79f249-f58e-6d1e-d500-2e5b153dd800",
+			"Events":[{"Event":"Audio","Sound":"soundbanks/skin_countopus/sfx_hero_countopus_drop | 0e32651a-34af-5aab-5651-0501080774be"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2",
+			"Loop":true,
+			"Controller":"JumpMoveSeq",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_vampirecountess_skin_countopus_jump | ec79f249-f58e-6d1e-d500-2e5b153dd800",
+			"Events":[{"Event":"Audio","Sound":"soundbanks/skin_countopus/sfx_hero_countopus_drop | 0e32651a-34af-5aab-5651-0501080774be"}]
+		},
+		{"Type":"AnimClip","Name":"TurnLeft","Loop":true,"Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_vampirecountess_skin_countopus_jump | ec79f249-f58e-6d1e-d500-2e5b153dd800"},
+		{"Type":"AnimClip","Name":"TurnRight","Loop":true,"Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_vampirecountess_skin_countopus_jump | ec79f249-f58e-6d1e-d500-2e5b153dd800"},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_vampirecountess_skin_countopus_dizzy | ec79f249-4906-eeef-c910-eb77b6e75c5f"},
+		{"Type":"AnimClip","Name":"Stunned_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_vampirecountess_skin_countopus_dizzy | ec79f249-4906-eeef-c910-eb77b6e75c5f","StartFrame":14,"EndFrame":14},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_vampirecountess_skin_countopus_knockout | ec79f249-290b-e852-a9fa-feb33a431cab"},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_vampirecountess_skin_countopus_knockout | ec79f249-290b-e852-a9fa-feb33a431cab"},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_vampirecountess_skin_countopus_drop | ec79f249-24c6-b8aa-64dc-5e6722ae8fda",
+			"StartFrame":0,
+			"EndFrame":0,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_hero_countess_drop | 9047f5ea-6a68-6faa-aa43-9bcdb57479ef"}]
+		},
+		{"Type":"AnimClip","Name":"Drop_landing","StateTags":["Combat"],"Animation":"sc3d/chr_vampirecountess_skin_countopus_drop | ec79f249-24c6-b8aa-64dc-5e6722ae8fda","StartFrame":1,"Events":[{"Event":"Audio","Sound":"soundbanks/skin_countopus/sfx_hero_countopus_pick | 0e32651a-b516-5062-4787-6a56da9b7204"}]},
+		{"Type":"Sequence","Name":"Victory","StateTags":["Combat"],"SubStates":["Victory_in","Victory_loop"]},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_loop"]},
+		{"Type":"Random","Name":"PrimarySkill","Loop":true,"StateTags":["Combat"],"SubStates":["PrimarySkill_Alt_00","PrimarySkill_Alt_01"]},
+		{"Type":"AnimClip","Name":"OpenChest","StateTags":["Chest"],"Animation":"sc3d/chr_vampirecountess_skin_countopus_openchest | ec79f249-ea7a-6b56-8a31-cde078925a96"},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_vampirecountess_skin_countopus_knockout | ec79f249-290b-e852-a9fa-feb33a431cab"},
+		{"Type":"AnimClip","Name":"Leaderboard","Loop":true,"StateTags":["Leaderboard"],"Animation":"sc3d/chr_vampirecountess_skin_countopus_trophyroad_idle | ec79f249-a148-629f-41d2-5fc906cd8996"},
+		{"Type":"AnimClip","Name":"Levelup","StateTags":["Collection"],"Animation":"sc3d/chr_vampirecountess_skin_countopus_lvlup | ec79f249-0c4d-ff37-2cb2-91fe4e7b03dc"},
+		{"Type":"AnimClip","Name":"Victory_in","StateTags":["Combat"],"Animation":"sc3d/chr_vampirecountess_skin_countopus_victory | ec79f249-bd5a-75c5-3d8e-cff55934af44"},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{"Type":"Random","Name":"Idle","Loop":true,"StateTags":["Default"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_00"]},
+		{"Type":"AnimClip","Name":"Victory_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_vampirecountess_skin_countopus_victory | ec79f249-bd5a-75c5-3d8e-cff55934af44","StartFrame":127,"EndFrame":234},
+		{
+			"Type":"Random",
+			"Name":"Deck",
+			"Loop":true,
+			"StateTags":["Deck"],
+			"SubStates":["Idle_alt_00","Idle_alt_03","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_00","Idle_alt_04","Idle_alt_00","Idle_alt_00"]
+		},
+		{
+			"Type":"Random",
+			"Name":"CollectionView",
+			"Loop":true,
+			"StateTags":["Collection"],
+			"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_03","Idle_alt_00","Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_00","Idle_alt_04"]
+		},
+		{
+			"Type":"Random",
+			"Name":"Shop",
+			"Loop":true,
+			"StateTags":["Shop"],
+			"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_03","Idle_alt_00","Idle_alt_04","Idle_alt_00"]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"CollectionEnter",
+			"StateTags":["Collection"],
+			"Animation":"sc3d/chr_vampirecountess_skin_countopus_collection_enter | ec79f249-8584-a33e-858f-2269610929c1",
+			"Events":[
+				{"Event":"Effect","Effect":"fx/effects/vampire_bg_countess_start_01 | 9047f5ea-0081-60c9-8089-6bfd01ec09a3","Frame":0.1},
+				{"Event":"Effect","Effect":"fx/effects/vampire_bg_countess_start_02 | 9047f5ea-ca06-a74f-0a8a-41aadc762f94","Frame":60},
+				{"Event":"Effect","Effect":"fx/effects/vampire_bg_countess_start_03 | 9047f5ea-5d08-a750-bd8b-41aadc772f94","Frame":85},
+				{"Event":"Effect","Effect":"fx/effects/vampire_bg_countess_start_04 | 9047f5ea-58fd-a649-d87f-41aadc702f94","Frame":113}
+			]
+		},
+		{"Type":"AnimClip","Name":"Drop_Holdong","StateTags":["Combat"],"Animation":"sc3d/chr_vampirecountess_skin_countopus_drop | ec79f249-24c6-b8aa-64dc-5e6722ae8fda","StartFrame":1,"Events":[{"Event":"Audio","Sound":"soundbanks/skin_countopus/sfx_hero_countopus_pick | 0e32651a-b516-5062-4787-6a56da9b7204"}]}
+	],
+	"DefaultState":"Idle"
+}

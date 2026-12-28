@@ -1,0 +1,54 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"gallery_photo_frame_main",
+				"type":1,
+				"resource_mc":"sc/ui_gallery/gallery_set_grp_anim | 49e9c85e-768b-4d91-b5f1-378c322dfcd0",
+				"children":[
+					{
+						"name":"root_set",
+						"type":1,
+						"children":[
+							{
+								"name":"ui_grp",
+								"type":1,
+								"children":[
+									{"name":"text_name","type":2},
+									{"name":"btn_upgrade","type":4},
+									{
+										"name":"bar_blue",
+										"type":1,
+										"children":[
+											{"name":"bar","type":3,"code_class":"SimpleProgressBar"},
+											{"name":"text","type":1,"children":[{"name":"text_time","type":2}]},
+											{"name":"placeholder","type":1,"resource_mc":"sc/ui/icon_piggycoin | 49e9c85e-02bc-4024-9ad0-490dee79ef71","override_placeholder":true}
+										],
+										"binds":[{"n":"interactive"}]
+									},
+									{"name":"btn_speedup","type":4},
+									{"name":"bar_yellow","type":1,"children":[{"name":"placeholder","type":1,"resource_mc":"sc/ui/icon_piggycoin | 49e9c85e-02bc-4024-9ad0-490dee79ef71","override_placeholder":true}],"binds":[{"n":"interactive"}]},
+									{
+										"name":"btn_complete",
+										"type":4,
+										"children":[
+											{
+												"name":"_clip",
+												"type":1,
+												"children":[
+													{"name":"stripe","type":1,"binds":[{"n":"interactive"}]}
+												]
+											}
+										]
+									},
+									{"name":"diorama_grp","type":1}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

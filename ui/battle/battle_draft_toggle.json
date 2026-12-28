@@ -1,0 +1,9 @@
+{
+	"root":{
+		"type":4,
+		"code_class":"BattleDraftToggle",
+		"children":[
+			{"name":"_clip","type":1,"resource_mc":"sc/ui_ingame/draft_btn_fold | 49e9c85e-19e0-498d-8fd5-122f23e719bc","children":[{"name":"txt_tips","type":1}]}
+		]
+	}
+}

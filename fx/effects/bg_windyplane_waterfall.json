@@ -1,0 +1,33 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/bg_waterfall_bubble_01 | 21fb952f-e1b4-af36-01ca-996e03b7db7e",
+			"FollowPosition":true,
+			"Offset":{"z":0.5},
+			"ComponentScale":1,
+			"Loop":true
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"ParticleEmitter":"fx/particles/bg_waterfall_bubble_02 | 21fb952f-28b0-af33-e8c4-996e03b4db7e",
+			"FollowPosition":true,
+			"Offset":{"y":-0.3,"z":-1},
+			"ComponentScale":1,
+			"Loop":true
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"ParticleEmitter":"fx/particles/bg_waterfall_bubble_03 | 21fb952f-bbb1-af34-9bc6-996e03b5db7e",
+			"FollowPosition":true,
+			"Offset":{"y":-0.4,"z":-0.9},
+			"ComponentScale":1,
+			"Loop":true
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/bg_waterfall_bubble_04 | 21fb952f-9ab9-af39-1acf-996e03badb7e","FollowPosition":true,"Offset":{"y":-0.2,"z":-1},"ComponentScale":1}
+	]
+}

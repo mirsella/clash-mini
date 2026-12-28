@@ -1,0 +1,35 @@
+{
+	"Components":[
+		{"Type":"sub_effect","SubEffect":"fx/effects/stormwizard_def_skill_end02 | 9047f5ea-e19b-26f5-41d7-b5949ca3857d","FollowPosition":true,"FollowAngle":true,"Offset":{},"AbsoluteOffset":true,"ComponentScale":1},
+		{
+			"Type":"sub_effect",
+			"SubEffect":"fx/effects/stormwizard_def_skill_end02 | 9047f5ea-e19b-26f5-41d7-b5949ca3857d",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"z":0.18},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.15,
+			"StartTime":0.05
+		},
+		{
+			"Type":"sub_effect",
+			"SubEffect":"fx/effects/stormwizard_def_skill_end02 | 9047f5ea-e19b-26f5-41d7-b5949ca3857d",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"z":0.36},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.75,
+			"StartTime":0.1
+		},
+		{
+			"Type":"sub_effect",
+			"SubEffect":"fx/effects/stormwizard_def_skill_end02 | 9047f5ea-e19b-26f5-41d7-b5949ca3857d",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"z":0.54},
+			"AbsoluteOffset":true,
+			"ComponentScale":1,
+			"StartTime":0.15
+		}
+	]
+}

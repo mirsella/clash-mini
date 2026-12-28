@@ -1,0 +1,15 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":3,"ParticleEmitter":"fx/particles/em_princess_buff_fire_01 | 21fb952f-5950-7dd0-99d0-fa952ab077ef","FollowPosition":true,"FollowBone":"Hip","Offset":{},"ComponentScale":1,"Loop":true},
+		{"Type":"sub_effect","SubEffect":"fx/effects/atk_state_sound | 9047f5ea-37a3-6317-971f-3bc48c689767","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"ParticleEmitter":"fx/particles/em_princess_buff_spark_01 | 21fb952f-50e4-613e-b0d7-0e4e4458e3d7","FollowPosition":true,"FollowBone":"Hip","Offset":{},"ComponentScale":1,"Loop":true},
+		{
+			"Type":"fresnel",
+			"FresnelColor":{"r":1,"g":0.07450981,"b":0.039215688,"a":1},
+			"FresnelStrength":8,
+			"FresnelIOR":1.3,
+			"FresnelFadeInTime":0.1,
+			"FresnelFadeOutTime":0.5
+		}
+	]
+}

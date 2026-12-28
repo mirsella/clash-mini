@@ -1,0 +1,42 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"resource_mc":"sc/ui_ingame/tips_gizmos | 49e9c85e-878f-4cf0-831c-a0a4fa2ae254",
+				"children":[
+					{
+						"name":"info",
+						"type":1,
+						"children":[
+							{"name":"text_name","type":2},
+							{
+								"name":"attribute_01",
+								"type":1,
+								"children":[
+									{
+										"name":"icon",
+										"type":1,
+										"children":[{"name":"health_icon","type":1},{"name":"attack_icon","type":1},{"name":"speed_icon","type":1}]
+									},
+									{"name":"health_num_1","type":2}
+								]
+							},
+							{"name":"text_describe","type":2}
+						]
+					},
+					{"name":"skill_1","base":"ui/battle/battle_deck_unit_skill | 69679a2e-ec0f-e5ce-2cb3-8722c736aa2c","type":4,"children":[{"name":"_clip","type":1}]},
+					{"name":"skill_2","base":"ui/battle/battle_deck_unit_skill | 69679a2e-ec0f-e5ce-2cb3-8722c736aa2c","type":4,"children":[{"name":"_clip","type":1}]},
+					{"name":"icon","type":1}
+				]
+			}
+		],
+		"binds":[{"n":"unit_icon","t":3,"v":"_clip/icon"}],
+		"comps":[
+			{"_t":"Layout","x":{"anchor_min":1,"anchor_max":1,"pivot":1},"y":{"offset_min":22}},
+			{"_t":"CanvasScaler","scale":{"mode":1,"ref_size":{"x":590,"y":1277}}}
+		]
+	}
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "Name": "1",
+    "ExpToNextLevel": 50,
+    "UnlocksTID": null
+  },
+  {
+    "Name": "2",
+    "ExpToNextLevel": 250,
+    "UnlocksTID": null
+  },
+  {
+    "Name": "3",
+    "ExpToNextLevel": 450,
+    "UnlocksTID": null
+  },
+  {
+    "Name": "4",
+    "ExpToNextLevel": -1,
+    "UnlocksTID": null
+  }
+]

@@ -1,0 +1,47 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"StateTags":["Default"],"Animation":"sc3d/item_kings_tower_idle | ec79f249-eaaa-4cca-8a8c-409d5335032c"},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/item_kings_tower_attack | ec79f249-18c8-4ed8-98f1-b6464a425d00",
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":20},{"Event":"Effect","Effect":"fx/effects/giz_tower_skill | 9047f5ea-a140-6b21-a185-4d64559678f0","Frame":12}]
+		},
+		{"Type":"AnimClip","Name":"DeployedIdle","Loop":true,"StateTags":["Default"],"Animation":"sc3d/item_kings_tower_drop | ec79f249-c5e3-4285-8524-bdf1e2ccb1e8","StartFrame":19,"EndFrame":19},
+		{
+			"Type":"AnimClip",
+			"Name":"Deactivate_start",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/item_kings_tower_deactivate | ec79f249-9a27-447a-ba89-cdbded3e559d",
+			"StartFrame":0,
+			"EndFrame":12,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/giz_tower_ooff | 9047f5ea-bed0-601e-9e19-63ab3660003b"}]
+		},
+		{"Type":"AnimClip","Name":"Deactivate_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/item_kings_tower_deactivate | ec79f249-9a27-447a-ba89-cdbded3e559d","StartFrame":13,"EndFrame":13},
+		{"Type":"Sequence","Name":"Deactivate","StateTags":["Combat"],"SubStates":["Deactivate_start","Deactivate_loop"]},
+		{"Type":"AnimClip","Name":"Activate","StateTags":["Combat"],"Animation":"sc3d/item_kings_tower_activate | ec79f249-51dd-4211-91c7-3f8140ef2938","Events":[{"Event":"Effect","Effect":"fx/effects/giz_tower_on | 9047f5ea-958b-6555-95e0-9733272bdc73"}]},
+		{"Type":"AnimClip","Name":"Drop_holding","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/item_kings_tower_drop | ec79f249-c5e3-4285-8524-bdf1e2ccb1e8","StartFrame":0,"EndFrame":0},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/item_kings_tower_drop | ec79f249-c5e3-4285-8524-bdf1e2ccb1e8","StartFrame":1,"EndFrame":5},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/item_kings_tower_drop | ec79f249-c5e3-4285-8524-bdf1e2ccb1e8",
+			"StartFrame":6,
+			"EndFrame":19,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/giz_tower_drop | 9047f5ea-c9b0-6009-8939-4c24604b6afb"}]
+		},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{
+			"Type":"AnimClip",
+			"Name":"Deploy_lock",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/item_kings_tower_deploy_lock | ec79f249-e572-4ec5-85b1-50c2ede1a7e6",
+			"Events":[{"Event":"Effect","Effect":"fx/effects/building_lock_effect | 9047f5ea-df79-643f-bf56-aa3440156c00","Frame":4},{"Event":"Effect","Effect":"fx/effects/giz_tower_on | 9047f5ea-958b-6555-95e0-9733272bdc73","Frame":15}]
+		}
+	],
+	"DefaultState":"Idle"
+}

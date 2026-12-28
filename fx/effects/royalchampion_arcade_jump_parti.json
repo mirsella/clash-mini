@@ -1,0 +1,3 @@
+{
+	"Components":[{"Type":"particle_emitter","Layer":5,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_royalchampion_arcade_jump_parti | 21fb952f-9c96-3e4c-dc42-bd96f643c001","FollowPosition":true,"Offset":{},"ComponentScale":3,"StartTime":0.3}]
+}

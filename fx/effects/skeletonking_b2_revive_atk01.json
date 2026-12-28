@@ -1,0 +1,31 @@
+{
+	"Components":[
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/slash_vertical_me | ec79f249-1430-3034-146c-09c8a7a8aab6",
+			"FaceClip":"sc/effects/sword_trail_test | 49e9c85e-d1eb-4e99-9002-d1d0b5dd9c25",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{},
+			"HideShadow":true,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Weapon2_R",
+			"Offset":{"z":0.6},
+			"ComponentScale":1.5,
+			"ForcedLength":0.4
+		},
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/skeletonking_slash_electro | ec79f249-30d2-6607-10f4-fe577ee46be5",
+			"FaceClip":"sc/effects/Mesh_ElectroPreview | 49e9c85e-951e-4c49-ac2e-f7a72caa6f7a",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{},
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Weapon2_R",
+			"Offset":{"z":0.6},
+			"ComponentScale":1.35,
+			"ForcedLength":0.5
+		}
+	]
+}

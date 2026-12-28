@@ -1,0 +1,24 @@
+{
+	"root":{
+		"type":4,
+		"code_class":"BattleDraftUnitHUD",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"children":[
+					{
+						"name":"area_trait",
+						"type":1,
+						"children":[
+							{"name":"trait_01","type":1,"children":[{"name":"icon","type":1},{"name":"bg","type":1}]},
+							{"name":"trait_02","type":1,"children":[{"name":"icon","type":1},{"name":"bg","type":1}]}
+						]
+					},
+					{"name":"unit","type":1},
+					{"name":"cost","type":1,"children":[{"name":"txt","type":2}]}
+				]
+			}
+		]
+	}
+}

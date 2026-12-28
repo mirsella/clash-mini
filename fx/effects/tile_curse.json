@@ -1,0 +1,30 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_tile_curse_attack_liquid | 21fb952f-3076-7462-1013-28eb13affc7c","Offset":{"z":0.5},"ComponentScale":1,"StartTime":0.75},
+		{"Type":"screen_shake","ShakeTime":0.1,"ShakeMaxIntensity":2,"StartTime":0.75},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_tile_curse_attack | 21fb952f-0fc5-b674-6f81-5cb4e72ef31d",
+			"FollowPosition":true,
+			"FollowBone":"Hip",
+			"Offset":{},
+			"ComponentScale":1,
+			"StartTime":0.75
+		},
+		{"Type":"color_filter","Additive":{"r":1,"b":0.96862745},"Multiplicative":{},"ForcedLength":0.1},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/curse_icon_anim_up | 49e9c85e-add1-463a-b871-75f30d5f56b1",
+			"TimeScale":1,
+			"Alpha":1,
+			"Offset":{"z":1},
+			"ComponentScale":0.4
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_curse_fire | 21fb952f-b8bb-aedd-98fa-a7c21b23530d","Offset":{"z":1},"ComponentScale":0.15},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_curse_fire | 21fb952f-b8bb-aedd-98fa-a7c21b23530d","Offset":{"z":1},"ComponentScale":0.15,"StartTime":0.8}
+	]
+}

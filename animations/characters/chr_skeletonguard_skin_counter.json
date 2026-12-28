@@ -1,0 +1,83 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle_alt_00","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_skeletonguard_skin_counter_idle_alt_00 | ec79f249-4dd4-71b4-cd64-352f81cbe6d6","EndFrame":100},
+		{"Type":"AnimClip","Name":"Idle_alt_01","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_skeletonguard_skin_counter_idle_alt_01 | ec79f249-7616-3312-56bd-aec08650a915"},
+		{"Type":"AnimClip","Name":"Idle_alt_02","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_skeletonguard_skin_counter_idle_alt_02 | ec79f249-3742-7357-77dc-784b79ca2c13"},
+		{"Type":"AnimClip","Name":"Idle_alt_03","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_skeletonguard_skin_counter_idle_alt_03 | ec79f249-88c6-70fb-280f-8cc79b813450"},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeletonguard_skin_counter_attack | ec79f249-4c6a-3f0c-8cc2-9e17dd5024c4",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":24},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":24},
+				{"Event":"Effect","Effect":"fx/effects/guard_atk_drop | 9047f5ea-65a5-6ce5-a55a-e3b485a0eaa1","Frame":24}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SecondarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeletonguard_skin_counter_attack | ec79f249-4c6a-3f0c-8cc2-9e17dd5024c4",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":24},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":24},
+				{"Event":"Effect","Effect":"fx/effects/guard_atk_drop | 9047f5ea-65a5-6ce5-a55a-e3b485a0eaa1","Frame":24}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialLoop",
+			"Controller":"Skill_Loop",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeletonguard_skin_counter_skill | ec79f249-b706-21bc-d74c-636b1dd4adf1",
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":22}]
+		},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_counter_dizzy | ec79f249-58f9-7ed5-1832-d5ec17bbfebd"},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_counter_dizzy | ec79f249-58f9-7ed5-1832-d5ec17bbfebd","StartFrame":15,"EndFrame":15},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_counter_knockout | ec79f249-a04d-ad28-e0f4-f550e4463bc6"},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_skeletonguard_skin_counter_knockout | ec79f249-a04d-ad28-e0f4-f550e4463bc6"},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_counter_knockout | ec79f249-a04d-ad28-e0f4-f550e4463bc6"},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_counter_drop | ec79f249-895f-b7f9-c97d-0c5c77c9c883","StartFrame":0,"EndFrame":0},
+		{"Type":"AnimClip","Name":"Drop_landing","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_counter_drop | ec79f249-895f-b7f9-c97d-0c5c77c9c883"},
+		{"Type":"AnimClip","Name":"OpenChest","StateTags":["Chest"],"Animation":"sc3d/chr_skeletonguard_skin_counter_openchest | ec79f249-334f-2275-535e-9c3d84f8949b"},
+		{"Type":"AnimClip","Name":"JumpMove_jump_start","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_counter_jump | ec79f249-5cec-b05a-fcaa-9c7a75b77e16","StartFrame":0,"EndFrame":1},
+		{"Type":"AnimClip","Name":"JumpMove_jump_in_air","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_counter_jump | ec79f249-5cec-b05a-fcaa-9c7a75b77e16","StartFrame":2,"EndFrame":14},
+		{"Type":"AnimClip","Name":"JumpMove_jump_landing","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_counter_jump | ec79f249-5cec-b05a-fcaa-9c7a75b77e16","StartFrame":14,"EndFrame":15},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_start","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_counter_jump | ec79f249-5cec-b05a-fcaa-9c7a75b77e16","StartFrame":15,"EndFrame":16},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_in_air","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_counter_jump | ec79f249-5cec-b05a-fcaa-9c7a75b77e16","StartFrame":17,"EndFrame":29},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_landing","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_counter_jump | ec79f249-5cec-b05a-fcaa-9c7a75b77e16","StartFrame":29,"EndFrame":30},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_start","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_counter_jump | ec79f249-5cec-b05a-fcaa-9c7a75b77e16","StartFrame":0,"EndFrame":1},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_in_air","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_counter_jump | ec79f249-5cec-b05a-fcaa-9c7a75b77e16","StartFrame":2,"EndFrame":14},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_landing","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_counter_jump | ec79f249-5cec-b05a-fcaa-9c7a75b77e16","StartFrame":14,"EndFrame":15},
+		{"Type":"AnimClip","Name":"TurnRight_jump_start","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_counter_jump | ec79f249-5cec-b05a-fcaa-9c7a75b77e16","StartFrame":15,"EndFrame":16},
+		{"Type":"AnimClip","Name":"TurnRight_jump_in_air","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_counter_jump | ec79f249-5cec-b05a-fcaa-9c7a75b77e16","StartFrame":17,"EndFrame":29},
+		{"Type":"AnimClip","Name":"TurnRight_jump_landing","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_counter_jump | ec79f249-5cec-b05a-fcaa-9c7a75b77e16","StartFrame":29,"EndFrame":30},
+		{"Type":"AnimClip","Name":"Victory_in","StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_counter_victory | ec79f249-b444-74a9-747c-29636f7c36f3","StartFrame":0,"EndFrame":2},
+		{"Type":"AnimClip","Name":"Victory_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeletonguard_skin_counter_victory | ec79f249-b444-74a9-747c-29636f7c36f3","StartFrame":2,"EndFrame":52},
+		{"Type":"Sequence","Name":"JumpMove","StateTags":["Combat"],"SubStates":["JumpMove_jump_start","JumpMove_jump_in_air","JumpMove_jump_landing"]},
+		{"Type":"Sequence","Name":"JumpMove2","StateTags":["Combat"],"SubStates":["JumpMove2_jump_start","JumpMove2_jump_in_air","JumpMove2_jump_landing"]},
+		{"Type":"Sequence","Name":"TurnLeft","StateTags":["Combat"],"SubStates":["TurnLeft_jump_start","TurnLeft_jump_in_air","TurnLeft_jump_landing"]},
+		{"Type":"Sequence","Name":"TurnRight","StateTags":["Combat"],"SubStates":["TurnRight_jump_start","TurnRight_jump_in_air","TurnRight_jump_landing"]},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{"Type":"Sequence","Name":"Victory","StateTags":["Combat"],"SubStates":["Victory_in","Victory_loop"]},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{"Type":"Random","Name":"Idle","Loop":true,"StateTags":["Default"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_02","Idle_alt_00"]},
+		{
+			"Type":"Random",
+			"Name":"Deck",
+			"Loop":true,
+			"StateTags":["Deck"],
+			"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_03","Idle_alt_00","Idle_alt_00","Idle_alt_02","Idle_alt_00",
+				"Idle_alt_03"]
+		},
+		{"Type":"Random","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_03","Idle_alt_00"]},
+		{"Type":"Random","Name":"Shop","Loop":true,"StateTags":["Shop"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_00"]}
+	],
+	"DefaultState":"Idle"
+}

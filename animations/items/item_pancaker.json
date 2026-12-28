@@ -1,0 +1,51 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle_Alt_00","StateTags":["Default"],"Animation":"sc3d/item_pancaker_idle_alt_00 | ec79f249-d0ff-4b10-90b6-fe6f67c30ce4","StartFrame":0,"EndFrame":100},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/item_pancaker_attack | ec79f249-c3d8-43e3-a35b-0516e83411fe",
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":6},{"Event":"Effect","Effect":"fx/effects/giz_pancaker_skill | 9047f5ea-a3c3-6da3-a339-5b594f4f89e3"}]
+		},
+		{"Type":"AnimClip","Name":"PreBattleSkill","Animation":"sc3d/item_pancaker_attack | ec79f249-c3d8-43e3-a35b-0516e83411fe","Events":[{"Event":"Marker","Name":"attack_frame","Frame":6}]},
+		{"Type":"AnimClip","Name":"Drop_holding","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/item_pancaker_drop | ec79f249-3670-4fd6-96f2-0f7cd822cb40","StartFrame":0,"EndFrame":0},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/item_pancaker_drop | ec79f249-3670-4fd6-96f2-0f7cd822cb40","StartFrame":3,"EndFrame":3},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/item_pancaker_drop | ec79f249-3670-4fd6-96f2-0f7cd822cb40",
+			"StartFrame":8,
+			"EndFrame":16,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/giz_pancaker_drop | 9047f5ea-173f-6b17-9727-a93c3841d784"}]
+		},
+		{"Type":"AnimClip","Name":"DeployedIdle","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/item_pancaker_drop | ec79f249-3670-4fd6-96f2-0f7cd822cb40","StartFrame":17,"EndFrame":17},
+		{
+			"Type":"AnimClip",
+			"Name":"Deploy_lock",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/item_pancaker_drop | ec79f249-3670-4fd6-96f2-0f7cd822cb40",
+			"StartFrame":20,
+			"EndFrame":50,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/building_lock_effect | 9047f5ea-df79-643f-bf56-aa3440156c00","Frame":2},{"Event":"Effect","Effect":"fx/effects/giz_pancaker_on | 9047f5ea-bbc5-653b-bb6b-f79b202e8894"}]
+		},
+		{"Type":"AnimClip","Name":"Deactivate_start","StateTags":["Combat"],"Animation":"sc3d/item_pancaker_deactivate | ec79f249-111d-4091-9154-604d734e647d","Events":[{"Event":"Effect","Effect":"fx/effects/giz_pancaker_off | 9047f5ea-9fa7-62bf-bf55-5405698eb65a"}]},
+		{"Type":"AnimClip","Name":"Deactivate_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/item_pancaker_deactivate | ec79f249-111d-4091-9154-604d734e647d","StartFrame":60,"EndFrame":60},
+		{"Type":"Sequence","Name":"Deactivate","StateTags":["Combat"],"SubStates":["Deactivate_start","Deactivate_loop"]},
+		{"Type":"AnimClip","Name":"Idle_Alt_01","StateTags":["Default"],"Animation":"sc3d/item_pancaker_idle | ec79f249-cdbf-4ecd-8d61-0ef7ba37d20c"},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{"Type":"Random","Name":"Idle","Loop":true,"StateTags":["Default"],"SubStates":["Idle_Alt_00","Idle_Alt_01","Idle_Alt_00"]},
+		{
+			"Type":"AnimClip",
+			"Name":"Activate",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/item_pancaker_activate | ec79f249-cad2-4d6a-aa7e-838204316338",
+			"StartFrame":46,
+			"EndFrame":135,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/giz_pancaker_on | 9047f5ea-bbc5-653b-bb6b-f79b202e8894"}]
+		}
+	],
+	"DefaultState":"Idle"
+}

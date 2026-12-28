@@ -1,0 +1,29 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/skeletonking_main_fx_02_body_back | 49e9c85e-4c7f-4264-96c7-e0ed2d90417c",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Spien1",
+			"Offset":{"z":1.5},
+			"ComponentScale":0.3
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"SWFClip":"sc/effects/skeletonking_main_fx_02_body_front | 49e9c85e-b998-4944-a9b1-477f0797adf5",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Spien1",
+			"Offset":{"y":2,"z":1},
+			"ComponentScale":0.3,
+			"StartTime":0.3
+		}
+	]
+}

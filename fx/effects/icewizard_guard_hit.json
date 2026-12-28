@@ -1,0 +1,8 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_icewizard_guard_hit_symbol | 21fb952f-f1a5-b832-51c8-ecc46998710f","Offset":{"z":0.2},"ComponentScale":1.1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_icewizard_guard_hit_optical | 21fb952f-c2bf-fce6-a20e-9d9780427535","Offset":{"z":0.2},"ComponentScale":1.1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_icewizard_guard_hit_break | 21fb952f-7186-e2d4-d15e-2fb079fde21f","Offset":{"z":0.2},"ComponentScale":0.3},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_icewizard_guard_hit_dust | 21fb952f-854d-7eab-05f9-9b7440d1aaa1","Offset":{"z":0.2},"ComponentScale":0.85}
+	]
+}

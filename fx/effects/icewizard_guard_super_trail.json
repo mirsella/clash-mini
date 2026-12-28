@@ -1,0 +1,21 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":3,"ParticleEmitter":"fx/particles/em_icewizard_guard_super_trail | 21fb952f-4c11-704a-6cc1-63b9bf49df9d","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_icewizard_guard_trail_snow01 | 21fb952f-a6a2-3383-6698-14776fd51397","FollowPosition":true,"FollowAngle":true,"Offset":{},"AbsoluteOffset":true,"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_icewizard_guard_trail_snow02 | 21fb952f-54ce-a02c-5474-808273e4ac5c","FollowPosition":true,"FollowAngle":true,"Offset":{},"AbsoluteOffset":true,"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_icewizard_guard_super_trail_ground | 21fb952f-da4e-e174-3a86-0dbe62ea5e81","FollowPosition":true,"Offset":{"z":-0.3},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_icewizard_guard_trail_twinkle | 21fb952f-40e9-f464-00fd-e39fb819a856","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/guard_meshtrail002 | ec79f249-e5be-b1c3-056f-bc5e349c5d34",
+			"FaceClip":"sc/effects/guard_trail_offsets02 | 49e9c85e-3fd2-4b7c-a487-7316776cd4f7",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{},
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.5
+		}
+	]
+}

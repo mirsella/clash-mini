@@ -1,0 +1,38 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":15,
+		"emitterDelay":0.1,
+		"lifetime":1,
+		"lifetimeJitter":0.5,
+		"mass":1,
+		"spawnPointOffset":{},
+		"gravity":[0,0,-15],
+		"components":[
+			{
+				"__class":"SpawnPlanar",
+				"spawnMinSize":0.25,
+				"spawnMaxSize":0.5,
+				"maxAngle":360,
+				"minSpeedXY":0.5,
+				"maxSpeedXY":1,
+				"minSpeedZ":2,
+				"maxSpeedZ":6,
+				"randomAngle":true
+			},
+			{"__class":"Deceleration","deceleration":[2,2,2]},
+			{"__class":"SpawnRate","duration":0.1,"spawnRate":120,"spawnRateJitter":5}
+		]
+	},
+	"render":{
+		"globalScale":0.016666668,
+		"scale":0.5,
+		"color":[0.03125,0.7473959,0.5572917,0.82291675,[1,1,1],[1,0,1]],
+		"alpha":1,
+		"angleJitter":360,
+		"rotationSpeed":50,
+		"orientToDirection":true,
+		"alphaFadeout":0.1
+	},
+	"movieclip":["sc/effects/Elixirgolem_oneshot_particle_01 | 49e9c85e-c528-46df-8a28-9aadb985a567","sc/effects/Elixirgolem_oneshot_particle_02 | 49e9c85e-018b-492c-b5c4-bde5eea116ee","sc/effects/Elixirgolem_oneshot_particle_03 | 49e9c85e-227f-47d1-bf79-9aeab91dd9b9","sc/effects/Elixirgolem_oneshot_particle_04 | 49e9c85e-938b-45de-b38f-97e1fb1989c8","sc/effects/Elixirgolem_oneshot_particle_05 | 49e9c85e-04ea-4d19-9d5e-3758a1345576"]
+}

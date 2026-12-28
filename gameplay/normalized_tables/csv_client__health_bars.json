@@ -1,0 +1,42 @@
+[
+  {
+    "Name": "Shorter",
+    "FileName": "sc/ui.sc",
+    "ExportName": "unit_health_bar",
+    "IsHero": false,
+    "MinimumHitpointValue": 0,
+    "XOffset": 10,
+    "YOffset": null,
+    "ClipFrame": 1
+  },
+  {
+    "Name": "Longer",
+    "FileName": "sc/ui.sc",
+    "ExportName": "unit_health_bar",
+    "IsHero": false,
+    "MinimumHitpointValue": 10,
+    "XOffset": 5,
+    "YOffset": null,
+    "ClipFrame": 0
+  },
+  {
+    "Name": "Shorter_Hero",
+    "FileName": "sc/ui.sc",
+    "ExportName": "hero_health_bar",
+    "IsHero": true,
+    "MinimumHitpointValue": 0,
+    "XOffset": 5,
+    "YOffset": null,
+    "ClipFrame": 1
+  },
+  {
+    "Name": "Longer_Hero",
+    "FileName": "sc/ui.sc",
+    "ExportName": "hero_health_bar",
+    "IsHero": true,
+    "MinimumHitpointValue": 10,
+    "XOffset": 5,
+    "YOffset": null,
+    "ClipFrame": 0
+  }
+]

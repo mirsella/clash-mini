@@ -1,0 +1,12 @@
+{
+	"Components":[
+		{"Type":"sub_effect","SubEffect":"fx/effects/roboridge_ground_01 | 9047f5ea-bf48-60fc-1fa7-9e8a72da10a8","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{"Type":"sub_effect","SubEffect":"fx/effects/roboridge_ground_01 | 9047f5ea-bf48-60fc-1fa7-9e8a72da10a8","FollowPosition":true,"Offset":{"y":-1},"ComponentScale":1,"StartTime":0.05},
+		{"Type":"sub_effect","SubEffect":"fx/effects/roboridge_ground_01 | 9047f5ea-bf48-60fc-1fa7-9e8a72da10a8","FollowPosition":true,"Offset":{"y":-2},"ComponentScale":1,"StartTime":0.1},
+		{"Type":"sub_effect","SubEffect":"fx/effects/roboridge_ground_01 | 9047f5ea-bf48-60fc-1fa7-9e8a72da10a8","FollowPosition":true,"Offset":{"y":-3},"ComponentScale":1,"StartTime":0.15},
+		{"Type":"sub_effect","SubEffect":"fx/effects/roboridge_ground_01 | 9047f5ea-bf48-60fc-1fa7-9e8a72da10a8","FollowPosition":true,"Offset":{"y":-4},"ComponentScale":1,"StartTime":0.2,"Loop":true},
+		{"Type":"sub_effect","SubEffect":"fx/effects/roboridge_ground_01 | 9047f5ea-bf48-60fc-1fa7-9e8a72da10a8","FollowPosition":true,"Offset":{"y":-5},"ComponentScale":1,"StartTime":0.25},
+		{"Type":"sub_effect","SubEffect":"fx/effects/roboridge_ground_01 | 9047f5ea-bf48-60fc-1fa7-9e8a72da10a8","FollowPosition":true,"Offset":{"y":-6},"ComponentScale":1,"StartTime":0.3},
+		{"Type":"sub_effect","SubEffect":"fx/effects/roboridge_ground_01 | 9047f5ea-bf48-60fc-1fa7-9e8a72da10a8","FollowPosition":true,"Offset":{"y":-7},"ComponentScale":1,"StartTime":0.35}
+	]
+}

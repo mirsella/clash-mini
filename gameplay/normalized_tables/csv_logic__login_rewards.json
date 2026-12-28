@@ -1,0 +1,527 @@
+[
+  {
+    "Name": "F28_W1_D1",
+    "Chests": "close_gold_250",
+    "NotableReward": null
+  },
+  {
+    "Name": "F28_W1_D2",
+    "Chests": "shop_miniHero_ArcherQueen_fragment_1",
+    "NotableReward": true
+  },
+  {
+    "Name": "F28_W1_D3",
+    "Chests": "shop_unit_electroWizard",
+    "NotableReward": true
+  },
+  {
+    "Name": "F28_W1_D4",
+    "Chests": "crown2_8",
+    "NotableReward": null
+  },
+  {
+    "Name": "F28_W1_D5",
+    "Chests": "shop_unit_musketeer",
+    "NotableReward": true
+  },
+  {
+    "Name": "F28_W1_D6",
+    "Chests": "crown2_30",
+    "NotableReward": null
+  },
+  {
+    "Name": "F28_W1_D7",
+    "Chests": "trophyRoad_UnlockMini_Witch",
+    "NotableReward": true
+  },
+  {
+    "Name": "F28_W2_D1",
+    "Chests": "close_gold_500",
+    "NotableReward": null
+  },
+  {
+    "Name": "F28_W2_D2",
+    "Chests": "crown2_12",
+    "NotableReward": null
+  },
+  {
+    "Name": "F28_W2_D3",
+    "Chests": "crown2_30",
+    "NotableReward": null
+  },
+  {
+    "Name": "F28_W2_D4",
+    "Chests": "crown2_30",
+    "NotableReward": null
+  },
+  {
+    "Name": "F28_W2_D5",
+    "Chests": "crown2_200",
+    "NotableReward": null
+  },
+  {
+    "Name": "F28_W2_D6",
+    "Chests": "close_CC_150",
+    "NotableReward": null
+  },
+  {
+    "Name": "F28_W2_D7",
+    "Chests": "crown2_300",
+    "NotableReward": true
+  },
+  {
+    "Name": "F28_W3_D1",
+    "Chests": "close_gold_1000",
+    "NotableReward": null
+  },
+  {
+    "Name": "F28_W3_D2",
+    "Chests": "crown2_30",
+    "NotableReward": null
+  },
+  {
+    "Name": "F28_W3_D3",
+    "Chests": "close_CC_300",
+    "NotableReward": null
+  },
+  {
+    "Name": "F28_W3_D4",
+    "Chests": "close_gold_1000",
+    "NotableReward": null
+  },
+  {
+    "Name": "F28_W3_D5",
+    "Chests": "crown2_30",
+    "NotableReward": null
+  },
+  {
+    "Name": "F28_W3_D6",
+    "Chests": "crown2_300",
+    "NotableReward": null
+  },
+  {
+    "Name": "F28_W3_D7",
+    "Chests": "close_CC_500",
+    "NotableReward": true
+  },
+  {
+    "Name": "F28_W4_D1",
+    "Chests": "close_gold_2000",
+    "NotableReward": null
+  },
+  {
+    "Name": "F28_W4_D2",
+    "Chests": "crown2_12",
+    "NotableReward": null
+  },
+  {
+    "Name": "F28_W4_D3",
+    "Chests": "crown2_50",
+    "NotableReward": null
+  },
+  {
+    "Name": "F28_W4_D4",
+    "Chests": "crown2_30",
+    "NotableReward": null
+  },
+  {
+    "Name": "F28_W4_D5",
+    "Chests": "close_gold_2000",
+    "NotableReward": true
+  },
+  {
+    "Name": "F28_W4_D6",
+    "Chests": "crown2_300",
+    "NotableReward": true
+  },
+  {
+    "Name": "F28_W4_D7",
+    "Chests": "reset_CC_1200",
+    "NotableReward": true
+  },
+  {
+    "Name": "I7_D1",
+    "Chests": "close_gold_250",
+    "NotableReward": null
+  },
+  {
+    "Name": "I7_D2",
+    "Chests": "close_crown2_1",
+    "NotableReward": null
+  },
+  {
+    "Name": "I7_D3",
+    "Chests": "close_seasonPoint_3",
+    "NotableReward": null
+  },
+  {
+    "Name": "I7_D4",
+    "Chests": "close_crown2_1",
+    "NotableReward": null
+  },
+  {
+    "Name": "I7_D5",
+    "Chests": "close_gold_500",
+    "NotableReward": null
+  },
+  {
+    "Name": "I7_D6",
+    "Chests": "close_crown2_1",
+    "NotableReward": null
+  },
+  {
+    "Name": "I7_D7",
+    "Chests": "close_crown2_10",
+    "NotableReward": true
+  },
+  {
+    "Name": "U7_F28_W1_D1",
+    "Chests": "close_gold_250",
+    "NotableReward": null
+  },
+  {
+    "Name": "U7_F28_W1_D2",
+    "Chests": "shop_miniHero_ArcherQueen",
+    "NotableReward": true
+  },
+  {
+    "Name": "U7_F28_W1_D3",
+    "Chests": "shop_unit_electroWizard",
+    "NotableReward": true
+  },
+  {
+    "Name": "U7_F28_W1_D4",
+    "Chests": "crown2_10",
+    "NotableReward": null
+  },
+  {
+    "Name": "U7_F28_W1_D5",
+    "Chests": "shop_unit_musketeer",
+    "NotableReward": true
+  },
+  {
+    "Name": "U7_F28_W1_D6",
+    "Chests": "crown2_10",
+    "NotableReward": null
+  },
+  {
+    "Name": "U7_F28_W1_D7",
+    "Chests": "trophyRoad_UnlockMini_Witch",
+    "NotableReward": true
+  },
+  {
+    "Name": "U7_F28_W2_D1",
+    "Chests": "close_gold_500",
+    "NotableReward": null
+  },
+  {
+    "Name": "U7_F28_W2_D2",
+    "Chests": "crown2_10",
+    "NotableReward": null
+  },
+  {
+    "Name": "U7_F28_W2_D3",
+    "Chests": "crown2_30",
+    "NotableReward": true
+  },
+  {
+    "Name": "U7_F28_W2_D4",
+    "Chests": "crown2_10",
+    "NotableReward": null
+  },
+  {
+    "Name": "U7_F28_W2_D5",
+    "Chests": "crown2_10",
+    "NotableReward": null
+  },
+  {
+    "Name": "U7_F28_W2_D6",
+    "Chests": "close_CC_100",
+    "NotableReward": true
+  },
+  {
+    "Name": "U7_F28_W2_D7",
+    "Chests": "crown2_50",
+    "NotableReward": true
+  },
+  {
+    "Name": "U7_F28_W3_D1",
+    "Chests": "close_gold_500",
+    "NotableReward": null
+  },
+  {
+    "Name": "U7_F28_W3_D2",
+    "Chests": "crown2_10",
+    "NotableReward": null
+  },
+  {
+    "Name": "U7_F28_W3_D3",
+    "Chests": "close_CC_100",
+    "NotableReward": true
+  },
+  {
+    "Name": "U7_F28_W3_D4",
+    "Chests": "close_gold_500",
+    "NotableReward": null
+  },
+  {
+    "Name": "U7_F28_W3_D5",
+    "Chests": "crown2_10",
+    "NotableReward": null
+  },
+  {
+    "Name": "U7_F28_W3_D6",
+    "Chests": "crown2_30",
+    "NotableReward": true
+  },
+  {
+    "Name": "U7_F28_W3_D7",
+    "Chests": "close_CC_200",
+    "NotableReward": true
+  },
+  {
+    "Name": "U7_F28_W4_D1",
+    "Chests": "close_gold_500",
+    "NotableReward": null
+  },
+  {
+    "Name": "U7_F28_W4_D2",
+    "Chests": "crown2_10",
+    "NotableReward": null
+  },
+  {
+    "Name": "U7_F28_W4_D3",
+    "Chests": "crown2_50",
+    "NotableReward": true
+  },
+  {
+    "Name": "U7_F28_W4_D4",
+    "Chests": "crown2_10",
+    "NotableReward": null
+  },
+  {
+    "Name": "U7_F28_W4_D5",
+    "Chests": "close_gold_500",
+    "NotableReward": null
+  },
+  {
+    "Name": "U7_F28_W4_D6",
+    "Chests": "crown2_10",
+    "NotableReward": null
+  },
+  {
+    "Name": "U7_F28_W4_D7",
+    "Chests": "reset_CC_300",
+    "NotableReward": true
+  },
+  {
+    "Name": "U7_I7_D1",
+    "Chests": "close_gold_250",
+    "NotableReward": null
+  },
+  {
+    "Name": "U7_I7_D2",
+    "Chests": "crown2_10",
+    "NotableReward": null
+  },
+  {
+    "Name": "U7_I7_D3",
+    "Chests": "starshard_10",
+    "NotableReward": null
+  },
+  {
+    "Name": "U7_I7_D4",
+    "Chests": "close_gold_500",
+    "NotableReward": null
+  },
+  {
+    "Name": "U7_I7_D5",
+    "Chests": "crown2_10",
+    "NotableReward": null
+  },
+  {
+    "Name": "U7_I7_D6",
+    "Chests": "starshard_10",
+    "NotableReward": null
+  },
+  {
+    "Name": "U7_I7_D7",
+    "Chests": "close_CC_30",
+    "NotableReward": true
+  },
+  {
+    "Name": "U8_F28_W1_D1",
+    "Chests": "Gold_1000",
+    "NotableReward": null
+  },
+  {
+    "Name": "U8_F28_W1_D2",
+    "Chests": "WildUnitFragment_20",
+    "NotableReward": true
+  },
+  {
+    "Name": "U8_F28_W1_D3",
+    "Chests": "GachaTicket1_5",
+    "NotableReward": true
+  },
+  {
+    "Name": "U8_F28_W1_D4",
+    "Chests": "Gold_1000",
+    "NotableReward": null
+  },
+  {
+    "Name": "U8_F28_W1_D5",
+    "Chests": "shop_miniHero_VampireCountess_fragment_20",
+    "NotableReward": true
+  },
+  {
+    "Name": "U8_F28_W1_D6",
+    "Chests": "Gold_2000",
+    "NotableReward": null
+  },
+  {
+    "Name": "U8_F28_W1_D7",
+    "Chests": "GachaTicket1_10",
+    "NotableReward": true
+  },
+  {
+    "Name": "U8_F28_W2_D1",
+    "Chests": "Gold_2000",
+    "NotableReward": null
+  },
+  {
+    "Name": "U8_F28_W2_D2",
+    "Chests": "shop_miniHero_Wavemaster_fragment_20",
+    "NotableReward": true
+  },
+  {
+    "Name": "U8_F28_W2_D3",
+    "Chests": "Gold_3000",
+    "NotableReward": null
+  },
+  {
+    "Name": "U8_F28_W2_D4",
+    "Chests": "GachaTicket1_5",
+    "NotableReward": true
+  },
+  {
+    "Name": "U8_F28_W2_D5",
+    "Chests": "WildUnitFragment_30",
+    "NotableReward": true
+  },
+  {
+    "Name": "U8_F28_W2_D6",
+    "Chests": "Gold_6000",
+    "NotableReward": null
+  },
+  {
+    "Name": "U8_F28_W2_D7",
+    "Chests": "GachaTicket2_5",
+    "NotableReward": true
+  },
+  {
+    "Name": "U8_F28_W3_D1",
+    "Chests": "Gold_4000",
+    "NotableReward": null
+  },
+  {
+    "Name": "U8_F28_W3_D2",
+    "Chests": "shop_miniHero_ShieldMaiden_fragment_20",
+    "NotableReward": true
+  },
+  {
+    "Name": "U8_F28_W3_D3",
+    "Chests": "Gold_4000",
+    "NotableReward": null
+  },
+  {
+    "Name": "U8_F28_W3_D4",
+    "Chests": "GachaTicket1_5",
+    "NotableReward": true
+  },
+  {
+    "Name": "U8_F28_W3_D5",
+    "Chests": "WildUnitFragment_50",
+    "NotableReward": true
+  },
+  {
+    "Name": "U8_F28_W3_D6",
+    "Chests": "Gold_8000",
+    "NotableReward": null
+  },
+  {
+    "Name": "U8_F28_W3_D7",
+    "Chests": "GachaTicket1_5",
+    "NotableReward": true
+  },
+  {
+    "Name": "U8_F28_W4_D1",
+    "Chests": "Gold_5000",
+    "NotableReward": null
+  },
+  {
+    "Name": "U8_F28_W4_D2",
+    "Chests": "WildUnitFragment_30",
+    "NotableReward": true
+  },
+  {
+    "Name": "U8_F28_W4_D3",
+    "Chests": "Gold_5000",
+    "NotableReward": null
+  },
+  {
+    "Name": "U8_F28_W4_D4",
+    "Chests": "GachaTicket1_5",
+    "NotableReward": true
+  },
+  {
+    "Name": "U8_F28_W4_D5",
+    "Chests": "WildUnitFragment_50",
+    "NotableReward": true
+  },
+  {
+    "Name": "U8_F28_W4_D6",
+    "Chests": "Gold_10000",
+    "NotableReward": null
+  },
+  {
+    "Name": "U8_F28_W4_D7",
+    "Chests": "GachaTicket2_10",
+    "NotableReward": true
+  },
+  {
+    "Name": "U8_I7_D1",
+    "Chests": "Gold_1500",
+    "NotableReward": null
+  },
+  {
+    "Name": "U8_I7_D2",
+    "Chests": "WildUnitFragment_10",
+    "NotableReward": true
+  },
+  {
+    "Name": "U8_I7_D3",
+    "Chests": "Gold_1500",
+    "NotableReward": null
+  },
+  {
+    "Name": "U8_I7_D4",
+    "Chests": "GachaTicket1_1",
+    "NotableReward": true
+  },
+  {
+    "Name": "U8_I7_D5",
+    "Chests": "WildUnitFragment_10",
+    "NotableReward": true
+  },
+  {
+    "Name": "U8_I7_D6",
+    "Chests": "Gold_3000",
+    "NotableReward": null
+  },
+  {
+    "Name": "U8_I7_D7",
+    "Chests": "GachaTicket2_1",
+    "NotableReward": true
+  }
+]

@@ -1,0 +1,23 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":1.6,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.015,
+		"scale":[0.15625,1.0286459,0.4713542,0.8697917,1.4,0],
+		"color":[1,1,1],
+		"alpha":1,
+		"angleJitter":10,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/dagger_skillhit_optical | 49e9c85e-3465-48cf-b6e8-95c8d1a6ce5b"]
+}

@@ -1,0 +1,11 @@
+{
+	"root":{
+		"type":4,
+		"code_class":"BattleReplayButton",
+		"children":[{"name":"_clip","type":1,"resource_mc":"sc/ui_ingame/btn_replay | 49e9c85e-211a-44e6-b737-ec9e5056eb57"}],
+		"binds":[{"n":"interactive","v":true}],
+		"comps":[
+			{"_t":"CanvasScaler","scale":{"mode":1,"ref_size":{"x":590,"y":1277}}}
+		]
+	}
+}

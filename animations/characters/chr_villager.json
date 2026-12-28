@@ -1,0 +1,41 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle_alt_00","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_villager_idle | ec79f249-167b-73b3-f631-a77f3d85fe09","EndFrame":100},
+		{"Type":"AnimClip","Name":"Idle_alt_01","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_villager_idle_alt_01 | ec79f249-36e0-36dd-16ed-5362c4eb1a41"},
+		{"Type":"AnimClip","Name":"Idle_alt_02","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_villager_idle_alt_02 | ec79f249-f7a2-3c20-3796-3ceab665393b"},
+		{"Type":"AnimClip","Name":"Idle_alt_03","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_villager_idle_alt_03 | ec79f249-4890-b4c6-e846-3481d41c2cd2"},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_villager_attack | ec79f249-0c48-b372-4ca3-d3b2078d2480",
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":20},{"Event":"Audio","Sound":"soundbanks/mini_villager/sfx_mini_villager_atk | 0e32651a-288b-37c3-48d3-5a73f41a3a76","Frame":15}]
+		},
+		{"Type":"AnimClip","Name":"SecondarySkill","Controller":"Skill","StateTags":["Combat"],"Animation":"sc3d/chr_villager_attack_fast | ec79f249-3930-a75c-d969-7f5a80f09b5c","EndFrame":18},
+		{"Type":"AnimClip","Name":"SpecialLoop","Controller":"Skill","StateTags":["Combat"],"Animation":"sc3d/chr_villager_skill | ec79f249-779f-ef00-97fe-1621960f73ca","Events":[{"Event":"Audio","Sound":"soundbanks/mini_villager/sfx_mini_villager_skill_cast | 0e32651a-9fad-686d-1f22-fa923ef7626b"}]},
+		{"Type":"AnimClip","Name":"Victory_start","StateTags":["Combat"],"Animation":"sc3d/chr_villager_victory | ec79f249-7497-f80d-34a7-40d7e597a1e0","StartFrame":0,"EndFrame":21},
+		{"Type":"AnimClip","Name":"Victory_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_villager_victory | ec79f249-7497-f80d-34a7-40d7e597a1e0","StartFrame":21,"EndFrame":40},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_villager_dizzy | ec79f249-18c8-3dc9-d8e3-f2a696ffaae4"},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_villager_dizzy | ec79f249-18c8-3dc9-d8e3-f2a696ffaae4","StartFrame":16,"EndFrame":16},
+		{"Type":"Sequence","Name":"Victory","Loop":true,"StateTags":["Combat"],"SubStates":["Victory_start","Victory_Loop"]},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_villager_knockout | ec79f249-60d6-e0af-a01e-91281b6dad21","EndFrame":7},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_villager_knockout | ec79f249-60d6-e0af-a01e-91281b6dad21","EndFrame":7},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_villager_knockout | ec79f249-60d6-e0af-a01e-91281b6dad21","EndFrame":7},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_villager_drop | ec79f249-4990-a046-891f-c90bb67d2368","StartFrame":0,"EndFrame":0},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{"Type":"Random","Name":"Deck","Loop":true,"StateTags":["Deck"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_03","Idle_alt_00"]},
+		{"Type":"Random","Name":"Shop","Loop":true,"StateTags":["Shop"],"SubStates":["Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_03","Idle_alt_00","Idle_alt_00","Idle_alt_01"]},
+		{"Type":"Random","Name":"Idle","Loop":true,"StateTags":["Default"],"SubStates":["Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_03","Idle_alt_00","Idle_alt_01","Idle_alt_00"]},
+		{"Type":"Random","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"SubStates":["Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_03"]},
+		{"Type":"AnimClip","Name":"Drop_landing","StateTags":["Combat"],"Animation":"sc3d/chr_villager_drop | ec79f249-4990-a046-891f-c90bb67d2368","Events":[{"Event":"Audio","Sound":"soundbanks/mini_villager/sfx_mini_villager_atk_cast | 0e32651a-5e87-f818-be43-151d5639875f"}]},
+		{"Type":"AnimClip","Name":"OpenChest","StateTags":["Chest"],"Animation":"sc3d/chr_villager_openchest | ec79f249-f3cd-714c-13d6-35bfca038320"},
+		{"Type":"AnimClip","Name":"JumpMove","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_villager_jump | ec79f249-1ccc-fdc3-bc12-d2dd36415c4f"},
+		{"Type":"AnimClip","Name":"JumpMove2","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_villager_jump | ec79f249-1ccc-fdc3-bc12-d2dd36415c4f"},
+		{"Type":"AnimClip","Name":"TurnLeft","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_villager_jump | ec79f249-1ccc-fdc3-bc12-d2dd36415c4f"},
+		{"Type":"AnimClip","Name":"TurnRight","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_villager_jump | ec79f249-1ccc-fdc3-bc12-d2dd36415c4f"}
+	],
+	"DefaultState":"Idle"
+}

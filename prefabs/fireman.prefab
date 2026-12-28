@@ -1,0 +1,13 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[{"objectType":5002,"m_animation":{"lastKnownPath":"animations/characters/chr_wizard_skin_fireman","uuid":"defe63bc-b9a0-2dbf-19f7-be8d4bdeb70c"}}]
+		}
+	}
+}

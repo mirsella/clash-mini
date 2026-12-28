@@ -1,0 +1,23 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"tooltips",
+				"type":1,
+				"resource_mc":"sc/ui_gallery/pop_gallery_board | 49e9c85e-2a0a-4f42-8526-4e93f1096bfc",
+				"children":[
+					{
+						"name":"container",
+						"type":1,
+						"children":[
+							{"name":"text_title","type":2},
+							{"name":"text_description","type":2},
+							{"name":"icon","type":1,"children":[{"name":"icon_placeholder","type":1}]}
+						]
+					}
+				]
+			}
+		]
+	}
+}

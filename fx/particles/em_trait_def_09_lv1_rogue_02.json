@@ -1,0 +1,39 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":2,
+		"lifetime":0.45,
+		"lifetimeJitter":0.15,
+		"mass":1,
+		"spawnPointOffset":{"z":0.1},
+		"components":[
+			{"__class":"CurlNoise","frequency":1,"strength":1},
+			{
+				"__class":"SpawnPlanar",
+				"spawnMinSize":0.35,
+				"spawnMaxSize":0.4,
+				"maxAngle":360,
+				"minSpeedXY":[0.06770834,0.7083334,0.049479187,1.0416667,-0.5,0.15],
+				"maxSpeedXY":[0,0.8723959,0,1.0416667,0,0.15],
+				"minSpeedZ":[0,0.6302084,0.11979169,0.9791667,-0.5,0.4],
+				"maxSpeedZ":[0,0.8958334,0.07291669,1.0416667,0,0.15],
+				"randomAngle":true
+			},
+			{"__class":"SpawnRate","duration":0.1,"spawnRate":60}
+		]
+	},
+	"render":{
+		"globalScale":0.005,
+		"scale":0.3,
+		"scaleJitter":0.15,
+		"color":[0.47395834,0.0052083433,0.4557292,0.7994792,[1,0.5,0.5],[1,0.5,0.5]],
+		"alpha":1,
+		"angleJitter":360,
+		"alphaFadeout":0.5,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":1
+	},
+	"movieclip":["sc/effects/light_particle_out | 49e9c85e-c7e3-4a72-929d-ac543c0212af"]
+}

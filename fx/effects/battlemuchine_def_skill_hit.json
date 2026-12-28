@@ -1,0 +1,8 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_battlemuchine_hit_01 | 21fb952f-762c-f7d4-9614-3a959dbe2369","Offset":{},"ComponentScale":0.08},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_battlemuchine_gear_03 | 21fb952f-e0ca-7e68-4039-1b4d1dc15e5d","Offset":{},"ComponentScale":0.03},
+		{"Type":"particle_emitter","BlendMode":1,"Layer":5,"ParticleEmitter":"fx/particles/em_battlemuchine_flash_y | 21fb952f-7fc3-a9b7-5f8a-c78d2c21108b","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","BlendMode":1,"Layer":5,"ParticleEmitter":"fx/particles/em_battlemuchine_sparks | 21fb952f-9109-26eb-f172-6cf2b76e4aa6","Offset":{},"ComponentScale":1}
+	]
+}

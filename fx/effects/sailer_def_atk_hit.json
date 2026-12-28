@@ -1,0 +1,7 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/sailor_def_atk_hit | 21fb952f-dbff-3fce-3b3d-ea1e8dd5763e","FollowPosition":true,"FollowBone":"hip","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"GroundBasis":true,"ParticleEmitter":"fx/particles/sailor_def_atk_water | 21fb952f-95e2-6673-9509-d803aeb5b887","FollowPosition":true,"FollowBone":"hip","Offset":{},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/minis_sailor/sfx_mini_sailor_atk_cast | 0e32651a-b472-3fa1-f4c3-d500520b24bb"}
+	]
+}

@@ -1,0 +1,13 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[{"objectType":5002,"m_mesh":{"lastKnownPath":"sc3d/pjt_sharkbait","uuid":"ec79f249-29d9-7c50-a91a-eb82d57ffa9d"},"m_animation":{"lastKnownPath":"animations/projectile/pjt_sharkbait_net","uuid":"defe63bc-772d-2671-1707-4494f72a584c"}}]
+		}
+	}
+}

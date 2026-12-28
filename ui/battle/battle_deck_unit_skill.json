@@ -1,0 +1,27 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"BattleDeckUnitSkill",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"children":[
+					{
+						"name":"icon",
+						"type":1,
+						"children":[
+							{"name":"icon_placeholder","type":1},
+							{"name":"cost","optional":true,"type":1,"children":[{"name":"txt","optional":true,"type":2}]}
+						]
+					},
+					{"name":"text_describe","type":2},
+					{"name":"text_name","optional":true,"type":2},
+					{"name":"text_describe_na","optional":true,"type":2},
+					{"name":"text_describe_picked","optional":true,"type":2},
+					{"name":"bg","optional":true,"type":1}
+				]
+			}
+		]
+	}
+}

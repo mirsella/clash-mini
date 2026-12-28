@@ -1,0 +1,14 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/speargoblin_b4_skill_hit_charging | 49e9c85e-88c9-4ee1-bf01-0eccef01aab8",
+			"TimeScale":1,
+			"Alpha":1,
+			"Offset":{"z":0.6666667},
+			"ComponentScale":0.7
+		}
+	]
+}

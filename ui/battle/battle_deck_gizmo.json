@@ -1,0 +1,15 @@
+{
+	"root":{
+		"type":4,
+		"code_class":"BattleDeckGizmo",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"children":[
+					{"name":"icon","type":1,"children":[{"name":"placeholder","type":1}]}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/bd_firework_hit_01 | 21fb952f-33f3-6973-b380-ea82ea613672","FollowPosition":true,"FollowAngle":true,"FollowBone":"Hip","Offset":{},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/minis_archer_sparkle/sfx_mini_skin_sparkle_atk_hit | 0e32651a-7880-4638-b8fd-173ed1a17283"}
+	]
+}

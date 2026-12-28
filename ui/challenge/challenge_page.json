@@ -1,0 +1,88 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"ChallengePage",
+		"children":[
+			{
+				"name":"bg_page",
+				"type":1,
+				"resource_mc":"sc/ui_challenge/challenge_page | 49e9c85e-23e9-4705-abde-6bb2fd1e0199",
+				"comps":[{"_t":"Layout","x":{"anchor_max":1,"pivot":0.5},"y":{"anchor_max":1,"pivot":0.5}}]
+			},
+			{
+				"name":"quest_scrollarea",
+				"type":5,
+				"binds":[{"n":"vertical","v":true},{"n":"horizontal"},{"n":"pinch"},{"n":"pan_damp","t":2,"v":0.2}],
+				"comps":[
+					{
+						"_t":"Layout",
+						"x":{"anchor_min":0.5,"anchor_max":0.5,"offset_max":590,"pivot":0.5,"affect_size":true},
+						"y":{"offset_min":373,"anchor_max":1,"affect_size":true}
+					}
+				]
+			},
+			{
+				"name":"banner",
+				"type":1,
+				"resource_mc":"sc/ui_challenge/challenge_banner | 49e9c85e-084f-4271-a1af-23300be9eec1",
+				"comps":[{"_t":"Layout","x":{"anchor_min":0.5,"anchor_max":0.5,"pivot":0.5},"y":{"offset_min":232,"pivot":1}}]
+			},
+			{
+				"name":"tab_scrollarea",
+				"type":5,
+				"binds":[{"n":"horizontal","v":true},{"n":"vertical"},{"n":"pinch"},{"n":"pan_damp","t":2,"v":0.2}],
+				"comps":[{"_t":"Layout","x":{"anchor_max":1,"pivot":0.5},"y":{"offset_min":232,"offset_max":60,"pivot":1,"affect_size":true}}]
+			},
+			{
+				"name":"bg_tab",
+				"type":1,
+				"resource_mc":"sc/ui_challenge/challenge_bg_tab | 49e9c85e-7a6b-444c-b1ad-51da1b7fc2b8",
+				"comps":[{"_t":"Layout","x":{"anchor_max":1,"pivot":0.5},"y":{"offset_min":232}}]
+			},
+			{
+				"name":"btn_back",
+				"type":4,
+				"resource_mc":"sc/ui_challenge/btn_common_back | 49e9c85e-3fda-4709-b8e3-2fe664cb2554",
+				"children":[{"name":"_clip","type":1}],
+				"comps":[{"_t":"Layout","x":{"offset_min":115,"pivot":1},"y":{"anchor_min":1,"offset_min":-80,"anchor_max":1,"pivot":0.5}}]
+			},
+			{
+				"name":"progression",
+				"type":1,
+				"resource_mc":"sc/ui_challenge/challenge_progression | 49e9c85e-6654-4758-8279-73912c044d81",
+				"children":[
+					{
+						"name":"main_grp",
+						"type":1,
+						"children":[
+							{"name":"fg_progress","type":3,"code_class":"SimpleProgressBar","children":[{"name":"_clip","type":1}]},
+							{"name":"item_placeholder","type":4}
+						]
+					}
+				],
+				"comps":[{"_t":"Layout","x":{"anchor_min":0.5,"anchor_max":0.5,"offset_max":500,"pivot":0.5,"affect_size":true},"y":{"offset_min":267}}]
+			},
+			{
+				"name":"timer",
+				"type":1,
+				"resource_mc":"sc/ui_challenge/timer_common_01 | 49e9c85e-3479-4ea9-8a31-1c1ecf23c287",
+				"children":[{"name":"txt_countdown","type":2}],
+				"comps":[{"_t":"Layout","x":{"offset_min":25},"y":{"offset_min":50}}]
+			}
+		],
+		"binds":[
+			{"n":"tab_scrollarea","t":3,"v":"tab_scrollarea"},
+			{"n":"timer_text","t":3,"v":"timer/txt_countdown"},
+			{"n":"button_back","t":3,"v":"btn_back"},
+			{"n":"quest_scrollarea","t":3,"v":"quest_scrollarea"},
+			{"n":"progress_bar","t":3,"v":"progression/main_grp/fg_progress"},
+			{"n":"banner_holder","t":3,"v":"banner"},
+			{"n":"progress_bar_holder","t":3,"v":"progression"},
+			{"n":"big_reward_holder","t":3,"v":"progression/main_grp/item_placeholder"}
+		],
+		"comps":[
+			{"_t":"Layout","x":{"anchor_max":1},"y":{"anchor_max":1}},
+			{"_t":"CanvasScaler","scale":{"mode":1,"ref_size":{"x":590,"y":1277}}}
+		]
+	}
+}

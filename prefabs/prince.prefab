@@ -1,0 +1,21 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_prince_rig","uuid":"ec79f249-2788-4727-a727-f5f33f1f7033"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_prince_rig_lod1","uuid":"ec79f249-34ef-b5be-f4d5-648b8081370b"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_prince_rig_lod2","uuid":"ec79f249-0965-a4be-a979-4442723c3546"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_prince","uuid":"defe63bc-15f1-6c15-955e-3f42127f928d"}
+				}
+			]
+		}
+	}
+}

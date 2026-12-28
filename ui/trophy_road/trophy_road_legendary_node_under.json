@@ -1,0 +1,17 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"clip",
+				"type":1,
+				"resource_mc":"sc/ui/trophy_road_legendary_node_under | 49e9c85e-7289-47ab-88a6-a10db22c1b0e",
+				"children":[
+					{"name":"clip_trophy","type":1,"children":[{"name":"txt","type":2}]},
+					{"name":"bg","type":1,"children":[{"name":"bg_ribbon_destination","type":1}]},
+					{"name":"bg_line","type":1}
+				]
+			}
+		]
+	}
+}

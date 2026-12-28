@@ -1,0 +1,30 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_sparks_pierce_01 | 21fb952f-33ec-6053-93b5-1e6a3ed91456","FollowPosition":true,"FollowAngle":true,"Offset":{"z":0.16666667},"ComponentScale":0.5},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/Pierce_01_t1 | 49e9c85e-f41f-4375-b645-686f2bdbfdd3",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"z":0.5},
+			"OffsetYaw":-90,
+			"ComponentScale":0.8
+		},
+		{
+			"Type":"fresnel",
+			"AlphaFadeOutTime":0.1,
+			"AlphaFadeDir":true,
+			"FresnelColor":{"r":0.8901961,"g":1,"a":1},
+			"FresnelStrength":10,
+			"FresnelIOR":1.1999999,
+			"FresnelFadeOutTime":0.1,
+			"ForcedLength":0.3
+		},
+		{"Type":"color_filter","Additive":{"r":1,"g":0.6156863},"Multiplicative":{"r":1,"g":0.4117647},"FadeOutTime":0.05,"ForcedLength":0.1}
+	]
+}

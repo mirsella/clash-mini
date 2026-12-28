@@ -1,0 +1,87 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle_alt_00","StateTags":["Default","Collection"],"Animation":"sc3d/chr_natureborn_skin_astral_idle | ec79f249-77e9-4577-b711-289efd9b0a80","TransInTime":0.1,"TransOutTime":0.1},
+		{"Type":"AnimClip","Name":"Idle_alt_01","StateTags":["Default","Collection"],"Animation":"sc3d/chr_natureborn_skin_astral_idle_alt_01 | ec79f249-0550-4825-a5c8-312a0a3b40cf"},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_natureborn_skin_astral_attack | ec79f249-fd94-4d9d-9dd5-51f0eb9e476d",
+			"TransInTime":0.1,
+			"TransOutTime":0.1,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":24},
+				{"Event":"Effect","Effect":"fx/effects/natureborn_b1_magicball_atkafter | 9047f5ea-310c-6831-b120-b390d82af34f","Frame":24},
+				{"Event":"Effect","Effect":"fx/effects/natureborn_b1_magicball_atkbefore | 9047f5ea-dabd-68fa-bae0-400a67607d32","Frame":6},
+				{"Event":"Effect","Effect":"fx/effects/sfx_hero_skin_astral_atk | 9047f5ea-4829-6c48-8897-4483b7e1fe9b","Frame":20}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Special",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_natureborn_skin_astral_skill | ec79f249-4015-4ba0-a09f-c3e31ffb92da",
+			"TransInTime":0.02,
+			"TransOutTime":0.049999997,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":20},
+				{"Event":"Effect","Effect":"fx/effects/natureborn_b1_magicball_heal | 9047f5ea-7351-62f3-b30e-6394c2d7e484","Frame":20},
+				{"Event":"Effect","Effect":"fx/effects/natureborn_b1_magicball_atkbefore | 9047f5ea-dabd-68fa-bae0-400a67607d32","Frame":5},
+				{"Event":"Effect","Effect":"fx/effects/natureborn_b1_magicball_atkbefore | 9047f5ea-dabd-68fa-bae0-400a67607d32","Frame":8},
+				{"Event":"Effect","Effect":"fx/effects/sfx_hero_skin_astral_skill | 9047f5ea-6f30-642f-afb8-0d3fba3b49ac","Frame":10}
+			]
+		},
+		{"Type":"AnimClip","Name":"Levelup","Loop":true,"StateTags":["Collection"],"Animation":"sc3d/chr_natureborn_skin_astral_lvlup | ec79f249-72f7-4ed2-9266-327491ccedee"},
+		{"Type":"AnimClip","Name":"OpenChest_in","StateTags":["Chest","Collection","Combat"],"Animation":"sc3d/chr_natureborn_skin_astral_openchest | ec79f249-5016-4730-b010-eba82951a2de","StartFrame":0,"EndFrame":49},
+		{"Type":"AnimClip","Name":"OpenChest_loop","Loop":true,"StateTags":["Chest","Collection","Combat"],"Animation":"sc3d/chr_natureborn_skin_astral_openchest | ec79f249-5016-4730-b010-eba82951a2de","StartFrame":50,"EndFrame":130},
+		{"Type":"AnimClip","Name":"Leaderboard","Loop":true,"StateTags":["Leaderboard"],"Animation":"sc3d/chr_natureborn_skin_astral_trophyroad_idle | ec79f249-0a99-43ea-aade-0b000c1d94a7"},
+		{"Type":"AnimClip","Name":"JumpMove","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_natureborn_skin_astral_jump | ec79f249-cdd1-430d-8df6-951e92b1478b"},
+		{"Type":"AnimClip","Name":"JumpMove2","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_natureborn_skin_astral_jump | ec79f249-cdd1-430d-8df6-951e92b1478b"},
+		{"Type":"Sequence","Name":"Victory","StateTags":["Combat"],"SubStates":["Victory_in","Victory_loop"]},
+		{"Type":"AnimClip","Name":"TurnLeft","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_natureborn_skin_astral_jump | ec79f249-cdd1-430d-8df6-951e92b1478b"},
+		{"Type":"AnimClip","Name":"TurnRight","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_natureborn_skin_astral_jump | ec79f249-cdd1-430d-8df6-951e92b1478b"},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_natureborn_skin_astral_drop | ec79f249-7071-4590-904b-290797cec9c0",
+			"TransOutTime":0.01,
+			"StartFrame":0,
+			"EndFrame":0,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_hero_babarian_drop | 9047f5ea-9cee-6b9c-9c80-a85c8f227c5a"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_natureborn_skin_astral_drop | ec79f249-7071-4590-904b-290797cec9c0",
+			"StartFrame":1,
+			"EndFrame":25,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_hero_skin_astral_drop | 9047f5ea-4bbb-648b-8b6b-526aaa687b4a"}]
+		},
+		{"Type":"AnimClip","Name":"Stunned_in","StateTags":["Combat"],"Animation":"sc3d/chr_natureborn_skin_astral_dizzy | ec79f249-f76d-45b7-b766-293460601076"},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_in","Stunned_loop"]},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{"Type":"AnimClip","Name":"Stunned_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_natureborn_skin_astral_dizzy | ec79f249-f76d-45b7-b766-293460601076","StartFrame":23,"EndFrame":23},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_natureborn_skin_astral_knockout | ec79f249-6909-4f09-899d-ebd646e474df"},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_natureborn_skin_astral_knockout | ec79f249-6909-4f09-899d-ebd646e474df"},
+		{"Type":"Random","Name":"Idle","Loop":true,"StateTags":["Default"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_00"]},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_natureborn_skin_astral_knockout | ec79f249-6909-4f09-899d-ebd646e474df"},
+		{"Type":"Sequence","Name":"OpenChest","StateTags":["Chest"],"SubStates":["OpenChest_in","OpenChest_loop"]},
+		{"Type":"AnimClip","Name":"Victory_in","StateTags":["Combat"],"Animation":"sc3d/chr_natureborn_skin_astral_victory | ec79f249-33a5-4a73-b32d-8f4f92d2abce"},
+		{"Type":"AnimClip","Name":"Victory_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_natureborn_skin_astral_victory | ec79f249-33a5-4a73-b32d-8f4f92d2abce","StartFrame":106,"EndFrame":160},
+		{"Type":"AnimClip","Name":"Transform","StateTags":["Combat"],"Animation":"sc3d/chr_natureborn_skin_astral_transform | ec79f249-4d8d-4ded-ad4a-7ae36a2c67c4","Events":[{"Event":"Effect","Effect":"fx/effects/sfx_hero_skin_astral_t_human | 9047f5ea-60e9-6000-8053-393d3a9e555d"}]},
+		{"Type":"AnimClip","Name":"Transform_UI","StateTags":["Collection"],"Animation":"sc3d/chr_natureborn_skin_astral_transform_ui | ec79f249-1e23-44fe-bef1-72a8d1120573","Events":[{"Event":"Audio","Sound":"soundbanks/skin_astral/sfx_hero_skin_astral_t_human | 0e32651a-2ac7-4f4a-8a28-dc57f051167d"}]},
+		{"Type":"AnimClip","Name":"CollectionView_alt_00","StateTags":["Collection"],"Animation":"sc3d/chr_natureborn_skin_astral_collection | ec79f249-9d41-455d-9d70-a8758efa68aa"},
+		{"Type":"AnimClip","Name":"CollectionView_alt_01","StateTags":["Collection"],"Animation":"sc3d/chr_natureborn_skin_astral_collection_alt_01 | ec79f249-2ffb-414f-8f6d-ed876ecd7359"},
+		{"Type":"AnimClip","Name":"Deck_alt_00","StateTags":["Deck","Shop"],"Animation":"sc3d/chr_natureborn_skin_astral_deck | ec79f249-042a-4764-a443-7b833452eb3f"},
+		{"Type":"Random","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"SubStates":["CollectionView_alt_00","CollectionView_alt_00","CollectionView_alt_01"]},
+		{"Type":"AnimClip","Name":"Deck_alt_01","StateTags":["Deck","Shop"],"Animation":"sc3d/chr_natureborn_skin_astral_deck_alt_01 | ec79f249-805b-43a0-a09b-e7a033aade88"},
+		{"Type":"Random","Name":"Deck","Loop":true,"StateTags":["Deck"],"SubStates":["Deck_alt_00","Deck_alt_00","Deck_alt_01"]},
+		{"Type":"AnimClip","Name":"InAir","Animation":"sc3d/chr_natureborn_skin_astral_drop | ec79f249-7071-4590-904b-290797cec9c0","Events":[{"Event":"Effect","Effect":"fx/effects/sfx_hero_skin_astral_pick | 9047f5ea-f77f-6377-b7cb-f0a84564ab88"}]},
+		{"Type":"Random","Name":"Shop","Loop":true,"StateTags":["Shop"],"SubStates":["Deck_alt_00","Deck_alt_00","Deck_alt_01"]}
+	],
+	"DefaultState":"Idle"
+}

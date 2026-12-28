@@ -1,0 +1,14 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":1,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.01,"c":1}]}
+		]
+	},
+	"render":{"globalScale":0.1,"scale":0.1,"color":[1,1,1],"alpha":1,"trailEnabled":true,"trailDuration":1,"trailWidth":1},
+	"movieclip":["sc/effects/trait_02_royal_lv2_01 | 49e9c85e-1812-4199-bc3d-48f67262cb53","sc/effects/trait_02_royal_lv2_02 | 49e9c85e-fbc0-4784-b0fb-ab251467df3f","sc/effects/trait_02_royal_lv2_03 | 49e9c85e-10d0-418c-997b-801abdc4cdfb"]
+}

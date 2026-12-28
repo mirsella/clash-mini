@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_princess_indicator_aim_03 | 21fb952f-6c9c-e3b2-ac8d-3e22ace7b881","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_princess_indicator_corner_01_range | 21fb952f-3600-f324-963c-2081574e7d51","FollowPosition":true,"Offset":{},"ComponentScale":1}
+	]
+}

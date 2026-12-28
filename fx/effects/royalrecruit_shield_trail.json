@@ -1,0 +1,15 @@
+{
+	"Components":[
+		{"Type":"model","ModelMesh":"sc3d/royalrecruit_trail_helix_01 | ec79f249-3f74-3885-9feb-676b4cf4c986","FaceClip":"sc/effects/royalrecruit_shield_trail_01 | 49e9c85e-60f2-498b-b797-7c18ddee5949","ModelAlpha":1,"ModelFresnelColor":{},"FollowAngle":true,"Offset":{},"ComponentScale":1,"ForcedLength":0.5},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_royalrecruit_shield_flare_01 | 21fb952f-aba0-e8dc-0b62-1b10dc152d4e",
+			"FollowAngle":true,
+			"Offset":{"x":0.3,"z":1.1},
+			"ComponentScale":1,
+			"StartTime":0.25
+		},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_royalrecruit_shield_glow_01 | 21fb952f-5315-3c6e-d3d9-4b561a389c09","Offset":{},"ComponentScale":1,"StartTime":0.1}
+	]
+}

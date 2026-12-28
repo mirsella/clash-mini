@@ -1,0 +1,23 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":2,
+		"lifetime":0.22,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.013,
+		"scale":1,
+		"scaleJitter":0.1,
+		"color":[1,1,1],
+		"alpha":1,
+		"angle":10,
+		"angleJitter":30,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/swordman_space_ulti_hit01 | 49e9c85e-4530-48d1-84b7-a4c965c02f52","sc/effects/swordman_space_ulti_hit02 | 49e9c85e-d133-46ef-8ef9-24198889a90c"]
+}

@@ -1,0 +1,28 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":3,
+		"emitterDelay":0.05,
+		"lifetime":1.1,
+		"lifetimeJitter":0.25,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]},
+			{"__class":"SpawnLocation","spawnShape":1,"spawnMinSize":0.1,"spawnMaxSize":0.85}
+		]
+	},
+	"render":{
+		"globalScale":0.008,
+		"scale":1,
+		"scaleJitter":0.3,
+		"color":[1,1,1],
+		"alpha":1,
+		"angle":180,
+		"angleJitter":30,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/Elixirgolem_ground_02 | 49e9c85e-2943-42af-8ab3-6394c13cd4bf","sc/effects/Elixirgolem_ground_03 | 49e9c85e-2a6d-4d7e-a54d-9480c5da73c1","sc/effects/Elixirgolem_ground_04 | 49e9c85e-384b-4f17-80e9-4f2498d27aa9","sc/effects/Elixirgolem_ground_05 | 49e9c85e-ea95-4efa-8fe2-918b45f75b31"]
+}

@@ -1,0 +1,19 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/electrowizard_def_ulti_beam | 49e9c85e-46be-4918-b6f6-a6d3aeaf3fac",
+			"TimeScale":1,
+			"Alpha":1,
+			"FlashWidth":240,
+			"FollowBone":"Hand_L",
+			"Offset":{"z":0.6666667},
+			"ComponentScale":1
+		},
+		{"Type":"sound","Sound":"soundbanks/c_p_electrowizard/c_p_electrowizard_skill_shot | 0e32651a-c040-4780-80f9-f6a73940b47f"},
+		{"Type":"screen_shake","ShakeTime":0.2,"ShakeMaxIntensity":0.010000001}
+	]
+}

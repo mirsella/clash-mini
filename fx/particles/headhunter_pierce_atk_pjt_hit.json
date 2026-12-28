@@ -1,0 +1,14 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":0.6,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.01,"c":1}]}
+		]
+	},
+	"render":{"globalScale":0.1,"scale":0.2,"color":[1,0.7,0.5],"alpha":1,"angleJitter":360,"orientToDirection":true,"alphaFadeout":0.5},
+	"movieclip":["sc/effects/Countopus_water_glow | 49e9c85e-e2db-454c-be57-7a19d81de980"]
+}

@@ -1,0 +1,30 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":2,
+		"lifetime":0.5,
+		"lifetimeJitter":0.2,
+		"mass":1,
+		"spawnPointOffset":{},
+		"gravity":[0,0,-1],
+		"components":[
+			{"__class":"SpawnPlanar","spawnMinSize":0.5,"spawnMaxSize":1.5,"maxAngle":800,"minSpeedZ":2,"maxSpeedZ":2.5,"randomAngle":true},
+			{"__class":"Deceleration","deceleration":[4,4,4]},
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.002,
+		"scale":[0.24739584,-1.8385416,0.6666667,-0.106770754,0.7,0],
+		"scaleJitter":0.4,
+		"color":[0.6614584,0.0052083433,0.8619792,0.77604175,[1,1,1],[1,0.7,1]],
+		"alpha":1,
+		"angleJitter":10,
+		"rotationSpeedJitter":60,
+		"orientToDirection":true,
+		"alphaFadeout":0.1,
+		"trailDuration":0.1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/swordman_space_symbol_star02 | 49e9c85e-4ea0-4c3f-bdf8-60e8983734f8"]
+}

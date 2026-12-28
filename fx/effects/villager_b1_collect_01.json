@@ -1,0 +1,91 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Ver01_Slash | 49e9c85e-cee4-4f76-b19f-ac1b682ff73f",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowBone":"Weapon2",
+			"Offset":{"z":0.75},
+			"ComponentScale":0.25
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Ver01_Particles | 49e9c85e-5c8f-42b0-adeb-39383c155d5a",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowBone":"Weapon2",
+			"Offset":{"z":0.8},
+			"ComponentScale":0.27,
+			"StartTime":0.05
+		},
+		{
+			"Type":"particle_emitter",
+			"BlendMode":1,
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_villager_b1_collect_particle01 | 21fb952f-2e22-ef92-8e75-3e51f5597f89",
+			"FollowPosition":true,
+			"FollowBone":"Weapon3",
+			"Offset":{"y":0.1,"z":0.15},
+			"ComponentScale":0.6,
+			"StartTime":0.65
+		},
+		{
+			"Type":"particle_emitter",
+			"BlendMode":1,
+			"Layer":3,
+			"ParticleEmitter":"fx/particles/em_villager_b1_collect_backgr | 21fb952f-5571-a982-f537-0607de9224d4",
+			"FollowBone":"Spine1",
+			"Offset":{"y":0.1,"z":0.5},
+			"ComponentScale":0.8
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Ver01_Glow | 49e9c85e-4bec-4f1e-82fa-e6fe40eae689",
+			"TimeScale":1,
+			"Alpha":1,
+			"FadeOutTime":2,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Weapon3",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.2,
+			"StartTime":0.65,
+			"Loop":true
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Ver01_Impact | 49e9c85e-e41e-4069-9b97-b31ecf25bdb7",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Weapon3",
+			"Offset":{"y":0.1,"z":0.15},
+			"ComponentScale":0.25,
+			"StartTime":0.62
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Ver01_Stars | 49e9c85e-aac5-4550-864d-c5eb8d56a71c",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Weapon3",
+			"Offset":{"y":0.1,"z":0.15},
+			"ComponentScale":0.2,
+			"StartTime":0.65
+		}
+	]
+}

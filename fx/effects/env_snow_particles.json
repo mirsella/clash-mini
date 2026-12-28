@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/env_snow_particle_01 | 21fb952f-785e-ac4b-7819-a6241fd26615","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","ParticleEmitter":"fx/particles/env_snow_particle_02 | 21fb952f-3163-ac4e-911e-a6241fd56615","Offset":{},"ComponentScale":1}
+	]
+}

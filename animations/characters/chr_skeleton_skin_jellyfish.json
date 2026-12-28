@@ -1,0 +1,72 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"StateTags":["Default"],"Animation":"sc3d/chr_skeleton_skin_jellyfish_idle | ec79f249-4c1f-4b0c-8cf2-f6ec31bdb812","TransInTime":0.049999997,"TransOutTime":0.049999997},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeleton_skin_jellyfish_attack | ec79f249-7233-4592-9235-1904a5cbf75a",
+			"TransInTime":0.19999999,
+			"TransOutTime":0.19999999,
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":25}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SecondarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeleton_skin_jellyfish_attack | ec79f249-7233-4592-9235-1904a5cbf75a",
+			"TransInTime":0.19999999,
+			"TransOutTime":0.19999999,
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":25}]
+		},
+		{"Type":"AnimClip","Name":"Victory","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeleton_skin_jellyfish_victory | ec79f249-e6a8-4146-8671-b466d791c67b","TransInTime":0.049999997,"TransOutTime":0.049999997},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialLoop",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeleton_skin_jellyfish_attack | ec79f249-7233-4592-9235-1904a5cbf75a",
+			"TransInTime":0.19999999,
+			"TransOutTime":0.19999999,
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":25}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveDown",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeleton_skin_jellyfish_attack | ec79f249-7233-4592-9235-1904a5cbf75a",
+			"TransInTime":0.19999999,
+			"TransOutTime":0.19999999,
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":25}]
+		},
+		{"Type":"AnimClip","Name":"JumpMove","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_skeleton_skin_jellyfish_jump | ec79f249-4e04-474e-8ed6-a2af87278155","TransInTime":0.19999999,"TransOutTime":0.19999999},
+		{"Type":"AnimClip","Name":"JumpMove2","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_skeleton_skin_jellyfish_jump | ec79f249-4e04-474e-8ed6-a2af87278155","TransInTime":0.19999999,"TransOutTime":0.19999999},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_skeleton_skin_jellyfish_dizzy | ec79f249-f21e-4c52-9292-0adf307583c1"},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeleton_skin_jellyfish_knockout | ec79f249-2e03-434e-8e7e-b692acd754c0"},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_skeleton_skin_jellyfish_knockout | ec79f249-2e03-434e-8e7e-b692acd754c0"},
+		{"Type":"AnimClip","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"Animation":"sc3d/chr_skeleton_skin_jellyfish_idle | ec79f249-4c1f-4b0c-8cf2-f6ec31bdb812","TransInTime":0.049999997,"TransOutTime":0.049999997},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeleton_skin_jellyfish_knockout | ec79f249-2e03-434e-8e7e-b692acd754c0"},
+		{"Type":"AnimClip","Name":"Drop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeleton_skin_jellyfish_idle | ec79f249-4c1f-4b0c-8cf2-f6ec31bdb812","TransInTime":0.049999997,"TransOutTime":0.049999997},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeleton_skin_jellyfish_idle | ec79f249-4c1f-4b0c-8cf2-f6ec31bdb812","TransInTime":0.049999997,"TransOutTime":0.049999997},
+		{"Type":"AnimClip","Name":"Levelup","Loop":true,"StateTags":["Collection"],"Animation":"sc3d/chr_skeleton_skin_jellyfish_idle | ec79f249-4c1f-4b0c-8cf2-f6ec31bdb812","TransInTime":0.049999997,"TransOutTime":0.049999997},
+		{
+			"Type":"AnimClip",
+			"Name":"Spawn",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeleton_skin_jellyfish_spawn | ec79f249-0b67-414b-8bf1-4a7117d9cf16",
+			"TransOutTime":0.099999994,
+			"Events":[{"Event":"Marker","Name":"effect_frame","Frame":1},{"Event":"Effect","Effect":"fx/effects/seacreature_jellyfish_spawn | 9047f5ea-cc3c-60ec-acb0-fe9195ea318f","Frame":1}]
+		},
+		{"Type":"AnimClip","Name":"OpenChest","Loop":true,"StateTags":["Chest"],"Animation":"sc3d/chr_skeleton_skin_jellyfish_idle | ec79f249-4c1f-4b0c-8cf2-f6ec31bdb812","TransInTime":0.049999997,"TransOutTime":0.049999997},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeleton_skin_jellyfish_dizzy | ec79f249-f21e-4c52-9292-0adf307583c1","StartFrame":25,"EndFrame":25},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]}
+	],
+	"DefaultState":"Idle"
+}

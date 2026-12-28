@@ -1,0 +1,8 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_wizard_party_atk_hit_fire_pupple | 21fb952f-b2e2-be1f-d281-2680c28859a8","FollowPosition":true,"Offset":{"z":0.2},"ComponentScale":0.6},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_wizard_club_atk_hit_spark_part | 21fb952f-34d2-3e27-3456-df048915be7a","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_wizard_club_atk_hit_spark_part3 | 21fb952f-05a1-e4ce-e52d-7f47d39e5470","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_wizard_party_atk_hit_soot | 21fb952f-20ca-be0b-a042-c11afd400851","Offset":{},"ComponentScale":1}
+	]
+}

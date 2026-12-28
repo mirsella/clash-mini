@@ -1,0 +1,470 @@
+[
+  {
+    "Name": "P3_Gem1",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P3_Gem2",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P3_Gem3",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P3_Gem4",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P3_Gem5",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P3_Gem6",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P3_Gem7",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P3_Gem8",
+    "ResourceChest": "GachaTicket1_5"
+  },
+  {
+    "Name": "P4_Gem1",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P4_Gem2",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P4_Gem3",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P4_Gem4",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P4_Gem5",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P4_Gem6",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P4_Gem7",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P4_Gem8",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P4_Gem9",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P4_Gem10",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P4_Gem11",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P4_Gem12",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P4_Gem13",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P4_Gem14",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P4_Gem15",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P4_Gem16",
+    "ResourceChest": "GachaTicket1_5"
+  },
+  {
+    "Name": "P4_Gem17",
+    "ResourceChest": "GachaTicket1_5"
+  },
+  {
+    "Name": "P4_Gem18",
+    "ResourceChest": "GachaTicket2_2"
+  },
+  {
+    "Name": "P4_Gem19",
+    "ResourceChest": "GachaTicket2_2"
+  },
+  {
+    "Name": "P4_Gem20",
+    "ResourceChest": "GachaTicket2_2"
+  },
+  {
+    "Name": "P5_Gem1",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem2",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem3",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem4",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem5",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem6",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem7",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem8",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem9",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem10",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem11",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem12",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem13",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem14",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem15",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem16",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem17",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem18",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem19",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem20",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem21",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem22",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem23",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem24",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem25",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem26",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P5_Gem27",
+    "ResourceChest": "GachaTicket1_5"
+  },
+  {
+    "Name": "P5_Gem28",
+    "ResourceChest": "GachaTicket1_5"
+  },
+  {
+    "Name": "P5_Gem29",
+    "ResourceChest": "GachaTicket1_5"
+  },
+  {
+    "Name": "P5_Gem30",
+    "ResourceChest": "GachaTicket2_2"
+  },
+  {
+    "Name": "P5_Gem31",
+    "ResourceChest": "GachaTicket2_2"
+  },
+  {
+    "Name": "P5_Gem32",
+    "ResourceChest": "GachaTicket2_2"
+  },
+  {
+    "Name": "P5_Gem33",
+    "ResourceChest": "GachaTicket2_2"
+  },
+  {
+    "Name": "P5_Gem34",
+    "ResourceChest": "GachaTicket2_2"
+  },
+  {
+    "Name": "P5_Gem35",
+    "ResourceChest": "GachaTicket2_5"
+  },
+  {
+    "Name": "P6_Gem1",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem2",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem3",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem4",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem5",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem6",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem7",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem8",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem9",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem10",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem11",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem12",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem13",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem14",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem15",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem16",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem17",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem18",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem19",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem20",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem21",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem22",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem23",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem24",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem25",
+    "ResourceChest": "GachaTicket1_5"
+  },
+  {
+    "Name": "P6_Gem26",
+    "ResourceChest": "GachaTicket1_5"
+  },
+  {
+    "Name": "P6_Gem27",
+    "ResourceChest": "GachaTicket1_5"
+  },
+  {
+    "Name": "P6_Gem28",
+    "ResourceChest": "GachaTicket2_2"
+  },
+  {
+    "Name": "P6_Gem29",
+    "ResourceChest": "GachaTicket2_2"
+  },
+  {
+    "Name": "P6_Gem30",
+    "ResourceChest": "GachaTicket2_2"
+  },
+  {
+    "Name": "P6_Gem31",
+    "ResourceChest": "GachaTicket2_2"
+  },
+  {
+    "Name": "P6_Gem32",
+    "ResourceChest": "GachaTicket2_2"
+  },
+  {
+    "Name": "P6_Gem33",
+    "ResourceChest": "GachaTicket2_5"
+  },
+  {
+    "Name": "P6_Gem34",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem35",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem36",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem37",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem38",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem39",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem40",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem41",
+    "ResourceChest": "GachaTicket1_3"
+  },
+  {
+    "Name": "P6_Gem42",
+    "ResourceChest": "GachaTicket1_5"
+  },
+  {
+    "Name": "P6_Gem43",
+    "ResourceChest": "GachaTicket1_5"
+  },
+  {
+    "Name": "P6_Gem44",
+    "ResourceChest": "GachaTicket2_2"
+  },
+  {
+    "Name": "P6_Gem45",
+    "ResourceChest": "GachaTicket2_2"
+  },
+  {
+    "Name": "P6_Gem46",
+    "ResourceChest": "GachaTicket2_2"
+  },
+  {
+    "Name": "P6_Gem47",
+    "ResourceChest": "GachaTicket2_2"
+  },
+  {
+    "Name": "P6_Gem48",
+    "ResourceChest": "GachaTicket2_5"
+  },
+  {
+    "Name": "P6_Gem49",
+    "ResourceChest": "GachaTicket3_1"
+  },
+  {
+    "Name": "P6_Gem50",
+    "ResourceChest": "GachaTicket3_1"
+  },
+  {
+    "Name": "P6_Gem51",
+    "ResourceChest": "GachaTicket3_1"
+  },
+  {
+    "Name": "P6_Gem52",
+    "ResourceChest": "GachaTicket3_1"
+  },
+  {
+    "Name": "P6_Gem53",
+    "ResourceChest": "GachaTicket3_2"
+  },
+  {
+    "Name": "P6_Gem54",
+    "ResourceChest": "GachaTicket3_2"
+  }
+]

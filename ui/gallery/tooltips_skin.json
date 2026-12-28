@@ -1,0 +1,24 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"tooltips",
+				"type":1,
+				"resource_mc":"sc/ui_gallery/pop_gallery_skin | 49e9c85e-e07e-4605-a513-0b4a18b03f2c",
+				"children":[
+					{
+						"name":"container",
+						"type":1,
+						"children":[
+							{"name":"text_title","type":2},
+							{"name":"text_description","type":2},
+							{"name":"text_name","type":2},
+							{"name":"icon","type":1,"children":[{"name":"icon_placeholder","type":1}]}
+						]
+					}
+				]
+			}
+		]
+	}
+}

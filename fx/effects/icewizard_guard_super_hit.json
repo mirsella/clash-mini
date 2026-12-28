@@ -1,0 +1,10 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_icewizard_guard_super_hit_dust | 21fb952f-667f-7a52-46db-1c56e5ad3eb4","Offset":{"x":1,"z":0.16666667},"AbsoluteOffset":true,"ComponentScale":0.3},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_icewizard_guard_super_hit_dust | 21fb952f-667f-7a52-46db-1c56e5ad3eb4","Offset":{"y":1,"z":0.16666667},"AbsoluteOffset":true,"ComponentScale":0.3},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_icewizard_guard_super_hit_dust | 21fb952f-667f-7a52-46db-1c56e5ad3eb4","Offset":{"y":-1,"z":0.16666667},"AbsoluteOffset":true,"ComponentScale":0.3},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_icewizard_guard_super_hit_dust | 21fb952f-667f-7a52-46db-1c56e5ad3eb4","Offset":{"x":-1,"z":0.16666667},"AbsoluteOffset":true,"ComponentScale":0.3},
+		{"Type":"sound","Sound":"soundbanks/minis_icewizard/sfx_icewizard_atk_spec_hit | 0e32651a-5e1f-44be-be96-c601dba43d08"},
+		{"Type":"sub_effect","SubEffect":"fx/effects/icewizard_guard_hit | 9047f5ea-65c0-afb8-8558-55cfc28bdbcc","Offset":{"z":0.2},"ComponentScale":1.2}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"player",
+				"base":"ui/battle/battle_traits_player | 69679a2e-6d9e-e65f-0d54-16893cf2b6d2",
+				"type":3,
+				"comps":[{"_t":"Layout","x":{"offset_min":25},"y":{"anchor_min":1,"offset_min":-350,"anchor_max":1,"pivot":1}}]
+			},
+			{
+				"name":"enemy",
+				"base":"ui/battle/battle_traits_enemy | 69679a2e-742f-ecaa-54f8-d784b610e3d9",
+				"type":3,
+				"comps":[{"_t":"Layout","x":{"offset_min":25},"y":{"offset_min":120}}]
+			}
+		],
+		"comps":[
+			{"_t":"Layout","x":{"anchor_max":1},"y":{"anchor_max":1}},
+			{"_t":"CanvasScaler","scale":{"mode":1,"ref_size":{"x":590,"y":1277}}}
+		]
+	}
+}

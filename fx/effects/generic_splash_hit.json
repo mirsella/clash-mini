@@ -1,0 +1,10 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/generic_water_ball | 21fb952f-26af-6386-86fd-8dd971690b54","Offset":{},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/bat_hit/bat_hit_waterslash | 0e32651a-239c-4ac3-838e-1d43278325cb"},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/generic_water_sp_hit | 21fb952f-a205-6422-a230-f17e94ab0dfa","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","BlendMode":1,"Layer":5,"ParticleEmitter":"fx/particles/generic_water_sp_impact | 21fb952f-3f16-621f-9f8c-9cf15a302be4","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/generic_water_hit_glitter | 21fb952f-5278-6d72-b24c-61ade5c013e0","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"ParticleEmitter":"fx/particles/generic_water_glow | 21fb952f-5e78-617e-be3d-9d6b897f9fa9","Offset":{},"ComponentScale":0.5}
+	]
+}

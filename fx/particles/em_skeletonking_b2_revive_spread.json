@@ -1,0 +1,26 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":5,
+		"lifetime":0.5,
+		"lifetimeJitter":0.2,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":5}]}
+		]
+	},
+	"render":{
+		"globalScale":0.05,
+		"scale":0.4,
+		"scaleJitter":0.1,
+		"color":[1,1,1],
+		"alpha":1,
+		"angleJitter":360,
+		"trailEnabled":true,
+		"trailDuration":0.1,
+		"trailWidth":1,
+		"billboardAlign":2
+	},
+	"movieclip":["sc/effects/skeletonking_steampunk_spread | 49e9c85e-37a6-46db-9684-c82b372940d2","sc/effects/skeletonking_steampunk_spread_02 | 49e9c85e-449f-4603-97cd-9486434a4ae5","sc/effects/skeletonking_steampunk_spread_03 | 49e9c85e-91c3-42db-8d0a-f370fc432fee","sc/effects/skeletonking_steampunk_spread_04 | 49e9c85e-30d4-4d40-be32-fe0a5274c18f"]
+}

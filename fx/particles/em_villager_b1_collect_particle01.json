@@ -1,0 +1,27 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":20,
+		"lifetime":0.8,
+		"lifetimeJitter":0.35,
+		"mass":1,
+		"spawnPointOffset":{"z":0.1},
+		"components":[
+			{"__class":"CurlNoise","frequency":1,"strength":1},
+			{"__class":"SpawnPlanar","maxAngle":360,"minSpeedZ":-0.35,"maxSpeedZ":0.35},
+			{"__class":"SpawnRate","duration":0.1,"spawnRate":60}
+		]
+	},
+	"render":{
+		"globalScale":0.02,
+		"scale":1,
+		"scaleJitter":0.2,
+		"color":[0.6848959,-0.018229157,0.19791669,0.7994792,[1,1,0.4],[1,1,1]],
+		"alpha":1,
+		"angleJitter":360,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/warden_particle001 | 49e9c85e-02a2-472a-a7aa-910e3fdb5e2a","sc/effects/warden_particle002 | 49e9c85e-9c91-48ee-aeac-c0434405a88f","sc/effects/warden_particle003 | 49e9c85e-192b-457b-92a2-5812d25d708b","sc/effects/warden_particle004 | 49e9c85e-b76e-4f55-9396-28219caf21af","sc/effects/warden_particle005 | 49e9c85e-b389-481b-9edc-a56170ebdc53","sc/effects/warden_particle006 | 49e9c85e-de05-4763-b5af-2eb22573e683","sc/effects/warden_particle007 | 49e9c85e-d464-4898-b016-94752557affd"]
+}

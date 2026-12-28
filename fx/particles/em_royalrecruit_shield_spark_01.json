@@ -1,0 +1,30 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":7,
+		"lifetime":0.35,
+		"lifetimeJitter":0.1,
+		"mass":1,
+		"spawnPointOffset":{},
+		"gravity":[0,0,-8.333334],
+		"components":[
+			{"__class":"SpawnRate","duration":0.1,"spawnRate":120},
+			{"__class":"Ground"},
+			{"__class":"SpawnPlanar","spawnMaxSize":0.16666667,"maxAngle":360,"minSpeedXY":1.5,"maxSpeedXY":5,"minSpeedZ":3.5,"maxSpeedZ":8.333334,"randomAngle":true},
+			{"__class":"Deceleration","deceleration":[10,10,10]}
+		]
+	},
+	"render":{
+		"globalScale":0.018,
+		"scale":[0.47395837,0.044270843,0.9010417,0.5104167,0.3,0],
+		"scaleJitter":0.05,
+		"color":[0.8333334,0.013020843,0.7057292,0.7838542,[0.1,0.4,1],[0,1,1]],
+		"alpha":[0.6536459,0.044270843,0.8776042,0.6119792,1,0],
+		"orientToDirection":true,
+		"tailLength":0.005,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/effects/warden_spark01 | 49e9c85e-7cb1-4419-8e1b-11258704dde5","sc/effects/warden_spark02 | 49e9c85e-62ba-48ac-a382-862f8b6d7ecc"]
+}

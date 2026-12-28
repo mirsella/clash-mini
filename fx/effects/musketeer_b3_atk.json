@@ -1,0 +1,46 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_musketeer_b3_atk_symbol | 21fb952f-8b9f-b0cd-cb47-4d9c304b03b5",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"weapon02",
+			"Offset":{"y":0.4},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.35
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/Commando_skillatk_glow | 49e9c85e-7983-4d74-9d97-6276ff676da8",
+			"TimeScale":1.5,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"weapon02",
+			"Offset":{"y":0.4},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.35
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_musketeer_b3_atk_bullet | 21fb952f-c2c9-6152-6f0d-2e5892578353","FollowAngle":true,"FollowBone":"Weapon2","Offset":{"y":1},"ComponentScale":1},
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"ParticleEmitter":"fx/particles/em_musketeer_b3_atk_dust | 21fb952f-21d0-bb45-5d86-1af105e9bbe3",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Weapon2",
+			"Offset":{"y":0.4},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		}
+	]
+}

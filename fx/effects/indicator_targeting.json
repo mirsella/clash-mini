@@ -1,0 +1,20 @@
+{
+	"Components":[
+		{"Type":"filter","FilterClip":"sc/effect_filters/filter_indicator_targeted | 49e9c85e-bbf9-42d9-94f7-3d3f57381fb6","Loop":true},
+		{"Type":"fresnel","FresnelColor":{"r":1,"g":0.1764706},"FresnelStrength":5,"FresnelIOR":1.2,"FresnelFadeOutTime":0.2},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/ui_indicator/ui_indicator_sparkel | 49e9c85e-4300-47b6-8c1e-107338525b5d",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowScale":true,
+			"FollowBone":"Spine1",
+			"Offset":{},
+			"ComponentScale":1.5,
+			"Loop":true
+		}
+	]
+}

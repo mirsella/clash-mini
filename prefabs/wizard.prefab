@@ -1,0 +1,21 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_wizard_rig","uuid":"ec79f249-edb8-430d-8d7d-67632d2ab6ad"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_wizard_rig_lod1","uuid":"ec79f249-ed68-ffa1-2d57-9dbcde1ddb2b"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_wizard_rig_lod2","uuid":"ec79f249-3464-ff9e-1452-9dbcde1adb2b"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_wizard","uuid":"defe63bc-4b19-412b-abdc-7af0a994a742"}
+				}
+			]
+		}
+	}
+}

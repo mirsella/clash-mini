@@ -1,0 +1,15 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_gacha_t5_impact_optical | 21fb952f-ad65-34e2-8d24-aa7d9f2b6dfc","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":1.5},
+		{"Type":"particle_emitter","Layer":3,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_gacha_t5_impact_backglow | 21fb952f-fd79-7a69-9d89-cc2998b893c0","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":2},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_gacha_t5_impact_seq | 21fb952f-3a96-78a7-daca-a6e432808c0f","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":0.4},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_gacha_t5_impact_particles01 | 21fb952f-ed49-e017-ad19-9822ac2190ec","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":2.5},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_gacha_t5_impact_particles02 | 21fb952f-3445-e014-9414-9822ac1e90ec","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":0.5},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_gacha_t5_impact_shockwave01 | 21fb952f-ea57-a00e-ea47-d56795263476","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_gacha_t5_impact_star | 21fb952f-1f2e-3d78-1f15-22337abf3e7e","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":0.7},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_gacha_t5_impact_shockwave02 | 21fb952f-14d0-3516-54b1-924faa42ea4b","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":5},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_gacha_t5_impact_flare | 21fb952f-e101-b157-c11d-6bcea8b39f5f","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":2},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_gacha_t5_impact_shockwave03 | 21fb952f-a7d1-3517-07b3-924faa43ea4b","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":0.7},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_gacha_t5_impact_twinkle | 21fb952f-c1cc-3374-4176-befdf79e0693","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":1.3}
+	]
+}

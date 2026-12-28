@@ -1,0 +1,19 @@
+{
+	"root":{
+		"type":3,
+		"resource_mc":"sc/ui/frenzy_time | 49e9c85e-3c82-41da-a80d-034157a49c59",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"children":[
+					{
+						"name":"inner",
+						"type":1,
+						"children":[{"name":"top","type":1},{"name":"bottom","type":1},{"name":"left","type":1},{"name":"right","type":1}]
+					}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,7 @@
+{
+	"Components":[
+		{"Type":"screen_shake","ShakeTime":0.1,"ShakeMaxIntensity":2},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_tile_curse_attack | 21fb952f-0fc5-b674-6f81-5cb4e72ef31d","FollowPosition":true,"FollowBone":"Hip","Offset":{},"ComponentScale":1},
+		{"Type":"color_filter","Additive":{"r":1,"b":0.96862745},"Multiplicative":{},"ForcedLength":0.1}
+	]
+}

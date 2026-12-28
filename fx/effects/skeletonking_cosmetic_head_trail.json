@@ -1,0 +1,3 @@
+{
+	"Components":[{"Type":"particle_emitter","BlendMode":1,"Layer":4,"ParticleEmitter":"fx/particles/bd_burn_fire_normal_green | 21fb952f-cb85-3c13-eb53-f2b31c306218","FollowPosition":true,"FollowBone":"Head2_FX","Offset":{},"ComponentScale":1}]
+}

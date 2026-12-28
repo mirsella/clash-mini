@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_battlehealer_b1_hit_firstimpact01 | 21fb952f-e47d-6c64-a4b1-7fa21a8b06c4","FollowPosition":true,"FollowBone":"Hip","Offset":{},"ComponentScale":0.75},
+		{"Type":"color_filter","Additive":{"g":0.4627451,"b":0.78431374},"Multiplicative":{"g":0.4627451,"b":0.78431374},"FadeOutTime":0.05,"ForcedLength":0.1},
+		{
+			"Type":"fresnel",
+			"FresnelColor":{"g":0.5568628,"b":1,"a":1},
+			"FresnelStrength":20,
+			"FresnelIOR":1.3,
+			"FresnelFadeOutTime":0.3,
+			"ForcedLength":0.3
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_battlehealer_b1_particle03 | 21fb952f-142f-6794-94a4-9450a83dc18f","Offset":{},"ComponentScale":0.75},
+		{"Type":"sound","Sound":"soundbanks/skin_nebula/sfx_mini_nebula_atk_hit | 0e32651a-77eb-9c71-3577-6087b34b9dc7"}
+	]
+}

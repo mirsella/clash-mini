@@ -1,0 +1,37 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_infernowarden_def_atk_skill_back | 21fb952f-0e1f-ad7e-ae1f-02cbea18732d",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Weapon2_R",
+			"Offset":{"z":0.2},
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_infernowarden_def_atk_skill_front | 21fb952f-1c1e-7df1-3c42-feae5318e736",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Weapon2_R",
+			"Offset":{"z":0.2},
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_infernowarden_def_atk_skill_optical | 21fb952f-bf66-7233-bf17-57821150060b",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Weapon2_R",
+			"Offset":{"z":0.2},
+			"ComponentScale":1
+		}
+	]
+}

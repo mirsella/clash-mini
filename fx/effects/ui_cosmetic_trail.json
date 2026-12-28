@@ -1,0 +1,21 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_ui_cosmetic_trail | 21fb952f-56ea-f90a-b69a-6815bf005779","FollowPosition":true,"FollowAngle":true,"Offset":{},"ComponentScale":15},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_ui_cosmetic_trail_star | 21fb952f-ac52-eab0-0c00-f22628be8a72","FollowPosition":true,"FollowAngle":true,"Offset":{},"ComponentScale":35},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/clover_animations | 49e9c85e-638c-4f33-bc52-f3a14ea7adf1",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":40,
+			"Loop":true
+		},
+		{"Type":"particle_emitter","BlendMode":1,"Layer":4,"ParticleEmitter":"fx/particles/em_ui_cosmetic_trail_circle02 | 21fb952f-2519-6239-92a7-ebe8cacef27d","FollowPosition":true,"FollowAngle":true,"Offset":{},"ComponentScale":35}
+	]
+}

@@ -1,0 +1,14 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_skeleton_def_atk_lightning | 21fb952f-2013-fa32-80b7-b0382ede235e","FollowPosition":true,"FollowBone":"Hand_L","Offset":{},"ComponentScale":1},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_skeletonking_lobby_hand_02_burst | 21fb952f-aa76-a25e-0a32-70c645b06132",
+			"FollowPosition":true,
+			"FollowBone":"Hand_L",
+			"Offset":{"y":-0.1,"z":0.3},
+			"ComponentScale":0.1
+		}
+	]
+}

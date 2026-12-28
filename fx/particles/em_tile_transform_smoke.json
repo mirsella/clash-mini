@@ -1,0 +1,27 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":2,
+		"lifetime":0.8,
+		"lifetimeJitter":0.05,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnLocation","spawnShape":1},
+			{"__class":"SpawnBurst","bursts":[{"t":0.01,"c":2}]},
+			{"__class":"SpawnLocation"}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":[0.7786459,-0.36197913,0.9791667,0.17447919,0.07,0.1],
+		"scaleJitter":0.015,
+		"color":[1,1,1],
+		"alpha":1,
+		"alphaFadeout":0.2,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/transform_smoke1 | 49e9c85e-3b64-4e85-9b39-d06680838b17","sc/effects/transform_smoke2 | 49e9c85e-7433-46aa-8550-670e26094940"]
+}

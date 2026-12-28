@@ -1,0 +1,34 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{"objectType":5002,"m_mesh":{"lastKnownPath":"sc3d/prop_minibox_rig","uuid":"ec79f249-0c7a-4dac-acd7-7cfafbc74cb2"},"m_animation":{"lastKnownPath":"animations/prop_box_common_blue_open","uuid":"defe63bc-6269-ae37-42f7-e89fb48641c1"},"m_notCastShadow":true},
+				{
+					"objectType":5003,
+					"m_targettedMaterials":["cover"],
+					"m_metalness":100,
+					"m_roughness":0.01,
+					"m_specularStrength":1,
+					"m_reflectionIntensity":0,
+					"m_mirrorFactor":0,
+					"m_diffuseColor":{"x":0.039215688,"y":0.039215688,"z":0.039215688},
+					"m_ambientColor":{"x":1,"y":1,"z":1},
+					"m_fresnelColor":{"x":1,"y":1,"z":1},
+					"m_specularColor":{"x":1,"y":1,"z":1},
+					"m_rimColor":{"x":1,"y":1,"z":1},
+					"m_specularBoardColor":{"x":1,"y":1,"z":1},
+					"m_teamColor":{"x":1,"y":1,"z":1},
+					"m_emissionColor":{"x":1,"y":1,"z":1},
+					"m_mrsTexPath":"sc3d/test_mra",
+					"m_reflectionTexPath":"sc3d/sky_mipmaps3"
+				}
+			]
+		}
+	}
+}

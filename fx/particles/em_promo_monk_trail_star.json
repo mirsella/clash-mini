@@ -1,0 +1,27 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":60,
+		"lifetime":0.6,
+		"lifetimeJitter":0.2,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnRate","infinite":true,"spawnRate":8},
+			{"__class":"SpawnLocation","spawnShape":1,"spawnMinSize":0.15,"spawnMaxSize":0.35},
+			{"__class":"CurlNoise","frequency":3,"strength":1}
+		]
+	},
+	"render":{
+		"globalScale":0.007,
+		"scale":1,
+		"scaleJitter":0.1,
+		"color":[1,1,1],
+		"alpha":1,
+		"angleJitter":360,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/Monk_Star01 | 49e9c85e-efe9-4780-9ea0-df6f3aa67d1c","sc/effects/Monk_Star02 | 49e9c85e-67fd-4fab-bb6a-f32eb1dc5e13"]
+}

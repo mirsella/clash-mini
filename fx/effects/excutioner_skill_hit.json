@@ -1,0 +1,18 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_excutioner_skill_hit | 21fb952f-8f64-7269-4f62-1885f356f975","FollowPosition":true,"Offset":{},"ComponentScale":2},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_sparks_01 | 21fb952f-0c05-66ac-ac2e-b4dbc01eb7f6","FollowPosition":true,"Offset":{},"ComponentScale":0.8},
+		{"Type":"color_filter","Additive":{"r":0.8862745,"g":0.3882353},"Multiplicative":{"r":0.5921569,"g":0.12941177},"FadeOutTime":0.1,"ForcedLength":0.1},
+		{
+			"Type":"fresnel",
+			"Alpha":1,
+			"AlphaFadeOutTime":0.15,
+			"FresnelColor":{"r":1,"g":0.9098039,"b":0.35686275},
+			"FresnelStrength":15,
+			"FresnelIOR":1.2,
+			"FresnelFadeOutTime":0.1,
+			"ForcedLength":0.3
+		},
+		{"Type":"sound","Sound":"soundbanks/minis_executioner/sfx_mini_executioner_skill_hit | 0e32651a-54cf-bb52-947c-7c3d284937f0"}
+	]
+}

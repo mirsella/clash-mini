@@ -1,0 +1,15 @@
+{
+	"root":{
+		"type":3,
+		"resource_mc":"sc/ui_home_usl/popup_unit_pool_text_desc | 49e9c85e-e762-4b79-9dcf-4d3f0ccee9b7",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"children":[
+					{"name":"txt_desc","type":2,"binds":[{"n":"tid","t":3,"v":"TID_USL_INFO_TEXT"},{"n":"color_code","v":true}]}
+				]
+			}
+		]
+	}
+}

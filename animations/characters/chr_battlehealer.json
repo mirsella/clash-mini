@@ -1,0 +1,72 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle_alt_00","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_battlehealer_idle | ec79f249-8dcd-418d-8d32-4d848d7133ad"},
+		{"Type":"AnimClip","Name":"Idle_alt_01","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_battlehealer_idle_alt_01 | ec79f249-7be2-3250-9b47-d7d1f2fd3d34"},
+		{"Type":"AnimClip","Name":"Idle_alt_02","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_battlehealer_idle_alt_02 | ec79f249-6a72-e499-2aae-b1fa23d73e29"},
+		{"Type":"AnimClip","Name":"Idle_alt_03","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_battlehealer_idle_alt_03 | ec79f249-910c-f1b1-f1f0-eb9318821a9f"},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_battlehealer_attack | ec79f249-8345-41a3-a3e0-c0f65cb19b82",
+			"TransInTime":0.5,
+			"TransOutTime":0.5,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":25},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":2},
+				{"Event":"Effect","Effect":"fx/effects/battlehealer_atk_start | 9047f5ea-9c3f-699c-9cec-feefbae5f964","Frame":2},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":25},
+				{"Event":"Effect","Effect":"fx/effects/battlehealer_atk_drop | 9047f5ea-4d93-6bcd-8d99-6199bdf98a75","Frame":25}
+			]
+		},
+		{"Type":"AnimClip","Name":"Victory","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_skill | ec79f249-aeae-2f0b-8e0d-6ebd4fd37012"},
+		{"Type":"AnimClip","Name":"SpecialWaveUp","Controller":"Skill_WindUp","StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_skill | ec79f249-aeae-2f0b-8e0d-6ebd4fd37012","StartFrame":0,"EndFrame":16},
+		{"Type":"AnimClip","Name":"SpecialLoop","Controller":"Skill_Loop","StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_skill | ec79f249-aeae-2f0b-8e0d-6ebd4fd37012","StartFrame":17,"EndFrame":38},
+		{"Type":"AnimClip","Name":"SpecialWaveDown","Controller":"Skill_WindDown","StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_skill | ec79f249-aeae-2f0b-8e0d-6ebd4fd37012","StartFrame":39,"EndFrame":55},
+		{"Type":"AnimClip","Name":"JumpMove","Loop":true,"Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_jump | ec79f249-173b-48d7-972d-e736be593cb2"},
+		{"Type":"AnimClip","Name":"JumpMove2","Loop":true,"Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_jump | ec79f249-173b-48d7-972d-e736be593cb2"},
+		{"Type":"AnimClip","Name":"TurnLeft","Loop":true,"Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_jump | ec79f249-173b-48d7-972d-e736be593cb2"},
+		{"Type":"AnimClip","Name":"TurnRight","Loop":true,"Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_jump | ec79f249-173b-48d7-972d-e736be593cb2"},
+		{"Type":"AnimClip","Name":"Stunned_start","StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_dizzy | ec79f249-f947-4f79-b9ba-4b77eda1117b","StartFrame":0,"EndFrame":14},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_battlehealer_knockout | ec79f249-173c-4e37-b787-369f1d4ae96d"},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_knockout | ec79f249-173c-4e37-b787-369f1d4ae96d"},
+		{"Type":"AnimClip","Name":"OpenChest","StateTags":["Chest"],"Animation":"sc3d/chr_battlehealer_skill | ec79f249-aeae-2f0b-8e0d-6ebd4fd37012"},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_knockout | ec79f249-173c-4e37-b787-369f1d4ae96d"},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_start","Stunned_loop"]},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_drop | ec79f249-f606-4d96-9639-3dd613b4244a","StartFrame":0,"EndFrame":1},
+		{"Type":"AnimClip","Name":"Drop_landing","StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_drop | ec79f249-f606-4d96-9639-3dd613b4244a","StartFrame":2,"EndFrame":30},
+		{"Type":"AnimClip","Name":"Stunned_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_battlehealer_dizzy | ec79f249-f947-4f79-b9ba-4b77eda1117b","StartFrame":15,"EndFrame":15},
+		{
+			"Type":"Random",
+			"Name":"Idle",
+			"Loop":true,
+			"StateTags":["Default"],
+			"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_03","Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_00"]
+		},
+		{
+			"Type":"Random",
+			"Name":"Deck",
+			"Loop":true,
+			"StateTags":["Deck"],
+			"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_03","Idle_alt_00","Idle_alt_00","Idle_alt_00"]
+		},
+		{
+			"Type":"Random",
+			"Name":"CollectionView",
+			"Loop":true,
+			"StateTags":["Collection"],
+			"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_02","Idle_alt_00","Idle_alt_03","Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_00"]
+		},
+		{
+			"Type":"Random",
+			"Name":"Shop",
+			"Loop":true,
+			"StateTags":["Shop"],
+			"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_03","Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_00"]
+		}
+	],
+	"DefaultState":"Idle"
+}

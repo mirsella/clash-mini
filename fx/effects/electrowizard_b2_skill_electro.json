@@ -1,0 +1,51 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"SWFClip":"sc/effects/electrowizard_b2_skill_hitstrat_01 | 49e9c85e-f389-42c8-b7f1-9f89ca646022",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowScale":true,
+			"FollowBone":"Spine1",
+			"Offset":{},
+			"ComponentScale":1.2
+		},
+		{"Type":"sound","Sound":"soundbanks/c_p_electrowizard/c_p_electrowizard_skill_shot | 0e32651a-c040-4780-80f9-f6a73940b47f"},
+		{"Type":"screen_shake","ShakeTime":0.2,"ShakeMaxIntensity":0.010000001},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/electrowizard_b2_skill_electro | 49e9c85e-2755-4b1c-a599-cc08bfccf1fb",
+			"TimeScale":1,
+			"Alpha":1,
+			"FlashWidth":240,
+			"FollowPosition":true,
+			"FollowScale":true,
+			"FollowBone":"Head1",
+			"Offset":{"z":0.666667},
+			"ComponentScale":1.5,
+			"ForcedLength":1100000
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_electricity_b2_strak02 | 21fb952f-1f9b-6e9f-9f98-4fc80d533de3","Offset":{},"ComponentScale":1},
+		{
+			"Type":"color_filter",
+			"Additive":{"r":1,"g":0.23921569,"b":0.48235294},
+			"Multiplicative":{"r":1,"g":0.3529412},
+			"FadeOutTime":0.2,
+			"ForcedLength":0.3
+		},
+		{
+			"Type":"fresnel",
+			"FresnelColor":{"r":1,"g":0.7529412,"b":0.34901962},
+			"FresnelStrength":20,
+			"FresnelIOR":1.2,
+			"FresnelFadeOutTime":0.5,
+			"ForcedLength":0.5
+		}
+	]
+}

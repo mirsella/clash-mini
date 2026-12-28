@@ -1,0 +1,14 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_defuser_def_atk_disarm | 21fb952f-6784-e220-6747-1b1a7aba17b0",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"z":1},
+			"ComponentScale":0.8
+		}
+	]
+}

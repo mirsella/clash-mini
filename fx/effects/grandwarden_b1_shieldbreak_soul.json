@@ -1,0 +1,7 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/p_grandwarden_b1_gaindamage_soul | 21fb952f-24a2-ab59-b3cb-ee913a8087de","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/p_grandwarden_b1_gaindamage_trail_particle | 21fb952f-f15e-b3dd-a4af-bb0a05ac23d3","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/p_grandwarden_b1_gaindamage_trail01 | 21fb952f-1dd6-f6d6-7dd2-18bbaac0b338","Offset":{},"ComponentScale":1}
+	]
+}

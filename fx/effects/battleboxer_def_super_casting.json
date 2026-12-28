@@ -1,0 +1,38 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_battleboxer_def_super_casting | 21fb952f-1f8c-6b37-dfe3-061fbde28e05","FollowPosition":true,"FollowBone":"Hand_R","Offset":{},"ComponentScale":1},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/swordsman_space_em_spark04 | 21fb952f-1083-6370-b0b2-24e88b2f76a2",
+			"FollowPosition":true,
+			"FollowBone":"Hand_R",
+			"Offset":{},
+			"ComponentScale":1,
+			"StartTime":0.05
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_battleboxer_def_atk_lightning_casting | 21fb952f-b7eb-b410-773d-749967fe0484",
+			"FollowPosition":true,
+			"FollowBone":"Hand_R",
+			"Offset":{},
+			"ComponentScale":1,
+			"StartTime":1
+		},
+		{
+			"Type":"fresnel",
+			"Alpha":1,
+			"AlphaFadeInTime":1,
+			"FresnelColor":{"g":0.24705882,"b":1},
+			"FresnelStrength":8,
+			"FresnelIOR":1.5,
+			"FresnelFadeInTime":0.4,
+			"ForcedLength":2.3
+		},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_battleboxer_particles_02 | 21fb952f-1803-f34f-f89d-5490b751587f","FollowPosition":true,"FollowBone":"Hand_R","Offset":{},"ComponentScale":1}
+	]
+}

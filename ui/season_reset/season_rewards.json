@@ -1,0 +1,29 @@
+{
+	"root":{
+		"type":3,
+		"resource_mc":"sc/ui_season_reset/season_rewards_single | 49e9c85e-8292-4667-9b10-1b5f70d9a73f",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"children":[
+					{
+						"name":"widget",
+						"type":1,
+						"children":[
+							{"name":"txt","type":2},
+							{"name":"icon","type":1},
+							{
+								"name":"clip_placement_bonus",
+								"type":1,
+								"children":[
+									{"name":"clip_inner","type":1,"children":[{"name":"txt_placement","type":2},{"name":"txt_extra_points","type":2}]}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

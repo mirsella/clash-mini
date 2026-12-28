@@ -1,0 +1,17 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/Nurse_fractalglow | 49e9c85e-b2ee-4cb5-a8c2-d4b282e7749d",
+			"TimeScale":1,
+			"Alpha":1,
+			"Offset":{},
+			"ComponentScale":4
+		},
+		{"Type":"model","ModelMesh":"sc3d/shockwave_mesh001 | ec79f249-31e7-f141-d1c1-b9f2aa03c839","FaceClip":"sc/effects/Nurse_fractal | 49e9c85e-12c2-4099-954e-dfddc2281b0d","ModelAlpha":1,"ModelFresnelColor":{},"Offset":{},"ComponentScale":1.8,"ForcedLength":0.7},
+		{"Type":"sound","Sound":"soundbanks/skin_mini_fieldmedic/skin_mini_fieldmedic_skill | 0e32651a-c755-e21f-e71d-249ba89b0224"}
+	]
+}

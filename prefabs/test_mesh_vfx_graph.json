@@ -1,0 +1,36 @@
+{
+	"nodes":[
+		{
+			"__class":"Asset|Movieclip reference",
+			"id":1009582336,
+			"inputs":{"Time":{"id":1009582337},"size":{"id":1009582339}},
+			"outputs":{"Texture":{"id":1009582338}},
+			"movieclip":{"lastKnownPath":"sc/effects/doodles","uuid":"49e9c85e-feaf-4414-bb74-88e23ba69309"},
+			"nodePos":{"x":554,"y":366}
+		},
+		{
+			"__class":"Time|Time",
+			"id":584188160,
+			"inputs":{"Reset":{"id":584188161}},
+			"outputs":{
+				"Time":{"id":584188162},
+				"DTime":{"id":584188163},
+				"DTime 0-1":{"id":584188164},
+				"DTime 0-360":{"id":584188165},
+				"sin(DTime)":{"id":584188166},
+				"cos(DTime)":{"id":584188167}
+			},
+			"nodePos":{"x":315,"y":286}
+		},
+		{
+			"__class":"Output|Texture",
+			"id":1284833536,
+			"inputs":{"Texture":{"id":1284833537}},
+			"outputs":{},
+			"uuid":"ba52ef9b-d850-012c-18df-9688c270e744",
+			"name":"texture0",
+			"nodePos":{"x":856,"y":380}
+		}
+	],
+	"links":[{"o":1009582338,"i":1284833537},{"o":584188163,"i":1009582337}]
+}

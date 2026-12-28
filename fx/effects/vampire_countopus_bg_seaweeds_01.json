@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"SWFClip":"sc/effects/Countopus_Shop_seaWeed_front_00 | 49e9c85e-984e-469e-8e13-0848e131e897",
+			"TimeScale":1,
+			"Alpha":1,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.8,
+			"Loop":true
+		}
+	]
+}

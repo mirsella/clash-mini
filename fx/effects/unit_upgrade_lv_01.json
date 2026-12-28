@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":3,"SimulationSpace":1,"ParticleEmitter":"fx/particles/unit_upgrade_lights | 21fb952f-8fcb-e483-cf61-f15a0bd96c28","FollowPosition":true,"Offset":{},"ComponentScale":0.5,"Loop":true},
+		{"Type":"swf","v":1,"SWFClip":"sc/effects/upgrade_lights_long | 49e9c85e-51e2-45b4-83e9-6888d8b5daac","TimeScale":1,"Alpha":1,"Offset":{},"ComponentScale":0.3,"Loop":true}
+	]
+}

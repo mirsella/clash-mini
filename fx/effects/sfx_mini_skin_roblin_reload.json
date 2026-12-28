@@ -1,0 +1,7 @@
+{
+	"Components":[
+		{"Type":"sound","Sound":"soundbanks/minis_roblin/sfx_mini_skin_roblin_reload | 0e32651a-7fa8-46ff-bf59-69873191fbd0"},
+		{"Type":"swf","v":1,"Layer":3,"TimeScale":1,"Alpha":1,"Offset":{},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/minis_roblin/sfx_mini_skin_roblin_atk_reload | 0e32651a-d009-4bb0-b080-a1b3ddad84fc"}
+	]
+}

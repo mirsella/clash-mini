@@ -1,0 +1,7 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_megaknight_crab_atk_hit_fist_01 | 21fb952f-c6e3-6d06-869a-aa5cd024403f","Offset":{},"ComponentScale":0.8},
+		{"Type":"sound","Sound":"soundbanks/bat_hit/bat_hit_hammer | 0e32651a-3d30-421d-9dd6-a02677f224d6"},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_megaknight_crab_atk_hit_fist_02 | 21fb952f-33e2-6d53-9398-aa5cd023403f","Offset":{},"ComponentScale":0.3}
+	]
+}

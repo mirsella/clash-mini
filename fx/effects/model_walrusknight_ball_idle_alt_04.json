@@ -1,0 +1,3 @@
+{
+	"Components":[{"Type":"model","ModelMesh":"sc3d/fx_knight_skin_walrusknight_ball_idle_alt_04 | ec79f249-61a0-293c-c1e8-f6a62128bda3","ModelFresnelColor":{},"FollowPosition":true,"FollowAngle":true,"FollowScale":true,"Offset":{},"ComponentScale":1}]
+}

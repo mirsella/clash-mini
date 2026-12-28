@@ -1,0 +1,21 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_princepony_skin_fabulous_rig","uuid":"ec79f249-cec4-f1e5-ce9c-7728c6a6ffac"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_princepony_skin_fabulous_rig_lod1","uuid":"ec79f249-777a-6bf9-3791-d328abea95f0"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_princepony_skin_fabulous_rig_lod2","uuid":"ec79f249-b6b7-65b6-16e8-eaa0b87077f6"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_prince_skin_fabulous_pony","uuid":"defe63bc-6ea7-654e-8e49-6c4a664951dc"}
+				}
+			]
+		}
+	}
+}

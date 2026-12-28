@@ -1,0 +1,21 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_sailor_rig","uuid":"ec79f249-1527-3383-9570-04bd744cc2c6"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_sailor_rig_lod1","uuid":"ec79f249-7f2d-333d-5f46-82fc24e6eedd"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_sailor_rig_lod2","uuid":"ec79f249-122f-333e-1248-82fc24e7eedd"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_sailor","uuid":"defe63bc-706f-aa73-d090-732fce16fa7f"}
+				}
+			]
+		}
+	}
+}

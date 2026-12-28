@@ -1,0 +1,39 @@
+{
+	"root":{
+		"type":4,
+		"code_class":"UnitPoolItem",
+		"resource_mc":"sc/ui_home_usl/unitpool_mini_grp | 49e9c85e-7e5e-46e9-82ed-2faddfb17d96",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"children":[
+					{
+						"name":"container",
+						"type":1,
+						"children":[
+							{"name":"unit_icon","type":1,"children":[{"name":"unit_image_placeholder","type":1},{"name":"placeholder_unit_bg","type":1}]},
+							{"name":"clip_sp","type":1},
+							{
+								"name":"item_name",
+								"type":1,
+								"children":[
+									{"name":"bg","type":1},
+									{"name":"clip_unit_name","type":1,"children":[{"name":"txt_name","type":2}]}
+								]
+							},
+							{"name":"item_level","type":1,"children":[{"name":"bg","type":1},{"name":"txt_level","type":2}]},
+							{"name":"clip_upgradable_arrow","type":1},
+							{"name":"text_lock","type":2},
+							{"name":"bg","type":1},
+							{"name":"bg_white","type":1},
+							{"name":"dot","base":"ui/common/generic_red_dot | 69679a2e-b95d-39f0-596d-1555cfcbb644","type":3,"binds":[{"n":"dot_mode","t":1,"v":3}]},
+							{"name":"icon_crown","type":1},
+							{"name":"frame","type":1,"children":[{"name":"mini_grp","type":1},{"name":"hero_grp","type":1}]}
+						]
+					}
+				]
+			}
+		]
+	}
+}

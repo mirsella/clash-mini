@@ -1,0 +1,18 @@
+{
+	"Components":[
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/slash_vertical_me | ec79f249-1430-3034-146c-09c8a7a8aab6",
+			"FaceClip":"sc/effects/pekka_atktrail | 49e9c85e-77f9-4d5d-96ef-2747879db8c3",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{},
+			"HideShadow":true,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Weapon_02",
+			"Offset":{"y":-0.3},
+			"ComponentScale":1.2,
+			"ForcedLength":0.4
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_darkprince_rig","uuid":"ec79f249-f9f3-ef46-f966-1ffb3ecea2a7"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_darkprince_rig_lod1","uuid":"ec79f249-3104-e7da-31a6-56a41df6da42"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_darkprince_rig_lod2","uuid":"ec79f249-78ff-e6d7-18a1-56a41df3da42"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_darkprince","uuid":"defe63bc-c9c5-2f05-69ea-2a27f30ab7b5"}
+				}
+			]
+		}
+	}
+}

@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","ParticleEmitter":"fx/particles/em_tail_reward_circle | 21fb952f-f684-6e16-9695-78c76f69bcf2","FollowPosition":true,"Offset":{},"ComponentScale":1,"Loop":true},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/bd_twinkle_loop_reward_tail | 21fb952f-ddd6-655d-9d7f-45cf452a342e","FollowPosition":true,"Offset":{},"ComponentScale":60,"Loop":true}
+	]
+}

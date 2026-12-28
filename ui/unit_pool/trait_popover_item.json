@@ -1,0 +1,15 @@
+{
+	"root":{
+		"type":4,
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"children":[
+					{"name":"unit","type":1,"children":[{"name":"area","type":2}]},
+					{"name":"cost","type":1,"children":[{"name":"txt","type":2}]}
+				]
+			}
+		]
+	}
+}

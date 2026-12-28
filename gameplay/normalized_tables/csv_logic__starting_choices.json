@@ -1,0 +1,145 @@
+[
+  {
+    "Name": "HeroBarbarian",
+    "IsEnabled": true,
+    "StartingChoiceIndex": 1,
+    "TID": "TID_BHERO_STARTING_DESC_BARBARIANKING",
+    "SupportHero": "Hero-BarbarianKing",
+    "HeroUnit": "HeroBarbarian",
+    "FirstMatchChestId": "starterchest_BarbarianKing",
+    "SecondMatchChestId": null,
+    "PresetCollection": "StartingCollection_BarbarianKing"
+  },
+  {
+    "Name": null,
+    "IsEnabled": null,
+    "StartingChoiceIndex": null,
+    "TID": null,
+    "SupportHero": null,
+    "HeroUnit": null,
+    "FirstMatchChestId": "starterchest_BarbarianKing_Deck",
+    "SecondMatchChestId": null,
+    "PresetCollection": null
+  },
+  {
+    "Name": null,
+    "IsEnabled": null,
+    "StartingChoiceIndex": null,
+    "TID": null,
+    "SupportHero": null,
+    "HeroUnit": null,
+    "FirstMatchChestId": "crown1_15",
+    "SecondMatchChestId": null,
+    "PresetCollection": null
+  },
+  {
+    "Name": null,
+    "IsEnabled": null,
+    "StartingChoiceIndex": null,
+    "TID": null,
+    "SupportHero": null,
+    "HeroUnit": null,
+    "FirstMatchChestId": "starshard_12",
+    "SecondMatchChestId": null,
+    "PresetCollection": null
+  },
+  {
+    "Name": null,
+    "IsEnabled": null,
+    "StartingChoiceIndex": null,
+    "TID": null,
+    "SupportHero": null,
+    "HeroUnit": null,
+    "FirstMatchChestId": "skillstone_10",
+    "SecondMatchChestId": null,
+    "PresetCollection": null
+  },
+  {
+    "Name": null,
+    "IsEnabled": null,
+    "StartingChoiceIndex": null,
+    "TID": null,
+    "SupportHero": null,
+    "HeroUnit": null,
+    "FirstMatchChestId": "rankReward_RankPoints_3",
+    "SecondMatchChestId": null,
+    "PresetCollection": null
+  },
+  {
+    "Name": null,
+    "IsEnabled": null,
+    "StartingChoiceIndex": null,
+    "TID": null,
+    "SupportHero": null,
+    "HeroUnit": null,
+    "FirstMatchChestId": "rankReward_RankPoints_2",
+    "SecondMatchChestId": null,
+    "PresetCollection": null
+  },
+  {
+    "Name": "HeroArcher",
+    "IsEnabled": false,
+    "StartingChoiceIndex": 2,
+    "TID": "TID_BHERO_STARTING_DESC_ARCHERQUEEN",
+    "SupportHero": "Hero-ArcherQueen",
+    "HeroUnit": "HeroArcher",
+    "FirstMatchChestId": "starterchest_ArcherQueen",
+    "SecondMatchChestId": null,
+    "PresetCollection": "StartingCollection_BarbarianKing"
+  },
+  {
+    "Name": null,
+    "IsEnabled": null,
+    "StartingChoiceIndex": null,
+    "TID": null,
+    "SupportHero": null,
+    "HeroUnit": null,
+    "FirstMatchChestId": "starterchest_ArcherQueen_Deck",
+    "SecondMatchChestId": null,
+    "PresetCollection": null
+  },
+  {
+    "Name": null,
+    "IsEnabled": null,
+    "StartingChoiceIndex": null,
+    "TID": null,
+    "SupportHero": null,
+    "HeroUnit": null,
+    "FirstMatchChestId": "crown1_15",
+    "SecondMatchChestId": null,
+    "PresetCollection": null
+  },
+  {
+    "Name": "HeroShieldMaiden",
+    "IsEnabled": false,
+    "StartingChoiceIndex": 3,
+    "TID": "TID_BHERO_STARTING_DESC_SHIELDMAIDEN",
+    "SupportHero": "Hero-ShieldMaiden",
+    "HeroUnit": "HeroShieldMaiden",
+    "FirstMatchChestId": "starterchest_ShieldMaiden",
+    "SecondMatchChestId": null,
+    "PresetCollection": "StartingCollection_BarbarianKing"
+  },
+  {
+    "Name": null,
+    "IsEnabled": null,
+    "StartingChoiceIndex": null,
+    "TID": null,
+    "SupportHero": null,
+    "HeroUnit": null,
+    "FirstMatchChestId": "starterchest_ShieldMaiden_Deck",
+    "SecondMatchChestId": null,
+    "PresetCollection": null
+  },
+  {
+    "Name": null,
+    "IsEnabled": null,
+    "StartingChoiceIndex": null,
+    "TID": null,
+    "SupportHero": null,
+    "HeroUnit": null,
+    "FirstMatchChestId": "crown1_15",
+    "SecondMatchChestId": null,
+    "PresetCollection": null
+  }
+]

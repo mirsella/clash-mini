@@ -1,0 +1,10 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_icewizard_guard_ground | 21fb952f-7f88-32a3-bfc3-e88ec0221c80","Offset":{},"ComponentScale":1},
+		{"Type":"model","ModelMesh":"sc3d/guard_ground001 | ec79f249-2aab-32e6-cab6-1cb9cb159f1c","FaceClip":"sc/effects/Guard_Fractal | 49e9c85e-be0f-4c75-b279-e7b84e0db474","ModelAlpha":1,"ModelFresnelColor":{},"Offset":{},"ComponentScale":0.5,"ForcedLength":0.95},
+		{"Type":"model","ModelMesh":"sc3d/generic_plane03 | ec79f249-00b5-b47e-4019-4d5a28a81e69","FaceClip":"sc/effects/Guard_lights | 49e9c85e-2448-45ea-9f14-7a1bc482e131","ModelAlpha":1,"ModelFresnelColor":{},"Offset":{},"ComponentScale":0.5,"ForcedLength":0.9},
+		{"Type":"particle_emitter","Layer":4,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_icewizard_guard_ground_snow | 21fb952f-8bed-3880-ebb1-467287a81b79","Offset":{},"ComponentScale":1},
+		{"Type":"sub_effect","SubEffect":"fx/effects/icewizard_guard_oneshot | 9047f5ea-b47c-6645-1496-b159c5bf2fc8","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_icewizard_guard_ground_particle | 21fb952f-274f-bae4-c7ac-5dc819c0751a","Offset":{},"ComponentScale":1}
+	]
+}

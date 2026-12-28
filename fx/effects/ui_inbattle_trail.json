@@ -1,0 +1,8 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_ui_inbattle_trail_01 | 21fb952f-4ee0-b4d8-eee5-5ef3862c3057","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_ui_inbattle_trail_02 | 21fb952f-bbde-b4d7-3be4-5ef3862b3057","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_ui_inbattle_trail_03 | 21fb952f-28dd-b4d6-88e2-5ef3862a3057","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_ui_inbattle_trail_04 | 21fb952f-2de8-b4dd-6dee-5ef386313057","Offset":{},"ComponentScale":1}
+	]
+}

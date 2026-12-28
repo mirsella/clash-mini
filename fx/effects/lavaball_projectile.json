@@ -1,0 +1,39 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"ParticleEmitter":"fx/particles/bd_fire05 | 21fb952f-271b-6967-a70d-f55133c741b4",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"root",
+			"Offset":{},
+			"ComponentScale":1,
+			"Loop":true
+		},
+		{"Type":"sound","Sound":"soundbanks/c_p_boss_lava/c_p_boss_lava_skill_eruption_shot | 0e32651a-9ee7-403e-be96-3ffa26b63d2b","KillSoundOnEnd":true,"Loop":true},
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"ParticleEmitter":"fx/particles/bd_smoke_trail02 | 21fb952f-cc90-682c-ac88-91d62bc45ca4",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"root",
+			"Offset":{},
+			"ComponentScale":1,
+			"Loop":true
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":3,
+			"SWFClip":"sc/effects/bd_fire_dot_03 | 49e9c85e-8442-4bd4-ad03-737ae7e4a7cd",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"Offset":{},
+			"ComponentScale":2.5,
+			"Loop":true
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":15,
+		"emitterDelay":0.05,
+		"lifetime":1,
+		"lifetimeJitter":0.2,
+		"mass":1,
+		"spawnPointOffset":{"z":-0.25},
+		"gravity":[0,0,0.8333334],
+		"components":[
+			{"__class":"Deceleration","deceleration":[0,0,15]},
+			{
+				"__class":"SpawnBurst",
+				"bursts":[{"c":2},{"t":0.1,"c":1},{"t":0.2,"c":1},{"t":0.3,"c":1}]
+			},
+			{"__class":"SpawnPlanar","spawnMinSize":1,"spawnMaxSize":1.5,"maxAngle":360,"minSpeedZ":12,"maxSpeedZ":10,"randomAngle":true}
+		]
+	},
+	"render":{
+		"globalScale":0.0025,
+		"scale":[0.515625,0.17708337,0.921875,0.51041675,2.7,0.5],
+		"scaleJitter":0.2,
+		"color":[1,1,1],
+		"alpha":1,
+		"loopMovieClip":true,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/heal_symbol01 | 49e9c85e-ee3a-4881-ad5a-a2bbaa005ff5","sc/effects/heal_symbol02 | 49e9c85e-bf8e-439d-b488-a40e732f07cb"]
+}

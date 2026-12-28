@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":6,
+			"SWFClip":"sc/effects/float_text | 49e9c85e-efc9-4226-aa57-395b76354dd3",
+			"TimeScale":1,
+			"Alpha":1,
+			"TextParentInstanceName":"charge",
+			"TextInstanceName":"txt",
+			"Offset":{},
+			"ComponentScale":1
+		}
+	]
+}

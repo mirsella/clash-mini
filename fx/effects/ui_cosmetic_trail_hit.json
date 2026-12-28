@@ -1,0 +1,10 @@
+{
+	"Components":[
+		{"Type":"sub_effect","SubEffect":"fx/effects/filter_hit_common | 9047f5ea-57fd-6357-9761-e72112621cdc","Offset":{},"ComponentScale":200,"ForcedLength":0.5},
+		{"Type":"sound","Sound":"soundbanks/ui/ui_unlock | 0e32651a-282a-41a8-a860-878c9fc2e5cb"},
+		{"Type":"screen_shake","ShakeTime":0.5,"ShakeMaxIntensity":0.04},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_ui_cosmetic_trail_hit | 21fb952f-0c7b-79a7-ac4c-fb4cec3bc565","Offset":{},"ComponentScale":15},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_ui_cosmetic_trail_optical | 21fb952f-d540-6bd4-b56d-e39c0b1207f3","Offset":{},"ComponentScale":35},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_ui_cosmetic_trail_hit_particle | 21fb952f-1b9a-b8ee-fbdf-efe0e5168699","Offset":{},"ComponentScale":70}
+	]
+}

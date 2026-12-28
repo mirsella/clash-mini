@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/swordsman_space_em_casting02_flare | 21fb952f-71d0-6c71-b1df-1380917de5dd","FollowPosition":true,"FollowBone":"Weapon2_R","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/swordsman_space_em_spark04 | 21fb952f-1083-6370-b0b2-24e88b2f76a2","FollowBone":"Weapon2_R","Offset":{},"ComponentScale":1,"StartTime":0.05}
+	]
+}

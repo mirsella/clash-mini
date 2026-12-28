@@ -1,0 +1,23 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"tooltips",
+				"type":1,
+				"resource_mc":"sc/ui_gallery/pop_gallery_avatar | 49e9c85e-b9a0-4ac6-a823-500d5e29c9fc",
+				"children":[
+					{
+						"name":"container",
+						"type":1,
+						"children":[
+							{"name":"text_title","type":2},
+							{"name":"text_description","type":2},
+							{"name":"icon","type":1,"children":[{"name":"icon_placeholder","type":1}]}
+						]
+					}
+				]
+			}
+		]
+	}
+}

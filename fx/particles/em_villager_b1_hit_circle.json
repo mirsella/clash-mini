@@ -1,0 +1,26 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":1.15,
+		"lifetimeJitter":0.2,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]},
+			{"__class":"SpawnLocation","spawnShape":1,"spawnMaxSize":0.15}
+		]
+	},
+	"render":{
+		"globalScale":0.025,
+		"scale":1,
+		"scaleJitter":0.2,
+		"color":[1,1,1],
+		"alpha":1,
+		"angleJitter":40,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/Parade_GrediCircle001 | 49e9c85e-df06-47d8-8ee1-6196852d17a2","sc/effects/Parade_GrediCircle002 | 49e9c85e-9571-4352-9635-9f164fb8346e","sc/effects/Parade_GrediCircle003 | 49e9c85e-d8e1-462d-b1bf-74146066e604","sc/effects/Parade_GrediCircle004 | 49e9c85e-e159-4fce-994e-fa46664fe42c","sc/effects/Parade_GrediCircle005 | 49e9c85e-d574-4660-8cd1-e5000eb6da84","sc/effects/Parade_GrediCircle006 | 49e9c85e-b77f-4516-b86e-febaa2eac6ca"]
+}

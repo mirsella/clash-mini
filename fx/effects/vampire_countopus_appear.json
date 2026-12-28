@@ -1,0 +1,7 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_vampire_countopus_disappear_glow01 | 21fb952f-0986-6da9-a91e-ee02dfe9b84d","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_vampire_countopus_disappear_glow02 | 21fb952f-5081-6d90-9019-ee02dfe6b84d","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_vampire_countopus_disappear_wave01 | 21fb952f-7d72-667d-bde1-8ce01e4bb43a","Offset":{},"ComponentScale":1}
+	]
+}

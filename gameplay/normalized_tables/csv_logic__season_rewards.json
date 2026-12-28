@@ -1,0 +1,967 @@
+[
+  {
+    "Name": "s1_s2",
+    "StarCount": 30,
+    "RewardChests": "reset_gold_4000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_Hero_Small_60"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_Mini_2_Cost_20"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_Mini_3_Cost_20"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_Mini_4_Cost_20"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_NewMini_2"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_45"
+  },
+  {
+    "Name": null,
+    "StarCount": 40,
+    "RewardChests": "reset_gold_6000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_Hero_Small_80"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_Mini_2_Cost_30"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_Mini_3_Cost_30"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_Mini_4_Cost_30"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_NewMini_4"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_65"
+  },
+  {
+    "Name": null,
+    "StarCount": 50,
+    "RewardChests": "reset_gold_8000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_Hero_Mediem_100"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_Mini_2_Cost_40"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_Mini_3_Cost_40"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_Mini_4_Cost_40"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_NewMini_4"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_90"
+  },
+  {
+    "Name": null,
+    "StarCount": 60,
+    "RewardChests": "reset_gold_10000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_Hero_Large_120"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_Mini_2_Cost_45"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_Mini_3_Cost_45"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_Mini_4_Cost_45"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_NewMini_6"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "shop_miniHero_Wavemaster_fragment_50"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_120"
+  },
+  {
+    "Name": "s2_s3",
+    "StarCount": 35,
+    "RewardChests": "reset_gold_4000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_s2_3_Hero_60"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_s2_3_Mini_20"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_s2_3_NewMini_1"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_60"
+  },
+  {
+    "Name": null,
+    "StarCount": 45,
+    "RewardChests": "reset_gold_6000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_s2_3_Hero_80"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_s2_3_Mini_30"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_s2_3_NewMini_2"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_100"
+  },
+  {
+    "Name": null,
+    "StarCount": 55,
+    "RewardChests": "reset_gold_8000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_s2_3_Hero_100"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_s2_3_Mini_40"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_s2_3_NewMini_4"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_s2_3_SkeletonKing_10"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_140"
+  },
+  {
+    "Name": null,
+    "StarCount": 65,
+    "RewardChests": "reset_gold_10000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_s2_3_Hero_120"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_s2_3_Mini_45"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_s2_3_NewMini_6"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_s2_3_SkeletonKing_50"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_180"
+  },
+  {
+    "Name": "s3_s4",
+    "StarCount": 35,
+    "RewardChests": "reset_gold_4000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_s3_4_Hero_60"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_s3_4_Mini_32"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_60"
+  },
+  {
+    "Name": null,
+    "StarCount": 45,
+    "RewardChests": "reset_gold_6000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_s3_4_Hero_80"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_s3_4_Mini_32"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_100"
+  },
+  {
+    "Name": null,
+    "StarCount": 55,
+    "RewardChests": "reset_gold_8000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_s3_4_Hero_100"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_s3_4_Mini_45"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_140"
+  },
+  {
+    "Name": null,
+    "StarCount": 65,
+    "RewardChests": "reset_gold_10000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_s3_4_Hero_160"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_s3_4_Mini_50"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_180"
+  },
+  {
+    "Name": "s4_s5",
+    "StarCount": 20,
+    "RewardChests": "reset_gold_3000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_50"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown1_20"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown2_10"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown3_5"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "starshard_100"
+  },
+  {
+    "Name": null,
+    "StarCount": 30,
+    "RewardChests": "reset_gold_4000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_60"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown1_30"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown2_15"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown3_10"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "starshard_100"
+  },
+  {
+    "Name": null,
+    "StarCount": 40,
+    "RewardChests": "reset_gold_5000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_80"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown1_35"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown2_20"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown3_12"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "starshard_100"
+  },
+  {
+    "Name": null,
+    "StarCount": 50,
+    "RewardChests": "reset_gold_6000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_100"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown1_40"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown2_25"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown3_15"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "starshard_100"
+  },
+  {
+    "Name": null,
+    "StarCount": 60,
+    "RewardChests": "reset_gold_8000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_140"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown1_45"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown2_30"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown3_18"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "starshard_100"
+  },
+  {
+    "Name": null,
+    "StarCount": 70,
+    "RewardChests": "reset_gold_10000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_180"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown1_50"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown2_35"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown3_20"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "starshard_100"
+  },
+  {
+    "Name": null,
+    "StarCount": 81,
+    "RewardChests": "reset_gold_12000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_300"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown1_60"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown2_40"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown3_25"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "starshard_100"
+  },
+  {
+    "Name": "s5_s6",
+    "StarCount": 20,
+    "RewardChests": "reset_gold_3000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_50"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown1_20"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown2_10"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown3_1"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "starshard_100"
+  },
+  {
+    "Name": null,
+    "StarCount": 30,
+    "RewardChests": "reset_gold_4000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_60"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown1_30"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown2_15"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown3_3"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "starshard_100"
+  },
+  {
+    "Name": null,
+    "StarCount": 40,
+    "RewardChests": "reset_gold_5000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_80"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown1_35"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown2_20"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown3_5"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "starshard_100"
+  },
+  {
+    "Name": null,
+    "StarCount": 50,
+    "RewardChests": "reset_gold_6000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_100"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown1_40"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown2_25"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown3_8"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "starshard_100"
+  },
+  {
+    "Name": null,
+    "StarCount": 60,
+    "RewardChests": "reset_gold_8000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_140"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown1_45"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown2_30"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown3_10"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "starshard_100"
+  },
+  {
+    "Name": null,
+    "StarCount": 70,
+    "RewardChests": "reset_gold_10000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_180"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown1_50"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown2_35"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown3_12"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "starshard_100"
+  },
+  {
+    "Name": null,
+    "StarCount": 81,
+    "RewardChests": "reset_gold_12000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_300"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown1_60"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown2_40"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown3_15"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "starshard_100"
+  },
+  {
+    "Name": "s6_s7",
+    "StarCount": 20,
+    "RewardChests": "reset_gold_3000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_50"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown1_20"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown2_10"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown3_1"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "starshard_100"
+  },
+  {
+    "Name": null,
+    "StarCount": 30,
+    "RewardChests": "reset_gold_4000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_60"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown1_30"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown2_15"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown3_3"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "starshard_100"
+  },
+  {
+    "Name": null,
+    "StarCount": 40,
+    "RewardChests": "reset_gold_5000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_80"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown1_35"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown2_20"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown3_5"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "starshard_100"
+  },
+  {
+    "Name": null,
+    "StarCount": 50,
+    "RewardChests": "reset_gold_6000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_100"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown1_40"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown2_25"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown3_8"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "starshard_100"
+  },
+  {
+    "Name": null,
+    "StarCount": 60,
+    "RewardChests": "reset_gold_8000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_140"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown1_45"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown2_30"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown3_10"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "starshard_100"
+  },
+  {
+    "Name": null,
+    "StarCount": 70,
+    "RewardChests": "reset_gold_10000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_180"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown1_50"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown2_35"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown3_12"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "starshard_100"
+  },
+  {
+    "Name": null,
+    "StarCount": 81,
+    "RewardChests": "reset_gold_12000"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "reset_CC_300"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown1_60"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown2_40"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "crown3_15"
+  },
+  {
+    "Name": null,
+    "StarCount": null,
+    "RewardChests": "starshard_100"
+  }
+]

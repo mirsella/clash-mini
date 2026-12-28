@@ -1,0 +1,7 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_battleboxer_def_atk_hit | 21fb952f-7eae-61c9-9e99-4d4467079a5a","FollowPosition":true,"FollowBone":"hip","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_sparks_01 | 21fb952f-0c05-66ac-ac2e-b4dbc01eb7f6","FollowPosition":true,"Offset":{},"ComponentScale":0.4},
+		{"Type":"sound","Sound":"soundbanks/minis_battleboxer/sfx_mini_battleboxer_atk_hit | 0e32651a-e6d5-6b1c-2671-60beb2ac38da"}
+	]
+}

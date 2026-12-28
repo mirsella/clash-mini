@@ -1,0 +1,10 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","BlendMode":1,"Layer":4,"ParticleEmitter":"fx/particles/bd_shockwave_spark_04 | 21fb952f-daaf-6b3a-ba83-e8b9fc271db8","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/bd_lightgrid_01_red | 21fb952f-862a-6786-8679-2e02dcf66ecc","Offset":{},"ComponentScale":0.4,"EnemyOnly":true},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_hogrider_001_atk_particles_03 | 21fb952f-d8ea-abf6-f804-ff4cfa4f9403","Offset":{},"ComponentScale":0.4},
+		{"Type":"particle_emitter","Layer":3,"ParticleEmitter":"fx/particles/hogrider_001_atk_crack_particles | 21fb952f-0ab7-33a0-ca52-a6f7f76cba49","Offset":{},"ComponentScale":0.95},
+		{"Type":"particle_emitter","Layer":3,"ParticleEmitter":"fx/particles/hogrider_001_atk_crack | 21fb952f-6175-711e-0196-d641879feb53","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/hogrider_ground_01 | 21fb952f-92f5-fca1-526b-7f3ceb46ad00","Offset":{},"ComponentScale":1.3}
+	]
+}

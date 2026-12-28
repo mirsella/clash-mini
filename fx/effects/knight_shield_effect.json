@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/bd_kite_shield01 | 49e9c85e-afce-4382-9528-3df25e11a9cc",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"Offset":{},
+			"ComponentScale":1
+		},
+		{"Type":"sound","Sound":"soundbanks/bat_buff/bat_buff_defense | 0e32651a-8f09-4bef-aff2-d8d18649c0e3"}
+	]
+}

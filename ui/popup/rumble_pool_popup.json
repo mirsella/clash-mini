@@ -1,0 +1,18 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"RumblePoolPopup",
+		"resource_mc":"sc/ui/item_rumble_pool | 49e9c85e-9e76-4880-95a6-30b1277d3b25",
+		"children":[
+			{"name":"_clip","type":1,"children":[{"name":"scroll_area_container","type":5}]}
+		],
+		"comps":[
+			{
+				"_t":"Layout",
+				"x":{"anchor_min":0.5,"anchor_max":0.5,"pivot":0.5},
+				"y":{"anchor_min":1,"offset_min":-340,"anchor_max":1,"pivot":1}
+			},
+			{"_t":"CanvasScaler","scale":{"ref_size":{"x":590,"y":1277}}}
+		]
+	}
+}

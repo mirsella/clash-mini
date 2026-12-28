@@ -1,0 +1,29 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"BattleTrait",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"resource_mc":"sc/ui/item_trait | 49e9c85e-eede-4aca-8ead-4b90de1c296f",
+				"children":[
+					{
+						"name":"unit_number",
+						"type":1,
+						"children":[
+							{"name":"txt","type":1,"children":[{"name":"txt_num","type":2}]}
+						]
+					},
+					{
+						"name":"trait_icon_anim",
+						"type":1,
+						"children":[
+							{"name":"icon","type":1,"children":[{"name":"area","type":2}]}
+						]
+					}
+				]
+			}
+		]
+	}
+}

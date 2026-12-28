@@ -1,0 +1,242 @@
+[
+  {
+    "Name": "Ranger",
+    "NameTID": "TID_UNITCLASS_RANGER",
+    "IconSWF": "sc/ui_icons.sc",
+    "IconExportName": "icon_trait_ranger",
+    "IconBgName": "bg_trait_ranger",
+    "ActiveEffect": "fx/effects/trait_def_ranger",
+    "UnitCounts": 2,
+    "DescTIDs": "TID_TRAIT_RANGER_DESC_2"
+  },
+  {
+    "Name": null,
+    "NameTID": null,
+    "IconSWF": null,
+    "IconExportName": null,
+    "IconBgName": null,
+    "ActiveEffect": null,
+    "UnitCounts": 4,
+    "DescTIDs": "TID_TRAIT_RANGER_DESC_4"
+  },
+  {
+    "Name": "Mage",
+    "NameTID": "TID_UNITCLASS_MAGE",
+    "IconSWF": "sc/ui_icons.sc",
+    "IconExportName": "icon_trait_mage",
+    "IconBgName": "bg_trait_mage",
+    "ActiveEffect": "fx/effects/trait_def_mage",
+    "UnitCounts": 2,
+    "DescTIDs": "TID_TRAIT_MAGE_DESC_2"
+  },
+  {
+    "Name": null,
+    "NameTID": null,
+    "IconSWF": null,
+    "IconExportName": null,
+    "IconBgName": null,
+    "ActiveEffect": null,
+    "UnitCounts": 4,
+    "DescTIDs": "TID_TRAIT_MAGE_DESC_4"
+  },
+  {
+    "Name": "Rogue",
+    "NameTID": "TID_UNITCLASS_ROGUE",
+    "IconSWF": "sc/ui_icons.sc",
+    "IconExportName": "icon_trait_rogue",
+    "IconBgName": "bg_trait_rogue",
+    "ActiveEffect": "fx/effects/trait_def_rogue",
+    "UnitCounts": 2,
+    "DescTIDs": "TID_TRAIT_ROGUE_DESC_2"
+  },
+  {
+    "Name": null,
+    "NameTID": null,
+    "IconSWF": null,
+    "IconExportName": null,
+    "IconBgName": null,
+    "ActiveEffect": null,
+    "UnitCounts": 4,
+    "DescTIDs": "TID_TRAIT_ROGUE_DESC_4"
+  },
+  {
+    "Name": "Goblins",
+    "NameTID": "TID_UNITCLASS_GOBLINS",
+    "IconSWF": "sc/ui_icons.sc",
+    "IconExportName": "icon_trait_goblins",
+    "IconBgName": "bg_trait_goblins",
+    "ActiveEffect": "fx/effects/trait_def_goblins",
+    "UnitCounts": 2,
+    "DescTIDs": "TID_TRAIT_GOBLINS_DESC_2"
+  },
+  {
+    "Name": null,
+    "NameTID": null,
+    "IconSWF": null,
+    "IconExportName": null,
+    "IconBgName": null,
+    "ActiveEffect": null,
+    "UnitCounts": 4,
+    "DescTIDs": "TID_TRAIT_GOBLINS_DESC_4"
+  },
+  {
+    "Name": "Undead",
+    "NameTID": "TID_UNITCLASS_UNDEAD",
+    "IconSWF": "sc/ui_icons.sc",
+    "IconExportName": "icon_trait_undead",
+    "IconBgName": "bg_trait_undead",
+    "ActiveEffect": "fx/effects/trait_def_undead",
+    "UnitCounts": 2,
+    "DescTIDs": "TID_TRAIT_UNDEAD_DESC_2"
+  },
+  {
+    "Name": null,
+    "NameTID": null,
+    "IconSWF": null,
+    "IconExportName": null,
+    "IconBgName": null,
+    "ActiveEffect": null,
+    "UnitCounts": 4,
+    "DescTIDs": "TID_TRAIT_UNDEAD_DESC_4"
+  },
+  {
+    "Name": "Royal",
+    "NameTID": "TID_UNITCLASS_ROYAL",
+    "IconSWF": "sc/ui_icons.sc",
+    "IconExportName": "icon_trait_royal",
+    "IconBgName": "bg_trait_royal",
+    "ActiveEffect": "fx/effects/trait_def_royal",
+    "UnitCounts": 2,
+    "DescTIDs": "TID_TRAIT_ROYAL_DESC_2"
+  },
+  {
+    "Name": null,
+    "NameTID": null,
+    "IconSWF": null,
+    "IconExportName": null,
+    "IconBgName": null,
+    "ActiveEffect": null,
+    "UnitCounts": 4,
+    "DescTIDs": "TID_TRAIT_ROYAL_DESC_4"
+  },
+  {
+    "Name": "Rider",
+    "NameTID": "TID_UNITCLASS_RIDER",
+    "IconSWF": "sc/ui_icons.sc",
+    "IconExportName": "icon_trait_rider",
+    "IconBgName": "bg_trait_rider",
+    "ActiveEffect": "fx/effects/trait_def_rider",
+    "UnitCounts": 2,
+    "DescTIDs": "TID_TRAIT_RIDER_DESC_2"
+  },
+  {
+    "Name": null,
+    "NameTID": null,
+    "IconSWF": null,
+    "IconExportName": null,
+    "IconBgName": null,
+    "ActiveEffect": null,
+    "UnitCounts": 4,
+    "DescTIDs": "TID_TRAIT_RIDER_DESC_4"
+  },
+  {
+    "Name": "Sea",
+    "NameTID": "TID_UNITCLASS_SEA",
+    "IconSWF": "sc/ui_icons.sc",
+    "IconExportName": "icon_trait_sea",
+    "IconBgName": "bg_trait_sea",
+    "ActiveEffect": "fx/effects/trait_def_sea",
+    "UnitCounts": 2,
+    "DescTIDs": "TID_TRAIT_SEA_DESC_2"
+  },
+  {
+    "Name": null,
+    "NameTID": null,
+    "IconSWF": null,
+    "IconExportName": null,
+    "IconBgName": null,
+    "ActiveEffect": null,
+    "UnitCounts": 4,
+    "DescTIDs": "TID_TRAIT_SEA_DESC_4"
+  },
+  {
+    "Name": "Specialist",
+    "NameTID": "TID_UNITCLASS_SPECIALIST",
+    "IconSWF": "sc/ui_icons.sc",
+    "IconExportName": "icon_trait_specialist",
+    "IconBgName": "bg_trait_specialist",
+    "ActiveEffect": "fx/effects/trait_def_undead",
+    "UnitCounts": 2,
+    "DescTIDs": "TID_TRAIT_SPECIALIST_DESC_2"
+  },
+  {
+    "Name": null,
+    "NameTID": null,
+    "IconSWF": null,
+    "IconExportName": null,
+    "IconBgName": null,
+    "ActiveEffect": null,
+    "UnitCounts": 4,
+    "DescTIDs": "TID_TRAIT_SPECIALIST_DESC_4"
+  },
+  {
+    "Name": "Elixir",
+    "NameTID": "TID_UNITCLASS_ELIXIR",
+    "IconSWF": "sc/ui_icons.sc",
+    "IconExportName": "icon_trait_elixir",
+    "IconBgName": "bg_trait_elixir",
+    "ActiveEffect": "fx/effects/trait_def_elixir",
+    "UnitCounts": 2,
+    "DescTIDs": "TID_TRAIT_ELIXIR_DESC_2"
+  },
+  {
+    "Name": null,
+    "NameTID": null,
+    "IconSWF": null,
+    "IconExportName": null,
+    "IconBgName": null,
+    "ActiveEffect": null,
+    "UnitCounts": 4,
+    "DescTIDs": "TID_TRAIT_ELIXIR_DESC_4"
+  },
+  {
+    "Name": "Clan",
+    "NameTID": "TID_UNITCLASS_CLAN",
+    "IconSWF": "sc/ui_icons.sc",
+    "IconExportName": "icon_trait_clan",
+    "IconBgName": "bg_trait_clan",
+    "ActiveEffect": "fx/effects/trait_def_clan",
+    "UnitCounts": 2,
+    "DescTIDs": "TID_TRAIT_CLAN_DESC_2"
+  },
+  {
+    "Name": null,
+    "NameTID": null,
+    "IconSWF": null,
+    "IconExportName": null,
+    "IconBgName": null,
+    "ActiveEffect": null,
+    "UnitCounts": 4,
+    "DescTIDs": "TID_TRAIT_CLAN_DESC_4"
+  },
+  {
+    "Name": "Saint",
+    "NameTID": "TID_UNITCLASS_SAINT",
+    "IconSWF": "sc/ui_icons.sc",
+    "IconExportName": "icon_trait_saint",
+    "IconBgName": "bg_trait_saint",
+    "ActiveEffect": "fx/effects/trait_def_saint",
+    "UnitCounts": 2,
+    "DescTIDs": "TID_TRAIT_SAINT_DESC_2"
+  },
+  {
+    "Name": null,
+    "NameTID": null,
+    "IconSWF": null,
+    "IconExportName": null,
+    "IconBgName": null,
+    "ActiveEffect": null,
+    "UnitCounts": 4,
+    "DescTIDs": "TID_TRAIT_SAINT_DESC_4"
+  }
+]

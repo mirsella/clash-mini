@@ -1,0 +1,14 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":1.5,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{"globalScale":0.01,"scale":0.7,"color":[1,1,1],"alpha":1,"trailEnabled":true,"trailDuration":1,"trailWidth":1},
+	"movieclip":["sc/effects/Nurse_heartbeat_random001 | 49e9c85e-c1e3-4a82-8ab7-3594809655dd","sc/effects/Nurse_heartbeat_random002 | 49e9c85e-3f40-4319-9e6b-2c94e0265d96","sc/effects/Nurse_heartbeat_random003 | 49e9c85e-a300-4814-a738-0095a7becbd3","sc/effects/Nurse_heartbeat_random004 | 49e9c85e-5592-4484-ac44-08a3cbb77f2f","sc/effects/Nurse_heartbeat_random_not | 49e9c85e-9144-41d7-bb5e-2f7a2d363775","sc/effects/Nurse_heartbeat_random_not | 49e9c85e-9144-41d7-bb5e-2f7a2d363775"]
+}

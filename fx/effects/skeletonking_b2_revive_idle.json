@@ -1,0 +1,26 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_skeletonking_b2_revive_idle | 21fb952f-5372-75ed-13c2-2cf594ff85d6",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Hip",
+			"Offset":{},
+			"ComponentScale":0.5
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_skeletonking_b2_revive_idle_02 | 21fb952f-8ade-e680-0ab0-12b02e68a557",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Root",
+			"Offset":{},
+			"ComponentScale":1
+		}
+	]
+}

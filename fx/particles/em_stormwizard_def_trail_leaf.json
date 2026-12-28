@@ -1,0 +1,31 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":15,
+		"emitterDelay":0.1,
+		"lifetime":0.55,
+		"lifetimeJitter":0.1,
+		"mass":1,
+		"spawnPointOffset":{"z":1},
+		"gravity":[0,0,-0.5],
+		"components":[
+			{"__class":"SpawnRate","infinite":true,"spawnRate":7},
+			{"__class":"SpawnLocation","spawnShape":1,"spawnMaxSize":0.2},
+			{"__class":"SpawnVelocityComponent","velocity":[0,-1.2,0]},
+			{"__class":"Deceleration","deceleration":[0,-20,0]}
+		]
+	},
+	"render":{
+		"globalScale":0.007,
+		"scale":1,
+		"scaleJitter":0.2,
+		"color":[1,1,1],
+		"alpha":1,
+		"angle":180,
+		"angleJitter":5,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/storm_leaf01 | 49e9c85e-031c-4ced-8336-7bf227e11ab2","sc/effects/storm_leaf02 | 49e9c85e-7c2a-4872-89c0-fbd6776e29f5","sc/effects/storm_leaf03 | 49e9c85e-bc8b-49fe-b18b-9cde643be8c8","sc/effects/storm_leaf04 | 49e9c85e-ca77-4e07-a25a-f7e1e0829a2a","sc/effects/storm_leaf05 | 49e9c85e-654c-40b6-831a-9f2355f0d92c","sc/effects/storm_leaf06 | 49e9c85e-bdd5-487b-ad4b-cce90197a92d"]
+}

@@ -1,0 +1,36 @@
+{
+	"Components":[
+		{
+			"Type":"fresnel",
+			"FresnelColor":{"r":0.8509804,"b":1},
+			"FresnelStrength":3,
+			"FresnelIOR":2,
+			"FresnelFadeInTime":0.5,
+			"FresnelFadeOutTime":0.5,
+			"ForcedLength":0.5
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_tile_deviltrade_gather | 21fb952f-02f4-fda2-02cf-154911d96ddf",
+			"FollowPosition":true,
+			"FollowBone":"Hip",
+			"Offset":{"z":0.3},
+			"ComponentScale":1,
+			"StartTime":0.5
+		},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_tile_deviltrade_particles_02 | 21fb952f-7bc2-f059-db37-645cb0ee0bfb","FollowPosition":true,"FollowBone":"Hip","Offset":{},"ComponentScale":1},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_tile_deviltrade_particles_01 | 21fb952f-0ec4-f05a-8e39-645cb0ef0bfb",
+			"FollowPosition":true,
+			"FollowBone":"Hip",
+			"Offset":{"z":0.5},
+			"ComponentScale":1
+		},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_tile_deviltrade_devil | 21fb952f-f140-698d-f1aa-55f2f8d740a4","FollowPosition":true,"FollowBone":"Hip","Offset":{},"ComponentScale":1}
+	]
+}

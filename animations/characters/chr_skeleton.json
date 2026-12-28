@@ -1,0 +1,32 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"StateTags":["Default"],"Animation":"sc3d/chr_skeleton_idle | ec79f249-4953-ff4c-093d-c82e73ba1c50"},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_skeleton_attack | ec79f249-ebc5-3b1f-0b90-e900ea516960",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":21},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":16},
+				{"Event":"Effect","Effect":"fx/effects/skeleton_atk_drop | 9047f5ea-65e7-6065-a5c1-1a6d05b27213","Frame":16}
+			]
+		},
+		{"Type":"AnimClip","Name":"Victory","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeleton_victory | ec79f249-87ca-fb3e-e7cc-1bff90840b0c","TransInTime":0.049999997,"TransOutTime":0.049999997},
+		{"Type":"AnimClip","Name":"JumpMove","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_skeleton_jump_l | ec79f249-b4fe-a747-3440-c85fc479f6e0"},
+		{"Type":"AnimClip","Name":"JumpMove2","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_skeleton_jump_r | ec79f249-c6d5-a72d-0614-c85fc45ff6e0"},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_skeleton_dizzy | ec79f249-ab63-a4ea-0baf-6b2e54202ad9"},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeleton_knockout | ec79f249-dfe0-65b5-ff97-cfb2e75dfa42"},
+		{"Type":"AnimClip","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"Animation":"sc3d/chr_skeleton_idle | ec79f249-4953-ff4c-093d-c82e73ba1c50"},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeleton_knockout | ec79f249-dfe0-65b5-ff97-cfb2e75dfa42"},
+		{"Type":"AnimClip","Name":"Drop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeleton_idle | ec79f249-4953-ff4c-093d-c82e73ba1c50"},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeleton_idle | ec79f249-4953-ff4c-093d-c82e73ba1c50"},
+		{"Type":"AnimClip","Name":"Spawn","StateTags":["Combat"],"Animation":"sc3d/chr_skeleton_spawn | ec79f249-56dd-67c4-565f-16deccbf5f69","Events":[{"Event":"Effect","Effect":"fx/effects/skeleton_spawn | 9047f5ea-46f3-64c6-8633-5d3f644a66ca","Frame":1}]},
+		{"Type":"AnimClip","Name":"OpenChest","Loop":true,"StateTags":["Chest"],"Animation":"sc3d/chr_skeleton_idle | ec79f249-4953-ff4c-093d-c82e73ba1c50"},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_skeleton_dizzy | ec79f249-ab63-a4ea-0baf-6b2e54202ad9","StartFrame":25,"EndFrame":25},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]}
+	],
+	"DefaultState":"Idle"
+}

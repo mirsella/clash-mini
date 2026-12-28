@@ -1,0 +1,21 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_fisherman_rig","uuid":"ec79f249-9395-ba33-f3d5-5615928d234a"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_fisherman_rig_lod1","uuid":"ec79f249-7df8-fcde-3d06-ce9cdab5354d"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_fisherman_rig_lod2","uuid":"ec79f249-c4f3-fcdb-2401-ce9cdab2354d"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_fisherman","uuid":"defe63bc-135a-e9a8-f315-980c8f6dc6ca"}
+				}
+			]
+		}
+	}
+}

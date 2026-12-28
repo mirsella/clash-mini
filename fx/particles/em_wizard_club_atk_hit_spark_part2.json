@@ -1,0 +1,27 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":50,
+		"lifetime":0.5,
+		"lifetimeJitter":0.1,
+		"mass":1,
+		"spawnPointOffset":{},
+		"gravity":[0,0,-3],
+		"components":[
+			{"__class":"SpawnCone","direction":[0,0,1],"directionJitterAngle":50,"velocity":3},
+			{"__class":"SpawnBurst","bursts":[{"t":0.01,"c":30}]}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":[0.13802084,0.48958334,0.3697917,0.9244792,0.02,0],
+		"scaleJitter":0.01,
+		"color":[1,1,1],
+		"alpha":1,
+		"angleJitter":360,
+		"orientToDirection":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/wiard_party_sparkle | 49e9c85e-5629-4067-8d41-35d455b9cd47"]
+}

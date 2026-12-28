@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/roboridge_beam | 49e9c85e-07c7-494e-b858-4bc7f4dbb02c",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"Offset":{},
+			"ComponentScale":1.8,
+			"StartTime":1.8
+		}
+	]
+}

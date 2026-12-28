@@ -1,0 +1,68 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"Idle",
+			"Loop":true,
+			"StateTags":["Default"],
+			"Animation":"sc3d/item_rocket_idle | ec79f249-c456-4104-8450-13e054a35852",
+			"Events":[{"Event":"Effect","Effect":"fx/effects/gizmo_rocket_activate_idle | 9047f5ea-c190-6a61-a1b8-47ec2d085587","NotLooped":true}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/item_rocket_attack | ec79f249-dac2-4dfa-ba70-116c02e7d59f",
+			"EndFrame":300,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":1},
+				{"Event":"Effect","Effect":"fx/effects/gizmo_rocket_anticipation | 9047f5ea-be84-6ade-9eb9-d18fab08c65e","Frame":1},
+				{"Event":"Effect","Effect":"fx/effects/giz_poket_skill | 9047f5ea-2f77-65ef-afca-ab28963af042","Frame":5}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SecondarySKill",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/item_rocket_attack | ec79f249-dac2-4dfa-ba70-116c02e7d59f",
+			"StartFrame":300,
+			"EndFrame":360,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":1},
+				{"Event":"Effect","Effect":"fx/effects/cloud_effect_big | 9047f5ea-9348-6bb3-b343-d967812cf383","Frame":358},
+				{"Event":"Effect","Effect":"fx/effects/gizmo_rocket_launch | 9047f5ea-04f1-6b04-8498-50477576228a"},
+				{"Event":"EndEffect","Effect":"fx/effects/gizmo_rocket_launch | 9047f5ea-04f1-6b04-8498-50477576228a","Frame":5},
+				{"Event":"Effect","Effect":"fx/effects/giz_poket_skill_shot | 9047f5ea-3078-6870-b0f1-4ec278659974"}
+			]
+		},
+		{"Type":"AnimClip","Name":"Drop_holding","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/item_rocket_drop | ec79f249-4fa5-4bef-af8b-84f6a1a7eb38","StartFrame":0,"EndFrame":0},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/item_rocket_drop | ec79f249-4fa5-4bef-af8b-84f6a1a7eb38","StartFrame":1,"EndFrame":7},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/item_rocket_drop | ec79f249-4fa5-4bef-af8b-84f6a1a7eb38",
+			"StartFrame":8,
+			"EndFrame":21,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/giz_poket_drop | 9047f5ea-0b91-654b-8b7a-adee43c72662"}]
+		},
+		{"Type":"AnimClip","Name":"DeployedIdle","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/item_rocket_drop | ec79f249-4fa5-4bef-af8b-84f6a1a7eb38","StartFrame":21,"EndFrame":21},
+		{
+			"Type":"AnimClip",
+			"Name":"Deploy_lock",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/item_rocket_drop | ec79f249-4fa5-4bef-af8b-84f6a1a7eb38",
+			"StartFrame":25,
+			"EndFrame":55,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/building_lock_effect | 9047f5ea-df79-643f-bf56-aa3440156c00","Frame":2}]
+		},
+		{"Type":"AnimClip","Name":"Deactivate_start","StateTags":["Combat"],"Animation":"sc3d/item_rocket_deactivate | ec79f249-6cdd-432c-ac0a-397c9278f59f","Events":[{"Event":"Effect","Effect":"fx/effects/giz_poket_off | 9047f5ea-930b-6973-b35b-e4915850ea38"}]},
+		{"Type":"Sequence","Name":"Deactivate","StateTags":["Combat"],"SubStates":["Deactivate_start","Deactivate_loop"]},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{"Type":"AnimClip","Name":"Deactivate_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/item_rocket_deactivate | ec79f249-6cdd-432c-ac0a-397c9278f59f","StartFrame":19,"EndFrame":19},
+		{"Type":"AnimClip","Name":"Activate","StateTags":["Combat"],"Animation":"sc3d/item_rocket_activate | ec79f249-5b67-42fb-bb4f-0666a822d449","Events":[{"Event":"Effect","Effect":"fx/effects/giz_poket_on | 9047f5ea-cf01-618f-8fd1-737f806fc08a"}]}
+	],
+	"DefaultState":"Idle"
+}

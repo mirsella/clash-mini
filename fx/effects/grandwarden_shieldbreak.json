@@ -1,0 +1,36 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/grandwarden_shieldbreak_ground01 | 21fb952f-697d-3765-4926-6289fef2c579","Offset":{},"ComponentScale":1.1},
+		{"Type":"particle_emitter","Layer":5,"GroundBasis":true,"ParticleEmitter":"fx/particles/grandwarden_shieldbreak_glass01 | 21fb952f-1884-3496-d861-159011332925","Offset":{},"ComponentScale":1.1},
+		{"Type":"particle_emitter","Layer":5,"GroundBasis":true,"ParticleEmitter":"fx/particles/grandwarden_shieldbreak_glass02 | 21fb952f-d188-3499-f166-159011362925","Offset":{},"ComponentScale":1.1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/grandwarden_shieldbreak_particle01 | 21fb952f-ac20-bcf6-4c80-ce69185326cc","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/grandwarden_shieldbreak_ball01 | 21fb952f-bf39-ecb4-df47-e4260c41aa79","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/grandwarden_shieldbreak_glow01 | 21fb952f-b79a-e294-1711-945830949475","Offset":{},"ComponentScale":1.3},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/grandwarden_shieldbreak_optical01 | 21fb952f-40c2-b619-a0d6-bacfbfe4c942",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Spine1",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.1
+		},
+		{
+			"Type":"sub_effect",
+			"SubEffect":"fx/effects/natureborn_b1_push_hit | 9047f5ea-808a-6ea0-a026-7960aa1f1fbf",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Spine1",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":2
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/grandwarden_shieldbreak_particle02 | 21fb952f-c732-7d2d-2714-aa1c588e6f35","Offset":{},"ComponentScale":1},
+		{"Type":"screen_shake","ShakeTime":0.3,"ShakeMaxIntensity":0.03},
+		{"Type":"haptics"}
+	]
+}

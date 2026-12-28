@@ -1,0 +1,78 @@
+{
+	"Components":[
+		{
+			"Type":"fresnel",
+			"FresnelColor":{"r":0.24705882,"g":0.3764706,"b":1,"a":1},
+			"FresnelStrength":20,
+			"FresnelIOR":1.3,
+			"FresnelFadeOutTime":0.3,
+			"ForcedLength":0.3
+		},
+		{
+			"Type":"color_filter",
+			"Additive":{"r":0.02745098,"g":0.27058825,"b":0.62352943,"a":0.2},
+			"Multiplicative":{"r":0.12941177,"g":0.3529412,"b":0.8862745,"a":0.23921569},
+			"FadeOutTime":0.05,
+			"ForcedLength":0.1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_stormwizard_def_hit_glow | 21fb952f-fcf5-7675-1c45-2d841edc839c",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.2},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_stormwizard_def_hit_wind | 21fb952f-7ed1-36b0-1ec6-0198da7d283a",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.2},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.9
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_stormwizard_def_hit_particle | 21fb952f-ff2c-3fb4-1fd0-8ec91a009b8c",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.2},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"BlendMode":1,
+			"Layer":4,
+			"ParticleEmitter":"fx/particles/em_stormwizard_def_hit_dust | 21fb952f-0a45-6370-aa2a-c515331cafd7",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.2},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"BlendMode":1,
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_stormwizard_def_hit_impact | 21fb952f-0031-bdde-80db-072e346e99cd",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.2},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{"Type":"sound","Sound":"soundbanks/mini_stormwizard/sfx_mini_stormwizard_atk_hit | 0e32651a-7ce1-2d76-5c17-2cbb46de39a2"}
+	]
+}

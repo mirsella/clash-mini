@@ -1,0 +1,123 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle_alt_00","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_swordsman_idle | ec79f249-7e27-4b1e-9ebc-53866f0a23a4","TransInTime":0.5,"EndFrame":100},
+		{"Type":"AnimClip","Name":"Idle_alt_01","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_swordsman_idle_alt_01 | ec79f249-6fb6-7bfb-0f80-eb535817c47a"},
+		{"Type":"AnimClip","Name":"Idle_alt_02","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_swordsman_idle_alt_02 | ec79f249-02b8-7bfc-c281-eb535818c47a"},
+		{"Type":"AnimClip","Name":"Idle_alt_03","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_swordsman_idle_alt_03 | ec79f249-95b9-7bfd-7583-eb535819c47a"},
+		{"Type":"AnimClip","Name":"Idle_alt_04","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_swordsman_idle_alt_04 | ec79f249-90ae-7bf6-9077-eb535812c47a"},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_attack | ec79f249-8484-4704-84d0-c5a57d0e85de",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":21},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":5},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":21},
+				{"Event":"Effect","Effect":"fx/effects/sfx_mini_swordman_atk | 9047f5ea-f547-6d55-9577-0e96305c6f38","Frame":21},
+				{"Event":"Effect","Effect":"fx/effects/sfx_mini_swordman_atk_cast | 9047f5ea-05ef-67c5-85b4-9757fdcc7133","Frame":5}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveUp",
+			"Controller":"Skill_WindUp",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skill | ec79f249-82dc-e3be-a200-9eb0cbb5d3fc",
+			"EndFrame":19,
+			"Events":[
+				{"Event":"Marker","Name":"effect_frame","Frame":5},
+				{"Event":"Effect","Effect":"fx/effects/sfx_mini_swordman_skill_cast | 9047f5ea-0003-6520-a07e-c5583aeb3f19"},
+				{"Event":"Effect","Effect":"fx/effects/swordsman_space_skill_anticipation | 9047f5ea-d8b7-6678-b8ec-c596476e317d","Frame":20},
+				{"Event":"Effect","Effect":"fx/effects/sfx_mini_swordman_skill | 9047f5ea-1aa6-62ba-ba8c-65ad85f70e00","Frame":10}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialLoop",
+			"Loop":true,
+			"Controller":"Skill_Loop",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skill | ec79f249-82dc-e3be-a200-9eb0cbb5d3fc",
+			"BaseSpeed":0.95,
+			"StartFrame":20,
+			"EndFrame":30,
+			"Events":[
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":1},
+				{"Event":"Marker","Name":"effect_frame","Frame":1},
+				{"Event":"Effect","Effect":"fx/effects/swordsman_skill | 9047f5ea-4b7f-616b-ab9b-b07bdd1fdaf9","Frame":1},
+				{"Event":"Marker","Name":"effect_frame","Frame":7},
+				{"Event":"Effect","Effect":"fx/effects/swordsman_skill | 9047f5ea-4b7f-616b-ab9b-b07bdd1fdaf9","Frame":7}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveDown",
+			"Controller":"Skill_WindDown",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skill | ec79f249-82dc-e3be-a200-9eb0cbb5d3fc",
+			"TransOutTime":0.5,
+			"StartFrame":31,
+			"EndFrame":80,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_mini_swordman_skill_end | 9047f5ea-8c2f-61cc-8c12-58a192ad47b9"}]
+		},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_swordsman_dizzy | ec79f249-1010-4b90-909b-efb64f2d7d1d"},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_swordsman_dizzy | ec79f249-1010-4b90-909b-efb64f2d7d1d","StartFrame":19,"EndFrame":19},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_swordsman_knockout | ec79f249-980a-4018-9821-b4eca6fc82ee"},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_swordsman_knockout | ec79f249-980a-4018-9821-b4eca6fc82ee"},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_swordsman_knockout | ec79f249-980a-4018-9821-b4eca6fc82ee"},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_drop | ec79f249-4124-4ac1-81b6-82b0608b3701",
+			"StartFrame":0,
+			"EndFrame":0,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_mini_swordman_move | 9047f5ea-20ea-6760-a0df-89fef3e9492c"}]
+		},
+		{"Type":"AnimClip","Name":"Drop_landing","StateTags":["Combat"],"Animation":"sc3d/chr_swordsman_drop | ec79f249-4124-4ac1-81b6-82b0608b3701","TransOutTime":0.5,"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_mini_swordman_move | 9047f5ea-20ea-6760-a0df-89fef3e9492c"}]},
+		{"Type":"AnimClip","Name":"OpenChest_in","StateTags":["Chest"],"Animation":"sc3d/chr_swordsman_openchest | ec79f249-76bf-fc52-96f8-ee61557b43b6"},
+		{"Type":"AnimClip","Name":"OpenChest_loop","Loop":true,"StateTags":["Chest"],"Animation":"sc3d/chr_swordsman_openchest | ec79f249-76bf-fc52-96f8-ee61557b43b6","StartFrame":70,"EndFrame":70},
+		{"Type":"AnimClip","Name":"Victory_in","StateTags":["Combat"],"Animation":"sc3d/chr_swordsman_victory | ec79f249-7c53-46fc-bcad-7e788328f717"},
+		{"Type":"AnimClip","Name":"Victory_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_swordsman_victory | ec79f249-7c53-46fc-bcad-7e788328f717"},
+		{"Type":"AnimClip","Name":"JumpMove","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_swordsman_run | ec79f249-26e2-72d3-c670-fb703b19d6e7","TransInTime":0.049999997,"TransOutTime":0.049999997},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{"Type":"AnimClip","Name":"JumpMove2","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_swordsman_run | ec79f249-26e2-72d3-c670-fb703b19d6e7","TransInTime":0.049999997,"TransOutTime":0.049999997},
+		{"Type":"Sequence","Name":"OpenChest","StateTags":["Chest"],"SubStates":["OpenChest_in","OpenChest_loop"]},
+		{
+			"Type":"Random",
+			"Name":"Idle",
+			"Loop":true,
+			"StateTags":["Default"],
+			"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_00","Idle_alt_03","Idle_alt_02","Idle_alt_00","Idle_alt_00","Idle_alt_00"]
+		},
+		{
+			"Type":"Random",
+			"Name":"Deck",
+			"Loop":true,
+			"StateTags":["Deck"],
+			"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_03","Idle_alt_04","Idle_alt_00","Idle_alt_00","Idle_alt_00"]
+		},
+		{"Type":"Sequence","Name":"Victory","StateTags":["Combat"],"SubStates":["Victory_in","Victory_loop"]},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{
+			"Type":"Random",
+			"Name":"Shop",
+			"Loop":true,
+			"StateTags":["Shop"],
+			"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_00","Idle_alt_03","Idle_alt_04","Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_00"]
+		},
+		{
+			"Type":"Random",
+			"Name":"CollectionView",
+			"Loop":true,
+			"StateTags":["Collection"],
+			"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_00","Idle_alt_00","Idle_alt_03","Idle_alt_04","Idle_alt_00","Idle_alt_00","Idle_alt_00"]
+		},
+		{"Type":"AnimClip","Name":"TurnLeft","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_swordsman_run | ec79f249-26e2-72d3-c670-fb703b19d6e7","TransInTime":0.049999997,"TransOutTime":0.049999997},
+		{"Type":"AnimClip","Name":"TurnRight","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_swordsman_run | ec79f249-26e2-72d3-c670-fb703b19d6e7","TransInTime":0.049999997,"TransOutTime":0.049999997}
+	],
+	"DefaultState":"Idle"
+}

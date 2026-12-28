@@ -1,0 +1,32 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"start_upgrade_popup",
+				"type":1,
+				"resource_mc":"sc/ui_gallery/item_upgrade_pop | 49e9c85e-e2e4-475d-b335-ab27fd7f5362",
+				"children":[
+					{
+						"name":"btn_upgrade",
+						"type":4,
+						"children":[
+							{"name":"_clip","type":1,"children":[{"name":"cost","base":"ui/common/shop_cost_widget | 69679a2e-c9d0-6f09-8992-190a63ab1273","type":3},{"name":"time","type":2}]}
+						]
+					},
+					{"name":"diorama_grp","type":1,"children":[{"name":"area","type":2}]},
+					{"name":"bg","type":1,"children":[{"name":"btn_close","type":4}]},
+					{
+						"name":"txt_lv",
+						"type":1,
+						"children":[
+							{"name":"txt_current","type":2},
+							{"name":"txt_next","type":2},
+							{"name":"txt_arrows","type":2,"binds":[{"n":"tid","t":3,"v":">>>"}]}
+						]
+					}
+				]
+			}
+		]
+	}
+}

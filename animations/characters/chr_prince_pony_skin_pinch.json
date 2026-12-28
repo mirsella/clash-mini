@@ -1,0 +1,74 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle_alt_00","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_prince_skin_princepinch_idle | ec79f249-bfdb-6711-1f2a-61f4fd6191d7","TransInTime":0.1,"TransOutTime":0.1},
+		{"Type":"AnimClip","Name":"Idle_alt_01","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_prince_skin_princepinch_idle_alt_01 | ec79f249-6df1-b59a-ed40-685847c4900a"},
+		{"Type":"AnimClip","Name":"Idle_alt_02","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_prince_skin_princepinch_idle_alt_02 | ec79f249-a8b9-6de4-c8a2-e0d536768886"},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_princepony_skin_seapony_pony_attack | ec79f249-f4a2-a23b-94a0-d9eb4b2e0737",
+			"TransInTime":0.099999994,
+			"TransOutTime":0.5,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":14},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":16},
+				{"Event":"Audio","Sound":"soundbanks/skin_pinch/sfx_mini_skin_princepinch_t_atk | 0e32651a-e217-4907-cfff-63621b3ffce8","Frame":10}
+			]
+		},
+		{"Type":"AnimClip","Name":"Victory_in","StateTags":["Combat"],"Animation":"sc3d/chr_princepony_skin_seapony_pony_victory | ec79f249-513c-acaf-31bf-f203f87854fc"},
+		{"Type":"AnimClip","Name":"Victory_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_princepony_skin_seapony_pony_victory | ec79f249-513c-acaf-31bf-f203f87854fc","StartFrame":72,"EndFrame":132},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveUp",
+			"Controller":"Skill_WindUp",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_prince_skin_princepinch_rush | ec79f249-9e86-3a11-7e35-fc7db144eed4",
+			"StartFrame":0,
+			"EndFrame":28,
+			"Events":[{"Event":"Marker","Name":"sound_effect_frame"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveDown",
+			"Controller":"Skill_WindDown",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_prince_skin_princepinch_rush | ec79f249-9e86-3a11-7e35-fc7db144eed4",
+			"TransInTime":0.099999994,
+			"TransOutTime":0.099999994,
+			"StartFrame":44,
+			"EndFrame":94
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialLoop",
+			"Loop":true,
+			"Controller":"Skill_Loop",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_prince_skin_princepinch_rush | ec79f249-9e86-3a11-7e35-fc7db144eed4",
+			"BaseSpeed":1.5,
+			"StartFrame":28,
+			"EndFrame":44
+		},
+		{"Type":"AnimClip","Name":"JumpMove","Loop":true,"Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_prince_skin_princepinch_jump | ec79f249-357d-e621-d578-5486a3c49ff2"},
+		{"Type":"AnimClip","Name":"JumpMove2","Loop":true,"Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_prince_skin_princepinch_jump | ec79f249-357d-e621-d578-5486a3c49ff2"},
+		{"Type":"AnimClip","Name":"TurnLeft","Loop":true,"Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_prince_skin_princepinch_jump | ec79f249-357d-e621-d578-5486a3c49ff2"},
+		{"Type":"AnimClip","Name":"TurnRight","Loop":true,"Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_prince_skin_princepinch_jump | ec79f249-357d-e621-d578-5486a3c49ff2","BaseSpeed":1.5},
+		{"Type":"AnimClip","Name":"Stunned_start","StateTags":["Combat"],"Animation":"sc3d/chr_prince_skin_princepinch_dizzy | ec79f249-4fe8-bfb1-ef02-cacc2a596af9"},
+		{"Type":"Sequence","Name":"Victory","Loop":true,"StateTags":["Combat"],"SubStates":["Victory_in","Victory_loop"]},
+		{"Type":"AnimClip","Name":"Stunned_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_prince_skin_princepinch_dizzy | ec79f249-4fe8-bfb1-ef02-cacc2a596af9","StartFrame":14,"EndFrame":14},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_princepony_skin_seapony_pony_knockout | ec79f249-9b32-39b1-1b06-2f77c1343e84","TransInTime":0.19999999,"TransOutTime":0.19999999},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_prince_skin_princepinch_drop | ec79f249-4855-741b-48b5-0c015ef8ef67","StartFrame":0,"EndFrame":0},
+		{"Type":"AnimClip","Name":"Drop_landing","StateTags":["Combat"],"Animation":"sc3d/chr_prince_skin_princepinch_drop | ec79f249-4855-741b-48b5-0c015ef8ef67","TransOutTime":0.1,"EndFrame":25},
+		{"Type":"Random","Name":"Idle","Loop":true,"StateTags":["Default"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_00","Idle_alt_00"]},
+		{"Type":"Random","Name":"Deck","Loop":true,"StateTags":["Deck"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_00","Idle_alt_02"]},
+		{"Type":"Random","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_02"]},
+		{"Type":"Random","Name":"Shop","Loop":true,"StateTags":["Shop"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_00"]},
+		{"Type":"AnimClip","Name":"PickList","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_prince_skin_princepinch_idle | ec79f249-bfdb-6711-1f2a-61f4fd6191d7"},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_start","Stunned_loop"]},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_princepony_skin_seapony_pony_knockout | ec79f249-9b32-39b1-1b06-2f77c1343e84","TransInTime":0.19999999,"TransOutTime":0.19999999}
+	],
+	"DefaultState":"Idle"
+}

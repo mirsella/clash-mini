@@ -1,0 +1,93 @@
+{
+	"Components":[
+		{"Type":"sound","Sound":"soundbanks/bat_hit/bat_hit_magic_impact_zaplight | 0e32651a-6fe3-416f-af43-8ec3f67983e2"},
+		{
+			"Type":"fresnel",
+			"FresnelColor":{"r":0.91764706,"g":0.2509804,"b":1},
+			"FresnelStrength":20,
+			"FresnelIOR":1.3,
+			"FresnelFadeOutTime":0.3,
+			"ForcedLength":0.3
+		},
+		{
+			"Type":"color_filter",
+			"Additive":{"r":0.56078434,"g":0.2901961,"b":1},
+			"Multiplicative":{"r":0.79607844,"g":0.34117648,"b":1},
+			"FadeOutTime":0.05,
+			"ForcedLength":0.15
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/grandwarden_hit_glow01 | 21fb952f-9cb5-62dc-9ca1-fe0570c4d6b9",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Spine1",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/grandwarden_hit_noise01 | 21fb952f-b7ec-6a97-97f3-687f521e5bf2",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Spine1",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/grandwarden_hit_tex01 | 21fb952f-c405-63e4-a44a-3ad7f04ce568",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Spine1",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/grandwarden_hit_impact01 | 21fb952f-6338-6783-8368-b98665b438c0",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Spine1",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/grandwarden_hit_optical01 | 21fb952f-155e-6535-b522-ba3d32b48994",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Spine1",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/grandwarden_hit_spark01 | 21fb952f-5e75-689e-9e1d-454c337915d7",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Spine1",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		}
+	]
+}

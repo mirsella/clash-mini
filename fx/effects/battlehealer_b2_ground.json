@@ -1,0 +1,8 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_battlehealer_b2_ground_tex | 21fb952f-db5a-72e8-fb7c-733d0c7edf27","Offset":{},"ComponentScale":1},
+		{"Type":"model","ModelMesh":"sc3d/generic_plane03 | ec79f249-00b5-b47e-4019-4d5a28a81e69","FaceClip":"sc/effects/Nurse_polish_mesh02 | 49e9c85e-eda5-426b-84dd-6962c4b565d8","ModelAlpha":1,"ModelFresnelColor":{},"Offset":{},"ComponentScale":0.5,"ForcedLength":0.95},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_battlehealer_b2_ground_particle | 21fb952f-f0b0-a6b5-3020-f57d0bcbede0","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_battlehealer_b2_ground_line | 21fb952f-3488-f558-1434-20061325891b","Offset":{},"ComponentScale":1}
+	]
+}

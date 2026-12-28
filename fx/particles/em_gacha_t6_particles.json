@@ -1,0 +1,18 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{"maxParticleCount":60,"lifetime":0.1,"lifetimeJitter":0.05,"mass":1,"spawnPointOffset":{},"components":[{"__class":"SpawnRate","duration":0.8,"spawnRate":60}]},
+	"render":{
+		"globalScale":0.007,
+		"scale":1,
+		"scaleJitter":0.3,
+		"color":[1,1,1],
+		"alpha":[0.7708334,0.013020843,0.7838542,0.6276042,1,0],
+		"angleJitter":360,
+		"loopMovieClip":true,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/effects/t6_particle01 | 49e9c85e-69a1-4c08-8b13-46fb914c2581","sc/effects/t6_particle02 | 49e9c85e-fade-4237-8328-e99f562d0f69","sc/effects/t6_particle03 | 49e9c85e-f87d-4abd-9d75-47df149bd935","sc/effects/t6_particle04 | 49e9c85e-f266-4ce0-806d-b4f09a9ca8b6","sc/effects/t6_particle05 | 49e9c85e-08bf-4a83-a1b1-3473426d255a"]
+}

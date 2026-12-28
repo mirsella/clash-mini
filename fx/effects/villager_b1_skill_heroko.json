@@ -1,0 +1,73 @@
+{
+	"Components":[
+		{
+			"Type":"fresnel",
+			"FresnelColor":{"r":1,"g":0.3019608,"b":0.7647059,"a":1},
+			"FresnelStrength":20,
+			"FresnelIOR":1.2,
+			"FresnelFadeOutTime":0.5,
+			"Loop":true
+		},
+		{"Type":"color_filter","Additive":{},"Multiplicative":{"r":0.019607844,"b":1},"Loop":true},
+		{
+			"Type":"swf",
+			"v":1,
+			"BlendMode":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Furry_Buff_front04_type02 | 49e9c85e-c5ba-4e28-9f77-45542e7e1d56",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowScale":true,
+			"FollowBone":"chest_s",
+			"Offset":{"z":0.2},
+			"AbsoluteOffset":true,
+			"ComponentScale":1,
+			"StartTime":0.15,
+			"Loop":true
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"BlendMode":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Furry_Buff_front05 | 49e9c85e-e7a5-4861-ad49-d93e43f09d6a",
+			"TimeScale":0.5,
+			"Alpha":0.3,
+			"FollowPosition":true,
+			"FollowScale":true,
+			"FollowBone":"chest_s",
+			"Offset":{"z":0.3},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.1,
+			"StartTime":0.15,
+			"Loop":true
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_villager_b1_heroko_optical | 21fb952f-7965-b8db-99ec-831151138e9f","FollowPosition":true,"FollowBone":"Spine1","Offset":{"z":0.1},"ComponentScale":2.2},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/ParadeKO_angry | 49e9c85e-b2a5-4b5c-ab5b-dbf152ce7697",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowScale":true,
+			"FollowBone":"Spine1",
+			"Offset":{"x":-0.15,"z":0.4},
+			"ComponentScale":0.3,
+			"StartTime":0.15,
+			"Loop":true
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_villager_b1_heroko_star | 21fb952f-53e3-731c-133a-7c20a20533fd",
+			"FollowPosition":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.2},
+			"ComponentScale":1.1,
+			"StartTime":0.05
+		}
+	]
+}

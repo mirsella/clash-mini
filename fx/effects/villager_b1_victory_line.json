@@ -1,0 +1,3 @@
+{
+	"Components":[{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_villager_b1_victory_line | 21fb952f-e167-e159-2193-dfb0ff526cd2","Offset":{},"ComponentScale":1}]
+}

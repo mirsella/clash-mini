@@ -1,0 +1,99 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Deck_idle_alt_00","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_darkprince_deck_idle | ec79f249-8928-6bbc-e9d2-44f453728b9b"},
+		{"Type":"AnimClip","Name":"Deck_idle_alt_01","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_darkprince_idle_alt_01 | ec79f249-c8f0-392b-88ee-afa94c2ea32b"},
+		{"Type":"AnimClip","Name":"Deck_idle_alt_02","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_darkprince_idle_alt_02 | ec79f249-8d91-fce3-adb0-52295d7c44ac"},
+		{"Type":"AnimClip","Name":"Deck_idle_alt_03","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_darkprince_idle_alt_03 | ec79f249-b640-bc41-3690-afa56701e997"},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_darkprince_attack | ec79f249-925a-b673-f2e2-e7389f777dd9",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":30},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":1},
+				{"Event":"Audio","Sound":"soundbanks/minis_darkprince/sfx_mini_darkprince_skill_atk_whoosh | 0e32651a-3406-f31a-144f-08094abf2bdb","Frame":25}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SecondarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_darkprince_attack2 | ec79f249-e3bd-ac6b-63fd-cf5bb453a0c1",
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":22},{"Event":"Audio","Sound":"soundbanks/minis_darkprince/sfx_mini_darkprince_skill_atk_whoosh | 0e32651a-3406-f31a-144f-08094abf2bdb","Frame":18}]
+		},
+		{"Type":"AnimClip","Name":"Victory","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_darkprince_victory | ec79f249-862f-6029-26a1-9649d211cf64"},
+		{"Type":"AnimClip","Name":"JumpMove","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_darkprince_jump | ec79f249-eeab-66c4-ae5e-5a62a5260de3","Events":[{"Event":"Audio","Sound":"soundbanks/minis_darkprince/sfx_mini_darkprince_move | 0e32651a-be52-a91e-1e15-80a3ddbe1fdc"}]},
+		{"Type":"AnimClip","Name":"JumpMove2","Controller":"JumpMoveSeq","StateTags":["Combat"],"Animation":"sc3d/chr_darkprince_jump | ec79f249-eeab-66c4-ae5e-5a62a5260de3","Events":[{"Event":"Audio","Sound":"soundbanks/minis_darkprince/sfx_mini_darkprince_move | 0e32651a-be52-a91e-1e15-80a3ddbe1fdc"}]},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_darkprince_dizzy | ec79f249-92bc-20b9-328d-52ca3dfb25a9"},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_darkprince_dizzy | ec79f249-92bc-20b9-328d-52ca3dfb25a9","StartFrame":14,"EndFrame":14},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_darkprince_knockout | ec79f249-4e6b-b1da-aea6-6fbf3b013aaa","EndFrame":7},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_darkprince_knockout | ec79f249-4e6b-b1da-aea6-6fbf3b013aaa","EndFrame":7},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_darkprince_drop | ec79f249-272a-24a8-0729-49978e89b34f","StartFrame":0,"EndFrame":0},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_darkprince_drop | ec79f249-272a-24a8-0729-49978e89b34f",
+			"StartFrame":1,
+			"EndFrame":17,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/minis_darkprince/sfx_mini_darkprince_move | 0e32651a-be52-a91e-1e15-80a3ddbe1fdc"}]
+		},
+		{"Type":"AnimClip","Name":"OpenChest","StateTags":["Chest"],"Animation":"sc3d/chr_darkprince_openchest | ec79f249-55d6-2927-55a5-9ee58e3920fa"},
+		{"Type":"AnimClip","Name":"TurnLeft","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_darkprince_jump | ec79f249-eeab-66c4-ae5e-5a62a5260de3"},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{
+			"Type":"Random",
+			"Name":"Deck",
+			"Loop":true,
+			"StateTags":["Deck"],
+			"SubStates":["Deck_idle_alt_00","Deck_idle_alt_00","Deck_idle_alt_00","Deck_idle_alt_01","Deck_idle_alt_02","Deck_idle_alt_03","Deck_idle_alt_00","Deck_idle_alt_00","Deck_idle_alt_00"]
+		},
+		{
+			"Type":"Random",
+			"Name":"CollectionView",
+			"Loop":true,
+			"StateTags":["Collection"],
+			"SubStates":["Deck_idle_alt_00","Deck_idle_alt_00","Deck_idle_alt_00","Deck_idle_alt_01","Deck_idle_alt_02","Deck_idle_alt_03","Deck_idle_alt_00","Deck_idle_alt_00","Deck_idle_alt_00"]
+		},
+		{"Type":"Random","Name":"Shop","Loop":true,"StateTags":["Shop"],"SubStates":["Deck_idle_alt_00","Deck_idle_alt_00","Deck_idle_alt_01","Deck_idle_alt_02","Deck_idle_alt_00","Deck_idle_alt_00"]},
+		{"Type":"AnimClip","Name":"TurnRight","Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_darkprince_jump | ec79f249-eeab-66c4-ae5e-5a62a5260de3"},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveUp",
+			"Controller":"Skill_WindUp",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_darkprince_skill | ec79f249-21f3-3b32-a1e6-d38377d80c40",
+			"EndFrame":27,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/prince_pinch_rushstart_effect | 9047f5ea-e42f-6284-848b-38de610495c9"},{"Event":"Audio","Sound":"soundbanks/minis_darkprince/sfx_mini_darkprince_skill_cast | 0e32651a-6a82-a53c-6aaa-f5b0b327b194"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialLoop",
+			"Loop":true,
+			"Controller":"Skill_Loop",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_darkprince_skill | ec79f249-21f3-3b32-a1e6-d38377d80c40",
+			"StartFrame":28,
+			"EndFrame":58,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/prince_spe_rusheffects | 9047f5ea-6a52-662a-aa2f-4b68eb41420d"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveDown",
+			"Controller":"Skill_WindDown",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_darkprince_skill | ec79f249-21f3-3b32-a1e6-d38377d80c40",
+			"StartFrame":59,
+			"EndFrame":75,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/minis_darkprince/sfx_mini_darkprince_skill_hit | 0e32651a-8e41-a3af-0ea4-6e0feb3a894c"}]
+		},
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"StateTags":["Default"],"Animation":"sc3d/chr_darkprince_idle | ec79f249-6c07-3d9f-ec75-8eba7ac09b9d"}
+	],
+	"DefaultState":"Idle"
+}

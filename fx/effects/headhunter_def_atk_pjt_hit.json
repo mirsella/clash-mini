@@ -1,0 +1,12 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"FollowPosition":true,"FollowAngle":true,"Offset":{},"ComponentScale":2.5},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/headhunter_pierce_atk_card_hit | 21fb952f-4d6c-28c3-6d9b-b449f9e3ac70","FollowPosition":true,"FollowAngle":true,"Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/headhunter_pierce_atk_pjt_hit | 21fb952f-2388-7962-c3fb-d27e4bf2d600","Offset":{},"ComponentScale":0.5},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/headhunter_pierce_atk_pjt_hit_02 | 21fb952f-5a0b-fb8c-faf3-848692c22bfd","Offset":{},"ComponentScale":0.3},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/headhunter_def_atk_hit_spark | 21fb952f-b51a-b50a-5551-30599ebfb2bd","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","ParticleEmitter":"fx/particles/headhunter_def_atk_smoke_hit | 21fb952f-25b7-2130-45df-1838674b10b8","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":6,"ParticleEmitter":"fx/particles/headhunter_pierce_atk_pjt_hit_glow | 21fb952f-6514-b11c-a50c-fb4a5a61c527","Offset":{},"ComponentScale":0.4},
+		{"Type":"sound","Sound":"soundbanks/minis_headhunter/sfx_mini_headhunter_atk_hit | 0e32651a-082a-f323-28c0-3ddfa5765bef"}
+	]
+}

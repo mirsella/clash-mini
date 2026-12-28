@@ -1,0 +1,10 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","BlendMode":1,"Layer":5,"ParticleEmitter":"fx/particles/bd_lvlup_once | 21fb952f-51f7-6b11-918d-b21175818884","Offset":{"z":0.033333335},"ComponentScale":50,"ForcedLength":1},
+		{"Type":"sound","Sound":"soundbanks/ui/ui_card_upgrade_fx | 0e32651a-00c9-4ee0-a030-720f47ddb6b2","ForcedLength":1},
+		{"Type":"particle_emitter","BlendMode":1,"Layer":5,"ParticleEmitter":"fx/particles/bd_hero_meta_lvlup_loop | 21fb952f-f360-6d73-b330-8312de8b8632","Offset":{"z":0.33333334},"ComponentScale":50},
+		{"Type":"particle_emitter","BlendMode":1,"Layer":5,"ParticleEmitter":"fx/particles/bd_hero_meta_lvlup_loop_02 | 21fb952f-6aa6-62aa-aa8b-abafd5da2622","Offset":{"z":0.33333334},"ComponentScale":50.01},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/bd_hero_meta_lvlup_once | 21fb952f-3cec-6f3c-bc8a-54f4e995ed14","Offset":{},"ComponentScale":50},
+		{"Type":"particle_emitter","BlendMode":1,"Layer":5,"ParticleEmitter":"fx/particles/bd_blink_01 | 21fb952f-3476-6314-94a9-7f3e240bf859","Offset":{},"ComponentScale":100}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"SWFClip":"sc/effects/villeger_link_beam | 49e9c85e-0e87-416e-9cba-a8ae9bb9a178",
+			"TimeScale":1,
+			"Alpha":1,
+			"FlashWidth":200,
+			"FollowPosition":true,
+			"FollowBone":"Weapon_03",
+			"Offset":{"z":0.16666667},
+			"ComponentScale":1,
+			"Loop":true
+		},
+		{"Type":"sound","Sound":"soundbanks/mini_villager/sfx_mini_villager_skill_loop | 0e32651a-0e12-2234-0e01-b04d87d33ffb","KillSoundOnEnd":true}
+	]
+}

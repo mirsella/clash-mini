@@ -1,0 +1,47 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"skin_set",
+				"type":1,
+				"resource_mc":"sc/ui_gallery/skin_set_grp_animation | 49e9c85e-222d-4d32-924b-3f87dc2fa94a",
+				"children":[
+					{
+						"name":"skin_anim",
+						"type":1,
+						"children":[
+							{
+								"name":"reward",
+								"type":4,
+								"children":[
+									{
+										"name":"_clip",
+										"type":1,
+										"children":[
+											{"name":"icon","base":"ui/common/item_common_small | 69679a2e-a745-6ef6-676a-8867c30fecff","type":3,"override_placeholder":true},
+											{
+												"name":"text",
+												"type":1,
+												"children":[
+													{"name":"text_name","type":2,"binds":[{"n":"color_code","v":true}]}
+												]
+											}
+										]
+									}
+								]
+							},
+							{"name":"text_title","type":1,"children":[{"name":"text_name","type":2}]},
+							{"name":"skin_1","base":"ui/gallery/gallery_skin_item | 69679a2e-f585-f915-15a0-32f86b0ad7f2","type":1},
+							{"name":"skin_2","base":"ui/gallery/gallery_skin_item | 69679a2e-f585-f915-15a0-32f86b0ad7f2","type":1},
+							{"name":"skin_3","base":"ui/gallery/gallery_skin_item | 69679a2e-f585-f915-15a0-32f86b0ad7f2","type":1},
+							{"name":"skin_4","base":"ui/gallery/gallery_skin_item | 69679a2e-f585-f915-15a0-32f86b0ad7f2","type":1},
+							{"name":"skin_5","base":"ui/gallery/gallery_skin_item | 69679a2e-f585-f915-15a0-32f86b0ad7f2","type":1},
+							{"name":"skin_6","base":"ui/gallery/gallery_skin_item | 69679a2e-f585-f915-15a0-32f86b0ad7f2","type":1}
+						]
+					}
+				]
+			}
+		]
+	}
+}

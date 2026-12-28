@@ -1,0 +1,22 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":0.6,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.005,
+		"scale":[0,0.7005209,0.3307292,0.9947917,0.5,2],
+		"color":[1,1,1],
+		"alpha":[0.41145834,0.6458334,0.5494792,0.9322917,1,0],
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/gacha_t5_optical | 49e9c85e-a2a9-4508-bc87-8505fbb2ca1c"]
+}

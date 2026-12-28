@@ -1,0 +1,26 @@
+{
+	"Components":[
+		{"Type":"color_filter","Additive":{"r":0.4862745,"g":0.25490198},"Multiplicative":{"r":0.89411765,"g":0.5921569}},
+		{"Type":"fresnel","FresnelColor":{"r":1,"g":0.92941177},"FresnelStrength":8,"FresnelIOR":1.2,"ForcedLength":1},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/darkprince_prebattle_dash_ani | 49e9c85e-203d-4b39-b096-a7253735e171",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_darkprince_def_rush_trail | 21fb952f-4986-2d28-49bd-16487dbef5c1","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{"Type":"model","ModelMesh":"sc3d/dash_plane_m | ec79f249-ac52-6e85-ac5b-374340139b4e","FaceClip":"sc/effects/line_basis01 | 49e9c85e-b773-4f54-8cd4-5e5310498711","ModelAlpha":1,"ModelFresnelColor":{},"FollowPosition":true,"Offset":{"z":1},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_darkprince_def_rush_particle | 21fb952f-e4ee-36e1-e4cd-b618870ed063","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_darkprince_def_rush_smoke01 | 21fb952f-6604-eee4-2631-d12d54441e03","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_darkprince_def_rush_smoke02_2 | 21fb952f-58dd-64b1-9831-961345b56671","FollowPosition":true,"Offset":{},"ComponentScale":0.75}
+	]
+}

@@ -1,0 +1,3 @@
+{
+	"Components":[{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/vampire_bg_countess_start_03 | 21fb952f-ded2-76d6-fe4d-9edddfd16eb6","FollowPosition":true,"FollowBone":"Hip","Offset":{},"ComponentScale":1}]
+}

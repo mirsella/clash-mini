@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_elixirgolem_def_skill_oneshot_impact | 21fb952f-b64e-7109-f6c0-178ae0403b59",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Spine1",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1.8
+		},
+		{"Type":"sub_effect","SubEffect":"fx/effects/pinkfury_elixirgolem_impact | 9047f5ea-345c-62a5-d45a-b5ccff72edf7","FollowPosition":true,"FollowAngle":true,"FollowBone":"Spine1","Offset":{},"ComponentScale":1.2}
+	]
+}

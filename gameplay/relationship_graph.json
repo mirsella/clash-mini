@@ -1,0 +1,4964 @@
+{
+  "schema_version": 1,
+  "nodes": [
+    {
+      "table": "csv_client/autohints",
+      "path": "data/csv_decoded/csv_client/autohints.csv",
+      "rows": 7,
+      "columns": 4
+    },
+    {
+      "table": "csv_client/boombox",
+      "path": "data/csv_decoded/csv_client/boombox.csv",
+      "rows": 22,
+      "columns": 23
+    },
+    {
+      "table": "csv_client/client_globals",
+      "path": "data/csv_decoded/csv_client/client_globals.csv",
+      "rows": 569,
+      "columns": 7
+    },
+    {
+      "table": "csv_client/credits",
+      "path": "data/csv_decoded/csv_client/credits.csv",
+      "rows": 0,
+      "columns": 2
+    },
+    {
+      "table": "csv_client/health_bars",
+      "path": "data/csv_decoded/csv_client/health_bars.csv",
+      "rows": 4,
+      "columns": 8
+    },
+    {
+      "table": "csv_client/helpshift",
+      "path": "data/csv_decoded/csv_client/helpshift.csv",
+      "rows": 5,
+      "columns": 2
+    },
+    {
+      "table": "csv_client/hints",
+      "path": "data/csv_decoded/csv_client/hints.csv",
+      "rows": 33,
+      "columns": 17
+    },
+    {
+      "table": "csv_client/locales",
+      "path": "data/csv_decoded/csv_client/locales.csv",
+      "rows": 7,
+      "columns": 19
+    },
+    {
+      "table": "csv_client/skin_overrides",
+      "path": "data/csv_decoded/csv_client/skin_overrides.csv",
+      "rows": 145,
+      "columns": 31
+    },
+    {
+      "table": "csv_client/sorted_regions/CNT_regions",
+      "path": "data/csv_decoded/csv_client/sorted_regions/CNT_regions.csv",
+      "rows": 0,
+      "columns": 2
+    },
+    {
+      "table": "csv_client/sorted_regions/CN_regions",
+      "path": "data/csv_decoded/csv_client/sorted_regions/CN_regions.csv",
+      "rows": 0,
+      "columns": 2
+    },
+    {
+      "table": "csv_client/sorted_regions/JP_regions",
+      "path": "data/csv_decoded/csv_client/sorted_regions/JP_regions.csv",
+      "rows": 0,
+      "columns": 2
+    },
+    {
+      "table": "csv_client/sorted_regions/KR_regions",
+      "path": "data/csv_decoded/csv_client/sorted_regions/KR_regions.csv",
+      "rows": 0,
+      "columns": 2
+    },
+    {
+      "table": "csv_logic/achievements",
+      "path": "data/csv_decoded/csv_logic/achievements.csv",
+      "rows": 0,
+      "columns": 12
+    },
+    {
+      "table": "csv_logic/alliance_badges",
+      "path": "data/csv_decoded/csv_logic/alliance_badges.csv",
+      "rows": 5,
+      "columns": 4
+    },
+    {
+      "table": "csv_logic/alliance_roles",
+      "path": "data/csv_decoded/csv_logic/alliance_roles.csv",
+      "rows": 5,
+      "columns": 12
+    },
+    {
+      "table": "csv_logic/area_effect_objects",
+      "path": "data/csv_decoded/csv_logic/area_effect_objects.csv",
+      "rows": 157,
+      "columns": 50
+    },
+    {
+      "table": "csv_logic/arenas",
+      "path": "data/csv_decoded/csv_logic/arenas.csv",
+      "rows": 6,
+      "columns": 17
+    },
+    {
+      "table": "csv_logic/autochess_buff",
+      "path": "data/csv_decoded/csv_logic/autochess_buff.csv",
+      "rows": 22,
+      "columns": 29
+    },
+    {
+      "table": "csv_logic/autochess_economy",
+      "path": "data/csv_decoded/csv_logic/autochess_economy.csv",
+      "rows": 143,
+      "columns": 57
+    },
+    {
+      "table": "csv_logic/battle_passes",
+      "path": "data/csv_decoded/csv_logic/battle_passes.csv",
+      "rows": 1060,
+      "columns": 15
+    },
+    {
+      "table": "csv_logic/battle_task_rewards",
+      "path": "data/csv_decoded/csv_logic/battle_task_rewards.csv",
+      "rows": 262,
+      "columns": 35
+    },
+    {
+      "table": "csv_logic/billing_packages",
+      "path": "data/csv_decoded/csv_logic/billing_packages.csv",
+      "rows": 77,
+      "columns": 12
+    },
+    {
+      "table": "csv_logic/board_element_arena",
+      "path": "data/csv_decoded/csv_logic/board_element_arena.csv",
+      "rows": 26,
+      "columns": 3
+    },
+    {
+      "table": "csv_logic/board_element_rotation",
+      "path": "data/csv_decoded/csv_logic/board_element_rotation.csv",
+      "rows": 172,
+      "columns": 2
+    },
+    {
+      "table": "csv_logic/board_element_rules",
+      "path": "data/csv_decoded/csv_logic/board_element_rules.csv",
+      "rows": 4,
+      "columns": 8
+    },
+    {
+      "table": "csv_logic/board_elements",
+      "path": "data/csv_decoded/csv_logic/board_elements.csv",
+      "rows": 23,
+      "columns": 34
+    },
+    {
+      "table": "csv_logic/board_waves",
+      "path": "data/csv_decoded/csv_logic/board_waves.csv",
+      "rows": 82,
+      "columns": 12
+    },
+    {
+      "table": "csv_logic/board_waves_balance",
+      "path": "data/csv_decoded/csv_logic/board_waves_balance.csv",
+      "rows": 0,
+      "columns": 12
+    },
+    {
+      "table": "csv_logic/board_waves_guidance",
+      "path": "data/csv_decoded/csv_logic/board_waves_guidance.csv",
+      "rows": 55,
+      "columns": 12
+    },
+    {
+      "table": "csv_logic/board_waves_pve",
+      "path": "data/csv_decoded/csv_logic/board_waves_pve.csv",
+      "rows": 899,
+      "columns": 12
+    },
+    {
+      "table": "csv_logic/board_waves_testing",
+      "path": "data/csv_decoded/csv_logic/board_waves_testing.csv",
+      "rows": 8,
+      "columns": 12
+    },
+    {
+      "table": "csv_logic/board_waves_tutorial",
+      "path": "data/csv_decoded/csv_logic/board_waves_tutorial.csv",
+      "rows": 54,
+      "columns": 12
+    },
+    {
+      "table": "csv_logic/bot_configs",
+      "path": "data/csv_decoded/csv_logic/bot_configs.csv",
+      "rows": 177,
+      "columns": 5
+    },
+    {
+      "table": "csv_logic/bot_decks",
+      "path": "data/csv_decoded/csv_logic/bot_decks.csv",
+      "rows": 637,
+      "columns": 17
+    },
+    {
+      "table": "csv_logic/bot_waves",
+      "path": "data/csv_decoded/csv_logic/bot_waves.csv",
+      "rows": 0,
+      "columns": 10
+    },
+    {
+      "table": "csv_logic/card_rerolls",
+      "path": "data/csv_decoded/csv_logic/card_rerolls.csv",
+      "rows": 1,
+      "columns": 7
+    },
+    {
+      "table": "csv_logic/card_rolls",
+      "path": "data/csv_decoded/csv_logic/card_rolls.csv",
+      "rows": 12,
+      "columns": 7
+    },
+    {
+      "table": "csv_logic/character_buffs",
+      "path": "data/csv_decoded/csv_logic/character_buffs.csv",
+      "rows": 625,
+      "columns": 200
+    },
+    {
+      "table": "csv_logic/character_tag",
+      "path": "data/csv_decoded/csv_logic/character_tag.csv",
+      "rows": 24,
+      "columns": 8
+    },
+    {
+      "table": "csv_logic/characters",
+      "path": "data/csv_decoded/csv_logic/characters.csv",
+      "rows": 121,
+      "columns": 107
+    },
+    {
+      "table": "csv_logic/characters_heroes",
+      "path": "data/csv_decoded/csv_logic/characters_heroes.csv",
+      "rows": 24,
+      "columns": 107
+    },
+    {
+      "table": "csv_logic/clan_levels",
+      "path": "data/csv_decoded/csv_logic/clan_levels.csv",
+      "rows": 4,
+      "columns": 3
+    },
+    {
+      "table": "csv_logic/collectible_progress_rewards",
+      "path": "data/csv_decoded/csv_logic/collectible_progress_rewards.csv",
+      "rows": 42,
+      "columns": 4
+    },
+    {
+      "table": "csv_logic/content_tests",
+      "path": "data/csv_decoded/csv_logic/content_tests.csv",
+      "rows": 21,
+      "columns": 8
+    },
+    {
+      "table": "csv_logic/emotes",
+      "path": "data/csv_decoded/csv_logic/emotes.csv",
+      "rows": 199,
+      "columns": 13
+    },
+    {
+      "table": "csv_logic/exp_levels",
+      "path": "data/csv_decoded/csv_logic/exp_levels.csv",
+      "rows": 60,
+      "columns": 4
+    },
+    {
+      "table": "csv_logic/formations",
+      "path": "data/csv_decoded/csv_logic/formations.csv",
+      "rows": 74,
+      "columns": 4
+    },
+    {
+      "table": "csv_logic/gallery_auto_prod_global",
+      "path": "data/csv_decoded/csv_logic/gallery_auto_prod_global.csv",
+      "rows": 4,
+      "columns": 4
+    },
+    {
+      "table": "csv_logic/game_modes",
+      "path": "data/csv_decoded/csv_logic/game_modes.csv",
+      "rows": 87,
+      "columns": 22
+    },
+    {
+      "table": "csv_logic/globals",
+      "path": "data/csv_decoded/csv_logic/globals.csv",
+      "rows": 337,
+      "columns": 7
+    },
+    {
+      "table": "csv_logic/league_rank_point_curves",
+      "path": "data/csv_decoded/csv_logic/league_rank_point_curves.csv",
+      "rows": 23,
+      "columns": 13
+    },
+    {
+      "table": "csv_logic/locations",
+      "path": "data/csv_decoded/csv_logic/locations.csv",
+      "rows": 14,
+      "columns": 28
+    },
+    {
+      "table": "csv_logic/login_calendars",
+      "path": "data/csv_decoded/csv_logic/login_calendars.csv",
+      "rows": 70,
+      "columns": 4
+    },
+    {
+      "table": "csv_logic/login_rewards",
+      "path": "data/csv_decoded/csv_logic/login_rewards.csv",
+      "rows": 105,
+      "columns": 3
+    },
+    {
+      "table": "csv_logic/npcs",
+      "path": "data/csv_decoded/csv_logic/npcs.csv",
+      "rows": 7,
+      "columns": 22
+    },
+    {
+      "table": "csv_logic/player_avatars",
+      "path": "data/csv_decoded/csv_logic/player_avatars.csv",
+      "rows": 84,
+      "columns": 9
+    },
+    {
+      "table": "csv_logic/projectiles",
+      "path": "data/csv_decoded/csv_logic/projectiles.csv",
+      "rows": 119,
+      "columns": 64
+    },
+    {
+      "table": "csv_logic/ranges",
+      "path": "data/csv_decoded/csv_logic/ranges.csv",
+      "rows": 44,
+      "columns": 5
+    },
+    {
+      "table": "csv_logic/rarities",
+      "path": "data/csv_decoded/csv_logic/rarities.csv",
+      "rows": 6,
+      "columns": 2
+    },
+    {
+      "table": "csv_logic/regions",
+      "path": "data/csv_decoded/csv_logic/regions.csv",
+      "rows": 261,
+      "columns": 6
+    },
+    {
+      "table": "csv_logic/resources",
+      "path": "data/csv_decoded/csv_logic/resources.csv",
+      "rows": 20,
+      "columns": 21
+    },
+    {
+      "table": "csv_logic/season_rewards",
+      "path": "data/csv_decoded/csv_logic/season_rewards.csv",
+      "rows": 193,
+      "columns": 3
+    },
+    {
+      "table": "csv_logic/seasonal_character_mapping",
+      "path": "data/csv_decoded/csv_logic/seasonal_character_mapping.csv",
+      "rows": 48,
+      "columns": 3
+    },
+    {
+      "table": "csv_logic/shop_modules",
+      "path": "data/csv_decoded/csv_logic/shop_modules.csv",
+      "rows": 55,
+      "columns": 11
+    },
+    {
+      "table": "csv_logic/shop_rotations",
+      "path": "data/csv_decoded/csv_logic/shop_rotations.csv",
+      "rows": 759,
+      "columns": 3
+    },
+    {
+      "table": "csv_logic/skill_type",
+      "path": "data/csv_decoded/csv_logic/skill_type.csv",
+      "rows": 5,
+      "columns": 5
+    },
+    {
+      "table": "csv_logic/skin_confs",
+      "path": "data/csv_decoded/csv_logic/skin_confs.csv",
+      "rows": 166,
+      "columns": 38
+    },
+    {
+      "table": "csv_logic/special_claimables",
+      "path": "data/csv_decoded/csv_logic/special_claimables.csv",
+      "rows": 1,
+      "columns": 3
+    },
+    {
+      "table": "csv_logic/starting_choices",
+      "path": "data/csv_decoded/csv_logic/starting_choices.csv",
+      "rows": 13,
+      "columns": 9
+    },
+    {
+      "table": "csv_logic/support_heroes",
+      "path": "data/csv_decoded/csv_logic/support_heroes.csv",
+      "rows": 28,
+      "columns": 12
+    },
+    {
+      "table": "csv_logic/tournament_tiers",
+      "path": "data/csv_decoded/csv_logic/tournament_tiers.csv",
+      "rows": 0,
+      "columns": 27
+    },
+    {
+      "table": "csv_logic/trophy_road",
+      "path": "data/csv_decoded/csv_logic/trophy_road.csv",
+      "rows": 269,
+      "columns": 6
+    },
+    {
+      "table": "csv_logic/usl_levels",
+      "path": "data/csv_decoded/csv_logic/usl_levels.csv",
+      "rows": 165,
+      "columns": 6
+    },
+    {
+      "table": "csv_logic/usl_pool_chest_rewards",
+      "path": "data/csv_decoded/csv_logic/usl_pool_chest_rewards.csv",
+      "rows": 117,
+      "columns": 2
+    },
+    {
+      "table": "csv_logic/usl_unit_progressions",
+      "path": "data/csv_decoded/csv_logic/usl_unit_progressions.csv",
+      "rows": 900,
+      "columns": 11
+    },
+    {
+      "table": "localization/cns",
+      "path": "data/csv_decoded/localization/cns.csv",
+      "rows": 4146,
+      "columns": 2
+    },
+    {
+      "table": "localization/es",
+      "path": "data/csv_decoded/localization/es.csv",
+      "rows": 4146,
+      "columns": 2
+    },
+    {
+      "table": "localization/texts",
+      "path": "data/csv_decoded/localization/texts.csv",
+      "rows": 4146,
+      "columns": 2
+    },
+    {
+      "table": "localization/texts_patch",
+      "path": "data/csv_decoded/localization/texts_patch.csv",
+      "rows": 0,
+      "columns": 3
+    },
+    {
+      "table": "tilemaps/tilemap_chess",
+      "path": "data/csv_decoded/tilemaps/tilemap_chess.csv",
+      "rows": 8,
+      "columns": 6
+    },
+    {
+      "table": "tilemaps/tilemap_chess_7x10",
+      "path": "data/csv_decoded/tilemaps/tilemap_chess_7x10.csv",
+      "rows": 10,
+      "columns": 8
+    },
+    {
+      "table": "tilemaps/tilemap_chess_7x8",
+      "path": "data/csv_decoded/tilemaps/tilemap_chess_7x8.csv",
+      "rows": 8,
+      "columns": 8
+    }
+  ],
+  "edges": [
+    {
+      "source_table": "csv_client/hints",
+      "source_column": "TID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 33,
+      "overlap_samples": [
+        "TID_HINT_BANK_LEVEL",
+        "TID_HINT_BANK_LEVEL_REWARD",
+        "TID_HINT_COLLECTOR_LEVEL",
+        "TID_HINT_COLLECTOR_LEVEL_REWARD",
+        "TID_HINT_DAILY_REFRESH",
+        "TID_HINT_DECK_3",
+        "TID_HINT_DIORAMA_DECORATION",
+        "TID_HINT_EMOTE_UNLOCK",
+        "TID_HINT_FRAGMENT_USAGE",
+        "TID_HINT_GALLERY_TAB",
+        "TID_HINT_HERO_MOVEABLE",
+        "TID_HINT_HERO_PROMOTION",
+        "TID_HINT_HERO_PROMOTION_UNLOCK",
+        "TID_HINT_HERO_UNLOCK",
+        "TID_HINT_LEAGUE_ADVANCED_REWARD",
+        "TID_HINT_LEAGUE_RANK_BOARDS"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_client/hints",
+      "source_column": "TID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 33,
+      "overlap_samples": [
+        "TID_HINT_BANK_LEVEL",
+        "TID_HINT_BANK_LEVEL_REWARD",
+        "TID_HINT_COLLECTOR_LEVEL",
+        "TID_HINT_COLLECTOR_LEVEL_REWARD",
+        "TID_HINT_DAILY_REFRESH",
+        "TID_HINT_DECK_3",
+        "TID_HINT_DIORAMA_DECORATION",
+        "TID_HINT_EMOTE_UNLOCK",
+        "TID_HINT_FRAGMENT_USAGE",
+        "TID_HINT_GALLERY_TAB",
+        "TID_HINT_HERO_MOVEABLE",
+        "TID_HINT_HERO_PROMOTION",
+        "TID_HINT_HERO_PROMOTION_UNLOCK",
+        "TID_HINT_HERO_UNLOCK",
+        "TID_HINT_LEAGUE_ADVANCED_REWARD",
+        "TID_HINT_LEAGUE_RANK_BOARDS"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_client/hints",
+      "source_column": "TID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 33,
+      "overlap_samples": [
+        "TID_HINT_BANK_LEVEL",
+        "TID_HINT_BANK_LEVEL_REWARD",
+        "TID_HINT_COLLECTOR_LEVEL",
+        "TID_HINT_COLLECTOR_LEVEL_REWARD",
+        "TID_HINT_DAILY_REFRESH",
+        "TID_HINT_DECK_3",
+        "TID_HINT_DIORAMA_DECORATION",
+        "TID_HINT_EMOTE_UNLOCK",
+        "TID_HINT_FRAGMENT_USAGE",
+        "TID_HINT_GALLERY_TAB",
+        "TID_HINT_HERO_MOVEABLE",
+        "TID_HINT_HERO_PROMOTION",
+        "TID_HINT_HERO_PROMOTION_UNLOCK",
+        "TID_HINT_HERO_UNLOCK",
+        "TID_HINT_LEAGUE_ADVANCED_REWARD",
+        "TID_HINT_LEAGUE_RANK_BOARDS"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_client/locales",
+      "source_column": "Name",
+      "target_table": "csv_logic/regions",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 2,
+      "overlap_samples": [
+        "CN",
+        "ES"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_client/skin_overrides",
+      "source_column": "Name",
+      "target_table": "csv_logic/skin_confs",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 56,
+      "overlap_samples": [
+        "ArcherQueen_QueenTron",
+        "Archer_A-1000",
+        "Archer_Sparkle",
+        "Bandit_Raccoon",
+        "Barbarian_Barbarihen",
+        "Barbarian_Barkarian",
+        "Battlehealer_Fieldmedic",
+        "Battlehealer_Nebula",
+        "Bowler_BigFish",
+        "Bowler_Snowler",
+        "Countess_Clowntess",
+        "DaggerGoblin_Quark",
+        "DartGoblin_Graxle",
+        "Dartgoblin_Sharpshooty",
+        "ElectroWizard_Eelectro Wizard",
+        "ElectroWizard_Shocker"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/alliance_roles",
+      "source_column": "TID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4,
+      "overlap_samples": [
+        "TID_ALLIANCE_ROLE_CO_LEADER",
+        "TID_ALLIANCE_ROLE_ELDER",
+        "TID_ALLIANCE_ROLE_LEADER",
+        "TID_ALLIANCE_ROLE_MEMBER"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/alliance_roles",
+      "source_column": "TID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4,
+      "overlap_samples": [
+        "TID_ALLIANCE_ROLE_CO_LEADER",
+        "TID_ALLIANCE_ROLE_ELDER",
+        "TID_ALLIANCE_ROLE_LEADER",
+        "TID_ALLIANCE_ROLE_MEMBER"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/alliance_roles",
+      "source_column": "TID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4,
+      "overlap_samples": [
+        "TID_ALLIANCE_ROLE_CO_LEADER",
+        "TID_ALLIANCE_ROLE_ELDER",
+        "TID_ALLIANCE_ROLE_LEADER",
+        "TID_ALLIANCE_ROLE_MEMBER"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/arenas",
+      "source_column": "Name",
+      "target_table": "csv_logic/autochess_economy",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "FirstMatch"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/arenas",
+      "source_column": "Name",
+      "target_table": "csv_logic/card_rerolls",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "FirstMatch"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/arenas",
+      "source_column": "Name",
+      "target_table": "csv_logic/card_rolls",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "FirstMatch"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/arenas",
+      "source_column": "Name",
+      "target_table": "csv_logic/game_modes",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "FirstMatch"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/arenas",
+      "source_column": "TID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "TID_ARENA_TRAINING_CAMP"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/arenas",
+      "source_column": "TID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "TID_ARENA_TRAINING_CAMP"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/arenas",
+      "source_column": "TID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "TID_ARENA_TRAINING_CAMP"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/autochess_buff",
+      "source_column": "Name",
+      "target_table": "csv_logic/character_tag",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "Mage"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/autochess_economy",
+      "source_column": "Name",
+      "target_table": "csv_logic/arenas",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "FirstMatch"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/autochess_economy",
+      "source_column": "Name",
+      "target_table": "csv_logic/card_rerolls",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "FirstMatch"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/autochess_economy",
+      "source_column": "Name",
+      "target_table": "csv_logic/card_rolls",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 2,
+      "overlap_samples": [
+        "FirstMatch",
+        "SecondMatch"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/autochess_economy",
+      "source_column": "Name",
+      "target_table": "csv_logic/game_modes",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 20,
+      "overlap_samples": [
+        "Autochess_2_Player",
+        "Autochess_8_Player",
+        "Building_Duel",
+        "Building_Rumble",
+        "FirstMatch",
+        "ForestRumble",
+        "ForestRumbleCostHP",
+        "ForestRumbleCostHP8Minis",
+        "ForestRumbleCostHPHero",
+        "GizmoWar_2P",
+        "HeroHunter_2P",
+        "NoMove_Hero_2P",
+        "Pve_Boss_Raid",
+        "Pve_Challenge_Basic",
+        "Pve_Challenge_Hard",
+        "Pve_Challenge_Master"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/battle_passes",
+      "source_column": "PassContentTID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "TID_BATTLE_PASS_PURCHASE_WORTH"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/battle_passes",
+      "source_column": "PassContentTID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "TID_BATTLE_PASS_PURCHASE_WORTH"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/battle_passes",
+      "source_column": "PassContentTID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "TID_BATTLE_PASS_PURCHASE_WORTH"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/battle_task_rewards",
+      "source_column": "Name",
+      "target_table": "csv_logic/board_elements",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "HitElixirTile"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/battle_task_rewards",
+      "source_column": "Name",
+      "target_table": "csv_logic/character_buffs",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "SwordsmanHeal"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/board_element_arena",
+      "source_column": "Name",
+      "target_table": "csv_logic/character_buffs",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "Clone"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/board_elements",
+      "source_column": "Name",
+      "target_table": "csv_logic/battle_task_rewards",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "HitElixirTile"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/board_elements",
+      "source_column": "TID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 18,
+      "overlap_samples": [
+        "TID_CLONE",
+        "TID_CURSE",
+        "TID_DEDICATION",
+        "TID_DEVILTRADE",
+        "TID_ELECTROPOWER",
+        "TID_ENERGY",
+        "TID_FROZEN",
+        "TID_GROWING",
+        "TID_HEALINGTILE",
+        "TID_HITELIXIR",
+        "TID_INVISIBLE",
+        "TID_JUMPPAD",
+        "TID_LUCK",
+        "TID_SOULSHIELD",
+        "TID_SPOTLIGHT",
+        "TID_TRANSFORM"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/board_elements",
+      "source_column": "TID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 18,
+      "overlap_samples": [
+        "TID_CLONE",
+        "TID_CURSE",
+        "TID_DEDICATION",
+        "TID_DEVILTRADE",
+        "TID_ELECTROPOWER",
+        "TID_ENERGY",
+        "TID_FROZEN",
+        "TID_GROWING",
+        "TID_HEALINGTILE",
+        "TID_HITELIXIR",
+        "TID_INVISIBLE",
+        "TID_JUMPPAD",
+        "TID_LUCK",
+        "TID_SOULSHIELD",
+        "TID_SPOTLIGHT",
+        "TID_TRANSFORM"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/board_elements",
+      "source_column": "TID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 18,
+      "overlap_samples": [
+        "TID_CLONE",
+        "TID_CURSE",
+        "TID_DEDICATION",
+        "TID_DEVILTRADE",
+        "TID_ELECTROPOWER",
+        "TID_ENERGY",
+        "TID_FROZEN",
+        "TID_GROWING",
+        "TID_HEALINGTILE",
+        "TID_HITELIXIR",
+        "TID_INVISIBLE",
+        "TID_JUMPPAD",
+        "TID_LUCK",
+        "TID_SOULSHIELD",
+        "TID_SPOTLIGHT",
+        "TID_TRANSFORM"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/board_waves_guidance",
+      "source_column": "BoardElementName",
+      "target_table": "csv_logic/board_elements",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "JumpPad1"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/bot_configs",
+      "source_column": "Name",
+      "target_table": "csv_logic/bot_decks",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 9,
+      "overlap_samples": [
+        "Bronze1",
+        "Bronze2",
+        "Bronze3",
+        "Silver3",
+        "Tutorial",
+        "lavaGolemAI_Beginner",
+        "lavaGolemAI_Master",
+        "lavaGolemAI_Nightmare",
+        "lavaGolemAI_Veteran"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/bot_configs",
+      "source_column": "Name",
+      "target_table": "csv_logic/clan_levels",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4,
+      "overlap_samples": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/bot_configs",
+      "source_column": "Name",
+      "target_table": "csv_logic/exp_levels",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 13,
+      "overlap_samples": [
+        "1",
+        "10",
+        "13",
+        "15",
+        "2",
+        "20",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/bot_configs",
+      "source_column": "Name",
+      "target_table": "csv_logic/usl_levels",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 15,
+      "overlap_samples": [
+        "1",
+        "10",
+        "101",
+        "102",
+        "13",
+        "15",
+        "2",
+        "20",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/bot_decks",
+      "source_column": "Name",
+      "target_table": "csv_logic/bot_configs",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 9,
+      "overlap_samples": [
+        "Bronze1",
+        "Bronze2",
+        "Bronze3",
+        "Silver3",
+        "Tutorial",
+        "lavaGolemAI_Beginner",
+        "lavaGolemAI_Master",
+        "lavaGolemAI_Nightmare",
+        "lavaGolemAI_Veteran"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/bot_decks",
+      "source_column": "Mini",
+      "target_table": "csv_logic/characters",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 39,
+      "overlap_samples": [
+        "AngelB1",
+        "ArcherB1",
+        "BanditB1",
+        "BarbarianB1",
+        "BattleBoxerB1",
+        "BattleHealerB1",
+        "BlowdartGoblinB1",
+        "BowlerB1",
+        "ChompyB1",
+        "DaggerGoblinB1",
+        "DaggerThrowerB1",
+        "DarkPrinceB1",
+        "DefuserB1",
+        "ElectroWizardB1",
+        "EliteArcherB1",
+        "ElixirGolemB1"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/bot_decks",
+      "source_column": "Hero",
+      "target_table": "csv_logic/support_heroes",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 12,
+      "overlap_samples": [
+        "Boss-LavaGolem",
+        "Hero-ArcherQueen",
+        "Hero-BarbarianKing",
+        "Hero-GrandWarden",
+        "Hero-NatureBorn",
+        "Hero-OldMonk",
+        "Hero-PinkFury",
+        "Hero-RoyalChampion",
+        "Hero-ShieldMaiden",
+        "Hero-SkeletonKing",
+        "Hero-VampireGirl",
+        "Hero-WaveMaster"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/bot_decks",
+      "source_column": "Hero",
+      "target_table": "csv_logic/usl_unit_progressions",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 11,
+      "overlap_samples": [
+        "Hero-ArcherQueen",
+        "Hero-BarbarianKing",
+        "Hero-GrandWarden",
+        "Hero-NatureBorn",
+        "Hero-OldMonk",
+        "Hero-PinkFury",
+        "Hero-RoyalChampion",
+        "Hero-ShieldMaiden",
+        "Hero-SkeletonKing",
+        "Hero-VampireGirl",
+        "Hero-WaveMaster"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/card_rerolls",
+      "source_column": "Name",
+      "target_table": "csv_logic/arenas",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "FirstMatch"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/card_rerolls",
+      "source_column": "Name",
+      "target_table": "csv_logic/autochess_economy",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "FirstMatch"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/card_rerolls",
+      "source_column": "Name",
+      "target_table": "csv_logic/card_rolls",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "FirstMatch"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/card_rerolls",
+      "source_column": "Name",
+      "target_table": "csv_logic/game_modes",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "FirstMatch"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/card_rolls",
+      "source_column": "Name",
+      "target_table": "csv_logic/arenas",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "FirstMatch"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/card_rolls",
+      "source_column": "Name",
+      "target_table": "csv_logic/autochess_economy",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 2,
+      "overlap_samples": [
+        "FirstMatch",
+        "SecondMatch"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/card_rolls",
+      "source_column": "Name",
+      "target_table": "csv_logic/card_rerolls",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "FirstMatch"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/card_rolls",
+      "source_column": "Name",
+      "target_table": "csv_logic/game_modes",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 2,
+      "overlap_samples": [
+        "FirstMatch",
+        "SecondMatch"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/character_buffs",
+      "source_column": "Name",
+      "target_table": "csv_logic/battle_task_rewards",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "SwordsmanHeal"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/character_buffs",
+      "source_column": "Name",
+      "target_table": "csv_logic/board_element_arena",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "Clone"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/character_tag",
+      "source_column": "Name",
+      "target_table": "csv_logic/autochess_buff",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "Mage"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/character_tag",
+      "source_column": "NameTID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 12,
+      "overlap_samples": [
+        "TID_UNITCLASS_CLAN",
+        "TID_UNITCLASS_ELIXIR",
+        "TID_UNITCLASS_GOBLINS",
+        "TID_UNITCLASS_MAGE",
+        "TID_UNITCLASS_RANGER",
+        "TID_UNITCLASS_RIDER",
+        "TID_UNITCLASS_ROGUE",
+        "TID_UNITCLASS_ROYAL",
+        "TID_UNITCLASS_SAINT",
+        "TID_UNITCLASS_SEA",
+        "TID_UNITCLASS_SPECIALIST",
+        "TID_UNITCLASS_UNDEAD"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/character_tag",
+      "source_column": "NameTID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 12,
+      "overlap_samples": [
+        "TID_UNITCLASS_CLAN",
+        "TID_UNITCLASS_ELIXIR",
+        "TID_UNITCLASS_GOBLINS",
+        "TID_UNITCLASS_MAGE",
+        "TID_UNITCLASS_RANGER",
+        "TID_UNITCLASS_RIDER",
+        "TID_UNITCLASS_ROGUE",
+        "TID_UNITCLASS_ROYAL",
+        "TID_UNITCLASS_SAINT",
+        "TID_UNITCLASS_SEA",
+        "TID_UNITCLASS_SPECIALIST",
+        "TID_UNITCLASS_UNDEAD"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/character_tag",
+      "source_column": "NameTID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 12,
+      "overlap_samples": [
+        "TID_UNITCLASS_CLAN",
+        "TID_UNITCLASS_ELIXIR",
+        "TID_UNITCLASS_GOBLINS",
+        "TID_UNITCLASS_MAGE",
+        "TID_UNITCLASS_RANGER",
+        "TID_UNITCLASS_RIDER",
+        "TID_UNITCLASS_ROGUE",
+        "TID_UNITCLASS_ROYAL",
+        "TID_UNITCLASS_SAINT",
+        "TID_UNITCLASS_SEA",
+        "TID_UNITCLASS_SPECIALIST",
+        "TID_UNITCLASS_UNDEAD"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/characters",
+      "source_column": "TID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 72,
+      "overlap_samples": [
+        "TID_BBUILDING_BARREL",
+        "TID_BBUILDING_BOMB",
+        "TID_BBUILDING_ELIXIRCOLLECTOR",
+        "TID_BBUILDING_PVE_DUMMY",
+        "TID_BBUILDING_TRUNK",
+        "TID_BCHARACTER_ANGEL",
+        "TID_BCHARACTER_APPRENTICEMONK",
+        "TID_BCHARACTER_ARCHER",
+        "TID_BCHARACTER_BANDIT",
+        "TID_BCHARACTER_BARBARIAN",
+        "TID_BCHARACTER_BATTLEBOXER",
+        "TID_BCHARACTER_BATTLEHEALER",
+        "TID_BCHARACTER_BLOWDART_GOBLIN",
+        "TID_BCHARACTER_BLOWER",
+        "TID_BCHARACTER_CHOMPY",
+        "TID_BCHARACTER_DAGGER_GOBLIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/characters",
+      "source_column": "TID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 72,
+      "overlap_samples": [
+        "TID_BBUILDING_BARREL",
+        "TID_BBUILDING_BOMB",
+        "TID_BBUILDING_ELIXIRCOLLECTOR",
+        "TID_BBUILDING_PVE_DUMMY",
+        "TID_BBUILDING_TRUNK",
+        "TID_BCHARACTER_ANGEL",
+        "TID_BCHARACTER_APPRENTICEMONK",
+        "TID_BCHARACTER_ARCHER",
+        "TID_BCHARACTER_BANDIT",
+        "TID_BCHARACTER_BARBARIAN",
+        "TID_BCHARACTER_BATTLEBOXER",
+        "TID_BCHARACTER_BATTLEHEALER",
+        "TID_BCHARACTER_BLOWDART_GOBLIN",
+        "TID_BCHARACTER_BLOWER",
+        "TID_BCHARACTER_CHOMPY",
+        "TID_BCHARACTER_DAGGER_GOBLIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/characters",
+      "source_column": "TID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 72,
+      "overlap_samples": [
+        "TID_BBUILDING_BARREL",
+        "TID_BBUILDING_BOMB",
+        "TID_BBUILDING_ELIXIRCOLLECTOR",
+        "TID_BBUILDING_PVE_DUMMY",
+        "TID_BBUILDING_TRUNK",
+        "TID_BCHARACTER_ANGEL",
+        "TID_BCHARACTER_APPRENTICEMONK",
+        "TID_BCHARACTER_ARCHER",
+        "TID_BCHARACTER_BANDIT",
+        "TID_BCHARACTER_BARBARIAN",
+        "TID_BCHARACTER_BATTLEBOXER",
+        "TID_BCHARACTER_BATTLEHEALER",
+        "TID_BCHARACTER_BLOWDART_GOBLIN",
+        "TID_BCHARACTER_BLOWER",
+        "TID_BCHARACTER_CHOMPY",
+        "TID_BCHARACTER_DAGGER_GOBLIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/characters_heroes",
+      "source_column": "Name",
+      "target_table": "csv_logic/starting_choices",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 3,
+      "overlap_samples": [
+        "HeroArcher",
+        "HeroBarbarian",
+        "HeroShieldMaiden"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/characters_heroes",
+      "source_column": "TID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 13,
+      "overlap_samples": [
+        "TID_BHERO_ARCHERQUEEN",
+        "TID_BHERO_BARBARIANKING",
+        "TID_BHERO_BATTLEMACHINE",
+        "TID_BHERO_FORESTGODDESS",
+        "TID_BHERO_GRANDWARDEN",
+        "TID_BHERO_OLDMONK",
+        "TID_BHERO_PINKFURY",
+        "TID_BHERO_ROYALCHAMPION",
+        "TID_BHERO_SHIELDMAIDEN",
+        "TID_BHERO_SKELETONKING",
+        "TID_BHERO_VAMPIREGIRL",
+        "TID_BHERO_WAVEMASTER",
+        "TID_BOSS_LAVAGOLEM"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/characters_heroes",
+      "source_column": "TID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 13,
+      "overlap_samples": [
+        "TID_BHERO_ARCHERQUEEN",
+        "TID_BHERO_BARBARIANKING",
+        "TID_BHERO_BATTLEMACHINE",
+        "TID_BHERO_FORESTGODDESS",
+        "TID_BHERO_GRANDWARDEN",
+        "TID_BHERO_OLDMONK",
+        "TID_BHERO_PINKFURY",
+        "TID_BHERO_ROYALCHAMPION",
+        "TID_BHERO_SHIELDMAIDEN",
+        "TID_BHERO_SKELETONKING",
+        "TID_BHERO_VAMPIREGIRL",
+        "TID_BHERO_WAVEMASTER",
+        "TID_BOSS_LAVAGOLEM"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/characters_heroes",
+      "source_column": "TID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 13,
+      "overlap_samples": [
+        "TID_BHERO_ARCHERQUEEN",
+        "TID_BHERO_BARBARIANKING",
+        "TID_BHERO_BATTLEMACHINE",
+        "TID_BHERO_FORESTGODDESS",
+        "TID_BHERO_GRANDWARDEN",
+        "TID_BHERO_OLDMONK",
+        "TID_BHERO_PINKFURY",
+        "TID_BHERO_ROYALCHAMPION",
+        "TID_BHERO_SHIELDMAIDEN",
+        "TID_BHERO_SKELETONKING",
+        "TID_BHERO_VAMPIREGIRL",
+        "TID_BHERO_WAVEMASTER",
+        "TID_BOSS_LAVAGOLEM"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/clan_levels",
+      "source_column": "Name",
+      "target_table": "csv_logic/bot_configs",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4,
+      "overlap_samples": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/clan_levels",
+      "source_column": "Name",
+      "target_table": "csv_logic/exp_levels",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4,
+      "overlap_samples": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/clan_levels",
+      "source_column": "Name",
+      "target_table": "csv_logic/usl_levels",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4,
+      "overlap_samples": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/emotes",
+      "source_column": "TID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 193,
+      "overlap_samples": [
+        "TID_EMOTE_NAME_ANIMATE_1_GOBLIN",
+        "TID_EMOTE_NAME_ANIMATE_2_GOBLINARCHER",
+        "TID_EMOTE_NAME_ANIMATE_3_GOBLINBARBARIAN",
+        "TID_EMOTE_NAME_ANIMATE_4_KINGQUEEN",
+        "TID_EMOTE_NAME_ANIMATE_5_BARBARIAN",
+        "TID_EMOTE_NAME_ANIMATE_6_BARBARIAN",
+        "TID_EMOTE_NAME_ANIMATE_7_RECHARGE",
+        "TID_EMOTE_NAME_ANIMATE_8_HATTRICK",
+        "TID_EMOTE_NAME_ANIMATE_9_LOVESHOT",
+        "TID_EMOTE_NAME_ANIMATE_U7_HEYYOU",
+        "TID_EMOTE_NAME_ANIMATE_U7_OVERTIME",
+        "TID_EMOTE_NAME_ANIMATE_U7_WRECKED",
+        "TID_EMOTE_NAME_APPRENTICEMONK_OHMYMONK",
+        "TID_EMOTE_NAME_APPRENTICEMONK_PHASEDOUT",
+        "TID_EMOTE_NAME_APPRENTICEMONK_WINKIE",
+        "TID_EMOTE_NAME_ARCHERQUEEN_BULLSEYE"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/emotes",
+      "source_column": "TextTID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 6,
+      "overlap_samples": [
+        "TID_EMOTE1",
+        "TID_EMOTE2",
+        "TID_EMOTE3",
+        "TID_EMOTE4",
+        "TID_EMOTE5",
+        "TID_EMOTE6"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/emotes",
+      "source_column": "TID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 193,
+      "overlap_samples": [
+        "TID_EMOTE_NAME_ANIMATE_1_GOBLIN",
+        "TID_EMOTE_NAME_ANIMATE_2_GOBLINARCHER",
+        "TID_EMOTE_NAME_ANIMATE_3_GOBLINBARBARIAN",
+        "TID_EMOTE_NAME_ANIMATE_4_KINGQUEEN",
+        "TID_EMOTE_NAME_ANIMATE_5_BARBARIAN",
+        "TID_EMOTE_NAME_ANIMATE_6_BARBARIAN",
+        "TID_EMOTE_NAME_ANIMATE_7_RECHARGE",
+        "TID_EMOTE_NAME_ANIMATE_8_HATTRICK",
+        "TID_EMOTE_NAME_ANIMATE_9_LOVESHOT",
+        "TID_EMOTE_NAME_ANIMATE_U7_HEYYOU",
+        "TID_EMOTE_NAME_ANIMATE_U7_OVERTIME",
+        "TID_EMOTE_NAME_ANIMATE_U7_WRECKED",
+        "TID_EMOTE_NAME_APPRENTICEMONK_OHMYMONK",
+        "TID_EMOTE_NAME_APPRENTICEMONK_PHASEDOUT",
+        "TID_EMOTE_NAME_APPRENTICEMONK_WINKIE",
+        "TID_EMOTE_NAME_ARCHERQUEEN_BULLSEYE"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/emotes",
+      "source_column": "TextTID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 6,
+      "overlap_samples": [
+        "TID_EMOTE1",
+        "TID_EMOTE2",
+        "TID_EMOTE3",
+        "TID_EMOTE4",
+        "TID_EMOTE5",
+        "TID_EMOTE6"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/emotes",
+      "source_column": "TID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 193,
+      "overlap_samples": [
+        "TID_EMOTE_NAME_ANIMATE_1_GOBLIN",
+        "TID_EMOTE_NAME_ANIMATE_2_GOBLINARCHER",
+        "TID_EMOTE_NAME_ANIMATE_3_GOBLINBARBARIAN",
+        "TID_EMOTE_NAME_ANIMATE_4_KINGQUEEN",
+        "TID_EMOTE_NAME_ANIMATE_5_BARBARIAN",
+        "TID_EMOTE_NAME_ANIMATE_6_BARBARIAN",
+        "TID_EMOTE_NAME_ANIMATE_7_RECHARGE",
+        "TID_EMOTE_NAME_ANIMATE_8_HATTRICK",
+        "TID_EMOTE_NAME_ANIMATE_9_LOVESHOT",
+        "TID_EMOTE_NAME_ANIMATE_U7_HEYYOU",
+        "TID_EMOTE_NAME_ANIMATE_U7_OVERTIME",
+        "TID_EMOTE_NAME_ANIMATE_U7_WRECKED",
+        "TID_EMOTE_NAME_APPRENTICEMONK_OHMYMONK",
+        "TID_EMOTE_NAME_APPRENTICEMONK_PHASEDOUT",
+        "TID_EMOTE_NAME_APPRENTICEMONK_WINKIE",
+        "TID_EMOTE_NAME_ARCHERQUEEN_BULLSEYE"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/emotes",
+      "source_column": "TextTID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 6,
+      "overlap_samples": [
+        "TID_EMOTE1",
+        "TID_EMOTE2",
+        "TID_EMOTE3",
+        "TID_EMOTE4",
+        "TID_EMOTE5",
+        "TID_EMOTE6"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/exp_levels",
+      "source_column": "Name",
+      "target_table": "csv_logic/bot_configs",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 13,
+      "overlap_samples": [
+        "1",
+        "10",
+        "13",
+        "15",
+        "2",
+        "20",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/exp_levels",
+      "source_column": "Name",
+      "target_table": "csv_logic/clan_levels",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4,
+      "overlap_samples": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/exp_levels",
+      "source_column": "Name",
+      "target_table": "csv_logic/usl_levels",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 60,
+      "overlap_samples": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/exp_levels",
+      "source_column": "UnlocksTID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 7,
+      "overlap_samples": [
+        "TID_EXPLEVELS_UNLOCK_LEVEL_3",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_5",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_8",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_EVENT",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_PVE",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_RAIDBOSS",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_RUMBLEMAIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/exp_levels",
+      "source_column": "UnlocksTID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 7,
+      "overlap_samples": [
+        "TID_EXPLEVELS_UNLOCK_LEVEL_3",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_5",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_8",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_EVENT",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_PVE",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_RAIDBOSS",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_RUMBLEMAIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/exp_levels",
+      "source_column": "UnlocksTID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 7,
+      "overlap_samples": [
+        "TID_EXPLEVELS_UNLOCK_LEVEL_3",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_5",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_8",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_EVENT",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_PVE",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_RAIDBOSS",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_RUMBLEMAIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/formations",
+      "source_column": "Name",
+      "target_table": "csv_logic/player_avatars",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "default"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/game_modes",
+      "source_column": "AutoChessEconomyName",
+      "target_table": "csv_logic/arenas",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "FirstMatch"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/game_modes",
+      "source_column": "Name",
+      "target_table": "csv_logic/arenas",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "FirstMatch"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/game_modes",
+      "source_column": "AutoChessEconomyName",
+      "target_table": "csv_logic/autochess_economy",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 29,
+      "overlap_samples": [
+        "Autochess_2_Player",
+        "Autochess_4_Player",
+        "Autochess_8_Player",
+        "Building_Duel",
+        "Building_Rumble",
+        "Building_Tutorial",
+        "DoubleElixir_Rumble",
+        "DraftDuel",
+        "DraftRumble",
+        "Draft_2P",
+        "Draft_6P",
+        "FirstMatch",
+        "First_Tutorial",
+        "ForestRumble",
+        "ForestRumbleCostHP",
+        "ForestRumbleCostHP8Minis"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/game_modes",
+      "source_column": "Name",
+      "target_table": "csv_logic/autochess_economy",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 20,
+      "overlap_samples": [
+        "Autochess_2_Player",
+        "Autochess_8_Player",
+        "Building_Duel",
+        "Building_Rumble",
+        "FirstMatch",
+        "ForestRumble",
+        "ForestRumbleCostHP",
+        "ForestRumbleCostHP8Minis",
+        "ForestRumbleCostHPHero",
+        "GizmoWar_2P",
+        "HeroHunter_2P",
+        "NoMove_Hero_2P",
+        "Pve_Boss_Raid",
+        "Pve_Challenge_Basic",
+        "Pve_Challenge_Hard",
+        "Pve_Challenge_Master"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/game_modes",
+      "source_column": "AutoChessEconomyName",
+      "target_table": "csv_logic/card_rerolls",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "FirstMatch"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/game_modes",
+      "source_column": "Name",
+      "target_table": "csv_logic/card_rerolls",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "FirstMatch"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/game_modes",
+      "source_column": "AutoChessEconomyName",
+      "target_table": "csv_logic/card_rolls",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 2,
+      "overlap_samples": [
+        "FirstMatch",
+        "SecondMatch"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/game_modes",
+      "source_column": "Name",
+      "target_table": "csv_logic/card_rolls",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 2,
+      "overlap_samples": [
+        "FirstMatch",
+        "SecondMatch"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/league_rank_point_curves",
+      "source_column": "Name",
+      "target_table": "csv_logic/rarities",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "Legendary"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/locations",
+      "source_column": "DescTID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 8,
+      "overlap_samples": [
+        "TID_BOARD_DESC_BARBTRON_PLANT",
+        "TID_BOARD_DESC_FISH_TOWN",
+        "TID_BOARD_DESC_HEALING_TEMPLE",
+        "TID_BOARD_DESC_LAVE_LAND",
+        "TID_BOARD_DESC_MISTY_FOREST",
+        "TID_BOARD_DESC_UNDER",
+        "TID_BOARD_DESC_VAMPIRE_CASTLE",
+        "TID_BOARD_DESC_WINDY_PLAIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/locations",
+      "source_column": "TID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 13,
+      "overlap_samples": [
+        "TID_BOARD_NAME_BARBTRON_PLANT",
+        "TID_BOARD_NAME_FISH_TOWN",
+        "TID_BOARD_NAME_FROZEN_PEAK",
+        "TID_BOARD_NAME_HEALING_TEMPLE",
+        "TID_BOARD_NAME_LAVA_LAND",
+        "TID_BOARD_NAME_MISTY_FOREST",
+        "TID_BOARD_NAME_ROBO_RIDGE",
+        "TID_BOARD_NAME_SANDVENTURE",
+        "TID_BOARD_NAME_SLEEPY_PLAINS",
+        "TID_BOARD_NAME_STADIUM",
+        "TID_BOARD_NAME_UNDER",
+        "TID_BOARD_NAME_VAMPIRE_CASTLE",
+        "TID_BOARD_NAME_WINDY_PLAIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/locations",
+      "source_column": "DescTID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 8,
+      "overlap_samples": [
+        "TID_BOARD_DESC_BARBTRON_PLANT",
+        "TID_BOARD_DESC_FISH_TOWN",
+        "TID_BOARD_DESC_HEALING_TEMPLE",
+        "TID_BOARD_DESC_LAVE_LAND",
+        "TID_BOARD_DESC_MISTY_FOREST",
+        "TID_BOARD_DESC_UNDER",
+        "TID_BOARD_DESC_VAMPIRE_CASTLE",
+        "TID_BOARD_DESC_WINDY_PLAIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/locations",
+      "source_column": "TID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 13,
+      "overlap_samples": [
+        "TID_BOARD_NAME_BARBTRON_PLANT",
+        "TID_BOARD_NAME_FISH_TOWN",
+        "TID_BOARD_NAME_FROZEN_PEAK",
+        "TID_BOARD_NAME_HEALING_TEMPLE",
+        "TID_BOARD_NAME_LAVA_LAND",
+        "TID_BOARD_NAME_MISTY_FOREST",
+        "TID_BOARD_NAME_ROBO_RIDGE",
+        "TID_BOARD_NAME_SANDVENTURE",
+        "TID_BOARD_NAME_SLEEPY_PLAINS",
+        "TID_BOARD_NAME_STADIUM",
+        "TID_BOARD_NAME_UNDER",
+        "TID_BOARD_NAME_VAMPIRE_CASTLE",
+        "TID_BOARD_NAME_WINDY_PLAIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/locations",
+      "source_column": "DescTID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 8,
+      "overlap_samples": [
+        "TID_BOARD_DESC_BARBTRON_PLANT",
+        "TID_BOARD_DESC_FISH_TOWN",
+        "TID_BOARD_DESC_HEALING_TEMPLE",
+        "TID_BOARD_DESC_LAVE_LAND",
+        "TID_BOARD_DESC_MISTY_FOREST",
+        "TID_BOARD_DESC_UNDER",
+        "TID_BOARD_DESC_VAMPIRE_CASTLE",
+        "TID_BOARD_DESC_WINDY_PLAIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/locations",
+      "source_column": "TID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 13,
+      "overlap_samples": [
+        "TID_BOARD_NAME_BARBTRON_PLANT",
+        "TID_BOARD_NAME_FISH_TOWN",
+        "TID_BOARD_NAME_FROZEN_PEAK",
+        "TID_BOARD_NAME_HEALING_TEMPLE",
+        "TID_BOARD_NAME_LAVA_LAND",
+        "TID_BOARD_NAME_MISTY_FOREST",
+        "TID_BOARD_NAME_ROBO_RIDGE",
+        "TID_BOARD_NAME_SANDVENTURE",
+        "TID_BOARD_NAME_SLEEPY_PLAINS",
+        "TID_BOARD_NAME_STADIUM",
+        "TID_BOARD_NAME_UNDER",
+        "TID_BOARD_NAME_VAMPIRE_CASTLE",
+        "TID_BOARD_NAME_WINDY_PLAIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/npcs",
+      "source_column": "DisplayName",
+      "target_table": "csv_logic/characters_heroes",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "TID_BOSS_LAVAGOLEM"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/npcs",
+      "source_column": "DisplayName",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "TID_BOSS_LAVAGOLEM"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/npcs",
+      "source_column": "DisplayName",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "TID_BOSS_LAVAGOLEM"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/npcs",
+      "source_column": "DisplayName",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "TID_BOSS_LAVAGOLEM"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/player_avatars",
+      "source_column": "Name",
+      "target_table": "csv_logic/formations",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "default"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/player_avatars",
+      "source_column": "TID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 84,
+      "overlap_samples": [
+        "TID_AVATAR_ANIMATE_FEARME",
+        "TID_AVATAR_ANIMATE_MELIKEY",
+        "TID_AVATAR_NAME_STILL_BANDIT_01",
+        "TID_AVATAR_NAME_STILL_BANDIT_RACCOON",
+        "TID_AVATAR_NAME_STILL_BARBARIAN_BARKBARIAN",
+        "TID_AVATAR_NAME_STILL_BARBKING_LV15",
+        "TID_AVATAR_NAME_STILL_DEFAULT",
+        "TID_AVATAR_NAME_STILL_FORESTGODDESS_01",
+        "TID_AVATAR_NAME_STILL_FORESTGODDESS_ASTRAL",
+        "TID_AVATAR_NAME_STILL_ICEWIZARD_ARCTICMAGE",
+        "TID_AVATAR_NAME_STILL_LUMBERJACK_LUMBERDALE",
+        "TID_AVATAR_NAME_STILL_MINICOLLECTION_28",
+        "TID_AVATAR_NAME_STILL_MUSKETEER_MUSCATEER",
+        "TID_AVATAR_NAME_STILL_PASS_01",
+        "TID_AVATAR_NAME_STILL_PASS_02",
+        "TID_AVATAR_NAME_STILL_PASS_03"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/player_avatars",
+      "source_column": "TID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 84,
+      "overlap_samples": [
+        "TID_AVATAR_ANIMATE_FEARME",
+        "TID_AVATAR_ANIMATE_MELIKEY",
+        "TID_AVATAR_NAME_STILL_BANDIT_01",
+        "TID_AVATAR_NAME_STILL_BANDIT_RACCOON",
+        "TID_AVATAR_NAME_STILL_BARBARIAN_BARKBARIAN",
+        "TID_AVATAR_NAME_STILL_BARBKING_LV15",
+        "TID_AVATAR_NAME_STILL_DEFAULT",
+        "TID_AVATAR_NAME_STILL_FORESTGODDESS_01",
+        "TID_AVATAR_NAME_STILL_FORESTGODDESS_ASTRAL",
+        "TID_AVATAR_NAME_STILL_ICEWIZARD_ARCTICMAGE",
+        "TID_AVATAR_NAME_STILL_LUMBERJACK_LUMBERDALE",
+        "TID_AVATAR_NAME_STILL_MINICOLLECTION_28",
+        "TID_AVATAR_NAME_STILL_MUSKETEER_MUSCATEER",
+        "TID_AVATAR_NAME_STILL_PASS_01",
+        "TID_AVATAR_NAME_STILL_PASS_02",
+        "TID_AVATAR_NAME_STILL_PASS_03"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/player_avatars",
+      "source_column": "TID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 84,
+      "overlap_samples": [
+        "TID_AVATAR_ANIMATE_FEARME",
+        "TID_AVATAR_ANIMATE_MELIKEY",
+        "TID_AVATAR_NAME_STILL_BANDIT_01",
+        "TID_AVATAR_NAME_STILL_BANDIT_RACCOON",
+        "TID_AVATAR_NAME_STILL_BARBARIAN_BARKBARIAN",
+        "TID_AVATAR_NAME_STILL_BARBKING_LV15",
+        "TID_AVATAR_NAME_STILL_DEFAULT",
+        "TID_AVATAR_NAME_STILL_FORESTGODDESS_01",
+        "TID_AVATAR_NAME_STILL_FORESTGODDESS_ASTRAL",
+        "TID_AVATAR_NAME_STILL_ICEWIZARD_ARCTICMAGE",
+        "TID_AVATAR_NAME_STILL_LUMBERJACK_LUMBERDALE",
+        "TID_AVATAR_NAME_STILL_MINICOLLECTION_28",
+        "TID_AVATAR_NAME_STILL_MUSKETEER_MUSCATEER",
+        "TID_AVATAR_NAME_STILL_PASS_01",
+        "TID_AVATAR_NAME_STILL_PASS_02",
+        "TID_AVATAR_NAME_STILL_PASS_03"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/rarities",
+      "source_column": "Name",
+      "target_table": "csv_logic/league_rank_point_curves",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "Legendary"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/rarities",
+      "source_column": "Name",
+      "target_table": "csv_logic/skill_type",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "Common"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/regions",
+      "source_column": "Name",
+      "target_table": "csv_client/locales",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 2,
+      "overlap_samples": [
+        "CN",
+        "ES"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/regions",
+      "source_column": "TID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 261,
+      "overlap_samples": [
+        "TID_AFGHANISTAN",
+        "TID_AFRICA",
+        "TID_ALAND_ISLANDS",
+        "TID_ALBANIA",
+        "TID_ALGERIA",
+        "TID_AMERICAN_SAMOA",
+        "TID_ANDORRA",
+        "TID_ANGOLA",
+        "TID_ANGUILLA",
+        "TID_ANTARCTICA",
+        "TID_ANTIGUA_AND_BARBUDA",
+        "TID_ARGENTINA",
+        "TID_ARMENIA",
+        "TID_ARUBA",
+        "TID_ASCENSION_ISLAND",
+        "TID_ASIA"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/regions",
+      "source_column": "TID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 261,
+      "overlap_samples": [
+        "TID_AFGHANISTAN",
+        "TID_AFRICA",
+        "TID_ALAND_ISLANDS",
+        "TID_ALBANIA",
+        "TID_ALGERIA",
+        "TID_AMERICAN_SAMOA",
+        "TID_ANDORRA",
+        "TID_ANGOLA",
+        "TID_ANGUILLA",
+        "TID_ANTARCTICA",
+        "TID_ANTIGUA_AND_BARBUDA",
+        "TID_ARGENTINA",
+        "TID_ARMENIA",
+        "TID_ARUBA",
+        "TID_ASCENSION_ISLAND",
+        "TID_ASIA"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/regions",
+      "source_column": "TID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 261,
+      "overlap_samples": [
+        "TID_AFGHANISTAN",
+        "TID_AFRICA",
+        "TID_ALAND_ISLANDS",
+        "TID_ALBANIA",
+        "TID_ALGERIA",
+        "TID_AMERICAN_SAMOA",
+        "TID_ANDORRA",
+        "TID_ANGOLA",
+        "TID_ANGUILLA",
+        "TID_ANTARCTICA",
+        "TID_ANTIGUA_AND_BARBUDA",
+        "TID_ARGENTINA",
+        "TID_ARMENIA",
+        "TID_ARUBA",
+        "TID_ASCENSION_ISLAND",
+        "TID_ASIA"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/resources",
+      "source_column": "CapFullTID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 3,
+      "overlap_samples": [
+        "TID_EXP_CAP_FULL",
+        "TID_GOLD_CAP_FULL",
+        "TID_PROMOTIONTOKEN_FULL"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/resources",
+      "source_column": "TID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 17,
+      "overlap_samples": [
+        "TID_BATTLEROYALE_END_SCREEN_DETAILS_PASS_POINTS",
+        "TID_BATTLEROYALE_END_SCREEN_DETAILS_TROPHY",
+        "TID_DIAMONDS",
+        "TID_EXP",
+        "TID_GACHA_TICKET_1",
+        "TID_GACHA_TICKET_2",
+        "TID_GACHA_TICKET_3",
+        "TID_GALLERY_EXP",
+        "TID_GOLD",
+        "TID_PROMOTIONTOKEN",
+        "TID_RANKPOINTS",
+        "TID_SEASONPOINTS",
+        "TID_STARSHARD",
+        "TID_WILDHERO_COMMON",
+        "TID_WILDHERO_EPIC",
+        "TID_WILDHERO_RARE"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/resources",
+      "source_column": "TooltipTID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 8,
+      "overlap_samples": [
+        "TID_DIAMONDS_TOOLTIP",
+        "TID_GACHA_TICKET_1_TOOLTIP",
+        "TID_GACHA_TICKET_2_TOOLTIP",
+        "TID_GACHA_TICKET_3_TOOLTIP",
+        "TID_GOLD_TOOLTIP",
+        "TID_PROMOTIONTOKEN_TOOLTIP",
+        "TID_STARSHARD_TOOLTIP",
+        "TID_WILDFRAGMENT_TOOLTIP"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/resources",
+      "source_column": "CapFullTID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 3,
+      "overlap_samples": [
+        "TID_EXP_CAP_FULL",
+        "TID_GOLD_CAP_FULL",
+        "TID_PROMOTIONTOKEN_FULL"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/resources",
+      "source_column": "TID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 17,
+      "overlap_samples": [
+        "TID_BATTLEROYALE_END_SCREEN_DETAILS_PASS_POINTS",
+        "TID_BATTLEROYALE_END_SCREEN_DETAILS_TROPHY",
+        "TID_DIAMONDS",
+        "TID_EXP",
+        "TID_GACHA_TICKET_1",
+        "TID_GACHA_TICKET_2",
+        "TID_GACHA_TICKET_3",
+        "TID_GALLERY_EXP",
+        "TID_GOLD",
+        "TID_PROMOTIONTOKEN",
+        "TID_RANKPOINTS",
+        "TID_SEASONPOINTS",
+        "TID_STARSHARD",
+        "TID_WILDHERO_COMMON",
+        "TID_WILDHERO_EPIC",
+        "TID_WILDHERO_RARE"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/resources",
+      "source_column": "TooltipTID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 8,
+      "overlap_samples": [
+        "TID_DIAMONDS_TOOLTIP",
+        "TID_GACHA_TICKET_1_TOOLTIP",
+        "TID_GACHA_TICKET_2_TOOLTIP",
+        "TID_GACHA_TICKET_3_TOOLTIP",
+        "TID_GOLD_TOOLTIP",
+        "TID_PROMOTIONTOKEN_TOOLTIP",
+        "TID_STARSHARD_TOOLTIP",
+        "TID_WILDFRAGMENT_TOOLTIP"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/resources",
+      "source_column": "CapFullTID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 3,
+      "overlap_samples": [
+        "TID_EXP_CAP_FULL",
+        "TID_GOLD_CAP_FULL",
+        "TID_PROMOTIONTOKEN_FULL"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/resources",
+      "source_column": "TID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 17,
+      "overlap_samples": [
+        "TID_BATTLEROYALE_END_SCREEN_DETAILS_PASS_POINTS",
+        "TID_BATTLEROYALE_END_SCREEN_DETAILS_TROPHY",
+        "TID_DIAMONDS",
+        "TID_EXP",
+        "TID_GACHA_TICKET_1",
+        "TID_GACHA_TICKET_2",
+        "TID_GACHA_TICKET_3",
+        "TID_GALLERY_EXP",
+        "TID_GOLD",
+        "TID_PROMOTIONTOKEN",
+        "TID_RANKPOINTS",
+        "TID_SEASONPOINTS",
+        "TID_STARSHARD",
+        "TID_WILDHERO_COMMON",
+        "TID_WILDHERO_EPIC",
+        "TID_WILDHERO_RARE"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/resources",
+      "source_column": "TooltipTID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 8,
+      "overlap_samples": [
+        "TID_DIAMONDS_TOOLTIP",
+        "TID_GACHA_TICKET_1_TOOLTIP",
+        "TID_GACHA_TICKET_2_TOOLTIP",
+        "TID_GACHA_TICKET_3_TOOLTIP",
+        "TID_GOLD_TOOLTIP",
+        "TID_PROMOTIONTOKEN_TOOLTIP",
+        "TID_STARSHARD_TOOLTIP",
+        "TID_WILDFRAGMENT_TOOLTIP"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/seasonal_character_mapping",
+      "source_column": "Character",
+      "target_table": "csv_logic/characters",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 48,
+      "overlap_samples": [
+        "AngelB1",
+        "ApprenticeMonkB1",
+        "ArcherB1",
+        "BanditB1",
+        "BarbarianB1",
+        "BattleBoxerB1",
+        "BattleHealerB1",
+        "BlowdartGoblinB1",
+        "BowlerB1",
+        "ChompyB1",
+        "DaggerGoblinB1",
+        "DaggerThrowerB1",
+        "DarkPrinceB1",
+        "DecoyAdeptB1",
+        "DefuserB1",
+        "ElectroWizardB1"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/seasonal_character_mapping",
+      "source_column": "Name",
+      "target_table": "csv_logic/skin_confs",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 19,
+      "overlap_samples": [
+        "ApprenticeMonk",
+        "BattleBoxer",
+        "Chompy",
+        "DaggerGoblin",
+        "DaggerThrower",
+        "DarkPrince",
+        "DecoyAdept",
+        "Defuser",
+        "Executioner",
+        "Giant",
+        "HeadHunter",
+        "HogRider",
+        "InfernoWarden",
+        "Princess",
+        "RoyalRecruit",
+        "Sailor"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/seasonal_character_mapping",
+      "source_column": "Name",
+      "target_table": "csv_logic/usl_unit_progressions",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 48,
+      "overlap_samples": [
+        "Angel",
+        "ApprenticeMonk",
+        "Archer",
+        "Bandit",
+        "Barbarian",
+        "BattleBoxer",
+        "BattleHealer",
+        "BlowdartGoblin",
+        "Bowler",
+        "Chompy",
+        "DaggerGoblin",
+        "DaggerThrower",
+        "DarkPrince",
+        "DecoyAdept",
+        "Defuser",
+        "ElectroWizard"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/skill_type",
+      "source_column": "Name",
+      "target_table": "csv_logic/rarities",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "Common"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/skill_type",
+      "source_column": "DescTID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4,
+      "overlap_samples": [
+        "TID_KWDESC_CLASH",
+        "TID_KWDESC_KO",
+        "TID_KWDESC_PASSIVE",
+        "TID_KWDESC_SUPER"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/skill_type",
+      "source_column": "TID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 5,
+      "overlap_samples": [
+        "TID_SKILLTYPE_CLASH",
+        "TID_SKILLTYPE_COMMON",
+        "TID_SKILLTYPE_KO",
+        "TID_SKILLTYPE_PASSIVE",
+        "TID_SKILLTYPE_SUPER"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/skill_type",
+      "source_column": "DescTID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4,
+      "overlap_samples": [
+        "TID_KWDESC_CLASH",
+        "TID_KWDESC_KO",
+        "TID_KWDESC_PASSIVE",
+        "TID_KWDESC_SUPER"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/skill_type",
+      "source_column": "TID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 5,
+      "overlap_samples": [
+        "TID_SKILLTYPE_CLASH",
+        "TID_SKILLTYPE_COMMON",
+        "TID_SKILLTYPE_KO",
+        "TID_SKILLTYPE_PASSIVE",
+        "TID_SKILLTYPE_SUPER"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/skill_type",
+      "source_column": "DescTID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4,
+      "overlap_samples": [
+        "TID_KWDESC_CLASH",
+        "TID_KWDESC_KO",
+        "TID_KWDESC_PASSIVE",
+        "TID_KWDESC_SUPER"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/skill_type",
+      "source_column": "TID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 5,
+      "overlap_samples": [
+        "TID_SKILLTYPE_CLASH",
+        "TID_SKILLTYPE_COMMON",
+        "TID_SKILLTYPE_KO",
+        "TID_SKILLTYPE_PASSIVE",
+        "TID_SKILLTYPE_SUPER"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/skin_confs",
+      "source_column": "Name",
+      "target_table": "csv_client/skin_overrides",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 56,
+      "overlap_samples": [
+        "ArcherQueen_QueenTron",
+        "Archer_A-1000",
+        "Archer_Sparkle",
+        "Bandit_Raccoon",
+        "Barbarian_Barbarihen",
+        "Barbarian_Barkarian",
+        "Battlehealer_Fieldmedic",
+        "Battlehealer_Nebula",
+        "Bowler_BigFish",
+        "Bowler_Snowler",
+        "Countess_Clowntess",
+        "DaggerGoblin_Quark",
+        "DartGoblin_Graxle",
+        "Dartgoblin_Sharpshooty",
+        "ElectroWizard_Eelectro Wizard",
+        "ElectroWizard_Shocker"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/skin_confs",
+      "source_column": "Character",
+      "target_table": "csv_logic/characters",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 71,
+      "overlap_samples": [
+        "AngelB1",
+        "ApprenticeMonkB1",
+        "ArcherB1",
+        "BanditB1",
+        "BarbarianB1",
+        "BarrelB2",
+        "BattleBoxerB1",
+        "BattleHealerB1",
+        "BlowdartGoblinB1",
+        "BowlerB1",
+        "ChompyB1",
+        "DaggerGoblinB1",
+        "DaggerThrowerB1",
+        "DarkPrinceB1",
+        "DecoyAdeptB1",
+        "DefuserB1"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/skin_confs",
+      "source_column": "Character",
+      "target_table": "csv_logic/characters_heroes",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 14,
+      "overlap_samples": [
+        "BossLavaGolem",
+        "HeroArcher",
+        "HeroBarbarian",
+        "HeroBattleMachine",
+        "HeroGrandWarden",
+        "HeroMonk",
+        "HeroNatureBorn",
+        "HeroNatureBornDeer",
+        "HeroPinkFury",
+        "HeroRoyalChampion",
+        "HeroShieldMaiden",
+        "HeroSkeletonKing",
+        "HeroVampireGirl",
+        "HeroWaveMaster"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/skin_confs",
+      "source_column": "Name",
+      "target_table": "csv_logic/seasonal_character_mapping",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 19,
+      "overlap_samples": [
+        "ApprenticeMonk",
+        "BattleBoxer",
+        "Chompy",
+        "DaggerGoblin",
+        "DaggerThrower",
+        "DarkPrince",
+        "DecoyAdept",
+        "Defuser",
+        "Executioner",
+        "Giant",
+        "HeadHunter",
+        "HogRider",
+        "InfernoWarden",
+        "Princess",
+        "RoyalRecruit",
+        "Sailor"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/skin_confs",
+      "source_column": "Character",
+      "target_table": "csv_logic/starting_choices",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 3,
+      "overlap_samples": [
+        "HeroArcher",
+        "HeroBarbarian",
+        "HeroShieldMaiden"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/skin_confs",
+      "source_column": "Name",
+      "target_table": "csv_logic/usl_unit_progressions",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 19,
+      "overlap_samples": [
+        "ApprenticeMonk",
+        "BattleBoxer",
+        "Chompy",
+        "DaggerGoblin",
+        "DaggerThrower",
+        "DarkPrince",
+        "DecoyAdept",
+        "Defuser",
+        "Executioner",
+        "Giant",
+        "HeadHunter",
+        "HogRider",
+        "InfernoWarden",
+        "Princess",
+        "RoyalRecruit",
+        "Sailor"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/skin_confs",
+      "source_column": "TID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 71,
+      "overlap_samples": [
+        "TID_SKIN_HERO_NAME_BARBARIANKING_COWBOY",
+        "TID_SKIN_HERO_NAME_BARBARIANKING_SPARKLE",
+        "TID_SKIN_HERO_NAME_COUNTESS_CLOWNTESS",
+        "TID_SKIN_HERO_NAME_COUNTESS_COUNTOPUS",
+        "TID_SKIN_HERO_NAME_GRANDWARDEN_STARLOCK",
+        "TID_SKIN_HERO_NAME_MONK_LUCHADOR",
+        "TID_SKIN_HERO_NAME_ROYALCHAMPION_ROYALCADE",
+        "TID_SKIN_HERO_NAME_ROYALCHAMPION_SHELLY",
+        "TID_SKIN_HERO_NAME_SHIELDMAIDEN_VICTORY",
+        "TID_SKIN_HERO_NAME_SKELETONKING_REANIMATED",
+        "TID_SKIN_HERO_NAME_SKELETONKING_UNDERLORD",
+        "TID_SKIN_MINI_NAME_ARCHERQUEEN_QUEENTRON",
+        "TID_SKIN_MINI_NAME_ARCHER_A-1000",
+        "TID_SKIN_MINI_NAME_ARCHER_SPARKLE",
+        "TID_SKIN_MINI_NAME_BANDIT_RACCOON",
+        "TID_SKIN_MINI_NAME_BARBARIAN_BARBARIHEN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/skin_confs",
+      "source_column": "TID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 71,
+      "overlap_samples": [
+        "TID_SKIN_HERO_NAME_BARBARIANKING_COWBOY",
+        "TID_SKIN_HERO_NAME_BARBARIANKING_SPARKLE",
+        "TID_SKIN_HERO_NAME_COUNTESS_CLOWNTESS",
+        "TID_SKIN_HERO_NAME_COUNTESS_COUNTOPUS",
+        "TID_SKIN_HERO_NAME_GRANDWARDEN_STARLOCK",
+        "TID_SKIN_HERO_NAME_MONK_LUCHADOR",
+        "TID_SKIN_HERO_NAME_ROYALCHAMPION_ROYALCADE",
+        "TID_SKIN_HERO_NAME_ROYALCHAMPION_SHELLY",
+        "TID_SKIN_HERO_NAME_SHIELDMAIDEN_VICTORY",
+        "TID_SKIN_HERO_NAME_SKELETONKING_REANIMATED",
+        "TID_SKIN_HERO_NAME_SKELETONKING_UNDERLORD",
+        "TID_SKIN_MINI_NAME_ARCHERQUEEN_QUEENTRON",
+        "TID_SKIN_MINI_NAME_ARCHER_A-1000",
+        "TID_SKIN_MINI_NAME_ARCHER_SPARKLE",
+        "TID_SKIN_MINI_NAME_BANDIT_RACCOON",
+        "TID_SKIN_MINI_NAME_BARBARIAN_BARBARIHEN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/skin_confs",
+      "source_column": "TID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 71,
+      "overlap_samples": [
+        "TID_SKIN_HERO_NAME_BARBARIANKING_COWBOY",
+        "TID_SKIN_HERO_NAME_BARBARIANKING_SPARKLE",
+        "TID_SKIN_HERO_NAME_COUNTESS_CLOWNTESS",
+        "TID_SKIN_HERO_NAME_COUNTESS_COUNTOPUS",
+        "TID_SKIN_HERO_NAME_GRANDWARDEN_STARLOCK",
+        "TID_SKIN_HERO_NAME_MONK_LUCHADOR",
+        "TID_SKIN_HERO_NAME_ROYALCHAMPION_ROYALCADE",
+        "TID_SKIN_HERO_NAME_ROYALCHAMPION_SHELLY",
+        "TID_SKIN_HERO_NAME_SHIELDMAIDEN_VICTORY",
+        "TID_SKIN_HERO_NAME_SKELETONKING_REANIMATED",
+        "TID_SKIN_HERO_NAME_SKELETONKING_UNDERLORD",
+        "TID_SKIN_MINI_NAME_ARCHERQUEEN_QUEENTRON",
+        "TID_SKIN_MINI_NAME_ARCHER_A-1000",
+        "TID_SKIN_MINI_NAME_ARCHER_SPARKLE",
+        "TID_SKIN_MINI_NAME_BANDIT_RACCOON",
+        "TID_SKIN_MINI_NAME_BARBARIAN_BARBARIHEN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/starting_choices",
+      "source_column": "Name",
+      "target_table": "csv_logic/characters_heroes",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 3,
+      "overlap_samples": [
+        "HeroArcher",
+        "HeroBarbarian",
+        "HeroShieldMaiden"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/starting_choices",
+      "source_column": "TID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 3,
+      "overlap_samples": [
+        "TID_BHERO_STARTING_DESC_ARCHERQUEEN",
+        "TID_BHERO_STARTING_DESC_BARBARIANKING",
+        "TID_BHERO_STARTING_DESC_SHIELDMAIDEN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/starting_choices",
+      "source_column": "TID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 3,
+      "overlap_samples": [
+        "TID_BHERO_STARTING_DESC_ARCHERQUEEN",
+        "TID_BHERO_STARTING_DESC_BARBARIANKING",
+        "TID_BHERO_STARTING_DESC_SHIELDMAIDEN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/starting_choices",
+      "source_column": "TID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 3,
+      "overlap_samples": [
+        "TID_BHERO_STARTING_DESC_ARCHERQUEEN",
+        "TID_BHERO_STARTING_DESC_BARBARIANKING",
+        "TID_BHERO_STARTING_DESC_SHIELDMAIDEN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/support_heroes",
+      "source_column": "Name",
+      "target_table": "csv_logic/usl_unit_progressions",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 12,
+      "overlap_samples": [
+        "Hero-ArcherQueen",
+        "Hero-BarbarianKing",
+        "Hero-BattleMachine",
+        "Hero-GrandWarden",
+        "Hero-NatureBorn",
+        "Hero-OldMonk",
+        "Hero-PinkFury",
+        "Hero-RoyalChampion",
+        "Hero-ShieldMaiden",
+        "Hero-SkeletonKing",
+        "Hero-VampireGirl",
+        "Hero-WaveMaster"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/usl_levels",
+      "source_column": "Name",
+      "target_table": "csv_logic/bot_configs",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 15,
+      "overlap_samples": [
+        "1",
+        "10",
+        "101",
+        "102",
+        "13",
+        "15",
+        "2",
+        "20",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/usl_levels",
+      "source_column": "Name",
+      "target_table": "csv_logic/clan_levels",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4,
+      "overlap_samples": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/usl_levels",
+      "source_column": "Name",
+      "target_table": "csv_logic/exp_levels",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 60,
+      "overlap_samples": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/usl_unit_progressions",
+      "source_column": "Name",
+      "target_table": "csv_logic/seasonal_character_mapping",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 48,
+      "overlap_samples": [
+        "Angel",
+        "ApprenticeMonk",
+        "Archer",
+        "Bandit",
+        "Barbarian",
+        "BattleBoxer",
+        "BattleHealer",
+        "BlowdartGoblin",
+        "Bowler",
+        "Chompy",
+        "DaggerGoblin",
+        "DaggerThrower",
+        "DarkPrince",
+        "DecoyAdept",
+        "Defuser",
+        "ElectroWizard"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/usl_unit_progressions",
+      "source_column": "Name",
+      "target_table": "csv_logic/skin_confs",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 19,
+      "overlap_samples": [
+        "ApprenticeMonk",
+        "BattleBoxer",
+        "Chompy",
+        "DaggerGoblin",
+        "DaggerThrower",
+        "DarkPrince",
+        "DecoyAdept",
+        "Defuser",
+        "Executioner",
+        "Giant",
+        "HeadHunter",
+        "HogRider",
+        "InfernoWarden",
+        "Princess",
+        "RoyalRecruit",
+        "Sailor"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "csv_logic/usl_unit_progressions",
+      "source_column": "Name",
+      "target_table": "csv_logic/support_heroes",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 12,
+      "overlap_samples": [
+        "Hero-ArcherQueen",
+        "Hero-BarbarianKing",
+        "Hero-BattleMachine",
+        "Hero-GrandWarden",
+        "Hero-NatureBorn",
+        "Hero-OldMonk",
+        "Hero-PinkFury",
+        "Hero-RoyalChampion",
+        "Hero-ShieldMaiden",
+        "Hero-SkeletonKing",
+        "Hero-VampireGirl",
+        "Hero-WaveMaster"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "csv_client/hints",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 33,
+      "overlap_samples": [
+        "TID_HINT_BANK_LEVEL",
+        "TID_HINT_BANK_LEVEL_REWARD",
+        "TID_HINT_COLLECTOR_LEVEL",
+        "TID_HINT_COLLECTOR_LEVEL_REWARD",
+        "TID_HINT_DAILY_REFRESH",
+        "TID_HINT_DECK_3",
+        "TID_HINT_DIORAMA_DECORATION",
+        "TID_HINT_EMOTE_UNLOCK",
+        "TID_HINT_FRAGMENT_USAGE",
+        "TID_HINT_GALLERY_TAB",
+        "TID_HINT_HERO_MOVEABLE",
+        "TID_HINT_HERO_PROMOTION",
+        "TID_HINT_HERO_PROMOTION_UNLOCK",
+        "TID_HINT_HERO_UNLOCK",
+        "TID_HINT_LEAGUE_ADVANCED_REWARD",
+        "TID_HINT_LEAGUE_RANK_BOARDS"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "csv_logic/alliance_roles",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4,
+      "overlap_samples": [
+        "TID_ALLIANCE_ROLE_CO_LEADER",
+        "TID_ALLIANCE_ROLE_ELDER",
+        "TID_ALLIANCE_ROLE_LEADER",
+        "TID_ALLIANCE_ROLE_MEMBER"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "csv_logic/arenas",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "TID_ARENA_TRAINING_CAMP"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "csv_logic/battle_passes",
+      "target_column": "PassContentTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "TID_BATTLE_PASS_PURCHASE_WORTH"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "csv_logic/board_elements",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 18,
+      "overlap_samples": [
+        "TID_CLONE",
+        "TID_CURSE",
+        "TID_DEDICATION",
+        "TID_DEVILTRADE",
+        "TID_ELECTROPOWER",
+        "TID_ENERGY",
+        "TID_FROZEN",
+        "TID_GROWING",
+        "TID_HEALINGTILE",
+        "TID_HITELIXIR",
+        "TID_INVISIBLE",
+        "TID_JUMPPAD",
+        "TID_LUCK",
+        "TID_SOULSHIELD",
+        "TID_SPOTLIGHT",
+        "TID_TRANSFORM"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "csv_logic/character_tag",
+      "target_column": "NameTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 12,
+      "overlap_samples": [
+        "TID_UNITCLASS_CLAN",
+        "TID_UNITCLASS_ELIXIR",
+        "TID_UNITCLASS_GOBLINS",
+        "TID_UNITCLASS_MAGE",
+        "TID_UNITCLASS_RANGER",
+        "TID_UNITCLASS_RIDER",
+        "TID_UNITCLASS_ROGUE",
+        "TID_UNITCLASS_ROYAL",
+        "TID_UNITCLASS_SAINT",
+        "TID_UNITCLASS_SEA",
+        "TID_UNITCLASS_SPECIALIST",
+        "TID_UNITCLASS_UNDEAD"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "csv_logic/characters",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 72,
+      "overlap_samples": [
+        "TID_BBUILDING_BARREL",
+        "TID_BBUILDING_BOMB",
+        "TID_BBUILDING_ELIXIRCOLLECTOR",
+        "TID_BBUILDING_PVE_DUMMY",
+        "TID_BBUILDING_TRUNK",
+        "TID_BCHARACTER_ANGEL",
+        "TID_BCHARACTER_APPRENTICEMONK",
+        "TID_BCHARACTER_ARCHER",
+        "TID_BCHARACTER_BANDIT",
+        "TID_BCHARACTER_BARBARIAN",
+        "TID_BCHARACTER_BATTLEBOXER",
+        "TID_BCHARACTER_BATTLEHEALER",
+        "TID_BCHARACTER_BLOWDART_GOBLIN",
+        "TID_BCHARACTER_BLOWER",
+        "TID_BCHARACTER_CHOMPY",
+        "TID_BCHARACTER_DAGGER_GOBLIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "csv_logic/characters_heroes",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 13,
+      "overlap_samples": [
+        "TID_BHERO_ARCHERQUEEN",
+        "TID_BHERO_BARBARIANKING",
+        "TID_BHERO_BATTLEMACHINE",
+        "TID_BHERO_FORESTGODDESS",
+        "TID_BHERO_GRANDWARDEN",
+        "TID_BHERO_OLDMONK",
+        "TID_BHERO_PINKFURY",
+        "TID_BHERO_ROYALCHAMPION",
+        "TID_BHERO_SHIELDMAIDEN",
+        "TID_BHERO_SKELETONKING",
+        "TID_BHERO_VAMPIREGIRL",
+        "TID_BHERO_WAVEMASTER",
+        "TID_BOSS_LAVAGOLEM"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "csv_logic/emotes",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 193,
+      "overlap_samples": [
+        "TID_EMOTE_NAME_ANIMATE_1_GOBLIN",
+        "TID_EMOTE_NAME_ANIMATE_2_GOBLINARCHER",
+        "TID_EMOTE_NAME_ANIMATE_3_GOBLINBARBARIAN",
+        "TID_EMOTE_NAME_ANIMATE_4_KINGQUEEN",
+        "TID_EMOTE_NAME_ANIMATE_5_BARBARIAN",
+        "TID_EMOTE_NAME_ANIMATE_6_BARBARIAN",
+        "TID_EMOTE_NAME_ANIMATE_7_RECHARGE",
+        "TID_EMOTE_NAME_ANIMATE_8_HATTRICK",
+        "TID_EMOTE_NAME_ANIMATE_9_LOVESHOT",
+        "TID_EMOTE_NAME_ANIMATE_U7_HEYYOU",
+        "TID_EMOTE_NAME_ANIMATE_U7_OVERTIME",
+        "TID_EMOTE_NAME_ANIMATE_U7_WRECKED",
+        "TID_EMOTE_NAME_APPRENTICEMONK_OHMYMONK",
+        "TID_EMOTE_NAME_APPRENTICEMONK_PHASEDOUT",
+        "TID_EMOTE_NAME_APPRENTICEMONK_WINKIE",
+        "TID_EMOTE_NAME_ARCHERQUEEN_BULLSEYE"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "csv_logic/emotes",
+      "target_column": "TextTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 6,
+      "overlap_samples": [
+        "TID_EMOTE1",
+        "TID_EMOTE2",
+        "TID_EMOTE3",
+        "TID_EMOTE4",
+        "TID_EMOTE5",
+        "TID_EMOTE6"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "csv_logic/exp_levels",
+      "target_column": "UnlocksTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 7,
+      "overlap_samples": [
+        "TID_EXPLEVELS_UNLOCK_LEVEL_3",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_5",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_8",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_EVENT",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_PVE",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_RAIDBOSS",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_RUMBLEMAIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "csv_logic/locations",
+      "target_column": "DescTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 8,
+      "overlap_samples": [
+        "TID_BOARD_DESC_BARBTRON_PLANT",
+        "TID_BOARD_DESC_FISH_TOWN",
+        "TID_BOARD_DESC_HEALING_TEMPLE",
+        "TID_BOARD_DESC_LAVE_LAND",
+        "TID_BOARD_DESC_MISTY_FOREST",
+        "TID_BOARD_DESC_UNDER",
+        "TID_BOARD_DESC_VAMPIRE_CASTLE",
+        "TID_BOARD_DESC_WINDY_PLAIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "csv_logic/locations",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 13,
+      "overlap_samples": [
+        "TID_BOARD_NAME_BARBTRON_PLANT",
+        "TID_BOARD_NAME_FISH_TOWN",
+        "TID_BOARD_NAME_FROZEN_PEAK",
+        "TID_BOARD_NAME_HEALING_TEMPLE",
+        "TID_BOARD_NAME_LAVA_LAND",
+        "TID_BOARD_NAME_MISTY_FOREST",
+        "TID_BOARD_NAME_ROBO_RIDGE",
+        "TID_BOARD_NAME_SANDVENTURE",
+        "TID_BOARD_NAME_SLEEPY_PLAINS",
+        "TID_BOARD_NAME_STADIUM",
+        "TID_BOARD_NAME_UNDER",
+        "TID_BOARD_NAME_VAMPIRE_CASTLE",
+        "TID_BOARD_NAME_WINDY_PLAIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "csv_logic/player_avatars",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 84,
+      "overlap_samples": [
+        "TID_AVATAR_ANIMATE_FEARME",
+        "TID_AVATAR_ANIMATE_MELIKEY",
+        "TID_AVATAR_NAME_STILL_BANDIT_01",
+        "TID_AVATAR_NAME_STILL_BANDIT_RACCOON",
+        "TID_AVATAR_NAME_STILL_BARBARIAN_BARKBARIAN",
+        "TID_AVATAR_NAME_STILL_BARBKING_LV15",
+        "TID_AVATAR_NAME_STILL_DEFAULT",
+        "TID_AVATAR_NAME_STILL_FORESTGODDESS_01",
+        "TID_AVATAR_NAME_STILL_FORESTGODDESS_ASTRAL",
+        "TID_AVATAR_NAME_STILL_ICEWIZARD_ARCTICMAGE",
+        "TID_AVATAR_NAME_STILL_LUMBERJACK_LUMBERDALE",
+        "TID_AVATAR_NAME_STILL_MINICOLLECTION_28",
+        "TID_AVATAR_NAME_STILL_MUSKETEER_MUSCATEER",
+        "TID_AVATAR_NAME_STILL_PASS_01",
+        "TID_AVATAR_NAME_STILL_PASS_02",
+        "TID_AVATAR_NAME_STILL_PASS_03"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "csv_logic/regions",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 261,
+      "overlap_samples": [
+        "TID_AFGHANISTAN",
+        "TID_AFRICA",
+        "TID_ALAND_ISLANDS",
+        "TID_ALBANIA",
+        "TID_ALGERIA",
+        "TID_AMERICAN_SAMOA",
+        "TID_ANDORRA",
+        "TID_ANGOLA",
+        "TID_ANGUILLA",
+        "TID_ANTARCTICA",
+        "TID_ANTIGUA_AND_BARBUDA",
+        "TID_ARGENTINA",
+        "TID_ARMENIA",
+        "TID_ARUBA",
+        "TID_ASCENSION_ISLAND",
+        "TID_ASIA"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "csv_logic/resources",
+      "target_column": "CapFullTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 3,
+      "overlap_samples": [
+        "TID_EXP_CAP_FULL",
+        "TID_GOLD_CAP_FULL",
+        "TID_PROMOTIONTOKEN_FULL"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "csv_logic/resources",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 17,
+      "overlap_samples": [
+        "TID_BATTLEROYALE_END_SCREEN_DETAILS_PASS_POINTS",
+        "TID_BATTLEROYALE_END_SCREEN_DETAILS_TROPHY",
+        "TID_DIAMONDS",
+        "TID_EXP",
+        "TID_GACHA_TICKET_1",
+        "TID_GACHA_TICKET_2",
+        "TID_GACHA_TICKET_3",
+        "TID_GALLERY_EXP",
+        "TID_GOLD",
+        "TID_PROMOTIONTOKEN",
+        "TID_RANKPOINTS",
+        "TID_SEASONPOINTS",
+        "TID_STARSHARD",
+        "TID_WILDHERO_COMMON",
+        "TID_WILDHERO_EPIC",
+        "TID_WILDHERO_RARE"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "csv_logic/resources",
+      "target_column": "TooltipTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 8,
+      "overlap_samples": [
+        "TID_DIAMONDS_TOOLTIP",
+        "TID_GACHA_TICKET_1_TOOLTIP",
+        "TID_GACHA_TICKET_2_TOOLTIP",
+        "TID_GACHA_TICKET_3_TOOLTIP",
+        "TID_GOLD_TOOLTIP",
+        "TID_PROMOTIONTOKEN_TOOLTIP",
+        "TID_STARSHARD_TOOLTIP",
+        "TID_WILDFRAGMENT_TOOLTIP"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "csv_logic/skill_type",
+      "target_column": "DescTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4,
+      "overlap_samples": [
+        "TID_KWDESC_CLASH",
+        "TID_KWDESC_KO",
+        "TID_KWDESC_PASSIVE",
+        "TID_KWDESC_SUPER"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "csv_logic/skill_type",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 5,
+      "overlap_samples": [
+        "TID_SKILLTYPE_CLASH",
+        "TID_SKILLTYPE_COMMON",
+        "TID_SKILLTYPE_KO",
+        "TID_SKILLTYPE_PASSIVE",
+        "TID_SKILLTYPE_SUPER"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "csv_logic/skin_confs",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 71,
+      "overlap_samples": [
+        "TID_SKIN_HERO_NAME_BARBARIANKING_COWBOY",
+        "TID_SKIN_HERO_NAME_BARBARIANKING_SPARKLE",
+        "TID_SKIN_HERO_NAME_COUNTESS_CLOWNTESS",
+        "TID_SKIN_HERO_NAME_COUNTESS_COUNTOPUS",
+        "TID_SKIN_HERO_NAME_GRANDWARDEN_STARLOCK",
+        "TID_SKIN_HERO_NAME_MONK_LUCHADOR",
+        "TID_SKIN_HERO_NAME_ROYALCHAMPION_ROYALCADE",
+        "TID_SKIN_HERO_NAME_ROYALCHAMPION_SHELLY",
+        "TID_SKIN_HERO_NAME_SHIELDMAIDEN_VICTORY",
+        "TID_SKIN_HERO_NAME_SKELETONKING_REANIMATED",
+        "TID_SKIN_HERO_NAME_SKELETONKING_UNDERLORD",
+        "TID_SKIN_MINI_NAME_ARCHERQUEEN_QUEENTRON",
+        "TID_SKIN_MINI_NAME_ARCHER_A-1000",
+        "TID_SKIN_MINI_NAME_ARCHER_SPARKLE",
+        "TID_SKIN_MINI_NAME_BANDIT_RACCOON",
+        "TID_SKIN_MINI_NAME_BARBARIAN_BARBARIHEN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "csv_logic/starting_choices",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 3,
+      "overlap_samples": [
+        "TID_BHERO_STARTING_DESC_ARCHERQUEEN",
+        "TID_BHERO_STARTING_DESC_BARBARIANKING",
+        "TID_BHERO_STARTING_DESC_SHIELDMAIDEN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4146,
+      "overlap_samples": [
+        "TID_1",
+        "TID_10",
+        "TID_1_DAY",
+        "TID_1_HOUR",
+        "TID_1_MONTH",
+        "TID_2",
+        "TID_3",
+        "TID_4",
+        "TID_5",
+        "TID_6",
+        "TID_7",
+        "TID_8",
+        "TID_9",
+        "TID_A",
+        "TID_ABILITY_DIALOG_VALKYRIE",
+        "TID_ABILITY_TITLE"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/cns",
+      "source_column": "TID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4146,
+      "overlap_samples": [
+        "TID_1",
+        "TID_10",
+        "TID_1_DAY",
+        "TID_1_HOUR",
+        "TID_1_MONTH",
+        "TID_2",
+        "TID_3",
+        "TID_4",
+        "TID_5",
+        "TID_6",
+        "TID_7",
+        "TID_8",
+        "TID_9",
+        "TID_A",
+        "TID_ABILITY_DIALOG_VALKYRIE",
+        "TID_ABILITY_TITLE"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "csv_client/hints",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 33,
+      "overlap_samples": [
+        "TID_HINT_BANK_LEVEL",
+        "TID_HINT_BANK_LEVEL_REWARD",
+        "TID_HINT_COLLECTOR_LEVEL",
+        "TID_HINT_COLLECTOR_LEVEL_REWARD",
+        "TID_HINT_DAILY_REFRESH",
+        "TID_HINT_DECK_3",
+        "TID_HINT_DIORAMA_DECORATION",
+        "TID_HINT_EMOTE_UNLOCK",
+        "TID_HINT_FRAGMENT_USAGE",
+        "TID_HINT_GALLERY_TAB",
+        "TID_HINT_HERO_MOVEABLE",
+        "TID_HINT_HERO_PROMOTION",
+        "TID_HINT_HERO_PROMOTION_UNLOCK",
+        "TID_HINT_HERO_UNLOCK",
+        "TID_HINT_LEAGUE_ADVANCED_REWARD",
+        "TID_HINT_LEAGUE_RANK_BOARDS"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "csv_logic/alliance_roles",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4,
+      "overlap_samples": [
+        "TID_ALLIANCE_ROLE_CO_LEADER",
+        "TID_ALLIANCE_ROLE_ELDER",
+        "TID_ALLIANCE_ROLE_LEADER",
+        "TID_ALLIANCE_ROLE_MEMBER"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "csv_logic/arenas",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "TID_ARENA_TRAINING_CAMP"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "csv_logic/battle_passes",
+      "target_column": "PassContentTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "TID_BATTLE_PASS_PURCHASE_WORTH"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "csv_logic/board_elements",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 18,
+      "overlap_samples": [
+        "TID_CLONE",
+        "TID_CURSE",
+        "TID_DEDICATION",
+        "TID_DEVILTRADE",
+        "TID_ELECTROPOWER",
+        "TID_ENERGY",
+        "TID_FROZEN",
+        "TID_GROWING",
+        "TID_HEALINGTILE",
+        "TID_HITELIXIR",
+        "TID_INVISIBLE",
+        "TID_JUMPPAD",
+        "TID_LUCK",
+        "TID_SOULSHIELD",
+        "TID_SPOTLIGHT",
+        "TID_TRANSFORM"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "csv_logic/character_tag",
+      "target_column": "NameTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 12,
+      "overlap_samples": [
+        "TID_UNITCLASS_CLAN",
+        "TID_UNITCLASS_ELIXIR",
+        "TID_UNITCLASS_GOBLINS",
+        "TID_UNITCLASS_MAGE",
+        "TID_UNITCLASS_RANGER",
+        "TID_UNITCLASS_RIDER",
+        "TID_UNITCLASS_ROGUE",
+        "TID_UNITCLASS_ROYAL",
+        "TID_UNITCLASS_SAINT",
+        "TID_UNITCLASS_SEA",
+        "TID_UNITCLASS_SPECIALIST",
+        "TID_UNITCLASS_UNDEAD"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "csv_logic/characters",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 72,
+      "overlap_samples": [
+        "TID_BBUILDING_BARREL",
+        "TID_BBUILDING_BOMB",
+        "TID_BBUILDING_ELIXIRCOLLECTOR",
+        "TID_BBUILDING_PVE_DUMMY",
+        "TID_BBUILDING_TRUNK",
+        "TID_BCHARACTER_ANGEL",
+        "TID_BCHARACTER_APPRENTICEMONK",
+        "TID_BCHARACTER_ARCHER",
+        "TID_BCHARACTER_BANDIT",
+        "TID_BCHARACTER_BARBARIAN",
+        "TID_BCHARACTER_BATTLEBOXER",
+        "TID_BCHARACTER_BATTLEHEALER",
+        "TID_BCHARACTER_BLOWDART_GOBLIN",
+        "TID_BCHARACTER_BLOWER",
+        "TID_BCHARACTER_CHOMPY",
+        "TID_BCHARACTER_DAGGER_GOBLIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "csv_logic/characters_heroes",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 13,
+      "overlap_samples": [
+        "TID_BHERO_ARCHERQUEEN",
+        "TID_BHERO_BARBARIANKING",
+        "TID_BHERO_BATTLEMACHINE",
+        "TID_BHERO_FORESTGODDESS",
+        "TID_BHERO_GRANDWARDEN",
+        "TID_BHERO_OLDMONK",
+        "TID_BHERO_PINKFURY",
+        "TID_BHERO_ROYALCHAMPION",
+        "TID_BHERO_SHIELDMAIDEN",
+        "TID_BHERO_SKELETONKING",
+        "TID_BHERO_VAMPIREGIRL",
+        "TID_BHERO_WAVEMASTER",
+        "TID_BOSS_LAVAGOLEM"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "csv_logic/emotes",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 193,
+      "overlap_samples": [
+        "TID_EMOTE_NAME_ANIMATE_1_GOBLIN",
+        "TID_EMOTE_NAME_ANIMATE_2_GOBLINARCHER",
+        "TID_EMOTE_NAME_ANIMATE_3_GOBLINBARBARIAN",
+        "TID_EMOTE_NAME_ANIMATE_4_KINGQUEEN",
+        "TID_EMOTE_NAME_ANIMATE_5_BARBARIAN",
+        "TID_EMOTE_NAME_ANIMATE_6_BARBARIAN",
+        "TID_EMOTE_NAME_ANIMATE_7_RECHARGE",
+        "TID_EMOTE_NAME_ANIMATE_8_HATTRICK",
+        "TID_EMOTE_NAME_ANIMATE_9_LOVESHOT",
+        "TID_EMOTE_NAME_ANIMATE_U7_HEYYOU",
+        "TID_EMOTE_NAME_ANIMATE_U7_OVERTIME",
+        "TID_EMOTE_NAME_ANIMATE_U7_WRECKED",
+        "TID_EMOTE_NAME_APPRENTICEMONK_OHMYMONK",
+        "TID_EMOTE_NAME_APPRENTICEMONK_PHASEDOUT",
+        "TID_EMOTE_NAME_APPRENTICEMONK_WINKIE",
+        "TID_EMOTE_NAME_ARCHERQUEEN_BULLSEYE"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "csv_logic/emotes",
+      "target_column": "TextTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 6,
+      "overlap_samples": [
+        "TID_EMOTE1",
+        "TID_EMOTE2",
+        "TID_EMOTE3",
+        "TID_EMOTE4",
+        "TID_EMOTE5",
+        "TID_EMOTE6"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "csv_logic/exp_levels",
+      "target_column": "UnlocksTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 7,
+      "overlap_samples": [
+        "TID_EXPLEVELS_UNLOCK_LEVEL_3",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_5",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_8",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_EVENT",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_PVE",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_RAIDBOSS",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_RUMBLEMAIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "csv_logic/locations",
+      "target_column": "DescTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 8,
+      "overlap_samples": [
+        "TID_BOARD_DESC_BARBTRON_PLANT",
+        "TID_BOARD_DESC_FISH_TOWN",
+        "TID_BOARD_DESC_HEALING_TEMPLE",
+        "TID_BOARD_DESC_LAVE_LAND",
+        "TID_BOARD_DESC_MISTY_FOREST",
+        "TID_BOARD_DESC_UNDER",
+        "TID_BOARD_DESC_VAMPIRE_CASTLE",
+        "TID_BOARD_DESC_WINDY_PLAIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "csv_logic/locations",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 13,
+      "overlap_samples": [
+        "TID_BOARD_NAME_BARBTRON_PLANT",
+        "TID_BOARD_NAME_FISH_TOWN",
+        "TID_BOARD_NAME_FROZEN_PEAK",
+        "TID_BOARD_NAME_HEALING_TEMPLE",
+        "TID_BOARD_NAME_LAVA_LAND",
+        "TID_BOARD_NAME_MISTY_FOREST",
+        "TID_BOARD_NAME_ROBO_RIDGE",
+        "TID_BOARD_NAME_SANDVENTURE",
+        "TID_BOARD_NAME_SLEEPY_PLAINS",
+        "TID_BOARD_NAME_STADIUM",
+        "TID_BOARD_NAME_UNDER",
+        "TID_BOARD_NAME_VAMPIRE_CASTLE",
+        "TID_BOARD_NAME_WINDY_PLAIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "csv_logic/player_avatars",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 84,
+      "overlap_samples": [
+        "TID_AVATAR_ANIMATE_FEARME",
+        "TID_AVATAR_ANIMATE_MELIKEY",
+        "TID_AVATAR_NAME_STILL_BANDIT_01",
+        "TID_AVATAR_NAME_STILL_BANDIT_RACCOON",
+        "TID_AVATAR_NAME_STILL_BARBARIAN_BARKBARIAN",
+        "TID_AVATAR_NAME_STILL_BARBKING_LV15",
+        "TID_AVATAR_NAME_STILL_DEFAULT",
+        "TID_AVATAR_NAME_STILL_FORESTGODDESS_01",
+        "TID_AVATAR_NAME_STILL_FORESTGODDESS_ASTRAL",
+        "TID_AVATAR_NAME_STILL_ICEWIZARD_ARCTICMAGE",
+        "TID_AVATAR_NAME_STILL_LUMBERJACK_LUMBERDALE",
+        "TID_AVATAR_NAME_STILL_MINICOLLECTION_28",
+        "TID_AVATAR_NAME_STILL_MUSKETEER_MUSCATEER",
+        "TID_AVATAR_NAME_STILL_PASS_01",
+        "TID_AVATAR_NAME_STILL_PASS_02",
+        "TID_AVATAR_NAME_STILL_PASS_03"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "csv_logic/regions",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 261,
+      "overlap_samples": [
+        "TID_AFGHANISTAN",
+        "TID_AFRICA",
+        "TID_ALAND_ISLANDS",
+        "TID_ALBANIA",
+        "TID_ALGERIA",
+        "TID_AMERICAN_SAMOA",
+        "TID_ANDORRA",
+        "TID_ANGOLA",
+        "TID_ANGUILLA",
+        "TID_ANTARCTICA",
+        "TID_ANTIGUA_AND_BARBUDA",
+        "TID_ARGENTINA",
+        "TID_ARMENIA",
+        "TID_ARUBA",
+        "TID_ASCENSION_ISLAND",
+        "TID_ASIA"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "csv_logic/resources",
+      "target_column": "CapFullTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 3,
+      "overlap_samples": [
+        "TID_EXP_CAP_FULL",
+        "TID_GOLD_CAP_FULL",
+        "TID_PROMOTIONTOKEN_FULL"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "csv_logic/resources",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 17,
+      "overlap_samples": [
+        "TID_BATTLEROYALE_END_SCREEN_DETAILS_PASS_POINTS",
+        "TID_BATTLEROYALE_END_SCREEN_DETAILS_TROPHY",
+        "TID_DIAMONDS",
+        "TID_EXP",
+        "TID_GACHA_TICKET_1",
+        "TID_GACHA_TICKET_2",
+        "TID_GACHA_TICKET_3",
+        "TID_GALLERY_EXP",
+        "TID_GOLD",
+        "TID_PROMOTIONTOKEN",
+        "TID_RANKPOINTS",
+        "TID_SEASONPOINTS",
+        "TID_STARSHARD",
+        "TID_WILDHERO_COMMON",
+        "TID_WILDHERO_EPIC",
+        "TID_WILDHERO_RARE"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "csv_logic/resources",
+      "target_column": "TooltipTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 8,
+      "overlap_samples": [
+        "TID_DIAMONDS_TOOLTIP",
+        "TID_GACHA_TICKET_1_TOOLTIP",
+        "TID_GACHA_TICKET_2_TOOLTIP",
+        "TID_GACHA_TICKET_3_TOOLTIP",
+        "TID_GOLD_TOOLTIP",
+        "TID_PROMOTIONTOKEN_TOOLTIP",
+        "TID_STARSHARD_TOOLTIP",
+        "TID_WILDFRAGMENT_TOOLTIP"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "csv_logic/skill_type",
+      "target_column": "DescTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4,
+      "overlap_samples": [
+        "TID_KWDESC_CLASH",
+        "TID_KWDESC_KO",
+        "TID_KWDESC_PASSIVE",
+        "TID_KWDESC_SUPER"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "csv_logic/skill_type",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 5,
+      "overlap_samples": [
+        "TID_SKILLTYPE_CLASH",
+        "TID_SKILLTYPE_COMMON",
+        "TID_SKILLTYPE_KO",
+        "TID_SKILLTYPE_PASSIVE",
+        "TID_SKILLTYPE_SUPER"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "csv_logic/skin_confs",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 71,
+      "overlap_samples": [
+        "TID_SKIN_HERO_NAME_BARBARIANKING_COWBOY",
+        "TID_SKIN_HERO_NAME_BARBARIANKING_SPARKLE",
+        "TID_SKIN_HERO_NAME_COUNTESS_CLOWNTESS",
+        "TID_SKIN_HERO_NAME_COUNTESS_COUNTOPUS",
+        "TID_SKIN_HERO_NAME_GRANDWARDEN_STARLOCK",
+        "TID_SKIN_HERO_NAME_MONK_LUCHADOR",
+        "TID_SKIN_HERO_NAME_ROYALCHAMPION_ROYALCADE",
+        "TID_SKIN_HERO_NAME_ROYALCHAMPION_SHELLY",
+        "TID_SKIN_HERO_NAME_SHIELDMAIDEN_VICTORY",
+        "TID_SKIN_HERO_NAME_SKELETONKING_REANIMATED",
+        "TID_SKIN_HERO_NAME_SKELETONKING_UNDERLORD",
+        "TID_SKIN_MINI_NAME_ARCHERQUEEN_QUEENTRON",
+        "TID_SKIN_MINI_NAME_ARCHER_A-1000",
+        "TID_SKIN_MINI_NAME_ARCHER_SPARKLE",
+        "TID_SKIN_MINI_NAME_BANDIT_RACCOON",
+        "TID_SKIN_MINI_NAME_BARBARIAN_BARBARIHEN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "csv_logic/starting_choices",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 3,
+      "overlap_samples": [
+        "TID_BHERO_STARTING_DESC_ARCHERQUEEN",
+        "TID_BHERO_STARTING_DESC_BARBARIANKING",
+        "TID_BHERO_STARTING_DESC_SHIELDMAIDEN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4146,
+      "overlap_samples": [
+        "TID_1",
+        "TID_10",
+        "TID_1_DAY",
+        "TID_1_HOUR",
+        "TID_1_MONTH",
+        "TID_2",
+        "TID_3",
+        "TID_4",
+        "TID_5",
+        "TID_6",
+        "TID_7",
+        "TID_8",
+        "TID_9",
+        "TID_A",
+        "TID_ABILITY_DIALOG_VALKYRIE",
+        "TID_ABILITY_TITLE"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/es",
+      "source_column": "TID",
+      "target_table": "localization/texts",
+      "target_column": "Name",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4146,
+      "overlap_samples": [
+        "TID_1",
+        "TID_10",
+        "TID_1_DAY",
+        "TID_1_HOUR",
+        "TID_1_MONTH",
+        "TID_2",
+        "TID_3",
+        "TID_4",
+        "TID_5",
+        "TID_6",
+        "TID_7",
+        "TID_8",
+        "TID_9",
+        "TID_A",
+        "TID_ABILITY_DIALOG_VALKYRIE",
+        "TID_ABILITY_TITLE"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "csv_client/hints",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 33,
+      "overlap_samples": [
+        "TID_HINT_BANK_LEVEL",
+        "TID_HINT_BANK_LEVEL_REWARD",
+        "TID_HINT_COLLECTOR_LEVEL",
+        "TID_HINT_COLLECTOR_LEVEL_REWARD",
+        "TID_HINT_DAILY_REFRESH",
+        "TID_HINT_DECK_3",
+        "TID_HINT_DIORAMA_DECORATION",
+        "TID_HINT_EMOTE_UNLOCK",
+        "TID_HINT_FRAGMENT_USAGE",
+        "TID_HINT_GALLERY_TAB",
+        "TID_HINT_HERO_MOVEABLE",
+        "TID_HINT_HERO_PROMOTION",
+        "TID_HINT_HERO_PROMOTION_UNLOCK",
+        "TID_HINT_HERO_UNLOCK",
+        "TID_HINT_LEAGUE_ADVANCED_REWARD",
+        "TID_HINT_LEAGUE_RANK_BOARDS"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "csv_logic/alliance_roles",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4,
+      "overlap_samples": [
+        "TID_ALLIANCE_ROLE_CO_LEADER",
+        "TID_ALLIANCE_ROLE_ELDER",
+        "TID_ALLIANCE_ROLE_LEADER",
+        "TID_ALLIANCE_ROLE_MEMBER"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "csv_logic/arenas",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "TID_ARENA_TRAINING_CAMP"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "csv_logic/battle_passes",
+      "target_column": "PassContentTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 1,
+      "overlap_samples": [
+        "TID_BATTLE_PASS_PURCHASE_WORTH"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "csv_logic/board_elements",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 18,
+      "overlap_samples": [
+        "TID_CLONE",
+        "TID_CURSE",
+        "TID_DEDICATION",
+        "TID_DEVILTRADE",
+        "TID_ELECTROPOWER",
+        "TID_ENERGY",
+        "TID_FROZEN",
+        "TID_GROWING",
+        "TID_HEALINGTILE",
+        "TID_HITELIXIR",
+        "TID_INVISIBLE",
+        "TID_JUMPPAD",
+        "TID_LUCK",
+        "TID_SOULSHIELD",
+        "TID_SPOTLIGHT",
+        "TID_TRANSFORM"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "csv_logic/character_tag",
+      "target_column": "NameTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 12,
+      "overlap_samples": [
+        "TID_UNITCLASS_CLAN",
+        "TID_UNITCLASS_ELIXIR",
+        "TID_UNITCLASS_GOBLINS",
+        "TID_UNITCLASS_MAGE",
+        "TID_UNITCLASS_RANGER",
+        "TID_UNITCLASS_RIDER",
+        "TID_UNITCLASS_ROGUE",
+        "TID_UNITCLASS_ROYAL",
+        "TID_UNITCLASS_SAINT",
+        "TID_UNITCLASS_SEA",
+        "TID_UNITCLASS_SPECIALIST",
+        "TID_UNITCLASS_UNDEAD"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "csv_logic/characters",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 72,
+      "overlap_samples": [
+        "TID_BBUILDING_BARREL",
+        "TID_BBUILDING_BOMB",
+        "TID_BBUILDING_ELIXIRCOLLECTOR",
+        "TID_BBUILDING_PVE_DUMMY",
+        "TID_BBUILDING_TRUNK",
+        "TID_BCHARACTER_ANGEL",
+        "TID_BCHARACTER_APPRENTICEMONK",
+        "TID_BCHARACTER_ARCHER",
+        "TID_BCHARACTER_BANDIT",
+        "TID_BCHARACTER_BARBARIAN",
+        "TID_BCHARACTER_BATTLEBOXER",
+        "TID_BCHARACTER_BATTLEHEALER",
+        "TID_BCHARACTER_BLOWDART_GOBLIN",
+        "TID_BCHARACTER_BLOWER",
+        "TID_BCHARACTER_CHOMPY",
+        "TID_BCHARACTER_DAGGER_GOBLIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "csv_logic/characters_heroes",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 13,
+      "overlap_samples": [
+        "TID_BHERO_ARCHERQUEEN",
+        "TID_BHERO_BARBARIANKING",
+        "TID_BHERO_BATTLEMACHINE",
+        "TID_BHERO_FORESTGODDESS",
+        "TID_BHERO_GRANDWARDEN",
+        "TID_BHERO_OLDMONK",
+        "TID_BHERO_PINKFURY",
+        "TID_BHERO_ROYALCHAMPION",
+        "TID_BHERO_SHIELDMAIDEN",
+        "TID_BHERO_SKELETONKING",
+        "TID_BHERO_VAMPIREGIRL",
+        "TID_BHERO_WAVEMASTER",
+        "TID_BOSS_LAVAGOLEM"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "csv_logic/emotes",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 193,
+      "overlap_samples": [
+        "TID_EMOTE_NAME_ANIMATE_1_GOBLIN",
+        "TID_EMOTE_NAME_ANIMATE_2_GOBLINARCHER",
+        "TID_EMOTE_NAME_ANIMATE_3_GOBLINBARBARIAN",
+        "TID_EMOTE_NAME_ANIMATE_4_KINGQUEEN",
+        "TID_EMOTE_NAME_ANIMATE_5_BARBARIAN",
+        "TID_EMOTE_NAME_ANIMATE_6_BARBARIAN",
+        "TID_EMOTE_NAME_ANIMATE_7_RECHARGE",
+        "TID_EMOTE_NAME_ANIMATE_8_HATTRICK",
+        "TID_EMOTE_NAME_ANIMATE_9_LOVESHOT",
+        "TID_EMOTE_NAME_ANIMATE_U7_HEYYOU",
+        "TID_EMOTE_NAME_ANIMATE_U7_OVERTIME",
+        "TID_EMOTE_NAME_ANIMATE_U7_WRECKED",
+        "TID_EMOTE_NAME_APPRENTICEMONK_OHMYMONK",
+        "TID_EMOTE_NAME_APPRENTICEMONK_PHASEDOUT",
+        "TID_EMOTE_NAME_APPRENTICEMONK_WINKIE",
+        "TID_EMOTE_NAME_ARCHERQUEEN_BULLSEYE"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "csv_logic/emotes",
+      "target_column": "TextTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 6,
+      "overlap_samples": [
+        "TID_EMOTE1",
+        "TID_EMOTE2",
+        "TID_EMOTE3",
+        "TID_EMOTE4",
+        "TID_EMOTE5",
+        "TID_EMOTE6"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "csv_logic/exp_levels",
+      "target_column": "UnlocksTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 7,
+      "overlap_samples": [
+        "TID_EXPLEVELS_UNLOCK_LEVEL_3",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_5",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_8",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_EVENT",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_PVE",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_RAIDBOSS",
+        "TID_EXPLEVELS_UNLOCK_LEVEL_RUMBLEMAIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "csv_logic/locations",
+      "target_column": "DescTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 8,
+      "overlap_samples": [
+        "TID_BOARD_DESC_BARBTRON_PLANT",
+        "TID_BOARD_DESC_FISH_TOWN",
+        "TID_BOARD_DESC_HEALING_TEMPLE",
+        "TID_BOARD_DESC_LAVE_LAND",
+        "TID_BOARD_DESC_MISTY_FOREST",
+        "TID_BOARD_DESC_UNDER",
+        "TID_BOARD_DESC_VAMPIRE_CASTLE",
+        "TID_BOARD_DESC_WINDY_PLAIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "csv_logic/locations",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 13,
+      "overlap_samples": [
+        "TID_BOARD_NAME_BARBTRON_PLANT",
+        "TID_BOARD_NAME_FISH_TOWN",
+        "TID_BOARD_NAME_FROZEN_PEAK",
+        "TID_BOARD_NAME_HEALING_TEMPLE",
+        "TID_BOARD_NAME_LAVA_LAND",
+        "TID_BOARD_NAME_MISTY_FOREST",
+        "TID_BOARD_NAME_ROBO_RIDGE",
+        "TID_BOARD_NAME_SANDVENTURE",
+        "TID_BOARD_NAME_SLEEPY_PLAINS",
+        "TID_BOARD_NAME_STADIUM",
+        "TID_BOARD_NAME_UNDER",
+        "TID_BOARD_NAME_VAMPIRE_CASTLE",
+        "TID_BOARD_NAME_WINDY_PLAIN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "csv_logic/player_avatars",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 84,
+      "overlap_samples": [
+        "TID_AVATAR_ANIMATE_FEARME",
+        "TID_AVATAR_ANIMATE_MELIKEY",
+        "TID_AVATAR_NAME_STILL_BANDIT_01",
+        "TID_AVATAR_NAME_STILL_BANDIT_RACCOON",
+        "TID_AVATAR_NAME_STILL_BARBARIAN_BARKBARIAN",
+        "TID_AVATAR_NAME_STILL_BARBKING_LV15",
+        "TID_AVATAR_NAME_STILL_DEFAULT",
+        "TID_AVATAR_NAME_STILL_FORESTGODDESS_01",
+        "TID_AVATAR_NAME_STILL_FORESTGODDESS_ASTRAL",
+        "TID_AVATAR_NAME_STILL_ICEWIZARD_ARCTICMAGE",
+        "TID_AVATAR_NAME_STILL_LUMBERJACK_LUMBERDALE",
+        "TID_AVATAR_NAME_STILL_MINICOLLECTION_28",
+        "TID_AVATAR_NAME_STILL_MUSKETEER_MUSCATEER",
+        "TID_AVATAR_NAME_STILL_PASS_01",
+        "TID_AVATAR_NAME_STILL_PASS_02",
+        "TID_AVATAR_NAME_STILL_PASS_03"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "csv_logic/regions",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 261,
+      "overlap_samples": [
+        "TID_AFGHANISTAN",
+        "TID_AFRICA",
+        "TID_ALAND_ISLANDS",
+        "TID_ALBANIA",
+        "TID_ALGERIA",
+        "TID_AMERICAN_SAMOA",
+        "TID_ANDORRA",
+        "TID_ANGOLA",
+        "TID_ANGUILLA",
+        "TID_ANTARCTICA",
+        "TID_ANTIGUA_AND_BARBUDA",
+        "TID_ARGENTINA",
+        "TID_ARMENIA",
+        "TID_ARUBA",
+        "TID_ASCENSION_ISLAND",
+        "TID_ASIA"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "csv_logic/resources",
+      "target_column": "CapFullTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 3,
+      "overlap_samples": [
+        "TID_EXP_CAP_FULL",
+        "TID_GOLD_CAP_FULL",
+        "TID_PROMOTIONTOKEN_FULL"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "csv_logic/resources",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 17,
+      "overlap_samples": [
+        "TID_BATTLEROYALE_END_SCREEN_DETAILS_PASS_POINTS",
+        "TID_BATTLEROYALE_END_SCREEN_DETAILS_TROPHY",
+        "TID_DIAMONDS",
+        "TID_EXP",
+        "TID_GACHA_TICKET_1",
+        "TID_GACHA_TICKET_2",
+        "TID_GACHA_TICKET_3",
+        "TID_GALLERY_EXP",
+        "TID_GOLD",
+        "TID_PROMOTIONTOKEN",
+        "TID_RANKPOINTS",
+        "TID_SEASONPOINTS",
+        "TID_STARSHARD",
+        "TID_WILDHERO_COMMON",
+        "TID_WILDHERO_EPIC",
+        "TID_WILDHERO_RARE"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "csv_logic/resources",
+      "target_column": "TooltipTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 8,
+      "overlap_samples": [
+        "TID_DIAMONDS_TOOLTIP",
+        "TID_GACHA_TICKET_1_TOOLTIP",
+        "TID_GACHA_TICKET_2_TOOLTIP",
+        "TID_GACHA_TICKET_3_TOOLTIP",
+        "TID_GOLD_TOOLTIP",
+        "TID_PROMOTIONTOKEN_TOOLTIP",
+        "TID_STARSHARD_TOOLTIP",
+        "TID_WILDFRAGMENT_TOOLTIP"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "csv_logic/skill_type",
+      "target_column": "DescTID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4,
+      "overlap_samples": [
+        "TID_KWDESC_CLASH",
+        "TID_KWDESC_KO",
+        "TID_KWDESC_PASSIVE",
+        "TID_KWDESC_SUPER"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "csv_logic/skill_type",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 5,
+      "overlap_samples": [
+        "TID_SKILLTYPE_CLASH",
+        "TID_SKILLTYPE_COMMON",
+        "TID_SKILLTYPE_KO",
+        "TID_SKILLTYPE_PASSIVE",
+        "TID_SKILLTYPE_SUPER"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "csv_logic/skin_confs",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 71,
+      "overlap_samples": [
+        "TID_SKIN_HERO_NAME_BARBARIANKING_COWBOY",
+        "TID_SKIN_HERO_NAME_BARBARIANKING_SPARKLE",
+        "TID_SKIN_HERO_NAME_COUNTESS_CLOWNTESS",
+        "TID_SKIN_HERO_NAME_COUNTESS_COUNTOPUS",
+        "TID_SKIN_HERO_NAME_GRANDWARDEN_STARLOCK",
+        "TID_SKIN_HERO_NAME_MONK_LUCHADOR",
+        "TID_SKIN_HERO_NAME_ROYALCHAMPION_ROYALCADE",
+        "TID_SKIN_HERO_NAME_ROYALCHAMPION_SHELLY",
+        "TID_SKIN_HERO_NAME_SHIELDMAIDEN_VICTORY",
+        "TID_SKIN_HERO_NAME_SKELETONKING_REANIMATED",
+        "TID_SKIN_HERO_NAME_SKELETONKING_UNDERLORD",
+        "TID_SKIN_MINI_NAME_ARCHERQUEEN_QUEENTRON",
+        "TID_SKIN_MINI_NAME_ARCHER_A-1000",
+        "TID_SKIN_MINI_NAME_ARCHER_SPARKLE",
+        "TID_SKIN_MINI_NAME_BANDIT_RACCOON",
+        "TID_SKIN_MINI_NAME_BARBARIAN_BARBARIHEN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "csv_logic/starting_choices",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 3,
+      "overlap_samples": [
+        "TID_BHERO_STARTING_DESC_ARCHERQUEEN",
+        "TID_BHERO_STARTING_DESC_BARBARIANKING",
+        "TID_BHERO_STARTING_DESC_SHIELDMAIDEN"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "localization/cns",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4146,
+      "overlap_samples": [
+        "TID_1",
+        "TID_10",
+        "TID_1_DAY",
+        "TID_1_HOUR",
+        "TID_1_MONTH",
+        "TID_2",
+        "TID_3",
+        "TID_4",
+        "TID_5",
+        "TID_6",
+        "TID_7",
+        "TID_8",
+        "TID_9",
+        "TID_A",
+        "TID_ABILITY_DIALOG_VALKYRIE",
+        "TID_ABILITY_TITLE"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    },
+    {
+      "source_table": "localization/texts",
+      "source_column": "Name",
+      "target_table": "localization/es",
+      "target_column": "TID",
+      "relationship_kind": "observed_value_overlap_candidate",
+      "overlap_count": 4146,
+      "overlap_samples": [
+        "TID_1",
+        "TID_10",
+        "TID_1_DAY",
+        "TID_1_HOUR",
+        "TID_1_MONTH",
+        "TID_2",
+        "TID_3",
+        "TID_4",
+        "TID_5",
+        "TID_6",
+        "TID_7",
+        "TID_8",
+        "TID_9",
+        "TID_A",
+        "TID_ABILITY_DIALOG_VALKYRIE",
+        "TID_ABILITY_TITLE"
+      ],
+      "foreign_key_status": "candidate_not_proven",
+      "provenance": "decoded CSV value overlap and column-name candidate rule"
+    }
+  ],
+  "edge_status": "Observed overlaps are candidates only; no undocumented semantics are asserted.",
+  "provenance": "decoded CSV tables"
+}

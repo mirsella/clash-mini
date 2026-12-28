@@ -1,0 +1,42 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"GachaPage",
+		"children":[
+			{
+				"name":"bg",
+				"type":1,
+				"resource_mc":"sc/ui/gacha_bg_grp | 49e9c85e-c09b-4503-b3a2-c457c0a6c281",
+				"comps":[{"_t":"Layout","x":{"anchor_max":1,"pivot":0.5},"y":{"anchor_max":1,"pivot":0.5}}]
+			},
+			{
+				"name":"header",
+				"type":1,
+				"resource_mc":"sc/ui/gacha_top_animation | 49e9c85e-7c4c-4e49-8d87-4b49b6673ace",
+				"comps":[{"_t":"Layout","x":{"anchor_min":0.5,"anchor_max":0.5,"pivot":0.5},"y":{"offset_min":55,"pivot":1}}]
+			},
+			{
+				"name":"scroll_area",
+				"type":5,
+				"binds":[{"n":"vertical","v":true},{"n":"horizontal"},{"n":"pan","v":true},{"n":"pinch"},{"n":"mask","v":true}],
+				"comps":[{"_t":"Layout","x":{"anchor_max":1},"y":{"offset_min":80,"anchor_max":1}}]
+			},
+			{
+				"name":"button_back",
+				"type":4,
+				"resource_mc":"sc/ui_challenge/btn_common_back | 49e9c85e-3fda-4709-b8e3-2fe664cb2554",
+				"comps":[{"_t":"Layout","x":{"offset_min":115,"pivot":1},"y":{"anchor_min":1,"offset_min":-80,"anchor_max":1,"pivot":0.5}}]
+			}
+		],
+		"binds":[
+			{"n":"button_back","t":3,"v":"button_back"},
+			{"n":"header","t":3,"v":"header"},
+			{"n":"bg","t":3,"v":"bg"},
+			{"n":"scroll_area","t":3,"v":"scroll_area"}
+		],
+		"comps":[
+			{"_t":"Layout","x":{"anchor_max":1},"y":{"anchor_max":1}},
+			{"_t":"CanvasScaler","scale":{"mode":1,"ref_size":{"x":590,"y":1277}}}
+		]
+	}
+}

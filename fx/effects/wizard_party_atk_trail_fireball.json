@@ -1,0 +1,21 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_wizard_party_atk_trail_fireball_smoke_01 | 21fb952f-f531-b554-b557-c852f1de586d","FollowPosition":true,"FollowAngle":true,"Offset":{},"ComponentScale":0.49,"StartTime":0.1},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/wizard_fire_project_red | 49e9c85e-d00e-4b56-acdd-217387e81ea1",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"ComponentScale":0.6,
+			"StartTime":0.07,
+			"Loop":true
+		},
+		{"Type":"particle_emitter","Layer":5,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_wizard_party_atk_trail_fireball_sparks_01 | 21fb952f-549b-7555-3416-b017e32b2d76","FollowPosition":true,"FollowAngle":true,"Offset":{},"ComponentScale":0.4},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_wizard_party_atk_trail_fireball_smoke_02 | 21fb952f-3c2d-b551-9c52-c852f1db586d","FollowPosition":true,"FollowAngle":true,"Offset":{},"ComponentScale":0.49,"StartTime":0.1}
+	]
+}

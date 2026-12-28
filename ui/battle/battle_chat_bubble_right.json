@@ -1,0 +1,16 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"BattleChatBubble",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"resource_mc":"sc/ui_ingame/chat_bubble_right_anim | 49e9c85e-c543-487b-9751-9b8c8d35f510",
+				"children":[
+					{"name":"bubble","type":1,"children":[{"name":"text_chat","type":2}]}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,33 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Out","Animation":"sc3d/prop_box_out | ec79f249-d3f0-4853-938f-be0c50c8343f"},
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"Animation":"sc3d/prop_box_idle | ec79f249-85e7-4145-859d-8dc7c960637a"},
+		{
+			"Type":"AnimClip",
+			"Name":"Open",
+			"Animation":"sc3d/prop_box_open_common | ec79f249-13a6-4e13-93fb-12074c7717b9",
+			"Events":[
+				{"Event":"Marker","Name":"chest_open","Frame":1},
+				{"Event":"Marker","Name":"chest_open_finished","Frame":14},
+				{"Event":"Effect","Effect":"fx/effects/ui_minibox_open | 9047f5ea-6570-6de5-a5cf-3c7aa7cfa38f","Frame":1},
+				{"Event":"Effect","Effect":"fx/effects/chest_open_star_03 | 9047f5ea-34ef-6214-9441-5f97b73c3fb9","Frame":1},
+				{"Event":"Effect","Effect":"fx/effects/ui_chest_open | 9047f5ea-5acf-6a9a-9a9a-420ee2097ed6","Frame":1}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"OpenNew",
+			"Animation":"sc3d/prop_box_open_rare | ec79f249-26a8-41a6-a6e8-fc278ad8d27c",
+			"Events":[
+				{"Event":"Marker","Name":"chest_open","Frame":1},
+				{"Event":"Marker","Name":"chest_open_finished","Frame":14},
+				{"Event":"Effect","Effect":"fx/effects/ui_box_open_anticipation_effect_hero | 9047f5ea-7f5c-687f-bf74-366dcf98ad68","Frame":1},
+				{"Event":"Effect","Effect":"fx/effects/ui_minibox_rare_open | 9047f5ea-fac8-60ba-baaa-ed0df2916b94","Frame":14},
+				{"Event":"Effect","Effect":"fx/effects/chest_open_herobox_bg | 9047f5ea-4d8a-6c0d-8d49-df3b81aa4f80","Frame":14},
+				{"Event":"Effect","Effect":"fx/effects/chest_open_star_03 | 9047f5ea-34ef-6214-9441-5f97b73c3fb9","Frame":14}
+			]
+		},
+		{"Type":"AnimClip","Name":"InChestIdle","Animation":"sc3d/prop_box_inbox | ec79f249-7f80-427f-bfc0-f0e275ca1963","Events":[{"Event":"Effect","Effect":"fx/effects/ui_minibox_idle | 9047f5ea-4f16-6f2f-af0f-47ad777497bb"}]},
+		{"Type":"AnimClip","Name":"Spawn","Animation":"sc3d/prop_box_spawn_common | ec79f249-7a79-405a-9abe-1a44b72e7a66","TransOutTime":0.4}
+	]
+}

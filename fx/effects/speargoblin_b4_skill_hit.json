@@ -1,0 +1,44 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_speargoblin_b4_pushhit_off05 | 21fb952f-d324-6833-b34a-f67652d7f691","FollowPosition":true,"Offset":{"z":0.8},"ComponentScale":0.55},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_speargoblin_b4_skill_hit01 | 21fb952f-a21d-6d82-82e8-c08a3b690795",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"FollowBone":"Spine1",
+			"Offset":{},
+			"AbsoluteOffset":true
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_speargoblin_b4_pushhit_off02 | 21fb952f-b22c-68b2-b252-f67652dcf691",
+			"FollowPosition":true,
+			"FollowScale":true,
+			"FollowBone":"Spine1",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.95
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/speargoblin_b4_skill_hit_offset | 49e9c85e-774b-454c-a28e-f5e575c646fb",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.72,
+			"ForcedLength":700000
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_speargoblin_b4_pushhit05 | 21fb952f-7af8-6f9a-9a44-fa11df6803fd","FollowPosition":true,"FollowAngle":true,"FollowBone":"Spine1","Offset":{},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/skin_flux/sfx_mini_skin_flux_skill_hit | 0e32651a-2092-9ccf-0e28-3c2a1dd6138f"}
+	]
+}

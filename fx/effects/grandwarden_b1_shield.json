@@ -1,0 +1,18 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Space_Shield | 49e9c85e-26c8-4b7d-ba49-f1fc97463951",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.5},
+			"ComponentScale":1,
+			"ForcedLength":1000
+		},
+		{"Type":"sound","Sound":"soundbanks/bat_buff/bat_buff_defense | 0e32651a-8f09-4bef-aff2-d8d18649c0e3"},
+		{"Type":"sub_effect","SubEffect":"fx/effects/grandwarden_b1_ground | 9047f5ea-78f5-bc3e-9824-d4163af6c932","Offset":{},"ComponentScale":1}
+	]
+}

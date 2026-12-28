@@ -1,0 +1,53 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"UnitCollectionPage",
+		"children":[
+			{
+				"name":"bg",
+				"type":1,
+				"resource_mc":"sc/ui_home_usl/item_unitpool_bg | 49e9c85e-a079-4f31-8830-0a8c31b1f6b5",
+				"comps":[
+					{
+						"_t":"Layout",
+						"x":{"offset_min":-80,"anchor_max":1,"offset_max":80,"pivot":0.5},
+						"y":{"offset_min":-80,"anchor_max":1,"offset_max":80,"pivot":0.5}
+					}
+				]
+			},
+			{
+				"name":"scroll_area",
+				"type":5,
+				"binds":[{"n":"vertical","v":true},{"n":"horizontal"},{"n":"pan","v":true},{"n":"pinch"},{"n":"mask","v":true}],
+				"comps":[{"_t":"Layout","x":{"anchor_max":1},"y":{"offset_min":148,"anchor_max":1,"offset_max":-140}}]
+			},
+			{
+				"name":"top_bar",
+				"base":"ui/unit_pool/total_usl_bar | 69679a2e-055e-3fb9-858d-d7e83a1c885d",
+				"type":3,
+				"comps":[{"_t":"Layout","x":{"anchor_min":0.5,"anchor_max":0.5,"offset_max":200,"pivot":0.5},"y":{"offset_min":180,"pivot":1}}]
+			},
+			{
+				"name":"header",
+				"type":1,
+				"resource_mc":"sc/ui_home_usl/item_unitpool_banner_top | 49e9c85e-66f4-4c98-9b53-2a341686e2cf",
+				"comps":[{"_t":"Layout","x":{"anchor_min":0.5,"anchor_max":0.5,"pivot":0.5},"y":{"offset_min":55,"pivot":1}}]
+			},
+			{
+				"name":"btn_info",
+				"type":4,
+				"resource_mc":"sc/ui_home_usl/btn_unitPool_info | 49e9c85e-e526-418e-9b6f-5d0039e07b2f",
+				"comps":[{"_t":"Layout","x":{"anchor_min":0.5,"offset_min":-270,"anchor_max":0.5,"pivot":0.5},"y":{"offset_min":80,"pivot":0.5}}]
+			}
+		],
+		"binds":[
+			{"n":"usl_progress_bar","t":3,"v":"top_bar"},
+			{"n":"scroll_area","t":3,"v":"scroll_area"},
+			{"n":"info_button","t":3,"v":"btn_info"}
+		],
+		"comps":[
+			{"_t":"Layout","x":{"anchor_max":1},"y":{"anchor_max":1}},
+			{"_t":"CanvasScaler","scale":{"mode":1,"ref_size":{"x":590,"y":1277},"auto_weight":true}}
+		]
+	}
+}

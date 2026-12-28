@@ -1,0 +1,30 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"BattleAnnouncement",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"resource_mc":"sc/ui_ingame/ingame_kill_grp | 49e9c85e-d7ef-4b2b-8b66-143a470bdb3d",
+				"children":[
+					{"name":"unit_icon","type":1,"children":[{"name":"icon_placeholder","type":1}]},
+					{"name":"text_title","type":1,"children":[{"name":"text","type":2}]},
+					{"name":"text_num","type":1,"children":[{"name":"text","type":2}]}
+				],
+				"comps":[{"_t":"Layout","x":{"anchor_min":1,"anchor_max":1,"pivot":0.5},"y":{}}]
+			}
+		],
+		"binds":[
+			{"n":"text_title","t":3,"v":"_clip/text_title/text"},
+			{"n":"text_num","t":3,"v":"_clip/text_num/text"},
+			{"n":"scaleX","t":2,"v":1},
+			{"n":"scaleY","t":2,"v":1},
+			{"n":"height","t":2,"v":160}
+		],
+		"comps":[
+			{"_t":"Layout","x":{"anchor_max":1},"y":{"anchor_max":1}},
+			{"_t":"CanvasScaler","scale":{"mode":1,"ref_size":{"x":590,"y":1277}}}
+		]
+	}
+}

@@ -1,0 +1,3 @@
+{
+	"Components":[{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/effects/em_skeletonking_victory_02 | 21fb952f-d240-3e33-9280-88e12c06f6e2","FollowPosition":true,"FollowBone":"Hand_L","Offset":{},"ComponentScale":1.6}]
+}

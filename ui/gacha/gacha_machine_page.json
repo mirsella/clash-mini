@@ -1,0 +1,33 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"GachaRewardPopup",
+		"children":[
+			{
+				"name":"gacha_machine_bg_anim",
+				"type":1,
+				"resource_mc":"sc/ui/gacha_machine_bg_anim | 49e9c85e-7330-468b-b21b-f780b3865b8f",
+				"comps":[{"_t":"Layout","x":{"anchor_min":0.5,"anchor_max":0.5,"pivot":0.5},"y":{"anchor_min":0.5,"anchor_max":0.5,"pivot":0.5}}]
+			},
+			{
+				"name":"pivot",
+				"type":1,
+				"resource_mc":"sc/ui/gacha_pivot | 49e9c85e-3bad-4e60-9f09-274a122a5d5c",
+				"comps":[{"_t":"Layout","x":{"anchor_min":0.5,"anchor_max":0.5,"pivot":0.5},"y":{"anchor_min":0.5,"anchor_max":0.5,"pivot":0.5}}]
+			},
+			{
+				"name":"gacha_machine_txt_click",
+				"type":1,
+				"resource_mc":"sc/ui/gacha_machine_txt_click | 49e9c85e-be4d-4463-bcfd-1f37bd2e4ba8",
+				"comps":[
+					{
+						"_t":"Layout",
+						"x":{"anchor_min":0.5,"anchor_max":0.5,"pivot":0.5},
+						"y":{"anchor_min":1,"offset_min":-40,"anchor_max":1,"pivot":1}
+					}
+				]
+			}
+		],
+		"comps":[{"_t":"Layout","x":{"anchor_max":1},"y":{"anchor_max":1}}]
+	}
+}

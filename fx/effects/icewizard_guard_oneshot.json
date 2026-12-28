@@ -1,0 +1,7 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_icewizard_guard_oneshot_smoke01 | 21fb952f-01c6-efc7-a1c8-4a3c343c3f0a","FollowPosition":true,"Offset":{},"ComponentScale":0.4},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_icewizard_guard_oneshot_smoke02 | 21fb952f-48c1-efc4-88c3-4a3c34393f0a","Offset":{},"ComponentScale":0.35},
+		{"Type":"sound","Sound":"soundbanks/minis_icewizard/sfx_icewizard_icecube | 0e32651a-168d-4236-b656-86f2900af431"}
+	]
+}

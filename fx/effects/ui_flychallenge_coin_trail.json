@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","BlendMode":1,"Layer":5,"ParticleEmitter":"fx/particles/bd_twinkle_loop_04 | 21fb952f-2c5d-6e6c-ac21-c40c9488a98f","FollowPosition":true,"Offset":{},"ComponentScale":10},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/ui/icon_crystal_coin_s | 49e9c85e-1df0-4904-8c37-2b246af84a7b",
+			"TimeScale":1,
+			"Alpha":1,
+			"Offset":{},
+			"ComponentScale":80,
+			"Loop":true
+		}
+	]
+}

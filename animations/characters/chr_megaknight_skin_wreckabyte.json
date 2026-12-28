@@ -1,0 +1,145 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle_Alt_00","StateTags":["Default"],"Animation":"sc3d/chr_megaknight_skin_wreckabyte_idle | ec79f249-fb63-4b9b-9bbc-0c1ca7e9e62b","TransInTime":0.1,"TransOutTime":0.1},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_megaknight_skin_wreckabyte_attack | ec79f249-b957-43f9-b930-ecaa3c010dcc",
+			"TransInTime":0.099999994,
+			"TransOutTime":0.099999994,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":19},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":1},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":19},
+				{"Event":"Effect","Effect":"fx/effects/sfx_mini_skin_wreckabyte_atk | 9047f5ea-f1be-6951-9113-e544e4f788e3"}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SecondarySkill",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_megaknight_skin_wreckabyte_attack | ec79f249-b957-43f9-b930-ecaa3c010dcc",
+			"TransInTime":0.099999994,
+			"TransOutTime":0.099999994,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":19},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":1},
+				{"Event":"Effect","Effect":"fx/effects/megaknight_atk_pickup | 9047f5ea-6411-65a4-a475-0c98e04686d9","Frame":1},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":19},
+				{"Event":"Effect","Effect":"fx/effects/megaknight_atk_drop | 9047f5ea-65ce-6d65-a5f5-41fbf4a222c1","Frame":19}
+			]
+		},
+		{"Type":"AnimClip","Name":"Victory_start","StateTags":["Combat"],"Animation":"sc3d/chr_megaknight_skin_wreckabyte_victory | ec79f249-ff28-4a5f-9ff5-45686170de0e","StartFrame":0,"EndFrame":74},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveUp",
+			"Controller":"Skill_WindUp",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_megaknight_skin_wreckabyte_skill_start | ec79f249-7f6d-4fbf-bf94-238bc2d9814b",
+			"BaseSpeed":0.9,
+			"TransOutTime":0.05,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/mechamegaknight_ulti_jump | 9047f5ea-a83c-6488-889d-1a4c88854ce6","Frame":6},{"Event":"Effect","Effect":"fx/effects/mechamegaknight_ulti_footfire | 9047f5ea-e446-6584-84fd-87efc7d7e2c3","Frame":6},{"Event":"Effect","Effect":"fx/effects/sfx_mini_skin_wreckabyte_skill_cast | 9047f5ea-0c27-6aac-acfc-5099b736c6d4"}]
+		},
+		{"Type":"AnimClip","Name":"SpecialLoop","Loop":true,"Controller":"Skill_Loop","StateTags":["Combat"],"Animation":"sc3d/chr_megaknight_skin_wreckabyte_skill_loop | ec79f249-29c4-48c9-899f-285a496e08a6"},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveDown",
+			"Controller":"Skill_WindDown",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_megaknight_skin_wreckabyte_skill_end | ec79f249-e693-40c6-8628-40f5c50c8ac8",
+			"Events":[
+				{"Event":"Effect","Effect":"fx/effects/skin_wreckbyte_skill_01 | 9047f5ea-c545-6d45-8521-f39400f16b58","Frame":1},
+				{"Event":"Effect","Effect":"fx/effects/sfx_mini_skin_wreckabyte_skill_end | 9047f5ea-2069-6460-a0ec-584a735cf8bf","Frame":25},
+				{"Event":"Effect","Effect":"fx/effects/sfx_mini_skin_wreckabyte_skill_hit | 9047f5ea-049f-62e4-a4c1-d76273493deb","Frame":3}
+			]
+		},
+		{"Type":"AnimClip","Name":"JumpMove_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_megaknight_skin_wreckabyte_jump_l | ec79f249-1299-4632-b2d1-7ec672547459","StartFrame":0,"EndFrame":2},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove_jump_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_megaknight_skin_wreckabyte_jump_l | ec79f249-1299-4632-b2d1-7ec672547459",
+			"StartFrame":3,
+			"EndFrame":16,
+			"Events":[{"Event":"Marker","Name":"camerashake","Frame":16}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_megaknight_skin_wreckabyte_jump_l | ec79f249-1299-4632-b2d1-7ec672547459",
+			"StartFrame":17,
+			"EndFrame":20,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_mini_skin_wreckabyte_move | 9047f5ea-6cd8-612c-acb1-085f819fafb3"}]
+		},
+		{"Type":"Sequence","Name":"JumpMove","Controller":"JumpMoveSeq","StateTags":["Combat"],"SubStates":["JumpMove_jump_start","JumpMove_jump_in_air","JumpMove_jump_landing"]},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_megaknight_skin_wreckabyte_jump_r | ec79f249-4041-42a0-a03e-776ac9a26315","StartFrame":0,"EndFrame":2},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2_jump_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_megaknight_skin_wreckabyte_jump_r | ec79f249-4041-42a0-a03e-776ac9a26315",
+			"StartFrame":3,
+			"EndFrame":16,
+			"Events":[{"Event":"Marker","Name":"camerashake","Frame":16}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_megaknight_skin_wreckabyte_jump_r | ec79f249-4041-42a0-a03e-776ac9a26315",
+			"StartFrame":17,
+			"EndFrame":20,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/sfx_mini_skin_wreckabyte_move | 9047f5ea-6cd8-612c-acb1-085f819fafb3"}]
+		},
+		{"Type":"Sequence","Name":"JumpMove2","Controller":"JumpMoveSeq","StateTags":["Combat"],"SubStates":["JumpMove2_jump_start","JumpMove2_jump_in_air","JumpMove2_jump_landing"]},
+		{"Type":"AnimClip","Name":"TurnLeft","Loop":true,"Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_megaknight_skin_wreckabyte_idle_alt_01 | ec79f249-614b-47a1-a13f-8bbce2201dab","TransInTime":0.099999994,"TransOutTime":0.099999994},
+		{"Type":"AnimClip","Name":"TurnRight","Loop":true,"Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_megaknight_skin_wreckabyte_idle_alt_01 | ec79f249-614b-47a1-a13f-8bbce2201dab","TransInTime":0.099999994,"TransOutTime":0.099999994},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_megaknight_skin_wreckabyte_dizzy | ec79f249-b3c5-4e13-9332-4740f29243e2"},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_megaknight_skin_wreckabyte_knockout | ec79f249-5ddf-4c9d-9d04-25ff5539afb1"},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_megaknight_skin_wreckabyte_knockout | ec79f249-5ddf-4c9d-9d04-25ff5539afb1"},
+		{"Type":"AnimClip","Name":"CollectionView_Alt_00","StateTags":["Collection"],"Animation":"sc3d/chr_megaknight_skin_wreckabyte_deck_idle | ec79f249-099c-4329-a9f7-c9162b592ab9","TransInTime":0.099999994,"TransOutTime":0.099999994},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_megaknight_skin_wreckabyte_knockout | ec79f249-5ddf-4c9d-9d04-25ff5539afb1"},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_land",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_megaknight_skin_wreckabyte_drop | ec79f249-6c1e-4f2c-ac6b-779718c9ba7d",
+			"TransInTime":0.099999994,
+			"TransOutTime":0.099999994,
+			"StartFrame":4,
+			"EndFrame":33,
+			"Events":[{"Event":"Marker","Name":"camerashake","Frame":30},{"Event":"Effect","Effect":"fx/effects/board_unit_drop_effect_heavy | 9047f5ea-86eb-6d06-86e7-7c92f72a4dee","Frame":30},{"Event":"Effect","Effect":"fx/effects/sfx_mini_skin_wreckabyte_drop | 9047f5ea-f460-6134-b440-8251c9ff7be1"}]
+		},
+		{"Type":"AnimClip","Name":"Drop_inair","StateTags":["Combat"],"Animation":"sc3d/chr_megaknight_skin_wreckabyte_drop | ec79f249-6c1e-4f2c-ac6b-779718c9ba7d","StartFrame":0,"EndFrame":0},
+		{"Type":"AnimClip","Name":"OpenChest","Loop":true,"StateTags":["Chest"],"Animation":"sc3d/chr_megaknight_skin_wreckabyte_idle_alt_01 | ec79f249-614b-47a1-a13f-8bbce2201dab","TransInTime":0.099999994,"TransOutTime":0.099999994},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_megaknight_skin_wreckabyte_dizzy | ec79f249-b3c5-4e13-9332-4740f29243e2","StartFrame":24,"EndFrame":24},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{
+			"Type":"AnimClip",
+			"Name":"Victory_loop",
+			"Loop":true,
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_megaknight_skin_wreckabyte_victory | ec79f249-ff28-4a5f-9ff5-45686170de0e",
+			"StartFrame":75,
+			"EndFrame":135,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/skin_wreckbyte_victory | 9047f5ea-1a40-6f1a-9af5-b4d745c1e9b4","NotLooped":true},{"Event":"Effect","Effect":"fx/effects/mechamegaknight_ulti_footfire | 9047f5ea-e446-6584-84fd-87efc7d7e2c3"}]
+		},
+		{"Type":"Sequence","Name":"Victory","StateTags":["Combat"],"SubStates":["Victory_start","Victory_loop"]},
+		{"Type":"AnimClip","Name":"Drop_holding","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_megaknight_skin_wreckabyte_drop | ec79f249-6c1e-4f2c-ac6b-779718c9ba7d","StartFrame":0,"EndFrame":0},
+		{"Type":"AnimClip","Name":"CollectionView_Alt_01","StateTags":["Collection"],"Animation":"sc3d/chr_megaknight_skin_wreckabyte_deck_idle_alt_01 | ec79f249-23a6-4ca3-a332-8046a07aa542"},
+		{"Type":"AnimClip","Name":"Deck_Alt_00","StateTags":["Deck"],"Animation":"sc3d/chr_megaknight_skin_wreckabyte_deck_idle | ec79f249-099c-4329-a9f7-c9162b592ab9"},
+		{"Type":"AnimClip","Name":"Deck_Alt_01","StateTags":["Deck"],"Animation":"sc3d/chr_megaknight_skin_wreckabyte_deck_idle_alt_01 | ec79f249-23a6-4ca3-a332-8046a07aa542"},
+		{"Type":"Random","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"SubStates":["CollectionView_Alt_00","CollectionView_Alt_00","CollectionView_Alt_01","CollectionView_Alt_02"]},
+		{"Type":"Random","Name":"Deck","Loop":true,"StateTags":["Deck"],"SubStates":["Deck_Alt_00","Deck_Alt_00","Deck_Alt_01","Deck_Alt_02"]},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_inair","Drop_land"]},
+		{"Type":"AnimClip","Name":"Idle_Alt_01","StateTags":["Default"],"Animation":"sc3d/chr_megaknight_skin_wreckabyte_idle_alt_01 | ec79f249-614b-47a1-a13f-8bbce2201dab"},
+		{"Type":"Random","Name":"Idle","Loop":true,"StateTags":["Default"],"SubStates":["Idle_Alt_00","Idle_Alt_01"]},
+		{"Type":"AnimClip","Name":"Deck_Alt_02","StateTags":["Deck"],"Animation":"sc3d/chr_megaknight_skin_wreckabyte_deck_idle_alt_02 | ec79f249-f233-4792-926f-2c37b811b2bd"},
+		{"Type":"AnimClip","Name":"CollectionView_Alt_02","StateTags":["Collection"],"Animation":"sc3d/chr_megaknight_skin_wreckabyte_deck_idle_alt_02 | ec79f249-f233-4792-926f-2c37b811b2bd"}
+	],
+	"DefaultState":"Idle"
+}

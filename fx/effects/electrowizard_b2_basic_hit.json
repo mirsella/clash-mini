@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","BlendMode":1,"Layer":4,"ParticleEmitter":"fx/particles/em_electrowizard_b2_basic_hit02 | 21fb952f-a547-6da5-a51a-13604f88a2e3","FollowPosition":true,"FollowBone":"Spine1","Offset":{},"ComponentScale":1.4},
+		{"Type":"sound","Sound":"soundbanks/bat_hit/bat_hit_electric | 0e32651a-6cf8-48cc-8cc5-7cb242741ad8"},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/electrowizard_def_atk_spark | 21fb952f-23e2-65e3-a30e-a725073e9c2b","FollowBone":"Hip","Offset":{},"ComponentScale":1},
+		{
+			"Type":"fresnel",
+			"FresnelColor":{"r":0.98039216,"g":0.39215687,"b":1,"a":1},
+			"FresnelStrength":15,
+			"FresnelIOR":1.1999999,
+			"FresnelFadeOutTime":1,
+			"ForcedLength":0.1
+		},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_electricity_b2_strak01 | 21fb952f-b29c-6e52-929a-4fc80d543de3","FollowPosition":true,"FollowBone":"Spine1","Offset":{},"ComponentScale":1.4}
+	]
+}

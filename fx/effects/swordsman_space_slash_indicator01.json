@@ -1,0 +1,3 @@
+{
+	"Components":[{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/swordsman_space_em_area_indicator | 21fb952f-64a9-6264-a4d9-2882d2364366","Offset":{},"ComponentScale":1,"Loop":true}]
+}

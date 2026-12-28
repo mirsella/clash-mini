@@ -1,0 +1,17 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/electrowizard_b2_skill_atk_hand_l2 | 49e9c85e-1de1-400c-b9d0-be491e088436",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Hand_L",
+			"Offset":{},
+			"ComponentScale":1.5
+		},
+		{"Type":"sub_effect","SubEffect":"fx/effects/electrowizard_b2_skill_atk_hand_lfile | 9047f5ea-3eaf-6f7e-bed4-d1ec902acb8c","Offset":{},"ComponentScale":1}
+	]
+}

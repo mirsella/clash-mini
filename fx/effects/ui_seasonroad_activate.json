@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","BlendMode":1,"Layer":5,"ParticleEmitter":"fx/particles/bd_twinkle_loop_02 | 21fb952f-065a-6e06-861e-c40c9486a98f","FollowPosition":true,"Offset":{},"ComponentScale":100},
+		{"Type":"sound","Sound":"soundbanks/ui/ui_season_buying_fx_minipassup | 0e32651a-29f8-48a9-a9de-0f1172380edf"}
+	]
+}

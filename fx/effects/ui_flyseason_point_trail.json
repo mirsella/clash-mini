@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"SWFClip":"sc/ui/icon_season_point_s | 49e9c85e-dd5c-43eb-b9ad-042d1e3129b5",
+			"TimeScale":1,
+			"Alpha":1,
+			"Offset":{},
+			"ComponentScale":80,
+			"Loop":true
+		},
+		{"Type":"particle_emitter","BlendMode":1,"Layer":5,"ParticleEmitter":"fx/particles/bd_twinkle_loop_04 | 21fb952f-2c5d-6e6c-ac21-c40c9488a98f","FollowPosition":true,"Offset":{},"ComponentScale":10}
+	]
+}

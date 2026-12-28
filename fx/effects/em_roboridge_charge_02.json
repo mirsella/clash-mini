@@ -1,0 +1,22 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":35,
+		"lifetime":1,
+		"lifetimeJitter":0.3,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[{"__class":"SpawnRate","duration":0.7,"spawnRate":[0,1.0598959,0.10416669,1.0182292,15,35]}]
+	},
+	"render":{
+		"globalScale":0.17,
+		"scale":[0.33333334,0.33333334,0.6666667,0.6666667,0.45,0],
+		"color":[1,1,1],
+		"alpha":1,
+		"angleJitter":360,
+		"orientToDirection":true,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/effects/rodridge_charge_02 | 49e9c85e-2c35-42ce-bbcc-7c2aee00f954"]
+}

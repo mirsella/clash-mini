@@ -1,0 +1,212 @@
+[
+  {
+    "Name": "Test1",
+    "SourceData": "Goblins",
+    "TargetData": "Archer",
+    "Stat1": "Hitpoints",
+    "Operator": "div_roundup",
+    "Stat2": "Damage",
+    "Result": 2,
+    "Enabled": true
+  },
+  {
+    "Name": "Test2",
+    "SourceData": "Zap",
+    "TargetData": "Goblins",
+    "Stat1": "Damage",
+    "Operator": "<",
+    "Stat2": "Hitpoints",
+    "Result": null,
+    "Enabled": true
+  },
+  {
+    "Name": "Test3",
+    "SourceData": "Prince",
+    "TargetData": "Barbarians",
+    "Stat1": "DamageSpecial",
+    "Operator": ">=",
+    "Stat2": "Hitpoints",
+    "Result": null,
+    "Enabled": true
+  },
+  {
+    "Name": "Test4",
+    "SourceData": "Goblins",
+    "TargetData": "Princess",
+    "Stat1": "Hitpoints",
+    "Operator": ">",
+    "Stat2": "Damage",
+    "Result": null,
+    "Enabled": true
+  },
+  {
+    "Name": "Test5",
+    "SourceData": "Bomber",
+    "TargetData": "GiantSkeleton",
+    "Stat1": "Hitpoints",
+    "Operator": "div_roundup",
+    "Stat2": "Damage",
+    "Result": 2,
+    "Enabled": true
+  },
+  {
+    "Name": "Test6",
+    "SourceData": "Bomber",
+    "TargetData": "Knight",
+    "Stat1": "Hitpoints",
+    "Operator": "div_roundup",
+    "Stat2": "Damage",
+    "Result": 2,
+    "Enabled": true
+  },
+  {
+    "Name": "Test7",
+    "SourceData": "Bomber",
+    "TargetData": "Barbarians",
+    "Stat1": "Hitpoints",
+    "Operator": "div_roundup",
+    "Stat2": "Damage",
+    "Result": 2,
+    "Enabled": true
+  },
+  {
+    "Name": "Test8",
+    "SourceData": "Zap",
+    "TargetData": "LavaPups",
+    "Stat1": "Damage",
+    "Operator": "<",
+    "Stat2": "Hitpoints",
+    "Result": null,
+    "Enabled": true
+  },
+  {
+    "Name": "Test9",
+    "SourceData": "Princess",
+    "TargetData": "LavaPups",
+    "Stat1": "Damage",
+    "Operator": "<",
+    "Stat2": "Hitpoints",
+    "Result": null,
+    "Enabled": true
+  },
+  {
+    "Name": "Test10",
+    "SourceData": "FireSpirits",
+    "TargetData": "LavaPups",
+    "Stat1": "Damage",
+    "Operator": "<",
+    "Stat2": "Hitpoints",
+    "Result": null,
+    "Enabled": true
+  },
+  {
+    "Name": "Test11",
+    "SourceData": "LavaPups",
+    "TargetData": "PrincessTower",
+    "Stat1": "Hitpoints",
+    "Operator": "div_roundup",
+    "Stat2": "Damage",
+    "Result": 2,
+    "Enabled": true
+  },
+  {
+    "Name": "Test12",
+    "SourceData": "Rocket",
+    "TargetData": "ZapMachine",
+    "Stat1": "Damage",
+    "Operator": ">=",
+    "Stat2": "Hitpoints",
+    "Result": null,
+    "Enabled": true
+  },
+  {
+    "Name": "Test13",
+    "SourceData": "Tombstone",
+    "TargetData": "RageBarbarian",
+    "Stat1": "Hitpoints",
+    "Operator": "div_roundup",
+    "Stat2": "Damage",
+    "Result": 3,
+    "Enabled": true
+  },
+  {
+    "Name": "Test14",
+    "SourceData": "PrincessTower",
+    "TargetData": "SkeletonWarriors",
+    "Stat1": "Damage",
+    "Operator": ">=",
+    "Stat2": "Hitpoints",
+    "Result": null,
+    "Enabled": true
+  },
+  {
+    "Name": "Test15",
+    "SourceData": "Minions",
+    "TargetData": "Witch",
+    "Stat1": "Hitpoints",
+    "Operator": "div_roundup",
+    "Stat2": "Damage",
+    "Result": 3,
+    "Enabled": true
+  },
+  {
+    "Name": "Test16",
+    "SourceData": "Skeletons",
+    "TargetData": "Witch",
+    "Stat1": "Hitpoints",
+    "Operator": "<",
+    "Stat2": "Damage",
+    "Result": null,
+    "Enabled": true
+  },
+  {
+    "Name": "Test17",
+    "SourceData": "Pekka",
+    "TargetData": "Barbarians",
+    "Stat1": "Damage",
+    "Operator": ">=",
+    "Stat2": "Hitpoints",
+    "Result": null,
+    "Enabled": true
+  },
+  {
+    "Name": "Test18",
+    "SourceData": "Pekka",
+    "TargetData": "Witch",
+    "Stat1": "Damage",
+    "Operator": ">=",
+    "Stat2": "Hitpoints",
+    "Result": null,
+    "Enabled": true
+  },
+  {
+    "Name": "Test19",
+    "SourceData": "Pekka",
+    "TargetData": "IceWizard",
+    "Stat1": "Damage",
+    "Operator": ">=",
+    "Stat2": "Hitpoints",
+    "Result": null,
+    "Enabled": true
+  },
+  {
+    "Name": "Test20",
+    "SourceData": "Pekka",
+    "TargetData": "Musketeer",
+    "Stat1": "Damage",
+    "Operator": ">=",
+    "Stat2": "Hitpoints",
+    "Result": null,
+    "Enabled": true
+  },
+  {
+    "Name": "Test21",
+    "SourceData": "Bomber",
+    "TargetData": "Princess",
+    "Stat1": "Damage",
+    "Operator": ">=",
+    "Stat2": "Hitpoints",
+    "Result": null,
+    "Enabled": true
+  }
+]

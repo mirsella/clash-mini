@@ -1,0 +1,17 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/hog_rider_smoke_04 | 49e9c85e-5bba-4258-a824-32b1dfb2432d",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Wheel2_R",
+			"Offset":{},
+			"ComponentScale":1
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_hogrider_lobby_01_once | 21fb952f-94bc-bdaa-d471-ae7dba5afd5e","FollowPosition":true,"FollowBone":"Wheel2_R","Offset":{},"ComponentScale":1}
+	]
+}

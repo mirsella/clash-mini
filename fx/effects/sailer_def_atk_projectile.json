@@ -1,0 +1,67 @@
+{
+	"Components":[
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/sailer_projectile | ec79f249-763e-b6f3-7632-6553bb745a1c",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{"g":0.73333335,"b":1},
+			"ModelFresnelStrength":11,
+			"ModelFresnelIOR":1.2,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"ComponentScale":0.25
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/bd_water_shadow_01 | 21fb952f-6b5c-6d0b-8baf-61af0f0053a9",
+			"FollowPosition":true,
+			"Offset":{"z":-0.49},
+			"AbsoluteOffset":true,
+			"ComponentScale":2
+		},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/bd_water_01 | 21fb952f-54d3-64d4-9463-e13fa60eca1c","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/sailor_def_atk_trail2 | 21fb952f-a4ec-a22f-243b-de7241561f0c",
+			"FollowPosition":true,
+			"Offset":{"z":-0.498},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/sailor_def_atk_trail3 | 21fb952f-37ee-a230-d73c-de7241571f0c",
+			"FollowPosition":true,
+			"Offset":{"z":-0.5},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/sailor_def_atk_trail4 | 21fb952f-7ee9-a22d-be37-de7241541f0c",
+			"FollowPosition":true,
+			"Offset":{"z":-0.498},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/sailor_def_atk_trail | 21fb952f-7ed7-7046-7e5e-caf9832ec6cb",
+			"FollowPosition":true,
+			"Offset":{"z":-0.498},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		}
+	]
+}

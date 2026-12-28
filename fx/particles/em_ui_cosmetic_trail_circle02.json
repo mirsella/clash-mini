@@ -1,0 +1,31 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":500,
+		"lifetime":0.8,
+		"lifetimeJitter":0.2,
+		"mass":1,
+		"spawnPointOffset":{},
+		"emitterLoop":true,
+		"components":[
+			{"__class":"SpawnRate","infinite":true,"duration":0.5,"spawnRate":20,"spawnRateJitter":2},
+			{"__class":"SpawnLocation","spawnShape":2,"spawnMinSize":0.2,"spawnMaxSize":0.8},
+			{"__class":"CurlNoise","frequency":2,"strength":2}
+		]
+	},
+	"render":{
+		"globalScale":0.008,
+		"scale":[0.6614584,0.020833343,0.9791667,0.3776042,0.8,0],
+		"scaleJitter":0.3,
+		"color":[1,1,1],
+		"alpha":0.3,
+		"angleJitter":360,
+		"orientToDirection":true,
+		"alphaFadeout":0.5,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/effects/ui_lensflare001 | 49e9c85e-f5ce-4f80-9d08-4e0a75bf3ef0","sc/effects/ui_lensflare002 | 49e9c85e-f4d0-4078-9e46-6c8bc9dc0f5c","sc/effects/ui_lensflare001_2 | 49e9c85e-cda0-4d41-b949-6a40a86f5ce0","sc/effects/ui_lensflare002_2 | 49e9c85e-a6fa-43ae-8e06-1d64f8d3ba48"]
+}

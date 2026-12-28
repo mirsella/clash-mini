@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":3,"SimulationSpace":1,"ParticleEmitter":"fx/particles/gacha_particles_01 | 21fb952f-b0ee-a27a-d0b5-8807f7c49a25","FollowPosition":true,"FollowBone":"Mainbody_01","Offset":{},"ComponentScale":0.5},
+		{"Type":"particle_emitter","Layer":3,"SimulationSpace":1,"ParticleEmitter":"fx/particles/gacha_particles_03 | 21fb952f-d6f1-a27c-36b9-8807f7c69a25","FollowPosition":true,"FollowBone":"Mainbody_01","Offset":{},"ComponentScale":1}
+	]
+}

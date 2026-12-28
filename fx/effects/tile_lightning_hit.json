@@ -1,0 +1,20 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_tile_lightning_hit | 21fb952f-48da-2282-a844-41c1dc4c1ca4","FollowBone":"Hip","Offset":{},"ComponentScale":1},
+		{
+			"Type":"fresnel",
+			"AlphaFadeInTime":0.05,
+			"AlphaFadeOutTime":0.2,
+			"AlphaFadeDir":true,
+			"FresnelColor":{"g":0.52156866,"b":1,"a":1},
+			"FresnelStrength":15,
+			"FresnelIOR":2,
+			"FresnelFadeInTime":0.1,
+			"FresnelFadeOutTime":0.05,
+			"StartTime":0.01,
+			"ForcedLength":0.2
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_tile_lightning_spark | 21fb952f-8463-b3ec-c45d-ec3bd10ec6d8","FollowBone":"Hip","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_tile_lightning | 21fb952f-1239-660f-329e-0e5f30a7c5f3","FollowPosition":true,"FollowBone":"Hip","Offset":{},"ComponentScale":1}
+	]
+}

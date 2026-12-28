@@ -1,0 +1,34 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_royalchampion_b2_trail | 21fb952f-fdec-f9c3-bd97-5ab6aa071eff","FollowPosition":true,"Offset":{},"AbsoluteOffset":true,"ComponentScale":1},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Arcade_head | 49e9c85e-4626-4df7-a0ef-15d62e8395ac",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"fx",
+			"Offset":{},
+			"ComponentScale":1,
+			"Loop":true
+		},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_royalchampion_b2_trail_pixel | 21fb952f-121a-22f3-5260-554c1742e751","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_royalchampion_b2_trail_twinkle | 21fb952f-861e-68d6-66ec-ad29873a27e4","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/Arcade_Trail_Ground | 49e9c85e-fd3f-47c0-9766-722189d8cbc5",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"ComponentScale":1,
+			"Loop":true
+		}
+	]
+}

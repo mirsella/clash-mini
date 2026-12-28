@@ -1,0 +1,254 @@
+[
+  {
+    "Name": "Skin_Rewards",
+    "Icon": "sc/ui/icon_gallery_skin_collect",
+    "CollectibleCount": 10,
+    "RewardChest": "shop_board_HealingTemple"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 20,
+    "RewardChest": "season3_seasonalMini1_skin_Acolyte"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 30,
+    "RewardChest": "shop_board_Sandventure"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 45,
+    "RewardChest": "season3_seasonalHero1_skin_Underlord"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 60,
+    "RewardChest": "shop_board_Stadium"
+  },
+  {
+    "Name": "Emote_Rewards",
+    "Icon": "sc/ui/icon_gallery_emote_collect",
+    "CollectibleCount": 2,
+    "RewardChest": "CC_bunch_400"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 5,
+    "RewardChest": "CC_bunch_400"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 10,
+    "RewardChest": "shop_avatar_skin10"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 15,
+    "RewardChest": "CC_bunch_600"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 20,
+    "RewardChest": "CC_bunch_600"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 25,
+    "RewardChest": "CC_bunch_800"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 30,
+    "RewardChest": "CC_bunch_800"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 40,
+    "RewardChest": "shop_avatar_skin40"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 45,
+    "RewardChest": "CC_bunch_1000"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 50,
+    "RewardChest": "CC_bunch_1000"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 55,
+    "RewardChest": "CC_bunch_1000"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 60,
+    "RewardChest": "CC_bunch_1000"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 65,
+    "RewardChest": "CC_bunch_1000"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 70,
+    "RewardChest": "CC_bunch_1000"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 75,
+    "RewardChest": "CC_bunch_1200"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 80,
+    "RewardChest": "CC_bunch_1200"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 85,
+    "RewardChest": "CC_bunch_1200"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 90,
+    "RewardChest": "CC_bunch_1200"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 95,
+    "RewardChest": "CC_bunch_1200"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 100,
+    "RewardChest": "CC_bunch_1200"
+  },
+  {
+    "Name": "Avatar_Rewards",
+    "Icon": "sc/ui/icon_gallery_avatar_collect",
+    "CollectibleCount": 2,
+    "RewardChest": "CC_bunch_400"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 3,
+    "RewardChest": "CC_bunch_400"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 4,
+    "RewardChest": "CC_bunch_400"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 6,
+    "RewardChest": "CC_bunch_600"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 8,
+    "RewardChest": "CC_bunch_600"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 10,
+    "RewardChest": "CC_bunch_600"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 12,
+    "RewardChest": "CC_bunch_800"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 14,
+    "RewardChest": "CC_bunch_800"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 16,
+    "RewardChest": "CC_bunch_800"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 18,
+    "RewardChest": "CC_bunch_800"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 20,
+    "RewardChest": "CC_bunch_800"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 22,
+    "RewardChest": "CC_bunch_1000"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 24,
+    "RewardChest": "CC_bunch_1000"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 26,
+    "RewardChest": "CC_bunch_1000"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 28,
+    "RewardChest": "CC_bunch_1000"
+  },
+  {
+    "Name": null,
+    "Icon": null,
+    "CollectibleCount": 30,
+    "RewardChest": "CC_bunch_1000"
+  },
+  {
+    "Name": "Board_Rewards",
+    "Icon": "sc/ui/icon_gallery_board_collect",
+    "CollectibleCount": 10,
+    "RewardChest": "season4_seasonalMini1_skin_Bedtime"
+  }
+]

@@ -1,0 +1,15 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/mechaElectrowizard_charge | 49e9c85e-e921-4536-9934-c4e5d979301e",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowBone":"Head",
+			"Offset":{"z":0.33333334},
+			"ComponentScale":1.2
+		}
+	]
+}

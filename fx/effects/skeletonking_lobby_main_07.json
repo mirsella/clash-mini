@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/skeletonking_main_fx_03_wep | 49e9c85e-94aa-4fef-8ac4-ad7cdca9c2d1",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Weapon1_R",
+			"Offset":{},
+			"ComponentScale":0.27
+		}
+	]
+}

@@ -1,0 +1,39 @@
+{
+	"Components":[
+		{"Type":"filter","FilterClip":"sc/effect_filters/filter_immune | 49e9c85e-71ef-4c58-bd6f-4a5cc6169243","Loop":true},
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"ParticleEmitter":"fx/particles/immune_stun_state_02 | 21fb952f-77a8-6597-9747-043143eba330",
+			"FollowPosition":true,
+			"FollowScale":true,
+			"FollowBone":"Head1",
+			"Offset":{"z":0.33333334},
+			"ComponentScale":1
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/bd_immune_control_effect_once | 49e9c85e-22a1-4704-a192-e1a88006b5d4",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowScale":true,
+			"FollowBone":"Head1",
+			"Offset":{"z":0.33333334},
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"ParticleEmitter":"fx/particles/immune_stun_state_01 | 21fb952f-0aaa-654a-8a49-043143eca330",
+			"FollowPosition":true,
+			"FollowScale":true,
+			"FollowBone":"Head1",
+			"Offset":{"z":0.33333334},
+			"ComponentScale":1,
+			"Loop":true
+		}
+	]
+}

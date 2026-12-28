@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"SWFClip":"sc/effects/screen_anim_L | 49e9c85e-52b6-4db2-a10f-6f36dcd3a7f2",
+			"TimeScale":0.6,
+			"Alpha":0.6,
+			"Offset":{},
+			"ComponentScale":1,
+			"Loop":true
+		},
+		{"Type":"particle_emitter","ParticleEmitter":"fx/particles/grandwarden_starlock_screen_shop_twinkles | 21fb952f-3390-fac6-f38d-47ebcc8f28ec","Offset":{},"ComponentScale":1}
+	]
+}

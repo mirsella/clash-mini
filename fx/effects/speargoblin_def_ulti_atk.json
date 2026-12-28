@@ -1,0 +1,14 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"SWFClip":"sc/effects/archer_def_atk | 49e9c85e-ecb6-4977-a6c9-72b53ae4894b",
+			"TimeScale":1,
+			"Alpha":1,
+			"Offset":{"z":0.6666667},
+			"ComponentScale":0.7
+		}
+	]
+}

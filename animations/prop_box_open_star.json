@@ -1,0 +1,15 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Spawn","Animation":"sc3d/prop_currency_animation | ec79f249-4fbc-406f-af3f-48233189ae21","StartFrame":1,"EndFrame":15},
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"Animation":"sc3d/prop_currency_animation | ec79f249-4fbc-406f-af3f-48233189ae21","StartFrame":30,"EndFrame":78},
+		{
+			"Type":"AnimClip",
+			"Name":"Open",
+			"Animation":"sc3d/prop_currency_animation | ec79f249-4fbc-406f-af3f-48233189ae21",
+			"BaseSpeed":1.5,
+			"StartFrame":78,
+			"EndFrame":88,
+			"Events":[{"Event":"Marker","Name":"chest_open","Frame":78},{"Event":"Marker","Name":"chest_open_finished","Frame":87},{"Event":"Audio","Sound":"soundbanks/ui_economy/ui_economy_star_click_in | 0e32651a-6098-4769-0095-ec4f41677a2a"}]
+		}
+	]
+}

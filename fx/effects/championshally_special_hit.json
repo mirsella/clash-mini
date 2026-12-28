@@ -1,0 +1,7 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/royalchampion_spe_hit01 | 21fb952f-2ba0-62ab-ab57-ca490e823fa4","FollowPosition":true,"FollowAngle":true,"FollowBone":"Hip","Offset":{},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/bat_hit/bat_hit_arrow | 0e32651a-bcef-49bc-bca7-cff03254d6a2"},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/royalchampion_spe_hit02 | 21fb952f-bea1-625e-9e59-ca490e833fa4","FollowPosition":true,"FollowAngle":true,"FollowBone":"Hip","Offset":{},"ComponentScale":0.79999995}
+	]
+}

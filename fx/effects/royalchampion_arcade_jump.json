@@ -1,0 +1,19 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":4,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_royalchampion_arcade_jump_trail | 21fb952f-a46b-af61-64ef-f31f4dc83137","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/royalchampion_arcade_jump | 49e9c85e-dcd9-478a-8cde-67a376659283",
+			"TimeScale":1.3,
+			"Alpha":1,
+			"FollowPosition":true,
+			"Offset":{},
+			"ComponentScale":0.35,
+			"StartTime":0.25
+		},
+		{"Type":"sub_effect","SubEffect":"fx/effects/royalchampion_arcade_jump_parti | 9047f5ea-10cb-64bd-5047-def7016a4823","FollowPosition":true,"Offset":{},"ComponentScale":1}
+	]
+}

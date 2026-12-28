@@ -1,0 +1,7 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","BlendMode":1,"Layer":4,"ParticleEmitter":"fx/particles/bd_undying_trigger | 21fb952f-2354-6363-a300-971640d49409","FollowPosition":true,"FollowBone":"fx","Offset":{},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/ui_bat/ui_bat_underhealing_fx | 0e32651a-ab33-478b-8b63-680bef7285ea","KillSoundOnEnd":true},
+		{"Type":"particle_emitter","BlendMode":1,"Layer":4,"ParticleEmitter":"fx/particles/bd_undying_trigger | 21fb952f-2354-6363-a300-971640d49409","FollowPosition":true,"FollowBone":"fx1","Offset":{},"ComponentScale":1}
+	]
+}

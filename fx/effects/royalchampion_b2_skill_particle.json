@@ -1,0 +1,8 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_royalchampion_b2_skill_trail_pixel01 | 21fb952f-33e3-3020-d35e-b92c99629c56","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_royalchampion_b2_skill_trail_pixel02 | 21fb952f-c6e4-3021-8660-b92c99639c56","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_royalchampion_b2_skill_trail_pixel03 | 21fb952f-59e6-3022-3962-b92c99649c56","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_royalchampion_b2_skill_trail_pixel04 | 21fb952f-ece7-3023-ec63-b92c99659c56","FollowPosition":true,"Offset":{},"ComponentScale":1}
+	]
+}

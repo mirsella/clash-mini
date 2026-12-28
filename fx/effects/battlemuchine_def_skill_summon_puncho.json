@@ -1,0 +1,63 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_battlemuchine_summon_bottom_01 | 21fb952f-906e-2f05-f0bc-50b2468e5b17","FollowBone":"0","Offset":{},"AbsoluteOffset":true,"ComponentScale":0.1},
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_battlemuchine_summon_ring_01 | 21fb952f-a379-216e-e3fc-5dd38d4af696",
+			"FollowBone":"0",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.1,
+			"StartTime":0.1
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_battlemuchine_summon_smoke_front_r | 21fb952f-9b8d-6df2-9bb8-4d8bf7ca87ec","FollowBone":"0","Offset":{},"AbsoluteOffset":true,"ComponentScale":0.08,"StartTime":0.3},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_battlemuchine_summon_smoke_front_l | 21fb952f-4571-6de0-059a-4d8bf7b887ec","FollowBone":"0","Offset":{},"AbsoluteOffset":true,"ComponentScale":0.08,"StartTime":0.3},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_battlemuchine_summon_smoke_back | 21fb952f-181e-3516-58a7-ce613a171498",
+			"FollowBone":"0",
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.08,
+			"StartTime":0.3
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_battlemuchine_gear_02 | 21fb952f-73cc-7e69-f33a-1b4d1dc25e5d","FollowBone":"0","Offset":{},"AbsoluteOffset":true,"ComponentScale":0.035},
+		{
+			"Type":"particle_emitter",
+			"BlendMode":1,
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/em_battlemuchine_gizmo_puncho | 21fb952f-e951-aeb3-294a-e4a554e5f38f",
+			"FollowBone":"0",
+			"Offset":{"z":0.2},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.45,
+			"StartTime":0.3
+		},
+		{
+			"Type":"particle_emitter",
+			"BlendMode":1,
+			"Layer":3,
+			"ParticleEmitter":"fx/particles/em_battlemuchine_gizmo_puncho_back | 21fb952f-a1e8-f10c-2129-0d8fa7fea866",
+			"FollowBone":"0",
+			"Offset":{"z":0.2},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.45,
+			"StartTime":0.3
+		},
+		{
+			"Type":"particle_emitter",
+			"BlendMode":1,
+			"Layer":4,
+			"ParticleEmitter":"fx/particles/em_battlemuchine_gizmo_puncho_upforce | 21fb952f-8af7-36f8-4a45-bb4395e6e4cb",
+			"FollowBone":"0",
+			"Offset":{"z":0.2},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.8,
+			"StartTime":0.3
+		}
+	]
+}

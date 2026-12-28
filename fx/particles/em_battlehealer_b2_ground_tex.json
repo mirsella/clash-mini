@@ -1,0 +1,14 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":1,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{"globalScale":0.01,"scale":0.7,"color":[1,1,1],"alpha":1,"trailEnabled":true,"trailDuration":1,"trailWidth":1},
+	"movieclip":["sc/effects/Nurse_ground001 | 49e9c85e-d6cd-4239-a42f-cc81e2f4c53d","sc/effects/Nurse_ground002 | 49e9c85e-b0d1-403d-a7c8-b475a7a150a6","sc/effects/Nurse_ground003 | 49e9c85e-d2e3-484a-991f-862e148aa311","sc/effects/Nurse_ground004 | 49e9c85e-2245-4ae5-b25e-df43fcede92d"]
+}

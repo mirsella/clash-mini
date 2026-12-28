@@ -1,0 +1,21 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"InventoryDisplaySingle",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"children":[
+					{"name":"icon","type":1},
+					{"name":"icon_unit","optional":true,"type":1},
+					{"name":"icon_emote","optional":true,"type":1},
+					{"name":"bg_emote","optional":true,"type":1},
+					{"name":"bg_avatar","optional":true,"type":1},
+					{"name":"resource_value","optional":true,"type":2},
+					{"name":"icon_avatar","optional":true,"type":1}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,21 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_musketeer_skin_majormusk_rig","uuid":"ec79f249-f646-37ea-9659-afbd1a8be3a8"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_musketeer_skin_majormusk_rig_lod1","uuid":"ec79f249-0d5d-f911-4d26-e5bbd02ea37b"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_musketeer_skin_majormusk_rig_lod2","uuid":"ec79f249-5458-f90e-3421-e5bbd02ba37b"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_musketeer_skin_majormusk","uuid":"defe63bc-8877-b1e9-a848-12cbd7ed2984"}
+				}
+			]
+		}
+	}
+}

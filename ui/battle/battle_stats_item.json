@@ -1,0 +1,24 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"BattleStatsItem",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"children":[
+					{"name":"icon","type":1,"children":[{"name":"icon_placeholder","type":1}]},
+					{"name":"text_num","type":2},
+					{
+						"name":"bar",
+						"type":1,
+						"children":[
+							{"name":"bg","type":1},
+							{"name":"progress_bar","type":3,"code_class":"SimpleProgressBar","children":[{"name":"_clip","type":1}]}
+						]
+					}
+				]
+			}
+		]
+	}
+}

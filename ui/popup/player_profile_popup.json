@@ -1,0 +1,34 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"PlayerProfilePopup",
+		"resource_mc":"sc/ui/profile_popup | 49e9c85e-561b-4c4e-a705-b163a8eee0ac",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"children":[
+					{"name":"btn_total_games","type":4,"children":[{"name":"_clip","type":1}]},
+					{"name":"btn_highest_rank","type":4,"children":[{"name":"_clip","type":1}]},
+					{"name":"btn_skins_owned","type":4,"children":[{"name":"_clip","type":1}]},
+					{"name":"btn_total_days","type":4,"children":[{"name":"_clip","type":1}]},
+					{"name":"btn_emotes_owned","type":4,"children":[{"name":"_clip","type":1}]},
+					{"name":"txt_total_games","type":2},
+					{"name":"txt_total_days","type":2},
+					{"name":"txt_highest_rank","type":2},
+					{"name":"txt_emotes_owned","type":2},
+					{"name":"txt_skins_owned","type":2},
+					{
+						"name":"battle_log",
+						"type":1,
+						"children":[
+							{"name":"area","type":5,"binds":[{"n":"horizontal"},{"n":"pinch"},{"n":"mask","v":true}]}
+						]
+					}
+				],
+				"comps":[{"_t":"Layout","x":{"pivot":0.5},"y":{"offset_min":-300,"pivot":0.5}}]
+			}
+		],
+		"binds":[{"n":"battle_log_item_gap","t":2,"v":160}]
+	}
+}

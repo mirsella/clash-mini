@@ -1,0 +1,28 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":4,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_gacha_t4_glow | 21fb952f-5ca7-3516-5c78-a725593f986e","FollowPosition":true,"FollowBone":"ball_drop","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_gacha_t4_aura_idle | 21fb952f-c97b-393a-a9d3-ea0b989c45fe","FollowPosition":true,"FollowBone":"ball_drop","Offset":{},"ComponentScale":4},
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_gacha_t5_optical_idle | 21fb952f-279f-a79a-071b-6be295f32123",
+			"FollowPosition":true,
+			"FollowBone":"ball_drop",
+			"Offset":{},
+			"ComponentScale":1,
+			"StartTime":0.45
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":4,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_gacha_t4_twirl_idle | 21fb952f-3c2d-228d-bc79-976a35ad49ab",
+			"FollowPosition":true,
+			"FollowBone":"ball_drop",
+			"Offset":{},
+			"ComponentScale":1,
+			"StartTime":0.35
+		}
+	]
+}

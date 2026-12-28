@@ -1,0 +1,27 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"BattleAnnouncement",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"resource_mc":"sc/ui_ingame/ingame_defence_banner_grp | 49e9c85e-c476-447c-bc3e-3f8d5c9e3b2e",
+				"children":[
+					{"name":"text_num_clip","type":1,"children":[{"name":"text_title","type":2},{"name":"text_num","type":2}]},
+					{"name":"unit_icon","type":1,"children":[{"name":"icon_placeholder","type":1}]}
+				],
+				"comps":[{"_t":"Layout","x":{"anchor_min":1,"anchor_max":1,"pivot":0.5},"y":{}}]
+			}
+		],
+		"binds":[
+			{"n":"text_title","t":3,"v":"_clip/text_num_clip/text_title"},
+			{"n":"text_num","t":3,"v":"_clip/text_num_clip/text_num"},
+			{"n":"height","t":2,"v":160}
+		],
+		"comps":[
+			{"_t":"Layout","x":{"anchor_max":1},"y":{"anchor_max":1}},
+			{"_t":"CanvasScaler","scale":{"mode":1,"ref_size":{"x":590,"y":1277}}}
+		]
+	}
+}

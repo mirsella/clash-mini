@@ -1,0 +1,62 @@
+{
+	"Components":[
+		{
+			"Type":"color_filter",
+			"Additive":{"g":0.18039216,"b":0.40392157,"a":0.2},
+			"Multiplicative":{"g":0.5294118,"b":1,"a":0.23921569},
+			"FadeOutTime":0.08,
+			"ForcedLength":0.1
+		},
+		{
+			"Type":"fresnel",
+			"FresnelColor":{"r":0.3882353,"g":1,"b":0.9411765,"a":1},
+			"FresnelStrength":20,
+			"FresnelIOR":1.3,
+			"FresnelFadeOutTime":0.3,
+			"ForcedLength":0.3
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/daggerthrower_def_skill_hit | 21fb952f-d1cd-f1c2-f14e-feec0486dfaf","FollowPosition":true,"FollowAngle":true,"Offset":{},"AbsoluteOffset":true,"ComponentScale":1},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/daggerthrower_def_skill_hit_back | 21fb952f-5603-33a8-7610-c06f4e8beb07",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"z":0.25},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.65
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/daggerthrower_def_skill_hit_sword | 21fb952f-c7ff-7d83-e700-8916fcf4ef4a",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"z":0.3},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/daggerthrower_def_skill_hit_optical | 21fb952f-e248-3cb9-028d-92cf5a2c139e",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"z":0.3},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"BlendMode":1,
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/daggerthrower_def_skill_hit_particle | 21fb952f-a5d8-f557-659f-12fa4866443d",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{"Type":"sound","Sound":"soundbanks/minis_darggerthrower/sfx_mini_daggerthrower_skill_hit | 0e32651a-508e-2321-f0d9-f1cfb05e6f83"}
+	]
+}

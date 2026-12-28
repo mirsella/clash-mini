@@ -1,0 +1,14 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/mini_monk_def_atk_silence | 21fb952f-dae1-a333-9a7b-7ec79d8576f8",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"hip",
+			"Offset":{"z":0.5},
+			"ComponentScale":1
+		}
+	]
+}

@@ -1,0 +1,145 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"StateTags":["Default"],"Animation":"sc3d/chr_lavagolem_idle | ec79f249-96e6-4856-969f-03842be310d4","TransInTime":0.099999994,"TransOutTime":0.099999994},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_lavagolem_attack | ec79f249-8c5f-472c-acc3-603ea761a758",
+			"TransInTime":0.01,
+			"TransOutTime":0.099999994,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":40},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":2},
+				{"Event":"Effect","Effect":"fx/effects/lavagolem_atk_pickup | 9047f5ea-b16f-6fd1-9185-7cd279b9842d","Frame":2},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":36},
+				{"Event":"Effect","Effect":"fx/effects/lavagolem_atk_drop | 9047f5ea-e0e5-6040-8029-943494effbe3","Frame":36}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SecondarySkill",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_lavagolem_lavafrenzy | ec79f249-7cf4-44bc-bc3a-626f5e4ba8f6",
+			"TransInTime":0.01,
+			"TransOutTime":0.049999997,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":5},
+				{"Event":"Marker","Name":"effect_frame","Frame":1},
+				{"Event":"Effect","Effect":"fx/effects/lavagolem_frenzy_anticipation | 9047f5ea-9096-6c90-90d2-b4f8392e9271","Frame":1}
+			]
+		},
+		{"Type":"AnimClip","Name":"Victory","StateTags":["Combat"],"Animation":"sc3d/chr_lavagolem_victory | ec79f249-f495-4914-9439-693d853832c6"},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveUp",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_lavagolem_skill_lavaspear | ec79f249-5759-4957-974d-fe857b93d961",
+			"TransInTime":0.01,
+			"TransOutTime":0.049999997,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":32},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":1},
+				{"Event":"Effect","Effect":"fx/effects/lavagolem_skill_chargeup | 9047f5ea-05e9-6ea5-a5f7-f7e6561a59af","Frame":1},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":1},
+				{"Event":"Effect","Effect":"fx/effects/lavagolem_skill | 9047f5ea-eb4f-64eb-abd9-f5af7f3e0f15","Frame":1}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialLoop",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_lavagolem_skill | ec79f249-f7d9-4777-b7e0-023c7ceda4d3",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":8},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":1},
+				{"Event":"Effect","Effect":"fx/effects/lavagolem_skill | 9047f5ea-eb4f-64eb-abd9-f5af7f3e0f15","Frame":1}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveDown",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_lavagolem_skill_lavasmash | ec79f249-4af7-4d8a-8a1b-85c8b4324ce7",
+			"TransInTime":0.01,
+			"TransOutTime":0.049999997,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":32},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":1},
+				{"Event":"Effect","Effect":"fx/effects/lavagolem_skill_chargeup | 9047f5ea-05e9-6ea5-a5f7-f7e6561a59af","Frame":1},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":1},
+				{"Event":"Effect","Effect":"fx/effects/lavagolem_skill | 9047f5ea-eb4f-64eb-abd9-f5af7f3e0f15","Frame":1}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove",
+			"Controller":"JumpMoveSeq",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_lavagolem_jump_l | ec79f249-87dc-4b07-8770-e92593141559",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"Events":[
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":5},
+				{"Event":"Effect","Effect":"fx/effects/lavagolem_jump | 9047f5ea-f2f6-65d2-9273-8f5b0ea2c89e","Frame":5},
+				{"Event":"Marker","Name":"effect_frame","Frame":31},
+				{"Event":"Effect","Effect":"fx/effects/lavagolem_moving | 9047f5ea-8000-68a0-a09a-825544703f47","Frame":31}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2",
+			"Controller":"JumpMoveSeq",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_lavagolem_jump_r | ec79f249-a138-4c61-a1d2-37ff433fba32",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"Events":[
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":5},
+				{"Event":"Effect","Effect":"fx/effects/lavagolem_jump | 9047f5ea-f2f6-65d2-9273-8f5b0ea2c89e","Frame":5},
+				{"Event":"Marker","Name":"effect_frame","Frame":31},
+				{"Event":"Effect","Effect":"fx/effects/lavagolem_moving | 9047f5ea-8000-68a0-a09a-825544703f47","Frame":31}
+			]
+		},
+		{"Type":"AnimClip","Name":"TurnLeft","Loop":true,"Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_lavagolem_idle | ec79f249-96e6-4856-969f-03842be310d4","TransInTime":0.099999994,"TransOutTime":0.099999994},
+		{"Type":"AnimClip","Name":"TurnRight","Loop":true,"Controller":"JumpRotation","StateTags":["Combat"],"Animation":"sc3d/chr_lavagolem_idle | ec79f249-96e6-4856-969f-03842be310d4","TransInTime":0.099999994,"TransOutTime":0.099999994},
+		{"Type":"AnimClip","Name":"Stunned","StateTags":["Combat"],"Animation":"sc3d/chr_goldengiant_dizzy | ec79f249-5824-4c78-b871-d7bcfda9422e"},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_lavagolem_knockout | ec79f249-e079-4180-8054-214631440e85"},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_lavagolem_knockout | ec79f249-e079-4180-8054-214631440e85"},
+		{"Type":"AnimClip","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"Animation":"sc3d/chr_lavagolem_idle | ec79f249-96e6-4856-969f-03842be310d4","TransInTime":0.099999994,"TransOutTime":0.099999994},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_lavagolem_knockout | ec79f249-e079-4180-8054-214631440e85"},
+		{"Type":"AnimClip","Name":"Drop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_lavagolem_idle | ec79f249-96e6-4856-969f-03842be310d4","TransInTime":0.099999994,"TransOutTime":0.099999994},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_lavagolem_idle | ec79f249-96e6-4856-969f-03842be310d4","TransInTime":0.099999994,"TransOutTime":0.099999994},
+		{"Type":"AnimClip","Name":"OpenChest","Loop":true,"StateTags":["Chest"],"Animation":"sc3d/chr_lavagolem_idle | ec79f249-96e6-4856-969f-03842be310d4","TransInTime":0.099999994,"TransOutTime":0.099999994},
+		{"Type":"AnimClip","Name":"ui_idle_lv1_alt","StateTags":["UI"],"Animation":"sc3d/chr_lavagolem_ui_idle_lv1 | ec79f249-15e4-4a95-95a7-a715c126b2df"},
+		{"Type":"AnimClip","Name":"ui_idle_lv1_alt1","StateTags":["UI"],"Animation":"sc3d/chr_lavagolem_ui_idle_lv1_alt1 | ec79f249-92ac-4e12-92b2-127384391817"},
+		{"Type":"AnimClip","Name":"ui_idle_lv2","Loop":true,"StateTags":["UI"],"Animation":"sc3d/chr_lavagolem_ui_idle_lv2 | ec79f249-7026-4e90-90b5-bb96bcd9c488"},
+		{"Type":"AnimClip","Name":"ui_idle_lv3","Loop":true,"StateTags":["UI"],"Animation":"sc3d/chr_lavagolem_ui_idle_lv3 | ec79f249-ff9f-42bf-bfd6-20009f223ff2"},
+		{"Type":"AnimClip","Name":"ui_hit_lv1","StateTags":["UI"],"Animation":"sc3d/chr_lavagolem_ui_hit_lv1 | ec79f249-2a98-4e0a-8a43-1ebffa0dac97","Events":[{"Event":"Effect","Effect":"fx/effects/ui_boss_lavagolem_hit_01 | 9047f5ea-40f7-6b80-804a-2332d15ce50e","Frame":1}]},
+		{"Type":"AnimClip","Name":"ui_hit_lv2","StateTags":["UI"],"Animation":"sc3d/chr_lavagolem_ui_hit_lv2 | ec79f249-3b57-44fb-bbf3-3b96f9381546","Events":[{"Event":"Effect","Effect":"fx/effects/ui_boss_lavagolem_hit_01 | 9047f5ea-40f7-6b80-804a-2332d15ce50e","Frame":1}]},
+		{"Type":"AnimClip","Name":"ui_hit_lv3","StateTags":["UI"],"Animation":"sc3d/chr_lavagolem_ui_hit_lv3 | ec79f249-1cfa-4bbc-bc66-58c60f3fa4d2","Events":[{"Event":"Effect","Effect":"fx/effects/ui_boss_lavagolem_hit_01 | 9047f5ea-40f7-6b80-804a-2332d15ce50e","Frame":1}]},
+		{"Type":"AnimClip","Name":"ui_lvlup_lv1","StateTags":["UI"],"Animation":"sc3d/chr_lavagolem_ui_lvlup_lv1 | ec79f249-443e-4aa4-a432-fb65bedf92b2"},
+		{"Type":"AnimClip","Name":"ui_lvlup_lv2","StateTags":["UI"],"Animation":"sc3d/chr_lavagolem_ui_lvlup_lv2 | ec79f249-1996-4859-99a5-49e4c65c9a16"},
+		{"Type":"AnimClip","Name":"ui_die_start","StateTags":["UI"],"Animation":"sc3d/chr_lavagolem_ui_die | ec79f249-c3f3-4763-a35d-75807a10660d","Events":[{"Event":"Effect","Effect":"fx/effects/ui_boss_lavagolem_hit_die_01 | 9047f5ea-0f14-654f-8f54-2604ed11bf1a","Frame":1}]},
+		{
+			"Type":"AnimClip",
+			"Name":"ui_die_loop",
+			"Loop":true,
+			"StateTags":["UI"],
+			"Animation":"sc3d/chr_lavagolem_ui_die | ec79f249-c3f3-4763-a35d-75807a10660d",
+			"StartFrame":154,
+			"EndFrame":154,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/ui_boss_lavagolem_die_loop_01 | 9047f5ea-1699-6a16-968b-eab0618b97c5","Frame":1}]
+		},
+		{"Type":"Random","Name":"ui_idle_lv1","Loop":true,"SubStates":["ui_idle_lv1_alt","ui_idle_lv1_alt1"]},
+		{"Type":"Sequence","Name":"ui_die","StateTags":["UI"],"SubStates":["ui_die_start","ui_die_loop"]}
+	],
+	"DefaultState":"Idle"
+}

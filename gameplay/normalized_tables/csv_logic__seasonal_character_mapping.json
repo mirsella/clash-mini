@@ -1,0 +1,242 @@
+[
+  {
+    "Name": "Knight",
+    "Enabled": true,
+    "Character": "KnightB1"
+  },
+  {
+    "Name": "Barbarian",
+    "Enabled": true,
+    "Character": "BarbarianB1"
+  },
+  {
+    "Name": "Fisherman",
+    "Enabled": true,
+    "Character": "FishermanB1"
+  },
+  {
+    "Name": "Miner",
+    "Enabled": true,
+    "Character": "MinerB1"
+  },
+  {
+    "Name": "Archer",
+    "Enabled": true,
+    "Character": "ArcherB1"
+  },
+  {
+    "Name": "SpearGoblin",
+    "Enabled": true,
+    "Character": "SpearGoblinB1"
+  },
+  {
+    "Name": "Wizard",
+    "Enabled": true,
+    "Character": "WizardB1"
+  },
+  {
+    "Name": "Musketeer",
+    "Enabled": true,
+    "Character": "MusketeerB1"
+  },
+  {
+    "Name": "IceWizard",
+    "Enabled": true,
+    "Character": "IceWizardB1"
+  },
+  {
+    "Name": "GiantSkeleton",
+    "Enabled": true,
+    "Character": "GiantSkeletonB1"
+  },
+  {
+    "Name": "Lumberjack",
+    "Enabled": true,
+    "Character": "LumberjackB1"
+  },
+  {
+    "Name": "Swordsman",
+    "Enabled": true,
+    "Character": "SwordsmanB1"
+  },
+  {
+    "Name": "MiniPekka",
+    "Enabled": true,
+    "Character": "MiniPekkaB1"
+  },
+  {
+    "Name": "BlowdartGoblin",
+    "Enabled": true,
+    "Character": "BlowdartGoblinB1"
+  },
+  {
+    "Name": "Bowler",
+    "Enabled": true,
+    "Character": "BowlerB1"
+  },
+  {
+    "Name": "Prince",
+    "Enabled": true,
+    "Character": "PrinceB1"
+  },
+  {
+    "Name": "Angel",
+    "Enabled": true,
+    "Character": "AngelB1"
+  },
+  {
+    "Name": "Pekka",
+    "Enabled": true,
+    "Character": "PekkaB1"
+  },
+  {
+    "Name": "Valkyrie",
+    "Enabled": true,
+    "Character": "ValkyrieB1"
+  },
+  {
+    "Name": "EliteArcher",
+    "Enabled": true,
+    "Character": "EliteArcherB1"
+  },
+  {
+    "Name": "BattleHealer",
+    "Enabled": true,
+    "Character": "BattleHealerB1"
+  },
+  {
+    "Name": "MegaKnight",
+    "Enabled": true,
+    "Character": "MegaKnightB1"
+  },
+  {
+    "Name": "ElectroWizard",
+    "Enabled": true,
+    "Character": "ElectroWizardB1"
+  },
+  {
+    "Name": "ShieldSkeleton",
+    "Enabled": true,
+    "Character": "ShieldSkeletonB1"
+  },
+  {
+    "Name": "Witch",
+    "Enabled": true,
+    "Character": "WitchB1"
+  },
+  {
+    "Name": "Bandit",
+    "Enabled": true,
+    "Character": "BanditB1"
+  },
+  {
+    "Name": "HogRider",
+    "Enabled": true,
+    "Character": "HogRiderB1"
+  },
+  {
+    "Name": "GoldenGiant",
+    "Enabled": true,
+    "Character": "GoldenGiantB1"
+  },
+  {
+    "Name": "HeadHunter",
+    "Enabled": true,
+    "Character": "HeadHunterB1"
+  },
+  {
+    "Name": "DaggerGoblin",
+    "Enabled": true,
+    "Character": "DaggerGoblinB1"
+  },
+  {
+    "Name": "RoyalRecruit",
+    "Enabled": true,
+    "Character": "RoyalRecruitB1"
+  },
+  {
+    "Name": "DaggerThrower",
+    "Enabled": true,
+    "Character": "DaggerThrowerB1"
+  },
+  {
+    "Name": "ElixirGolem",
+    "Enabled": true,
+    "Character": "ElixirGolemB1"
+  },
+  {
+    "Name": "BattleBoxer",
+    "Enabled": true,
+    "Character": "BattleBoxerB1"
+  },
+  {
+    "Name": "Giant",
+    "Enabled": true,
+    "Character": "GiantB1"
+  },
+  {
+    "Name": "Villager",
+    "Enabled": true,
+    "Character": "VillagerB1"
+  },
+  {
+    "Name": "Defuser",
+    "Enabled": true,
+    "Character": "DefuserB1"
+  },
+  {
+    "Name": "ApprenticeMonk",
+    "Enabled": true,
+    "Character": "ApprenticeMonkB1"
+  },
+  {
+    "Name": "Chompy",
+    "Enabled": true,
+    "Character": "ChompyB1"
+  },
+  {
+    "Name": "RoyalGhost",
+    "Enabled": true,
+    "Character": "RoyalGhostB1"
+  },
+  {
+    "Name": "DarkPrince",
+    "Enabled": true,
+    "Character": "DarkPrinceB1"
+  },
+  {
+    "Name": "SharkBait",
+    "Enabled": true,
+    "Character": "SharkBaitB1"
+  },
+  {
+    "Name": "StormWizard",
+    "Enabled": true,
+    "Character": "StormWizardB1"
+  },
+  {
+    "Name": "Sailor",
+    "Enabled": true,
+    "Character": "SailorB1"
+  },
+  {
+    "Name": "Princess",
+    "Enabled": true,
+    "Character": "PrincessB1"
+  },
+  {
+    "Name": "Executioner",
+    "Enabled": true,
+    "Character": "ExecutionerB1"
+  },
+  {
+    "Name": "DecoyAdept",
+    "Enabled": true,
+    "Character": "DecoyAdeptB1"
+  },
+  {
+    "Name": "InfernoWarden",
+    "Enabled": true,
+    "Character": "InfernoWardenB1"
+  }
+]

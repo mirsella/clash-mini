@@ -1,0 +1,7 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":3,"ParticleEmitter":"fx/particles/em_hogrider_lobby_01 | 21fb952f-6848-3aae-2872-5bbc9547c75c","FollowPosition":true,"FollowBone":"Plane","Offset":{},"ComponentScale":1,"ForcedLength":3},
+		{"Type":"particle_emitter","Layer":3,"ParticleEmitter":"fx/particles/em_hogrider_lobby_01_particles | 21fb952f-54de-a53a-14a0-c80bf7320d07","FollowPosition":true,"FollowBone":"Plane","Offset":{},"ComponentScale":1,"ForcedLength":3},
+		{"Type":"particle_emitter","Layer":3,"ParticleEmitter":"fx/particles/em_hogrider_lobby_01_particles_02 | 21fb952f-1316-e37e-738f-2fbd3fa46035","FollowPosition":true,"FollowBone":"Plane","Offset":{},"ComponentScale":1,"ForcedLength":3}
+	]
+}

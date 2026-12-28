@@ -1,0 +1,17 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"gacha_machine_item_unit",
+				"type":1,
+				"resource_mc":"sc/ui/gacha_machine_item_unit | 49e9c85e-4187-46e0-acd8-704c8ee21c5d",
+				"children":[
+					{"name":"placeholder_unit","type":1,"children":[{"name":"area","type":2}]},
+					{"name":"txt_unit","type":1,"children":[{"name":"unit_name","type":2}]},
+					{"name":"txt_skin","type":1,"children":[{"name":"skin_name","type":2}]}
+				]
+			}
+		]
+	}
+}

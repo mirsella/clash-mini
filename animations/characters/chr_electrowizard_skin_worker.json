@@ -1,0 +1,118 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle_alt_00","StateTags":["Default","Collection","Deck","Shop"],"Animation":"sc3d/chr_electrowizard_skin_worker_idle | ec79f249-e70d-65c4-0728-c3ca956fea1f","StartFrame":0,"EndFrame":100},
+		{"Type":"AnimClip","Name":"Idle_alt_01","StateTags":["Default","Collection","Deck","Shop"],"Animation":"sc3d/chr_electrowizard_skin_worker_idle_alt_01 | ec79f249-8726-e609-2750-a6d07c577080"},
+		{"Type":"AnimClip","Name":"Idle_alt_02","StateTags":["Default","Collection","Deck","Shop"],"Animation":"sc3d/chr_electrowizard_skin_worker_idle_alt_02 | ec79f249-1a28-e60a-da51-a6d07c587080"},
+		{"Type":"AnimClip","Name":"Idle_alt_03","StateTags":["Default","Collection","Deck","Shop"],"Animation":"sc3d/chr_electrowizard_skin_worker_idle_alt_03 | ec79f249-ad29-e60b-8d53-a6d07c597080"},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Loop":true,
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_electrowizard_skin_worker_attack | ec79f249-0997-f9e8-0951-f51949f6fac4",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":34},
+				{"Event":"Marker","Name":"electricity_onhand","Frame":36},
+				{"Event":"Effect","Effect":"fx/effects/electricity_onhand_l_large | 9047f5ea-b473-6274-b4bf-3407e20e7651","Frame":36},
+				{"Event":"Marker","Name":"electricity_onhand","Frame":12},
+				{"Event":"Effect","Effect":"fx/effects/electricity_onhand_l | 9047f5ea-18d0-6978-b8fc-8422e344fc02","Frame":12},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":15},
+				{"Event":"Effect","Effect":"fx/effects/electrowizard_atk_charge | 9047f5ea-9a17-6f9a-9a7f-5659a003f066","Frame":15},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":34},
+				{"Event":"Effect","Effect":"fx/effects/electrowizard_atk_shot | 9047f5ea-221d-6402-82da-aebd2658b792","Frame":34}
+			]
+		},
+		{"Type":"AnimClip","Name":"Victory_in","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_worker_victory | ec79f249-214f-2731-a11f-bd7e1452703d","Events":[{"Event":"Marker","Name":"effect_frame","Frame":18}]},
+		{
+			"Type":"AnimClip",
+			"Name":"Victory_loop",
+			"Loop":true,
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_electrowizard_skin_worker_victory | ec79f249-214f-2731-a11f-bd7e1452703d",
+			"StartFrame":6,
+			"EndFrame":36,
+			"Events":[{"Event":"Marker","Name":"effect_frame","Frame":18}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveUp",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_electrowizard_skin_worker_clash_skill | ec79f249-78c4-373c-981f-219fbe17626a",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":5},
+				{"Event":"Marker","Name":"effect_frame","Frame":18},
+				{"Event":"Effect","Effect":"fx/effects/electricity_onhand_l2 | 9047f5ea-1eb2-62be-beb1-f8a7f357a597","Frame":18},
+				{"Event":"Marker","Name":"effect_frame","Frame":18},
+				{"Event":"Effect","Effect":"fx/effects/electricity_onhand_r2 | 9047f5ea-302b-6550-90ba-21a8f347d597","Frame":18}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialLoop",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_electrowizard_skin_worker_attack2 | ec79f249-e111-e9fb-4107-d91b37b9c1ab",
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":36},
+				{"Event":"Marker","Name":"electricity_onhand","Frame":12},
+				{"Event":"Effect","Effect":"fx/effects/electricity_onhand_l2 | 9047f5ea-1eb2-62be-beb1-f8a7f357a597","Frame":12},
+				{"Event":"Marker","Name":"electricity_onhand","Frame":12},
+				{"Event":"Effect","Effect":"fx/effects/electricity_onhand_r2 | 9047f5ea-302b-6550-90ba-21a8f347d597","Frame":12},
+				{"Event":"Marker","Name":"electricity_onhand","Frame":40},
+				{"Event":"Effect","Effect":"fx/effects/electricity_onhand_l2 | 9047f5ea-1eb2-62be-beb1-f8a7f357a597","Frame":40},
+				{"Event":"Marker","Name":"electricity_onhand","Frame":40},
+				{"Event":"Effect","Effect":"fx/effects/electricity_onhand_r2 | 9047f5ea-302b-6550-90ba-21a8f347d597","Frame":40},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":11},
+				{"Event":"Effect","Effect":"fx/effects/electrowizard_skill_charge | 9047f5ea-f32c-66d3-9366-769f3ce96d1a","Frame":11},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":36},
+				{"Event":"Effect","Effect":"fx/effects/electrowizard_skill_shot | 9047f5ea-83d8-6f83-8309-fc20a64ddc64","Frame":36}
+			]
+		},
+		{"Type":"AnimClip","Name":"JumpMove_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_worker_jump_l | ec79f249-6a30-fd26-8af2-b03f33cfed40","StartFrame":0,"EndFrame":0},
+		{"Type":"AnimClip","Name":"JumpMove_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_worker_jump_l | ec79f249-6a30-fd26-8af2-b03f33cfed40","StartFrame":1,"EndFrame":15},
+		{"Type":"AnimClip","Name":"JumpMove_jump_landing","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_worker_jump_l | ec79f249-6a30-fd26-8af2-b03f33cfed40","StartFrame":15,"EndFrame":15},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_worker_jump_r | ec79f249-9033-fd28-f0f5-b03f33d1ed40","StartFrame":0,"EndFrame":0},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_worker_jump_r | ec79f249-9033-fd28-f0f5-b03f33d1ed40","StartFrame":1,"EndFrame":14},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_landing","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_worker_jump_r | ec79f249-9033-fd28-f0f5-b03f33d1ed40","StartFrame":15,"EndFrame":15},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_worker_jump_l | ec79f249-6a30-fd26-8af2-b03f33cfed40","StartFrame":0,"EndFrame":0},
+		{"Type":"Random","Name":"Idle","Loop":true,"StateTags":["Default"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_00","Idle_alt_00"]},
+		{
+			"Type":"Random",
+			"Name":"Deck",
+			"Loop":true,
+			"StateTags":["Deck"],
+			"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_03","Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_00"]
+		},
+		{"Type":"Random","Name":"Shop","Loop":true,"StateTags":["Shop"],"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_00","Idle_alt_00"]},
+		{
+			"Type":"Random",
+			"Name":"CollectionView",
+			"Loop":true,
+			"StateTags":["Collection"],
+			"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_03","Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_00"]
+		},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_worker_jump_l | ec79f249-6a30-fd26-8af2-b03f33cfed40","StartFrame":1,"EndFrame":14},
+		{"Type":"Sequence","Name":"Victory","Loop":true,"StateTags":["Combat"],"SubStates":["Victory_in","Victory_loop"]},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_landing","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_worker_jump_l | ec79f249-6a30-fd26-8af2-b03f33cfed40","StartFrame":15,"EndFrame":15},
+		{"Type":"AnimClip","Name":"TurnRight_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_worker_jump_r | ec79f249-9033-fd28-f0f5-b03f33d1ed40","StartFrame":0,"EndFrame":0},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{"Type":"AnimClip","Name":"TurnRight_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_worker_jump_r | ec79f249-9033-fd28-f0f5-b03f33d1ed40","StartFrame":1,"EndFrame":14},
+		{"Type":"AnimClip","Name":"TurnRight_jump_landing","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_worker_jump_r | ec79f249-9033-fd28-f0f5-b03f33d1ed40","StartFrame":15,"EndFrame":15},
+		{"Type":"Sequence","Name":"JumpMove","Controller":"JumpMoveSeq","StateTags":["Combat"],"SubStates":["JumpMove_jump_start","JumpMove_jump_in_air","JumpMove_jump_landing"]},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_worker_dizzy | ec79f249-8d17-6967-0d61-f0885973e217"},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_worker_dizzy | ec79f249-8d17-6967-0d61-f0885973e217","StartFrame":20,"EndFrame":20},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_worker_knockout | ec79f249-3541-7c96-35e7-23ac6841964f","EndFrame":7},
+		{"Type":"Sequence","Name":"JumpMove2","Controller":"JumpMoveSeq","StateTags":["Combat"],"SubStates":["JumpMove2_jump_start","JumpMove2_jump_in_air","JumpMove_jump_landing"]},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_electrowizard_skin_worker_knockout | ec79f249-3541-7c96-35e7-23ac6841964f"},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_worker_knockout | ec79f249-3541-7c96-35e7-23ac6841964f"},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_worker_drop | ec79f249-d81b-a24e-98a9-b7497932bf15","StartFrame":0,"EndFrame":0},
+		{"Type":"AnimClip","Name":"Drop_landing","StateTags":["Combat"],"Animation":"sc3d/chr_electrowizard_skin_worker_drop | ec79f249-d81b-a24e-98a9-b7497932bf15","TransOutTime":0.5,"StartFrame":1,"EndFrame":20},
+		{"Type":"AnimClip","Name":"OpenChest","StateTags":["Chest"],"Animation":"sc3d/chr_electrowizard_skin_worker_openchest | ec79f249-0e73-6ced-aece-2d1fb68d809b"},
+		{"Type":"Sequence","Name":"TurnLeft","Controller":"JumpRotation","StateTags":["Combat"],"SubStates":["TurnLeft_jump_start","TurnLeft_jump_in_air","TurnLeft_jump_landing"]},
+		{"Type":"Sequence","Name":"TurnRight","Controller":"JumpRotation","StateTags":["Combat"],"SubStates":["TurnRight_jump_start","TurnRight_jump_in_air","TurnRight_jump_landing"]}
+	],
+	"DefaultState":"Idle"
+}

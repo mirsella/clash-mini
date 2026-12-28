@@ -1,0 +1,28 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"emitterDelay":0.2,
+		"lifetime":0.5,
+		"mass":1,
+		"spawnPointOffset":{},
+		"followEmitter":true,
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.05,
+		"scale":1,
+		"color":[1,1,1],
+		"loopMovieClip":true,
+		"alphaFadeout":0.7,
+		"trailEnabled":true,
+		"trailDuration":0.17,
+		"trailWidth":[10,0],
+		"trailHeadOrTails":true,
+		"trailReference":"fx/images/range3 | d4e8ed75-2cd2-616a-0c66-e93ea0d2f388",
+		"blendMode":2
+	},
+	"movieclip":["sc/effects/Countopus_water_glow | 49e9c85e-e2db-454c-be57-7a19d81de980"]
+}

@@ -1,0 +1,11 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_skeletonking_b2_death_hit01 | 21fb952f-e476-f119-041f-e561272394ef","FollowPosition":true,"FollowBone":"Hip","Offset":{"z":0.5},"ComponentScale":2},
+		{"Type":"model","ModelMesh":"sc3d/skeletonking_aura_plane_01 | ec79f249-60ca-a39a-a003-af075fa52914","FaceClip":"sc/effects/skeletonking_steampunk_aura_trail_01 | 49e9c85e-457e-4e1a-a93f-3dce90445b9a","ModelAlpha":1,"ModelFresnelColor":{},"HideShadow":true,"Offset":{},"ComponentScale":0.8,"ForcedLength":2},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_skeletonking_b2_revive_glow_01 | 21fb952f-be41-fc1c-dea1-c85a723ac4c9","FollowPosition":true,"FollowBone":"Hip","Offset":{},"ComponentScale":1.6},
+		{"Type":"sub_effect","SubEffect":"fx/effects/skeletonking_b2_revive_end | 9047f5ea-cecc-f65c-0efc-c30b12b6e694","FollowPosition":true,"FollowBone":"Hip","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"ParticleEmitter":"fx/particles/em_skeletonking_b2_revive_spread | 21fb952f-9ecd-ab2b-fe9b-f3d257afee9a","Offset":{"y":0.1,"z":0.01},"ComponentScale":0.7},
+		{"Type":"screen_shake","ShakeTime":0.1,"ShakeMaxIntensity":0.5},
+		{"Type":"particle_emitter","Layer":3,"ParticleEmitter":"fx/particles/em_skeletonking_b2_revive_electric_02_03 | 21fb952f-77f5-a713-7726-53a17ce42d2c","Offset":{"y":0.1,"z":0.5},"ComponentScale":1}
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_chompy_def_atk_hit | 21fb952f-14c2-78c6-d450-f839bfc88bf9",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"hip",
+			"Offset":{},
+			"ComponentScale":1
+		},
+		{"Type":"sound","Sound":"soundbanks/minis_chompy/chompy_atk_hit | 0e32651a-4293-63a1-6299-334466dbdb91"}
+	]
+}

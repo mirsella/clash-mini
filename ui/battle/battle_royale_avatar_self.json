@@ -1,0 +1,18 @@
+{
+	"root":{
+		"type":4,
+		"code_class":"BattleRoyaleAvatar",
+		"resource_mc":"sc/ui_ingame/rumble_player_info_self | 49e9c85e-0b60-498d-a7e7-d45affe0c346",
+		"children":[
+			{
+				"name":"_clip",
+				"type":1,
+				"children":[
+					{"name":"icon_placeholder","type":1},
+					{"name":"vfx_fire","type":1,"children":[{"name":"FX_0_ui_fire_avatar_win_streak_fx","type":2}]}
+				]
+			}
+		],
+		"binds":[{"n":"fold_width","t":2,"v":60}]
+	}
+}

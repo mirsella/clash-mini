@@ -1,0 +1,9 @@
+{
+	"Components":[
+		{"Type":"fresnel","FresnelColor":{"g":0.84313726,"b":1},"FresnelStrength":5,"FresnelIOR":1.8},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_battlehealer_b1_heal06 | 21fb952f-17f1-6e77-b727-4bb3ca2d043f","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/generic_heal_arura2 | 21fb952f-457e-6b05-8593-50654ae33d4d","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/bd_ember_once_03 | 21fb952f-ae59-bd38-0e4c-db672356f2ed","Offset":{},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/ui_bat/sfx_trait_def_spec_o | 0e32651a-497e-6dcc-c964-c3f8cd9e1e17"}
+	]
+}

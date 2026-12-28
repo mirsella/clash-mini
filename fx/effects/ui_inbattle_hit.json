@@ -1,0 +1,10 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_sparks_01 | 21fb952f-0c05-66ac-ac2e-b4dbc01eb7f6","FollowPosition":true,"FollowBone":"spine1","Offset":{},"ComponentScale":100,"ForcedLength":0.1},
+		{"Type":"sub_effect","SubEffect":"fx/effects/filter_hit_common | 9047f5ea-57fd-6357-9761-e72112621cdc","Offset":{},"ComponentScale":350,"ForcedLength":0.5},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_ui_inbattle_hit | 21fb952f-25d9-acf1-25e9-470ce4397445","Offset":{},"ComponentScale":400},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_inbattle_hit_optical | 21fb952f-d336-fbf2-332c-ea5f35c889e1","Offset":{},"ComponentScale":180},
+		{"Type":"sound","Sound":"soundbanks/c_p_boss_lava/ui_boss_lava_die | 0e32651a-6120-86dc-814a-5c565447e98b"},
+		{"Type":"screen_shake","ShakeTime":0.5,"ShakeMaxIntensity":0.04}
+	]
+}

@@ -1,0 +1,102 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_valkyrie_skin_siren_attack | ec79f249-b525-4ad5-955b-97a3f05fde02",
+			"TransInTime":0.19999999,
+			"TransOutTime":0.19999999,
+			"Events":[
+				{"Event":"Marker","Name":"attack_frame","Frame":14},
+				{"Event":"Marker","Name":"effect_frame","Frame":12},
+				{"Event":"Effect","Effect":"fx/effects/valkyrie_sp | 9047f5ea-8abf-6b2a-aae6-6cd168a92d74","Frame":12},
+				{"Event":"Marker","Name":"sound_effect_frame","Frame":6},
+				{"Event":"Audio","Sound":"soundbanks/minis_valkyrie/sfx_mini_valkyrie_skill_whoosh | 0e32651a-9b1a-558a-5b72-75e1a252eab9"}
+			]
+		},
+		{"Type":"AnimClip","Name":"Victory","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_valkyrie_skin_siren_victory | ec79f249-fb1d-4abb-bb99-9ce180e292e2"},
+		{"Type":"AnimClip","Name":"JumpMove_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_valkyrie_skin_siren_jump | ec79f249-d910-7754-79a2-0152480f8488","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":0,"EndFrame":1},
+		{"Type":"AnimClip","Name":"JumpMove_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_valkyrie_skin_siren_jump | ec79f249-d910-7754-79a2-0152480f8488","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":2,"EndFrame":14},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_valkyrie_skin_siren_jump | ec79f249-d910-7754-79a2-0152480f8488",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":15,
+			"EndFrame":15,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/minis_valkyrie/sfx_mini_valkyrie_move | 0e32651a-5ac4-4b33-fad8-3e0ed7b1a9be"}]
+		},
+		{"Type":"Sequence","Name":"JumpMove","Controller":"JumpMoveSeq","StateTags":["Combat"],"SubStates":["JumpMove_jump_start","JumpMove_jump_in_air","JumpMove_jump_landing"]},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_valkyrie_skin_siren_jump | ec79f249-d910-7754-79a2-0152480f8488","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":15,"EndFrame":16},
+		{"Type":"AnimClip","Name":"JumpMove2_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_valkyrie_skin_siren_jump | ec79f249-d910-7754-79a2-0152480f8488","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":17,"EndFrame":29},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_valkyrie_skin_siren_jump | ec79f249-d910-7754-79a2-0152480f8488",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":30,
+			"EndFrame":30,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/minis_valkyrie/sfx_mini_valkyrie_move | 0e32651a-5ac4-4b33-fad8-3e0ed7b1a9be"}]
+		},
+		{"Type":"Sequence","Name":"JumpMove2","Controller":"JumpMoveSeq","StateTags":["Combat"],"SubStates":["JumpMove2_jump_start","JumpMove2_jump_in_air","JumpMove2_jump_landing"]},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_valkyrie_skin_siren_jump | ec79f249-d910-7754-79a2-0152480f8488","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":0,"EndFrame":1},
+		{"Type":"AnimClip","Name":"TurnLeft_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_valkyrie_skin_siren_jump | ec79f249-d910-7754-79a2-0152480f8488","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":2,"EndFrame":14},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnLeft_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_valkyrie_skin_siren_jump | ec79f249-d910-7754-79a2-0152480f8488",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":15,
+			"EndFrame":15,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/minis_valkyrie/sfx_mini_valkyrie_move | 0e32651a-5ac4-4b33-fad8-3e0ed7b1a9be"}]
+		},
+		{"Type":"Sequence","Name":"TurnLeft","Controller":"JumpRotation","StateTags":["Combat"],"SubStates":["TurnLeft_jump_start","TurnLeft_jump_in_air","TurnLeft_jump_landing"]},
+		{"Type":"AnimClip","Name":"TurnRight_jump_start","StateTags":["Combat"],"Animation":"sc3d/chr_valkyrie_skin_siren_jump | ec79f249-d910-7754-79a2-0152480f8488","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":15,"EndFrame":16},
+		{"Type":"AnimClip","Name":"TurnRight_jump_in_air","StateTags":["Combat"],"Animation":"sc3d/chr_valkyrie_skin_siren_jump | ec79f249-d910-7754-79a2-0152480f8488","TransInTime":0.049999997,"TransOutTime":0.049999997,"StartFrame":17,"EndFrame":29},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnRight_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_valkyrie_skin_siren_jump | ec79f249-d910-7754-79a2-0152480f8488",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":30,
+			"EndFrame":30,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/minis_valkyrie/sfx_mini_valkyrie_move | 0e32651a-5ac4-4b33-fad8-3e0ed7b1a9be"}]
+		},
+		{"Type":"Sequence","Name":"TurnRight","Controller":"JumpRotation","StateTags":["Combat"],"SubStates":["TurnRight_jump_start","TurnRight_jump_in_air","TurnRight_jump_landing"]},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_valkyrie_skin_siren_dizzy | ec79f249-afb7-4f6f-afea-3745a00ed6b9"},
+		{"Type":"AnimClip","Name":"Stunned_Loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_valkyrie_skin_siren_dizzy | ec79f249-afb7-4f6f-afea-3745a00ed6b9","StartFrame":16,"EndFrame":16},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_valkyrie_skin_siren_knockout | ec79f249-8100-41a1-a163-5279c3ff598e"},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Animation":"sc3d/chr_valkyrie_skin_siren_knockout | ec79f249-8100-41a1-a163-5279c3ff598e"},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_valkyrie_skin_siren_knockout | ec79f249-8100-41a1-a163-5279c3ff598e"},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_valkyrie_skin_siren_dropland | ec79f249-3d33-40fd-bdc8-765e575bbd72",
+			"TransInTime":0.099999994,
+			"TransOutTime":0.099999994,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/minis_valkyrie/sfx_mini_valkyrie_move | 0e32651a-5ac4-4b33-fad8-3e0ed7b1a9be"}]
+		},
+		{"Type":"AnimClip","Name":"OpenChest","StateTags":["Chest"],"Animation":"sc3d/chr_valkyrie_skin_siren_openchest | ec79f249-bee3-3034-9e19-c2dc777d767c","TransInTime":0.049999997,"TransOutTime":0.049999997},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{"Type":"Random","Name":"Idle","Loop":true,"StateTags":["Default"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_00","Idle_alt_00","Idle_alt_00"]},
+		{"Type":"AnimClip","Name":"Idle_alt_00","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_valkyrie_skin_siren_idle | ec79f249-9f16-449f-9fe4-ecbde377d592"},
+		{"Type":"AnimClip","Name":"Idle_alt_01","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_valkyrie_skin_siren_deck_alt_01 | ec79f249-2285-f87f-c219-79d8067ce1d0"},
+		{"Type":"AnimClip","Name":"Idle_alt_02","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_valkyrie_skin_siren_deck_alt_02 | ec79f249-8f83-f87e-0f18-79d8067be1d0"},
+		{"Type":"AnimClip","Name":"Idle_alt_03","StateTags":["Default","Deck","Collection","Shop"],"Animation":"sc3d/chr_valkyrie_skin_siren_deck_alt_03 | ec79f249-fc81-f87d-5c16-79d8067ae1d0"},
+		{"Type":"Random","Name":"Deck","Loop":true,"StateTags":["Deck"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_00","Idle_alt_03","Idle_alt_00","Idle_alt_00"]},
+		{"Type":"Random","Name":"Shop","Loop":true,"StateTags":["Shop"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_00","Idle_alt_03","Idle_alt_00","Idle_alt_00"]},
+		{"Type":"Random","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_00","Idle_alt_03","Idle_alt_00","Idle_alt_00"]}
+	],
+	"DefaultState":"Idle"
+}

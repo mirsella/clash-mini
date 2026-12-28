@@ -1,0 +1,14 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":1,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{"globalScale":0.014,"scale":1,"color":[1,1,1],"alpha":1,"trailEnabled":true,"trailDuration":1,"trailWidth":1},
+	"movieclip":["sc/effects/parade_victory_ground_01 | 49e9c85e-55d0-425c-877c-6b81ccb4c9d5","sc/effects/parade_victory_ground_02 | 49e9c85e-3030-4268-8492-cf1365dbfdd7"]
+}

@@ -1,0 +1,38 @@
+{
+	"root":{
+		"type":3,
+		"code_class":"BoardElementRotationPopup",
+		"children":[
+			{
+				"name":"clip",
+				"type":1,
+				"resource_mc":"sc/ui/tile_info | 49e9c85e-6aaf-468d-9987-fcad39f2ecd3",
+				"children":[
+					{
+						"name":"detail_info",
+						"type":1,
+						"children":[
+							{"name":"button_info","type":4},
+							{"name":"board_icon_parent","type":1},
+							{"name":"txt_name","type":2},
+							{"name":"txt_desc","type":2},
+							{"name":"hero_0","type":1},
+							{"name":"hero_1","type":1},
+							{"name":"mini_0","type":1},
+							{"name":"mini_1","type":1}
+						]
+					}
+				],
+				"binds":[{"n":"interactive","v":true}]
+			}
+		],
+		"binds":[
+			{"n":"on_info","t":3,"v":"clip/detail_info/button_info:on_click"},
+			{"n":"panel","t":3,"v":"clip"},
+			{"n":"icon","t":3,"v":"clip/detail_info/board_icon_parent"},
+			{"n":"name","t":3,"v":"clip/detail_info/txt_name"},
+			{"n":"desc","t":3,"v":"clip/detail_info/txt_desc"},
+			{"n":"detail_info","t":3,"v":"clip/detail_info"}
+		]
+	}
+}

@@ -1,0 +1,28 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":10,
+		"lifetime":0.75,
+		"lifetimeJitter":0.35,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnRate","infinite":true,"spawnRate":3.5},
+			{"__class":"CurlNoise","frequency":1,"strength":1},
+			{"__class":"SpawnPlanar","spawnMinSize":0.1,"spawnMaxSize":0.2,"maxAngle":360,"maxSpeedXY":0.25,"randomAngle":true}
+		]
+	},
+	"render":{
+		"globalScale":0.005,
+		"scale":0.7,
+		"scaleJitter":0.2,
+		"color":[0.1,0.7,1],
+		"alpha":1,
+		"angleJitter":360,
+		"rotationSpeedJitter":180,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/Parade_Looping_circle001 | 49e9c85e-83c3-4a0d-92a6-2ecc0d9f9ab2","sc/effects/Parade_Looping_circle002 | 49e9c85e-2dd4-43f5-9c82-81c19cdcb088","sc/effects/Parade_Looping_circle003 | 49e9c85e-18ed-408c-acf2-52d8ac2863cf","sc/effects/Parade_Looping_circle004 | 49e9c85e-8874-4fca-83bb-28b85ee88704","sc/effects/Parade_Looping_circle005 | 49e9c85e-e3ad-4f2a-841b-52071844e8f3","sc/effects/Parade_Looping_circle006 | 49e9c85e-9acf-4f83-ae70-3069b652cf96","sc/effects/Parade_Looping_circle007 | 49e9c85e-0801-4f63-b43a-cb2ac22febae","sc/effects/Parade_Looping_circle008 | 49e9c85e-9b4d-40af-a888-96cad0732dc8","sc/effects/Parade_Looping_circle009 | 49e9c85e-20ec-4a63-9bc4-9645977d62d4"]
+}

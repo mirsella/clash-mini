@@ -1,0 +1,7 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"CollectionEnter","StateTags":["Collection"],"Animation":"sc3d/bg_arcade_screen_animation | ec79f249-b5a2-2ac4-9581-ba7a495f39d3","StartFrame":0,"EndFrame":215},
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"StateTags":["Default"],"Animation":"sc3d/bg_arcade_screen_animation | ec79f249-b5a2-2ac4-9581-ba7a495f39d3","StartFrame":215,"EndFrame":215}
+	],
+	"DefaultState":"Idle"
+}

@@ -1,0 +1,17 @@
+{
+	"Components":[
+		{
+			"Type":"fresnel",
+			"FresnelColor":{"g":0.7019608,"b":1},
+			"FresnelStrength":5,
+			"FresnelIOR":2,
+			"FresnelFadeInTime":0.5,
+			"FresnelFadeOutTime":0.5,
+			"ForcedLength":1
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_tile_charge_arrow | 21fb952f-4274-aefa-a29c-957b44a05acb","FollowPosition":true,"FollowBone":"Root","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_tile_charge_aura | 21fb952f-caf6-6b43-4ad6-b6c4ba28f642","FollowPosition":true,"FollowBone":"Root","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"SimulationSpace":1,"GroundBasis":true,"ParticleEmitter":"fx/particles/charge_ground | 21fb952f-aa9a-fd6e-8ad8-16aba49963a5","Offset":{},"ComponentScale":0.9},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_tile_charge_particles | 21fb952f-e8db-e4e0-082c-fe128365b416","Offset":{},"ComponentScale":1}
+	]
+}

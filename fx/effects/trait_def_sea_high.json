@@ -1,0 +1,30 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/Trait_Sea_high_Ani | 49e9c85e-f64f-4133-994d-3923d177c3ba",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.1},
+			"ComponentScale":1.1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_trait_def_08_lv2_sea_01 | 21fb952f-3918-ae65-5961-418102a45752",
+			"FollowPosition":true,
+			"FollowBone":"Spine1",
+			"Offset":{"z":0.1},
+			"ComponentScale":1
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_trait_def_08_lv2_sea_02 | 21fb952f-8013-ae62-405c-418102a15752","FollowPosition":true,"FollowBone":"Spine1","Offset":{"z":0.1},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_trait_def_sea | 21fb952f-e96a-7a5c-296b-e13c61248779","FollowPosition":true,"FollowBone":"Spine1","Offset":{"z":0.1},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"ParticleEmitter":"fx/particles/trait_light_blue | 21fb952f-f094-a359-90b9-bbfad1903ebb","Offset":{},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/ui_bat/sfx_trait_def_sea_h | 0e32651a-c8b7-3b21-c89d-b16953967b36"}
+	]
+}

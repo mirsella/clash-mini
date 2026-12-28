@@ -1,0 +1,29 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"clip",
+				"type":1,
+				"resource_mc":"sc/ui/trophy_road_player_indicator | 49e9c85e-5051-4d84-9b49-af65ca908464",
+				"children":[
+					{"name":"avatar","type":1,"children":[{"name":"icon","type":1}]},
+					{
+						"name":"trophy_num",
+						"type":1,
+						"children":[
+							{"name":"num_clip","type":1,"children":[{"name":"txt","type":2}]}
+						]
+					},
+					{"name":"bg","type":1}
+				]
+			}
+		],
+		"binds":[
+			{"n":"indicator_clip","t":3,"v":"clip"},
+			{"n":"avatar_parent","t":3,"v":"clip/avatar/icon"},
+			{"n":"current_score","t":3,"v":"clip/trophy_num/num_clip/txt"},
+			{"n":"background","t":3,"v":"clip/bg"}
+		]
+	}
+}

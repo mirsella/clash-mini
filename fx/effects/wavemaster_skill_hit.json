@@ -1,0 +1,3 @@
+{
+	"Components":[{"Type":"sound","Sound":"soundbanks/hero_wavemaster/sfx_hero_wave_skill_super_hit | 0e32651a-77cf-4717-9724-90b8bfd50510"},{"Type":"sub_effect","SubEffect":"fx/effects/normal_hit | 9047f5ea-8898-65e8-a8ac-8f68075e6005","Offset":{},"ComponentScale":1}]
+}

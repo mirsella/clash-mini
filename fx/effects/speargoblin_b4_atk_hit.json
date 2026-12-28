@@ -1,0 +1,23 @@
+{
+	"Components":[
+		{
+			"Type":"fresnel",
+			"AlphaFadeOutTime":0.1,
+			"AlphaFadeDir":true,
+			"FresnelColor":{"r":0.98039216,"g":0.3137255,"b":0.19607843,"a":1},
+			"FresnelStrength":20,
+			"FresnelIOR":1.3,
+			"FresnelFadeOutTime":0.3,
+			"ForcedLength":0.3
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_speargoblin_b4_glow | 21fb952f-6490-68a4-a460-2e910550d8bf","Offset":{"z":0.35},"ComponentScale":2.2},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_speargoblin_b4_basic_light02 | 21fb952f-91e1-6c31-b14d-ea03e190aa75","FollowPosition":true,"Offset":{"z":0.38},"ComponentScale":0.45},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_speargoblin_b4_basic_aura01 | 21fb952f-bdf5-60bd-bd8d-c35496f0b27b","Offset":{"z":0.43},"ComponentScale":2},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_speargoblin_b4_basic_hit01 | 21fb952f-5102-66f1-b11f-e725ef85922d","Offset":{"z":0.35},"ComponentScale":0.2},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_speargoblin_b4_generic_glow | 21fb952f-d03d-6470-b033-9bdf8e1351db","Offset":{"z":0.35},"ComponentScale":0.25},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_speargoblin_b4_basic_light01 | 21fb952f-dd38-6e5d-9dee-fe03e199c275","Offset":{"z":0.35},"ComponentScale":1},
+		{"Type":"color_filter","Additive":{"r":0.78431374,"g":0.3137255},"Multiplicative":{"r":0.78431374,"g":0.39215687},"FadeOutTime":0.05,"ForcedLength":0.1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_speargoblin_b4_particle_01 | 21fb952f-d2cb-6172-b2e6-035ec247e03f","FollowPosition":true,"FollowBone":"Hip","Offset":{"z":0.35},"ComponentScale":0.4},
+		{"Type":"sound","Sound":"soundbanks/skin_flux/sfx_mini_skin_flux_atk_hit | 0e32651a-eab8-0903-e77c-a3e31cde2611"}
+	]
+}

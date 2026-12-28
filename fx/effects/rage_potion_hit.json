@@ -1,0 +1,16 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/bd_elixir_sell_01 | 21fb952f-d6d1-6816-9641-cdc1303ec378","Offset":{},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/c_p_lumberjack/c_p_lumberjack_skill_boom | 0e32651a-f681-0bd0-5680-b97f3116cc56"},
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/fx_lumberjack_bottle | ec79f249-bbe7-f058-bb97-2df628be65b7",
+			"ModelFresnelColor":{"r":0.9647059,"b":1},
+			"ModelFresnelStrength":20,
+			"ModelFresnelIOR":0.95,
+			"Offset":{},
+			"ComponentScale":1,
+			"ForcedLength":0.8
+		}
+	]
+}

@@ -1,0 +1,3 @@
+{
+	"Components":[{"Type":"sub_effect","SubEffect":"fx/effects/roboridge_ground_02 | 9047f5ea-739a-e012-f30d-d36902f91516","FollowPosition":true,"Offset":{},"ComponentScale":1,"StartTime":2.1,"Loop":true}]
+}

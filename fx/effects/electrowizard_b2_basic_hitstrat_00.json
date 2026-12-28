@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_electrowizard_b2_basic_hitstrat_00 | 21fb952f-ac62-6cac-acd6-bd883f9939f6","FollowPosition":true,"FollowBone":"Hand_L","Offset":{},"ComponentScale":1.5},
+		{"Type":"sub_effect","SubEffect":"fx/effects/electro_filter | 9047f5ea-02f7-6182-82fa-7b4713b63bfb","Offset":{}}
+	]
+}

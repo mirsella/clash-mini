@@ -1,0 +1,21 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_archer_skin_sparkle_rig","uuid":"ec79f249-c268-b09a-62e6-28abdf185546"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_archer_skin_sparkle_rig_lod1","uuid":"ec79f249-2c47-e531-2c97-39df7fa439e5"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_archer_skin_sparkle_rig_lod2","uuid":"ec79f249-217b-aa9d-01ce-3859645e98c9"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_archer_skin_sparkle","uuid":"defe63bc-e847-425d-8ddb-b141ff74c6e2"}
+				}
+			]
+		}
+	}
+}

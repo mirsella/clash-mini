@@ -1,0 +1,21 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/bd_cc_minstrel_charge_02 | 21fb952f-41cf-6021-a19c-679983b6790f","FollowPosition":true,"FollowBone":"Weapon_L","Offset":{},"ComponentScale":1.8},
+		{
+			"Type":"swf",
+			"v":1,
+			"BlendMode":3,
+			"Layer":5,
+			"SWFClip":"sc/effects/magicarcher_minstrel_charge | 49e9c85e-92c0-424b-a235-7c81af40dbcf",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Weapon_L",
+			"Offset":{},
+			"ComponentScale":1,
+			"StartTime":0.1,
+			"ForcedLength":0.8
+		},
+		{"Type":"sound","Sound":"soundbanks/c_p_magicarcher/c_p_magicarcher_atk_charge_crystal | 0e32651a-716e-43d1-9165-dd454d416c30"}
+	]
+}

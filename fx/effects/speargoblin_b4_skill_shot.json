@@ -1,0 +1,20 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/spearGoblin_B4_skill_atk_start | 49e9c85e-a362-4ccd-aafe-6c13d40a4ab5",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowScale":true,
+			"Offset":{"z":1.5},
+			"AbsoluteOffset":true,
+			"OffsetYaw":180,
+			"ComponentScale":1.45,
+			"MoveTime":300
+		}
+	]
+}

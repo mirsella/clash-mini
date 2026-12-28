@@ -1,0 +1,15 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":3,
+			"SWFClip":"sc/effects/stunned_starrevolving | 49e9c85e-1160-4a23-b0e3-ec33e0ed8a00",
+			"TimeScale":1,
+			"Alpha":1,
+			"Offset":{"z":1.6666666},
+			"ComponentScale":2,
+			"Loop":true
+		}
+	]
+}

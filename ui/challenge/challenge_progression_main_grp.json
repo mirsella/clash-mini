@@ -1,0 +1,15 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"challenge_progression_main",
+				"type":1,
+				"resource_mc":"sc/ui_challenge/challenge_progression | 49e9c85e-6654-4758-8279-73912c044d81",
+				"children":[
+					{"name":"main_grp","type":1,"children":[{"name":"fg_progress","type":1},{"name":"item_placeholder","type":1}]}
+				]
+			}
+		]
+	}
+}

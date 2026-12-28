@@ -1,0 +1,38 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":100,
+		"lifetime":1,
+		"mass":1,
+		"spawnPointOffset":{},
+		"emitterLoop":true,
+		"components":[
+			{"__class":"SpawnRate","duration":0.5,"spawnRate":25},
+			{"__class":"SpawnLocation","spawnShape":2,"spawnMinSize":0.1,"spawnMaxSize":1},
+			{
+				"__class":"SpawnPlanar",
+				"spawnMinSize":-7,
+				"spawnMaxSize":7,
+				"minAngle":55,
+				"maxAngle":30,
+				"minSpeedXY":-2,
+				"maxSpeedXY":-15,
+				"minSpeedZ":5,
+				"maxSpeedZ":-1,
+				"randomAngle":true
+			}
+		]
+	},
+	"render":{
+		"globalScale":0.01,
+		"scale":[0,-3.6354165,0,-2.4661458,0.4,0],
+		"scaleJitter":[0.14583337,-2.502604,0,-1.7864583,0.1,0],
+		"color":[[0.5,1,1],[1,0.5,1]],
+		"alpha":1,
+		"rotationSpeedJitter":100,
+		"loopMovieClip":true,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/effects/mini_spark_white_twinkle | 49e9c85e-3c0f-4c63-9461-d916be68dad3","sc/effects/mini_spark_violet_twinkle | 49e9c85e-1b77-4d2d-a050-21b0d789c1df"]
+}

@@ -1,0 +1,21 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":4,
+		"lifetime":2,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[{"__class":"SpawnRate","duration":2,"spawnRate":1.5},{"__class":"SpawnPlanar","spawnMaxSize":0.25,"maxAngle":360,"randomAngle":true}]
+	},
+	"render":{
+		"globalScale":0.005,
+		"scale":1,
+		"color":[1,1,1],
+		"alpha":1,
+		"loopMovieClip":true,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/royalchampion_arcade_firework_01 | 49e9c85e-39c0-408d-ba6a-67af3d60fde3","sc/effects/royalchampion_arcade_firework_02 | 49e9c85e-8641-4c8d-9144-e36d5e9bc660","sc/effects/royalchampion_arcade_firework_03 | 49e9c85e-26f4-49e2-87ec-311cfdc452a2","sc/effects/royalchampion_arcade_firework_04 | 49e9c85e-2e89-421d-bdd9-5063b59a53bd","sc/effects/royalchampion_arcade_firework_05 | 49e9c85e-2e70-4a0f-a14b-75cd76d77560","sc/effects/royalchampion_arcade_firework_06 | 49e9c85e-8df5-48a1-9c51-b22a5e818149"]
+}

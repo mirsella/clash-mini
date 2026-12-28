@@ -1,0 +1,28 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"Animation":"sc3d/mgt_pad_anim | ec79f249-b48a-bced-d4b1-d377d6aa12e4","EndFrame":6},
+		{
+			"Type":"AnimClip",
+			"Name":"Trigger_In",
+			"Animation":"sc3d/mgt_pad_anim | ec79f249-b48a-bced-d4b1-d377d6aa12e4",
+			"StartFrame":38,
+			"EndFrame":60,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/cloud_effect_big | 9047f5ea-9348-6bb3-b343-d967812cf383","Frame":10}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Trigger_Loop",
+			"Loop":true,
+			"Animation":"sc3d/mgt_pad_anim | ec79f249-b48a-bced-d4b1-d377d6aa12e4",
+			"StartFrame":61,
+			"EndFrame":61,
+			"Events":[{"Event":"Marker","Name":"animFinished","Frame":80}]
+		},
+		{"Type":"AnimClip","Name":"Stepon_in","Animation":"sc3d/mgt_pad_anim | ec79f249-b48a-bced-d4b1-d377d6aa12e4","StartFrame":0,"EndFrame":12,"Events":[{"Event":"Audio","Sound":"soundbanks/ui_bat/tile_active | 0e32651a-04c5-8748-846d-90f3c2cfcf1d"}]},
+		{"Type":"AnimClip","Name":"Stepon_loop","Loop":true,"Animation":"sc3d/mgt_pad_anim | ec79f249-b48a-bced-d4b1-d377d6aa12e4","StartFrame":12,"EndFrame":12},
+		{"Type":"AnimClip","Name":"Stepoff","Animation":"sc3d/mgt_pad_anim | ec79f249-b48a-bced-d4b1-d377d6aa12e4","StartFrame":18,"EndFrame":25},
+		{"Type":"AnimClip","Name":"Deploy","Animation":"sc3d/mgt_pad_anim | ec79f249-b48a-bced-d4b1-d377d6aa12e4","StartFrame":0,"EndFrame":1,"Events":[{"Event":"Effect","Effect":"fx/effects/cloud_effect_big | 9047f5ea-9348-6bb3-b343-d967812cf383"}]},
+		{"Type":"Sequence","Name":"Stepon","SubStates":["Stepon_in","Stepon_loop"]}
+	],
+	"DefaultState":"Idle"
+}

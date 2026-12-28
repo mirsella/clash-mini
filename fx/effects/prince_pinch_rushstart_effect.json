@@ -1,0 +1,33 @@
+{
+	"Components":[
+		{
+			"Type":"fresnel",
+			"AlphaFadeOutTime":0.5,
+			"FresnelColor":{"g":0.32156864,"b":1,"a":1},
+			"FresnelStrength":10,
+			"FresnelIOR":1.1999999,
+			"FresnelFadeOutTime":0.1,
+			"ForcedLength":0.1
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"SWFClip":"sc/effects/pinch_blink | 49e9c85e-3ea0-4958-aee4-77bea95a00a2",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Head1",
+			"Offset":{},
+			"ComponentScale":1
+		},
+		{
+			"Type":"color_filter",
+			"Additive":{"r":0.5529412,"g":1,"b":0.8039216},
+			"Multiplicative":{"r":0.30588236,"g":0.7882353,"b":1},
+			"FadeOutTime":0.25,
+			"ForcedLength":0.25
+		}
+	]
+}

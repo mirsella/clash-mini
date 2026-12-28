@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_electrowizard_b2_basic_hitstrat_01 | 21fb952f-3f64-6c5f-9fd8-bd883f9a39f6","FollowPosition":true,"FollowBone":"Head1","Offset":{},"ComponentScale":1},
+		{"Type":"sub_effect","SubEffect":"fx/effects/electrowizard_b2_skill_atk_hand_lfile | 9047f5ea-3eaf-6f7e-bed4-d1ec902acb8c","Offset":{},"ComponentScale":1}
+	]
+}

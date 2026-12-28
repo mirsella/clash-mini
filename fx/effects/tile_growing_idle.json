@@ -1,0 +1,18 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_tile_growing_ground | 21fb952f-4968-676b-e9ce-40d67ce246f0","FollowPosition":true,"FollowBone":"Hip","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_tile_growing_upper | 21fb952f-faba-753d-5a1a-5c9a89e51341","FollowPosition":true,"FollowBone":"Hip","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_tile_growing_idle | 21fb952f-00c7-2752-a0c8-c50ef8d37355","FollowPosition":true,"FollowBone":"Hip","Offset":{},"ComponentScale":1},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"SimulationSpace":1,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/em_tile_growing_ground_01 | 21fb952f-a554-af4d-65ef-26c9ace02970",
+			"FollowPosition":true,
+			"FollowBone":"Hip",
+			"Offset":{"z":-0.2},
+			"ComponentScale":1
+		}
+	]
+}

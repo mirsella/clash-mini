@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","ParticleEmitter":"fx/particles/em_speargoblin_b4_shot | 21fb952f-9d4f-68bd-bd1b-0161acaf1362","FollowPosition":true,"FollowBone":"Weapon2_R","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","ParticleEmitter":"fx/particles/bd_ember_once_02_short | 21fb952f-0c61-383e-8cf2-82665026927c","FollowPosition":true,"FollowBone":"Weapon2_R","Offset":{},"ComponentScale":1}
+	]
+}

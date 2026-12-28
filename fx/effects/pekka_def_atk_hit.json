@@ -1,0 +1,9 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":3,"ParticleEmitter":"fx/particles/pekka_def_atk_hit_smoke | 21fb952f-be49-64de-9eff-26bdff25d1c5","FollowPosition":true,"FollowAngle":true,"Offset":{},"ComponentScale":0.4},
+		{"Type":"particle_emitter","Layer":3,"ParticleEmitter":"fx/particles/pekka_def_atk_hit_smoke_2 | 21fb952f-9338-69b3-b3f9-cfdefc8880f7","Offset":{"z":0.5},"ComponentScale":1.5},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/pekka_def_atk_hit_slash | 21fb952f-f294-6832-b2c9-e3def4a6f1ad","Offset":{"z":0.5},"ComponentScale":0.75},
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/pekka_def_atk_hit_fragment | 21fb952f-1595-6435-b5e7-98d26ac2a2d4","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/minis_pekka/sfx_mini_pekka_atk_hit | 0e32651a-36b5-4db6-b6a8-6c0bc76b4220"}
+	]
+}

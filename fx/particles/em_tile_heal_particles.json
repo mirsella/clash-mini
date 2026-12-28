@@ -1,0 +1,30 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":15,
+		"lifetime":1,
+		"mass":1,
+		"spawnPointOffset":{},
+		"emitterLoop":true,
+		"components":[
+			{"__class":"SpawnRate","infinite":true,"duration":1,"spawnRate":3},
+			{"__class":"SpawnLocation","spawnShape":1,"spawnMinSize":0.5,"spawnMaxSize":0.7},
+			{"__class":"SpawnVelocityComponent","velocity":[0,0,1],"velocityJitter":[0,0,1]},
+			{"__class":"Deceleration","deceleration":[0,0,1]}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":0.03,
+		"scaleJitter":0.02,
+		"color":[1,1,1],
+		"alpha":[0,0.5],
+		"angleJitter":360,
+		"loopMovieClip":true,
+		"alphaFadeout":0.2,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/glow_particles | 49e9c85e-dc8a-4969-a268-a0f17b664775"]
+}

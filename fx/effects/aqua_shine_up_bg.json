@@ -1,0 +1,27 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"BlendMode":1,
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/bd_aqua_shine_up_blue_02 | 21fb952f-95e5-e170-5563-cb3ae8b2e45a",
+			"FollowPosition":true,
+			"FollowScale":true,
+			"Offset":{},
+			"ComponentScale":1,
+			"Loop":true
+		},
+		{
+			"Type":"particle_emitter",
+			"BlendMode":1,
+			"Layer":5,
+			"ParticleEmitter":"fx/particles/bd_aqua_shine_up_golden_down | 21fb952f-3043-b775-308f-2445bd8b4e19",
+			"FollowPosition":true,
+			"FollowScale":true,
+			"Offset":{},
+			"ComponentScale":1,
+			"Loop":true
+		},
+		{"Type":"particle_emitter","ParticleEmitter":"fx/particles/em_vampire_bg_countess_dust | 21fb952f-5da4-7255-1dc7-a31b5000accc","Offset":{"z":-1},"ComponentScale":1}
+	]
+}

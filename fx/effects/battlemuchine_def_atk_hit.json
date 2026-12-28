@@ -1,0 +1,7 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_generic_atkhit_blunt_01 | 21fb952f-29a7-62a9-a9ad-09598daa7dd4","Offset":{},"ComponentScale":0.6},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_battlemuchine_gear_01 | 21fb952f-06ce-7e6a-a63c-1b4d1dc35e5d","Offset":{},"ComponentScale":0.03},
+		{"Type":"sound","Sound":"soundbanks/hero_battlemachine/sfx_mini_battlemachine_atk_hit | 0e32651a-99f0-3506-d951-35411ae72aad"}
+	]
+}

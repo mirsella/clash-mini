@@ -1,0 +1,27 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":2,
+		"lifetime":0.6,
+		"lifetimeJitter":0.15,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1},{"t":0.1,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.01,
+		"scale":[0,0.7473959,0.3932292,1.0416667,1,1.5],
+		"scaleJitter":0.2,
+		"color":[0.45052084,-0.033854157,0.2109375,0.6588542,[1,0,1],[0.7,0,1]],
+		"alpha":[0.33333334,0.33333334,0.6666667,0.6666667,0,0],
+		"angleJitter":360,
+		"rotationSpeedJitter":60,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/effects/Commando_Ringhit_002_high | 49e9c85e-3e1a-4641-9ae2-24688390f5c4"]
+}

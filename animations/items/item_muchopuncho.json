@@ -1,0 +1,40 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"StateTags":["Default"],"Animation":"sc3d/item_muchopuncho_idle | ec79f249-11b8-46b1-b10c-629b47c50b04","StartFrame":0,"EndFrame":60},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/item_muchopuncho_attack | ec79f249-bf4a-49ff-bfc8-c6a3f7aff54c",
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":1},{"Event":"Effect","Effect":"fx/effects/giz_mucho_skill | 9047f5ea-c6c4-6b86-86fb-dc7b8db114a0"}]
+		},
+		{"Type":"AnimClip","Name":"DeployedIdle","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/item_muchopuncho_drop | ec79f249-7203-4832-b234-c76184f54383","StartFrame":18,"EndFrame":18},
+		{"Type":"AnimClip","Name":"Deactivate_start","StateTags":["Combat"],"Animation":"sc3d/item_muchopuncho_deactivate | ec79f249-4d00-406d-ad64-e27d23216605","Events":[{"Event":"Effect","Effect":"fx/effects/giz_mucho_off | 9047f5ea-3a5f-64da-9a82-d794307ce5cd"}]},
+		{"Type":"AnimClip","Name":"Deactivate_loop","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/item_muchopuncho_deactivate | ec79f249-4d00-406d-ad64-e27d23216605","StartFrame":23,"EndFrame":23},
+		{"Type":"Sequence","Name":"Deactivate","StateTags":["Combat"],"SubStates":["Deactivate_start","Deactivate_loop"]},
+		{"Type":"AnimClip","Name":"Drop_holding","StateTags":["Combat"],"Animation":"sc3d/item_muchopuncho_drop | ec79f249-7203-4832-b234-c76184f54383","StartFrame":0,"EndFrame":0},
+		{"Type":"AnimClip","Name":"Drop_in_air","StateTags":["Combat"],"Animation":"sc3d/item_muchopuncho_drop | ec79f249-7203-4832-b234-c76184f54383","StartFrame":1,"EndFrame":7},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/item_muchopuncho_drop | ec79f249-7203-4832-b234-c76184f54383",
+			"StartFrame":8,
+			"EndFrame":18,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/giz_mucho_drop | 9047f5ea-9c73-6a7c-bc9e-bfcf3f52556c"}]
+		},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{
+			"Type":"AnimClip",
+			"Name":"Deploy_lock",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/item_muchopuncho_drop | ec79f249-7203-4832-b234-c76184f54383",
+			"StartFrame":25,
+			"EndFrame":55,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/building_lock_effect | 9047f5ea-df79-643f-bf56-aa3440156c00","Frame":2},{"Event":"Effect","Effect":"fx/effects/giz_mucho_on | 9047f5ea-e003-6940-80b3-30b699dbd610"}]
+		},
+		{"Type":"AnimClip","Name":"Activate","StateTags":["Combat"],"Animation":"sc3d/item_muchopuncho_activate | ec79f249-666b-4626-a615-cc0da2cee72d","Events":[{"Event":"Effect","Effect":"fx/effects/giz_mucho_on | 9047f5ea-e003-6940-80b3-30b699dbd610"}]}
+	],
+	"DefaultState":"Idle"
+}

@@ -1,0 +1,14 @@
+{
+	"Components":[
+		{
+			"Type":"sub_effect",
+			"SubEffect":"fx/effects/grandwarden_b1_shieldbreak_soul | 9047f5ea-c9e4-3c10-c9b8-7520359ced35",
+			"Offset":{},
+			"ComponentScale":1,
+			"MoveType":1,
+			"MoveTime":0.6,
+			"MoveBezierX":[0,-1.59375,0.9140625,-2.13125,0,1],
+			"MoveBezierY":[0,-1.496875,0.875,-1.346875,0,1]
+		}
+	]
+}

@@ -1,0 +1,8 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/swordsman_space_em_symbol_particle01 | 21fb952f-4534-6b45-85fc-f1ac0a2937cf","Offset":{"z":0.1},"ComponentScale":1,"StartTime":0.1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/swordsman_space_em_symbol_particle02 | 21fb952f-8c2f-6b2c-acf7-f1ac0a2637cf","Offset":{"z":0.1},"ComponentScale":1,"StartTime":0.2},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/swordsman_space_em_glow_particle01 | 21fb952f-7eb1-639e-9e45-76d613724ee3","Offset":{"z":0.1},"ComponentScale":1,"Loop":true},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/swordsman_space_em_glow_particle02 | 21fb952f-0375-6843-8339-a9e3a7fa9a61","Offset":{"z":0.1},"ComponentScale":1,"Loop":true}
+	]
+}

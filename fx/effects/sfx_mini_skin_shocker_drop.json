@@ -1,0 +1,6 @@
+{
+	"Components":[
+		{"Type":"swf","v":1,"Layer":3,"TimeScale":1,"Alpha":1,"Offset":{},"ComponentScale":1},
+		{"Type":"sound","Sound":"soundbanks/minis_electrowizard_shocker/sfx_mini_skin_shocker_drop | 0e32651a-6872-4ce8-a811-803c9526eccb"}
+	]
+}

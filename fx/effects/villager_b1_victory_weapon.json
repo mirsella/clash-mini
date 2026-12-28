@@ -1,0 +1,3 @@
+{
+	"Components":[{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_villager_b1_flare_03 | 21fb952f-e0b7-7e25-60e6-971f2d5e73e7","FollowPosition":true,"FollowBone":"Weapon3","Offset":{},"ComponentScale":1}]
+}

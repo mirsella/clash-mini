@@ -1,0 +1,25 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":5,
+		"lifetime":0.1,
+		"mass":1,
+		"spawnPointOffset":{},
+		"followEmitter":true,
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.018,
+		"scale":1,
+		"color":[1,1,1],
+		"alpha":1,
+		"angle":180,
+		"orientToDirection":true,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/swordman_space_ulti_slash02 | 49e9c85e-b771-40c6-9c8f-303169aa9d6e"]
+}

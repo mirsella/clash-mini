@@ -1,0 +1,69 @@
+{
+	"Components":[
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/mini_hands | ec79f249-fc79-3651-bc49-b3c37c8657a4",
+			"ModelAlpha":1,
+			"ModelAlphaFadeInTime":0.2,
+			"ModelAlphaFadeOutTime":0.2,
+			"ModelAlphaFadeDir":true,
+			"ModelFresnelColor":{"g":0.96862745,"b":1,"a":1},
+			"ModelFresnelFadeOutTime":0.2,
+			"StartFadeOutTime":0.8,
+			"HideShadow":true,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Root",
+			"Offset":{"x":-0.1,"z":0.7},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.8,
+			"StartTime":0.1,
+			"ForcedLength":1
+		},
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/helix_m_03glb | ec79f249-f4ad-f7c3-94dd-4a12b60adb0f",
+			"FaceClip":"sc/effects/monk_wind_sequence | 49e9c85e-16e3-42b3-971e-fbb390c6851b",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{},
+			"HideShadow":true,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Root",
+			"Offset":{"y":-2,"z":0.6},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.4,
+			"StartTime":0.3,
+			"ForcedLength":0.4
+		},
+		{
+			"Type":"particle_emitter",
+			"ParticleEmitter":"fx/particles/mini_monk_def_atk_particles | 21fb952f-ca2e-3b41-4a65-61b11124d31a",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Root",
+			"Offset":{"y":-2.5,"z":0.6},
+			"AbsoluteOffset":true,
+			"ComponentScale":1,
+			"StartTime":0.3
+		},
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/helix_m_03glb | ec79f249-f4ad-f7c3-94dd-4a12b60adb0f",
+			"FaceClip":"sc/effects/noise_02 | 49e9c85e-1484-4cee-964a-33b2f80ac139",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{},
+			"HideShadow":true,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Root",
+			"Offset":{"y":-2.3,"z":0.6},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.5,
+			"StartTime":0.3,
+			"ForcedLength":1
+		},
+		{"Type":"particle_emitter","Layer":5,"GroundBasis":true,"ParticleEmitter":"fx/particles/mini_monk_def_atk_particles_02 | 21fb952f-4db2-fd16-ad10-1ea846e3c669","Offset":{"y":1},"AbsoluteOffset":true,"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":3,"ParticleEmitter":"fx/particles/mini_monk_def_atk_ground | 21fb952f-8cd7-39b0-4c93-634dab718976","Offset":{"y":1},"AbsoluteOffset":true,"ComponentScale":1}
+	]
+}

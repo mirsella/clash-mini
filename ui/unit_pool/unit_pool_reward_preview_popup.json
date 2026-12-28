@@ -1,0 +1,20 @@
+{
+	"root":{
+		"type":3,
+		"children":[
+			{
+				"name":"popup_clip",
+				"type":1,
+				"resource_mc":"sc/ui_home_usl/popup_unit_pool | 49e9c85e-2305-4571-8179-27844be306fd",
+				"children":[
+					{"name":"bg_grp","type":1,"children":[{"name":"btn_close","type":4},{"name":"txt_tittle","type":2}]},
+					{
+						"name":"scroll_area",
+						"type":5,
+						"binds":[{"n":"horizontal"},{"n":"vertical","v":true},{"n":"pinch"},{"n":"pan","v":true},{"n":"mask","v":true}]
+					}
+				]
+			}
+		]
+	}
+}

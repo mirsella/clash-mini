@@ -1,0 +1,20 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":4,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/princess_arrow_trail_01 | 49e9c85e-51d4-4e3c-937b-3055e0bfa3bf",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{"z":-0.02},
+			"ComponentScale":0.8,
+			"Loop":true
+		},
+		{"Type":"particle_emitter","Layer":4,"ParticleEmitter":"fx/particles/em_princess_projectile_trail_02 | 21fb952f-07b4-b6f5-473f-b065ee7d18c9","FollowPosition":true,"Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_princess_projectile_trail_03 | 21fb952f-2350-aa4f-a3f5-d529778a4556","FollowPosition":true,"Offset":{"z":0.01},"AbsoluteOffset":true,"ComponentScale":1}
+	]
+}

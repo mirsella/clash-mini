@@ -1,0 +1,82 @@
+{
+	"Components":[
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/dagger_skill_fx | ec79f249-f87e-a15d-b882-f3c2eb754d7a",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{},
+			"HideShadow":true,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":2
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/daggerthrower_def_skill_trail01 | 21fb952f-f014-7500-b0bc-e8390c96dca7",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":3,
+			"GroundBasis":true,
+			"ParticleEmitter":"fx/particles/daggerthrower_def_skill_trail02 | 21fb952f-7651-69d7-7605-6c1e20851498",
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1
+		},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/daggerthrower_def_skill_particle | 21fb952f-7eda-bfb0-7ef4-25a9e27c6574","FollowPosition":true,"FollowAngle":true,"Offset":{},"AbsoluteOffset":true,"ComponentScale":1},
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/trail_mesh02_m | ec79f249-2f10-f9dc-af16-6dd11b8927ff",
+			"FaceClip":"sc/effects/thrower_special_trail01 | 49e9c85e-98df-4cc2-9d1c-0f8f5b569d3d",
+			"ModelAlpha":1,
+			"ModelFresnelColor":{},
+			"HideShadow":true,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":0.35
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":5,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/thrower_front | 49e9c85e-b59b-4d6d-a6e4-18fdddff2a65",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1,
+			"Loop":true
+		},
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":3,
+			"GroundBasis":true,
+			"SWFClip":"sc/effects/thrower_back | 49e9c85e-6ff3-4878-8cb9-5ca636f64ad8",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"Offset":{},
+			"AbsoluteOffset":true,
+			"ComponentScale":1,
+			"Loop":true
+		}
+	]
+}

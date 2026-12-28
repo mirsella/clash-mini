@@ -1,0 +1,25 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":8,
+		"lifetime":1,
+		"lifetimeJitter":0.3,
+		"mass":1,
+		"spawnPointOffset":{"z":0.2},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]},
+			{"__class":"SpawnLocation","spawnShape":1,"spawnMaxSize":0.1}
+		]
+	},
+	"render":{
+		"globalScale":0.07,
+		"scale":[0.059895843,0.48958334,0.4244792,0.9557292,0.02,0.06],
+		"scaleJitter":0.005,
+		"color":[1,1,1],
+		"alpha":1,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/wiard_party_firework2 | 49e9c85e-58bc-4774-baa4-d85e08bc4e5a","sc/effects/wiard_party_firework | 49e9c85e-6aa4-4504-9a20-c6dec0c81551"]
+}

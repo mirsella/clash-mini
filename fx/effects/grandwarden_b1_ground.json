@@ -1,0 +1,7 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":3,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_grandwarden_b1_ground_tex01 | 21fb952f-7dfb-3a55-fdf5-088e9e5ed6bb","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"GroundBasis":true,"ParticleEmitter":"fx/particles/em_grandwarden_b1_ground_tex02 | 21fb952f-c4f6-3a52-e4f0-088e9e5bd6bb","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"ParticleEmitter":"fx/particles/em_grandwarden_b1_ground_particle01 | 21fb952f-1367-690b-939a-b4d92994e49a","Offset":{},"ComponentScale":1}
+	]
+}

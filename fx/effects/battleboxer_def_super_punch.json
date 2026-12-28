@@ -1,0 +1,24 @@
+{
+	"Components":[
+		{
+			"Type":"model",
+			"ModelMesh":"sc3d/punch_battleboxer | ec79f249-bccf-308a-5c39-64f7184ec9cc",
+			"EffectOnModel":"fx/effects/swordsman_space_casting | 9047f5ea-1c1d-621c-9c56-fab29f40eb64",
+			"ModelAlpha":1,
+			"ModelAlphaFadeOutTime":0.5,
+			"ModelAlphaFadeDir":true,
+			"ModelFresnelColor":{"g":0.5294118,"b":1},
+			"ModelFresnelStrength":20,
+			"ModelFresnelIOR":2,
+			"ModelFresnelFadeOutTime":0.45,
+			"StartFadeOutTime":0.1,
+			"HideShadow":true,
+			"FollowPosition":true,
+			"FollowAngle":true,
+			"FollowBone":"Root",
+			"Offset":{"y":-0.3,"z":0.5},
+			"ComponentScale":0.35,
+			"ForcedLength":0.6
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"data":{
+		"objectType":5000,
+		"root":{
+			"objectType":5001,
+			"name":"root",
+			"pos":{},
+			"rot":{},
+			"scl":{"x":1,"y":1,"z":1},
+			"components":[
+				{
+					"objectType":5002,
+					"m_mesh":{"lastKnownPath":"sc3d/chr_headhunter_rig","uuid":"ec79f249-613b-be48-210e-0ee646fdaed4"},
+					"m_meshLOD1":{"lastKnownPath":"sc3d/chr_headhunter_rig_lod1","uuid":"ec79f249-4b9e-6186-eb03-5cf2b568a30d"},
+					"m_meshLOD2":{"lastKnownPath":"sc3d/chr_headhunter_rig_lod2","uuid":"ec79f249-de9f-6187-9e05-5cf2b569a30d"},
+					"m_animation":{"lastKnownPath":"animations/characters/chr_headhunter","uuid":"defe63bc-9c80-6a0c-dc9b-c08453dd4311"}
+				}
+			]
+		}
+	}
+}

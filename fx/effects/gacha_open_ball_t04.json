@@ -1,0 +1,34 @@
+{
+	"Components":[
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_gacha_t4_glow | 21fb952f-5ca7-3516-5c78-a725593f986e","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":4,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_gacha_t5_backgr | 21fb952f-4680-7e04-e659-08a00edee7b1","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":10},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_gacha_t4_line | 21fb952f-c728-fac3-a761-3b7c94e24289","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_gacha_t4_backline | 21fb952f-305a-7a0a-10f4-04379865d10f","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":1},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_gacha_t4_beam | 21fb952f-9a44-233a-ba37-fca78296de3f","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":1.2},
+		{"Type":"particle_emitter","Layer":3,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_gacha_t4_backglow | 21fb952f-1f8a-e2c3-5f88-4fdd4b44291b","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":2.5},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_gacha_t4_aura | 21fb952f-beef-2d24-9ea5-e5386b9aaa27","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":7},
+		{"Type":"particle_emitter","Layer":5,"SimulationSpace":1,"ParticleEmitter":"fx/particles/em_gacha_t5_particles | 21fb952f-27b9-7a0d-8791-63f262dee390","FollowPosition":true,"FollowBone":"Root_FX","Offset":{},"ComponentScale":0.7},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_gacha_t5_optical | 21fb952f-384a-3c00-d835-5340e392da36",
+			"FollowPosition":true,
+			"FollowBone":"Root_FX",
+			"Offset":{},
+			"ComponentScale":1.5,
+			"StartTime":0.45
+		},
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_gacha_t4_twirl | 21fb952f-914f-e2e1-319a-cbd26460c7a7",
+			"FollowPosition":true,
+			"FollowBone":"Root_FX",
+			"Offset":{},
+			"ComponentScale":3,
+			"StartTime":0.35
+		}
+	]
+}

@@ -1,0 +1,8 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Start","Animation":"sc3d/undeployed_hero_bubble_anim | ec79f249-d059-df28-d008-39f670c7f097","StartFrame":0,"EndFrame":60},
+		{"Type":"AnimClip","Name":"Loop","Loop":true,"Animation":"sc3d/undeployed_hero_bubble_anim | ec79f249-d059-df28-d008-39f670c7f097","StartFrame":60,"EndFrame":120},
+		{"Type":"Sequence","Name":"Composition","SubStates":["Start","Loop"]}
+	],
+	"DefaultState":"Composition"
+}

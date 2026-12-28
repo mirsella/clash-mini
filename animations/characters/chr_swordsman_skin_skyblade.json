@@ -1,0 +1,290 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill_alt_00",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_attack | ec79f249-efd0-2991-4fed-c966442339ee",
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":21},{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_primaryskill_alt00 | 9047f5ea-6aca-a344-ea0a-19ff1d24144f"},{"Event":"Audio","Sound":"soundbanks/skin_skyblade/sfx_hero_skyblade_atk_cast | 0e32651a-54e0-9757-f45b-c84bfada476e","Frame":18}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"PrimarySkill_alt_01",
+			"Controller":"Skill",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_attack_alt_01 | ec79f249-8f6e-f94d-6f87-57ad294979a1",
+			"Events":[{"Event":"Marker","Name":"attack_frame","Frame":21},{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_primaryskill_alt01 | 9047f5ea-2a80-f932-0a81-5dfa2d989c4e"},{"Event":"Audio","Sound":"soundbanks/skin_skyblade/sfx_hero_skyblade_atk_cast | 0e32651a-54e0-9757-f45b-c84bfada476e","Frame":19}]
+		},
+		{"Type":"AnimClip","Name":"Victory_in","StateTags":["Combat"],"Animation":"sc3d/chr_swordsman_skin_skyblade_victory | ec79f249-7b72-e624-9b3b-ad1695bd7540","Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_alt00 | 9047f5ea-90ba-b6d8-b065-9249fd715596"}]},
+		{
+			"Type":"AnimClip",
+			"Name":"Victory_loop",
+			"Loop":true,
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_victory | ec79f249-7b72-e624-9b3b-ad1695bd7540",
+			"StartFrame":70,
+			"EndFrame":70,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_alt00 | 9047f5ea-90ba-b6d8-b065-9249fd715596"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveUp",
+			"Controller":"Skill_WindUp",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_skill | ec79f249-2c1b-61ea-6c38-3f1b3391db3b",
+			"StartFrame":0,
+			"EndFrame":19,
+			"Events":[
+				{"Event":"Marker","Name":"effect_frame","Frame":5},
+				{"Event":"Effect","Effect":"fx/effects/swordsman_skill | 9047f5ea-4b7f-616b-ab9b-b07bdd1fdaf9","Frame":20},
+				{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_specialwaveup | 9047f5ea-49bc-22a6-692c-8cd62bd8a2db"},
+				{"Event":"Effect","Effect":"fx/effects/swordsman_space_casting | 9047f5ea-1c1d-621c-9c56-fab29f40eb64","Frame":11},
+				{"Event":"Audio","Sound":"soundbanks/skin_skyblade/sfx_hero_skyblade_skill_cast | 0e32651a-d9a4-9688-197c-ef275d8c0610"}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialLoop",
+			"Loop":true,
+			"Controller":"Skill_Loop",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_skill | ec79f249-2c1b-61ea-6c38-3f1b3391db3b",
+			"BaseSpeed":0.95,
+			"StartFrame":20,
+			"EndFrame":30,
+			"Events":[
+				{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_serious_loop | 9047f5ea-cbd8-33d3-ab16-e91966be6985","Frame":20},
+				{"Event":"Effect","Effect":"fx/effects/swordsman_space_slash_sword03 | 9047f5ea-af96-6f0f-8fdf-35e639af38ea","Frame":20},
+				{"Event":"Effect","Effect":"fx/effects/swordsman_space_slash_sword03 | 9047f5ea-af96-6f0f-8fdf-35e639af38ea","Frame":25},
+				{"Event":"Audio","Sound":"soundbanks/skin_skyblade/sfx_hero_skyblade_skill_hit | 0e32651a-2b21-44ac-4bda-5cc775971f13","NotLooped":true}
+			]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SpecialWaveDown",
+			"Controller":"Skill_WindDown",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_skill | ec79f249-2c1b-61ea-6c38-3f1b3391db3b",
+			"StartFrame":31,
+			"EndFrame":80,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_specialwavedown | 9047f5ea-3050-2e15-70b0-5208cd9986cf"},{"Event":"Effect","Effect":"fx/effects/swordsman_space_slash_sword03 | 9047f5ea-af96-6f0f-8fdf-35e639af38ea"}]
+		},
+		{"Type":"Sequence","Name":"JumpMove","Controller":"JumpMoveSeq","StateTags":["Combat"],"SubStates":["JumpMove_jump_start","JumpMove_jump_in_air","JumpMove_jump_landing"]},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove_jump_start",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_jump_l | ec79f249-985a-b32c-58bd-79a89613678d",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":0,
+			"EndFrame":1,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_loop | 9047f5ea-22fd-6f48-22eb-f7d820ed3c22"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove_jump_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_jump_l | ec79f249-985a-b32c-58bd-79a89613678d",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":2,
+			"EndFrame":10,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_loop | 9047f5ea-22fd-6f48-22eb-f7d820ed3c22"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_jump_l | ec79f249-985a-b32c-58bd-79a89613678d",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":11,
+			"EndFrame":12,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_loop | 9047f5ea-22fd-6f48-22eb-f7d820ed3c22"},{"Event":"Audio","Sound":"soundbanks/skin_skyblade/sfx_hero_skyblade_drop | 0e32651a-b9da-c4a7-d98b-fdf041915032"}]
+		},
+		{"Type":"Sequence","Name":"JumpMove2","Controller":"JumpMoveSeq","StateTags":["Combat"],"SubStates":["JumpMove2_jump_start","JumpMove2_jump_in_air","JumpMove2_jump_landing"]},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2_jump_start",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_jump_r | ec79f249-a270-b33a-22d5-79a89621678d",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":0,
+			"EndFrame":1,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_loop | 9047f5ea-22fd-6f48-22eb-f7d820ed3c22"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2_jump_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_jump_r | ec79f249-a270-b33a-22d5-79a89621678d",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":2,
+			"EndFrame":10,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_loop | 9047f5ea-22fd-6f48-22eb-f7d820ed3c22"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"JumpMove2_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_jump_r | ec79f249-a270-b33a-22d5-79a89621678d",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":11,
+			"EndFrame":12,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_loop | 9047f5ea-22fd-6f48-22eb-f7d820ed3c22"},{"Event":"Audio","Sound":"soundbanks/skin_skyblade/sfx_hero_skyblade_drop | 0e32651a-b9da-c4a7-d98b-fdf041915032"}]
+		},
+		{"Type":"AnimClip","Name":"Stunned_Start","StateTags":["Combat"],"Animation":"sc3d/chr_swordsman_skin_skyblade_dizzy | ec79f249-4f18-6c7d-6f9e-98637d6bbc19","Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_stun | 9047f5ea-b62c-270c-364c-0913328f8c37"}]},
+		{
+			"Type":"AnimClip",
+			"Name":"Stunned_Loop",
+			"Loop":true,
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_dizzy | ec79f249-4f18-6c7d-6f9e-98637d6bbc19",
+			"StartFrame":19,
+			"EndFrame":19,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_stun_loop | 9047f5ea-4c3f-e136-2cf8-a690b89365c5"}]
+		},
+		{"Type":"AnimClip","Name":"KnockedUp","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_swordsman_skin_skyblade_knockout | ec79f249-4bcf-30cf-abfa-a141aa172787","Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_stun_loop | 9047f5ea-4c3f-e136-2cf8-a690b89365c5"}]},
+		{"Type":"AnimClip","Name":"TurnBeforeFight","Loop":true,"Animation":"sc3d/chr_swordsman_skin_skyblade_knockout | ec79f249-4bcf-30cf-abfa-a141aa172787"},
+		{"Type":"AnimClip","Name":"Death","Loop":true,"StateTags":["Combat"],"Animation":"sc3d/chr_swordsman_skin_skyblade_knockout | ec79f249-4bcf-30cf-abfa-a141aa172787","Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_stun_loop | 9047f5ea-4c3f-e136-2cf8-a690b89365c5"}]},
+		{"Type":"Sequence","Name":"Stunned","StateTags":["Combat"],"SubStates":["Stunned_Start","Stunned_Loop"]},
+		{
+			"Type":"AnimClip",
+			"Name":"Idle_alt_00",
+			"StateTags":["Collection","Deck","Shop","Default"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_idle | ec79f249-4cbf-4dec-ac1a-ae52996ff8db",
+			"StartFrame":0,
+			"EndFrame":100,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_alt00 | 9047f5ea-90ba-b6d8-b065-9249fd715596"}]
+		},
+		{"Type":"AnimClip","Name":"Idle_alt_01","StateTags":["Collection","Deck","Shop","Default"],"Animation":"sc3d/chr_swordsman_skin_skyblade_idle_alt_01 | ec79f249-d119-7dc3-91ff-4c7ace57e9c5","Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_alt01 | 9047f5ea-0774-f615-67ac-0aae1da38128"}]},
+		{"Type":"AnimClip","Name":"Idle_alt_02","StateTags":["Collection","Deck","Shop","Default"],"Animation":"sc3d/chr_swordsman_skin_skyblade_idle_alt_02 | ec79f249-1815-7dc0-78fa-4c7ace54e9c5","Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_alt02 | 9047f5ea-9a75-f616-1aae-0aae1da48128"}]},
+		{"Type":"AnimClip","Name":"Idle_alt_03","StateTags":["Collection","Deck","Shop","Default"],"Animation":"sc3d/chr_swordsman_skin_skyblade_idle_alt_03 | ec79f249-ab16-7dc1-2bfc-4c7ace55e9c5","Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_alt03 | 9047f5ea-2d77-f617-cdaf-0aae1da58128"}]},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_drop | ec79f249-be59-3ab3-dead-e3b5e5650690",
+			"StartFrame":0,
+			"EndFrame":0,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_loop | 9047f5ea-22fd-6f48-22eb-f7d820ed3c22"}]
+		},
+		{"Type":"Random","Name":"PrimarySkill","Loop":true,"Controller":"Skill","StateTags":["Combat"],"SubStates":["PrimarySkill_alt_00","PrimarySkill_alt_01"]},
+		{"Type":"Random","Name":"Deck","Loop":true,"StateTags":["Deck"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_03","Idle_alt_00","Idle_alt_00"]},
+		{"Type":"Random","Name":"CollectionView","Loop":true,"StateTags":["Collection"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_03","Idle_alt_00","Idle_alt_00"]},
+		{"Type":"Random","Name":"Shop","Loop":true,"StateTags":["Shop"],"SubStates":["Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_03","Idle_alt_00","Idle_alt_00"]},
+		{
+			"Type":"Random",
+			"Name":"Idle",
+			"Loop":true,
+			"StateTags":["Default"],
+			"SubStates":["Idle_alt_00","Idle_alt_00","Idle_alt_01","Idle_alt_02","Idle_alt_03","Idle_alt_00","Idle_alt_00","Idle_alt_00","Idle_alt_00"]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_drop | ec79f249-be59-3ab3-dead-e3b5e5650690",
+			"StartFrame":1,
+			"EndFrame":40,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_loop | 9047f5ea-22fd-6f48-22eb-f7d820ed3c22"},{"Event":"Audio","Sound":"soundbanks/skin_skyblade/sfx_hero_skyblade_drop | 0e32651a-b9da-c4a7-d98b-fdf041915032"}]
+		},
+		{"Type":"AnimClip","Name":"OpenChest_in","StateTags":["Chest"],"Animation":"sc3d/chr_swordsman_skin_skyblade_openchest | ec79f249-00cf-bb5b-c02d-73bf3745d20c","Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_loop | 9047f5ea-22fd-6f48-22eb-f7d820ed3c22"}]},
+		{
+			"Type":"AnimClip",
+			"Name":"OpenChest_loop",
+			"Loop":true,
+			"StateTags":["Chest"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_openchest | ec79f249-00cf-bb5b-c02d-73bf3745d20c",
+			"StartFrame":80,
+			"EndFrame":80,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_loop | 9047f5ea-22fd-6f48-22eb-f7d820ed3c22"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnLeft_jump_start",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_jump_l | ec79f249-985a-b32c-58bd-79a89613678d",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":0,
+			"EndFrame":1,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_loop | 9047f5ea-22fd-6f48-22eb-f7d820ed3c22"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnLeft_jump_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_jump_l | ec79f249-985a-b32c-58bd-79a89613678d",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":2,
+			"EndFrame":10,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_loop | 9047f5ea-22fd-6f48-22eb-f7d820ed3c22"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnLeft_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_jump_l | ec79f249-985a-b32c-58bd-79a89613678d",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":11,
+			"EndFrame":12,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_loop | 9047f5ea-22fd-6f48-22eb-f7d820ed3c22"},{"Event":"Audio","Sound":"soundbanks/skin_skyblade/sfx_hero_skyblade_drop | 0e32651a-b9da-c4a7-d98b-fdf041915032"}]
+		},
+		{"Type":"Sequence","Name":"TurnLeft","Controller":"JumpRotation","StateTags":["Combat"],"SubStates":["TurnLeft_jump_start","TurnLeft_jump_in_air","TurnLeft_jump_landing"]},
+		{"Type":"Sequence","Name":"TurnRight","Controller":"JumpRotation","StateTags":["Combat"],"SubStates":["TurnRight_jump_start","TurnRight_jump_in_air","TurnRight_jump_landing"]},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnRight_jump_start",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_jump_r | ec79f249-a270-b33a-22d5-79a89621678d",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":0,
+			"EndFrame":1,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_loop | 9047f5ea-22fd-6f48-22eb-f7d820ed3c22"}]
+		},
+		{"Type":"Sequence","Name":"Drop","StateTags":["Combat"],"SubStates":["Drop_in_air","Drop_landing"]},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnRight_jump_in_air",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_jump_r | ec79f249-a270-b33a-22d5-79a89621678d",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":2,
+			"EndFrame":10,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_loop | 9047f5ea-22fd-6f48-22eb-f7d820ed3c22"}]
+		},
+		{"Type":"Sequence","Name":"OpenChest","StateTags":["Chest"],"SubStates":["OpenChest_in","OpenChest_loop"]},
+		{
+			"Type":"AnimClip",
+			"Name":"TurnRight_jump_landing",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_jump_r | ec79f249-a270-b33a-22d5-79a89621678d",
+			"TransInTime":0.049999997,
+			"TransOutTime":0.049999997,
+			"StartFrame":11,
+			"EndFrame":12,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_loop | 9047f5ea-22fd-6f48-22eb-f7d820ed3c22"},{"Event":"Audio","Sound":"soundbanks/skin_skyblade/sfx_hero_skyblade_drop | 0e32651a-b9da-c4a7-d98b-fdf041915032"}]
+		},
+		{"Type":"Sequence","Name":"Victory","StateTags":["Combat"],"SubStates":["Victory_in","Victory_loop"]},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop_holding",
+			"StateTags":["Combat"],
+			"Animation":"sc3d/chr_swordsman_skin_skyblade_drop | ec79f249-be59-3ab3-dead-e3b5e5650690",
+			"StartFrame":0,
+			"EndFrame":0,
+			"Events":[{"Event":"Effect","Effect":"fx/effects/swordman_skyblade_facial_idle_loop | 9047f5ea-22fd-6f48-22eb-f7d820ed3c22"},{"Event":"Audio","Sound":"soundbanks/skin_skyblade/sfx_hero_skyblade_pick | 0e32651a-b504-83fc-152f-6d80dcf45d3a"}]
+		}
+	],
+	"DefaultState":"Idle"
+}

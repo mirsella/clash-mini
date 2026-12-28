@@ -1,0 +1,23 @@
+{
+	"Components":[
+		{
+			"Type":"particle_emitter",
+			"Layer":5,
+			"SimulationSpace":1,
+			"ParticleEmitter":"fx/particles/em_tile_deviltrade_idle | 21fb952f-3b2e-2838-fb25-277b92b6f538",
+			"FollowPosition":true,
+			"FollowBone":"Hip",
+			"Offset":{"z":0.5},
+			"ComponentScale":1,
+			"Loop":true
+		},
+		{
+			"Type":"fresnel",
+			"AlphaFadeInTime":0.5,
+			"AlphaFadeOutTime":0.5,
+			"FresnelColor":{"r":0.19215687,"b":0.6745098,"a":1},
+			"FresnelStrength":5,
+			"FresnelIOR":2
+		}
+	]
+}

@@ -1,0 +1,18 @@
+{
+	"Components":[
+		{
+			"Type":"swf",
+			"v":1,
+			"Layer":3,
+			"SWFClip":"sc/effects/stunned_starrevolving | 49e9c85e-1160-4a23-b0e3-ec33e0ed8a00",
+			"TimeScale":1,
+			"Alpha":1,
+			"FollowPosition":true,
+			"FollowBone":"Head1",
+			"Offset":{"z":0.5},
+			"ComponentScale":1.6,
+			"Loop":true
+		},
+		{"Type":"sound","Sound":"soundbanks/bat_buff/bat_buff_dizzy | 0e32651a-45db-4465-a5c5-086a4b1de503","KillSoundOnEnd":true}
+	]
+}

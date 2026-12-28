@@ -1,0 +1,17 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"ChestOpen",
+			"Animation":"sc3d/prop_bigchest_common_open | ec79f249-0f6f-470f-8fd1-fb6b44f8f58e",
+			"Events":[
+				{"Event":"Marker","Name":"event_open","Frame":37},
+				{"Event":"Effect","Effect":"fx/effects/ui_chest_swing | 9047f5ea-ecd5-6ccc-8cde-1e5d8afc56b8","Frame":1},
+				{"Event":"Effect","Effect":"fx/effects/chest_open_flash_01 | 9047f5ea-0c03-60cc-8cc1-2b6d43f01389","Frame":22},
+				{"Event":"Audio","Sound":"soundbanks/ui_reward/ui_reward_box_open | 0e32651a-6e89-850d-ee01-4f9088f27815","Frame":30},
+				{"Event":"Audio","Sound":"soundbanks/ui_reward/ui_reward_show_m_b | 0e32651a-504b-9127-10d8-482f52594de8"}
+			]
+		}
+	],
+	"DefaultState":"ChestOpen"
+}

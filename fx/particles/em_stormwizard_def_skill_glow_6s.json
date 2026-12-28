@@ -1,0 +1,14 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{"maxParticleCount":10,"lifetime":0.5,"mass":1,"spawnPointOffset":{"z":0.3},"components":[{"__class":"SpawnRate","duration":6,"spawnRate":4}]},
+	"render":{
+		"globalScale":0.02,
+		"scale":1,
+		"color":[[1,1,1],[1,0.35,1]],
+		"alpha":1,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects/hurricane_glows | 49e9c85e-dcb7-4689-b303-5a3664eaaea0"]
+}
